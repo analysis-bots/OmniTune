@@ -1,0 +1,26 @@
+# OmniTune experiment results
+
+Start with the trial files below. Each experiment folder also lists its detailed records, earlier versions and summaries. The [CSV index](index.csv) gives the path, unit of observation, row count, column count and SHA-256 checksum for every data file.
+
+| Experiment | Start here | What one row represents |
+|---|---|---|
+| [00 · Original benchmarks and exact evaluation](00_benchmarks/) | [GPT-5.6 Luna](00_benchmarks/gpt56_luna/trials.csv) · [GPT-6 Luna](00_benchmarks/gpt6_luna_omnitune/trials.csv) · [Gemini 3 Flash](00_benchmarks/gemini3_flash/trials.csv) · [Exact panel](00_benchmarks/exact_panel/trials.csv) | One returned query or recorded failure. The exact panel rescores a subset. |
+| [01 · Reasoning and ablations](01_reasoning/) | [60 trials](01_reasoning/trials.csv) · [Engine returns](01_reasoning/engine_returns.csv) | One effort, configuration, task and seed. There are 40 fresh runs and 20 earlier controls. |
+| [02 · Hill climbing](02_hill_climbing/) | [480 matched trials](02_hill_climbing/matched_trials.csv) · [1,440 budget comparisons](02_hill_climbing/matched_prefixes.csv) | One OmniTune run paired with hill climbing at the same SQL evaluation budget. |
+| [03a · Wizard Python](03a_wizard/) | [500 execution checks](03a_wizard/luna_decisions.csv) · [20 programs and verdicts](03a_wizard/luna_programs.csv) · [Earlier experiments](03a_wizard/earlier/) | One program on one test input, or one program for the judge verdicts. All four requests are included. |
+| [03b · Auxiliary SQL](03b_auxiliary_sql/) | [48 generated queries](03b_auxiliary_sql/generations.csv) · [96 bounds checks](03b_auxiliary_sql/bounds_checks.csv) | One generated query, or one execution on the source data or diagnostic fixture. |
+| [04 · Model size and Top-k](04_model_size/) | [72 runs](04_model_size/trials.csv) · [432 SQL candidates](04_model_size/candidates.csv) · [8B and 14B figure data](04_model_size/comparison_8b_14b.csv) | One model, task and seed, or one of six proposals in a run. The raw files retain all three sizes. |
+
+## How to use these files
+
+- The [32 task specifications](00_benchmarks/tasks.csv) give SQL, allowed predicate domains, constraints and feasibility thresholds. The [input manifest](00_benchmarks/datasets.csv) lists the data files and their hashes.
+- Read as UTF-8 CSV with a CSV parser. SQL and Python fields can span lines. Array and object fields may contain JSON. Blank fields usually mean unavailable or inapplicable. Keep explicit failures in the relevant denominator.
+- Counts overlap. A trial can appear as a return, a set of proposals, a rescored observation and a row in a summary. The file index identifies each table's purpose. Do not pool these rows as independent trials.
+- The earlier exports retain their original metric names and scoring conventions. A source path identifies the original run log or export. Raw provider payloads, environment files and private machine paths are omitted. Generated code is recorded as text for inspection.
+- On GitHub, use **Download raw file** for the full CSV if the preview is truncated. For a local copy, run the following in a terminal.
+
+```sh
+git clone --filter=blob:none --sparse https://github.com/analysis-bots/OmniTune.git
+cd OmniTune
+git sparse-checkout set results
+```

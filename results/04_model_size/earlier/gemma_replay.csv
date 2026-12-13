@@ -1,0 +1,171 @@
+checkpoint,commit,task,stage,source,device,input_tokens,output_tokens,response
+google/gemma-3-270m-it,ac82b4e820549b854eebf28ce6dedaf9fdfa17b3,top_k_01,subspace_lm,experiments/exports/gemini3_flash_remaining_20261003_finite/flash_minimal_omnitune_top_k/logs/top_k_01/run_1/Astronauts1/Astronauts1/subspace_lm.log,mps,3059,145,"```json
+{
+  ""patterns_observed"": ""<brief summary of signals from subspace history>"",
+  ""selected_predicate_subspace"": {
+    ""<predicate_id_1>"": [<min_value>, <max_value>],
+    ""<predicate_id_2>"": [<contained_set>, <containing_set>]
+  },
+  ""reasoning_concise"": ""short strategy statement"",
+  ""breakthrough_potential"": <0.0-1.0>,
+  ""expected_efficiency"": ""<success_rate>% trials → constraint satisfaction"",
+  ""novelty_score"": <0.0-1.0>
+}
+```"
+google/gemma-3-270m-it,ac82b4e820549b854eebf28ce6dedaf9fdfa17b3,top_k_01,assignment_lm,experiments/exports/gemini3_flash_remaining_20261003_finite/flash_minimal_omnitune_top_k/logs/top_k_01/run_1/Astronauts1/Astronauts1/assignment_lm.log,mps,3767,512,"```json
+{
+  ""reasoning_concise"": ""The assignment is a good starting point. It clearly identifies the core problem and the desired outcome. The constraint satisfaction is also well-defined and provides a clear path to achieving the desired result. The spatial view is also a good starting point, as it shows the current subspace and the trade-offs between the current and future constraints. The Skyline view is also a good starting point, as it shows the current subspace and the trade-offs between the current and future constraints. The spatial view is also a good starting point, as it shows the current subspace and the trade-offs between the current and future constraints. The Skyline view is also a good starting point, as it shows the current subspace and the trade-offs between the current and future constraints. The Spatial view is also a good starting point, as it shows the current subspace and the trade-offs between the current and future constraints. The Skyline view is also a good starting point, as it shows the current subspace and the trade-offs between the current and future constraints. The Spatial view is also a good starting point, as it shows the current subspace and the trade-offs between the current and future constraints. The Skyline view is also a good starting point, as it shows the current subspace and the trade-offs between the current and future constraints. The Spatial view is also a good starting point, as it shows the current subspace and the trade-offs between the current and future constraints. The Spatial view is also a good starting point, as it shows the current subspace and the trade-offs between the current and future constraints. The Skyline view is also a good starting point, as it shows the current subspace and the trade-offs between the current and future constraints. The Spatial view is also a good starting point, as it shows the current subspace and the trade-offs between the current and future constraints. The Skyline view is also a good starting point, as it shows the current subspace and the trade-offs between the current and future constraints. The Spatial view is also a good starting point, as it shows the current subspace and the trade-offs between the current and future constraints. The Spatial view is also a good starting point, as it shows the current subspace and the trade-offs between the current and future constraints. The Skyline view is also a good starting point, as it shows the current subspace and the trade-offs between the current and future constraints. The Spatial view is also a good starting point, as it"
+google/gemma-3-270m-it,ac82b4e820549b854eebf28ce6dedaf9fdfa17b3,top_k_03,subspace_lm,experiments/exports/gemini3_flash_remaining_20261003_finite/flash_minimal_omnitune_top_k/logs/top_k_03/run_1/Students1/Students1/subspace_lm.log,mps,2853,145,"```json
+{
+  ""patterns_observed"": ""<brief summary of signals from subspace history>"",
+  ""selected_predicate_subspace"": {
+    ""<predicate_id_1>"": [<min_value>, <max_value>],
+    ""<predicate_id_2>"": [<contained_set>, <containing_set>]
+  },
+  ""reasoning_concise"": ""short strategy statement"",
+  ""breakthrough_potential"": <0.0-1.0>,
+  ""expected_efficiency"": ""<success_rate>% trials → constraint satisfaction"",
+  ""novelty_score"": <0.0-1.0>
+}
+```"
+google/gemma-3-270m-it,ac82b4e820549b854eebf28ce6dedaf9fdfa17b3,top_k_03,assignment_lm,experiments/exports/gemini3_flash_remaining_20261003_finite/flash_minimal_omnitune_top_k/logs/top_k_03/run_1/Students1/Students1/assignment_lm.log,mps,3037,57,"Okay, I'm ready to generate candidate predicate assignments within the provided subspace Θ_t. Please provide me with the current subspace Θ_t and the list of constraints you want me to consider. I will then generate a new assignment that satisfies all constraints and improves the skyline."
+google/gemma-3-270m-it,ac82b4e820549b854eebf28ce6dedaf9fdfa17b3,top_k_05,subspace_lm,experiments/exports/gemini3_flash_remaining_20261003_finite/flash_minimal_omnitune_top_k/logs/top_k_05/run_1/MEPS1/MEPS1/subspace_lm.log,mps,2766,145,"```json
+{
+  ""patterns_observed"": ""<brief summary of signals from subspace history>"",
+  ""selected_predicate_subspace"": {
+    ""<predicate_id_1>"": [<min_value>, <max_value>],
+    ""<predicate_id_2>"": [<contained_set>, <containing_set>]
+  },
+  ""reasoning_concise"": ""short strategy statement"",
+  ""breakthrough_potential"": <0.0-1.0>,
+  ""expected_efficiency"": ""<success_rate>% trials → constraint satisfaction"",
+  ""novelty_score"": <0.0-1.0>
+}
+```"
+google/gemma-3-270m-it,ac82b4e820549b854eebf28ce6dedaf9fdfa17b3,top_k_05,assignment_lm,experiments/exports/gemini3_flash_remaining_20261003_finite/flash_minimal_omnitune_top_k/logs/top_k_05/run_1/MEPS1/MEPS1/assignment_lm.log,mps,2890,111,"```json
+{
+  ""reasoning_concise"": ""The current subspace Θ_t is allowed for all predicates. The refinement distance is minimized by making the smallest possible changes to the refineable predicates while satisfying the target constraints."",
+  ""selected_refinement"": ""<complete_sql_query>"",
+  ""selected_predicate_values"": {
+    ""<predicate_id_1>"": <value>,
+    ""<predicate_id_2>"": [<set_of_values>]
+  }
+}
+```"
+google/gemma-3-270m-it,ac82b4e820549b854eebf28ce6dedaf9fdfa17b3,top_k_07,subspace_lm,experiments/exports/gemini3_flash_remaining_20261003_finite/flash_minimal_omnitune_top_k/logs/top_k_07/run_1/TPC-H1/TPC-H1/subspace_lm.log,mps,3220,145,"```json
+{
+  ""patterns_observed"": ""<brief summary of signals from subspace history>"",
+  ""selected_predicate_subspace"": {
+    ""<predicate_id_1>"": [<min_value>, <max_value>],
+    ""<predicate_id_2>"": [<contained_set>, <containing_set>]
+  },
+  ""reasoning_concise"": ""short strategy statement"",
+  ""breakthrough_potential"": <0.0-1.0>,
+  ""expected_efficiency"": ""<success_rate>% trials → constraint satisfaction"",
+  ""novelty_score"": <0.0-1.0>
+}
+```"
+google/gemma-3-270m-it,ac82b4e820549b854eebf28ce6dedaf9fdfa17b3,top_k_07,assignment_lm,experiments/exports/gemini3_flash_remaining_20261003_finite/flash_minimal_omnitune_top_k/logs/top_k_07/run_1/TPC-H1/TPC-H1/assignment_lm.log,mps,3605,107,"```json
+{
+  ""reasoning_concise"": ""The refinement distance is minimized to achieve a near-zero refinement distance from the original query. This allows for a more efficient use of the current subspace."",
+  ""selected_refinement"": ""<complete_sql_query>"",
+  ""selected_predicate_values"": {
+    ""<predicate_id_1>"": <value>,
+    ""<predicate_id_2>"": [<set_of_values>]
+  }
+}
+```"
+google/gemma-3-1b-it,dcc83ea841ab6100d6b47a070329e1ba4cf78752,top_k_01,subspace_lm,experiments/exports/gemini3_flash_remaining_20261003_finite/flash_minimal_omnitune_top_k/logs/top_k_01/run_1/Astronauts1/Astronauts1/subspace_lm.log,mps,3059,224,"```json
+{
+  ""patterns_observed"": ""Prior subspace shows a strong tendency towards regions with high ""Space Walks"" values, but with a significant deviation from the ""Graduate Major"" constraint.  The ""Space Walks"" values are clustered around 8-9, suggesting a potential for significant improvement."",
+  ""selected_predicate_subspace"": {
+    ""Space Walks >="", ""Space Walks <= 9"": [""8"", ""9""]
+  },
+  ""reasoning_concise"": ""The current subspace is heavily focused on 'Space Walks' values above 8 and below 9.  This suggests a potential for significant improvement, particularly in areas where 'Space Walks' are significantly lower.  The 'Graduate Major' constraint is a key factor, and the current subspace is pushing towards values outside the 'Graduate Major' range, indicating a need for refinement."",
+  ""breakthrough_potential"": 0.8,
+  ""expected_efficiency"": 0.7,
+  ""novelty_score"": 0.2
+}
+```"
+google/gemma-3-1b-it,dcc83ea841ab6100d6b47a070329e1ba4cf78752,top_k_01,assignment_lm,experiments/exports/gemini3_flash_remaining_20261003_finite/flash_minimal_omnitune_top_k/logs/top_k_01/run_1/Astronauts1/Astronauts1/assignment_lm.log,mps,3767,269,"```json
+{
+  ""reasoning_concise"": ""The current subspace is dominated by the 'Space Walks' predicate, with a high number of values in the 'Space Walks' category.  The 'Graduate Major' predicate has a relatively low number of values, and the 'Status' predicate has a high number of values.  To improve the skyline, we need to reduce the number of 'Space Walks' values while maintaining the constraint that the top 10 values should contain at least 5 values with 'Space Walks' = Female.  This can be achieved by reducing the 'Space Walks' values and potentially adjusting the 'Graduate Major' predicate to include more relevant categories."",
+  ""selected_refinement"": ""SELECT * FROM df WHERE \""Graduate Major\"" = 'Aeronautics & Astronautics' AND \""Space Walks\"" >= 8 AND \""Space Walks\"" <= 9"",
+  ""selected_predicate_values"": {
+    ""Space Walks >="": [0.0, 1.0, 2.0, 3.0, 4.0],
+    ""Space Walks <="": [6.0, 7.0, 8.0, 9.0, 10.0]
+  }
+}
+```"
+google/gemma-3-1b-it,dcc83ea841ab6100d6b47a070329e1ba4cf78752,top_k_03,subspace_lm,experiments/exports/gemini3_flash_remaining_20261003_finite/flash_minimal_omnitune_top_k/logs/top_k_03/run_1/Students1/Students1/subspace_lm.log,mps,2853,233,"```json
+{
+  ""patterns_observed"": ""Prior subspace suggests a focus on 'region_first' and 'UGPA' values.  The 'region_first' subspace has a relatively high average distance, indicating potential for refinement.  The 'UGPA' subspace shows a significant deviation from the target constraints, suggesting a need for more aggressive refinement."",
+  ""selected_predicate_subspace"": {
+    ""region_first"": [30, 40],
+    ""UGPA"": [3.0, 3.5]
+  },
+  ""reasoning_concise"": ""Given the 'region_first' subspace's high distance and the 'UGPA' subspace's deviation, a refinement of the 'region_first' subspace is warranted.  The 'UGPA' subspace is a key constraint, and a more aggressive refinement is needed to ensure the desired skyline improvements."",
+  ""breakthrough_potential"": 0.7,
+  ""expected_efficiency"": 0.6,
+  ""novelty_score"": 0.2
+}
+```"
+google/gemma-3-1b-it,dcc83ea841ab6100d6b47a070329e1ba4cf78752,top_k_03,assignment_lm,experiments/exports/gemini3_flash_remaining_20261003_finite/flash_minimal_omnitune_top_k/logs/top_k_03/run_1/Students1/Students1/assignment_lm.log,mps,3037,246,"```json
+{
+  ""reasoning_concise"": ""The current subspace allows for a reasonable range of values for UGPA and region_first. The constraint 'UGPA > = 2.0' and 'UGPA < = 3.5' are met. The 'region_first' predicate is defined with a set of categories, which is valid. The 'LSAT' value is within the acceptable range. The 'UGPA' value is within the acceptable range. The 'region_first' value is within the acceptable range. The 'sander_index' value is within the acceptable range. The 'first_pf' value is within the acceptable range. The current skyline is relatively low, indicating a good starting point."",
+  ""selected_refinement"": ""SELECT * FROM df WHERE \""region_first\"" = 'PO' AND \""UGPA\"" >= 3.0 AND \""UGPA\"" <= 3.5 ORDER BY \""LSAT\"" DESC;"",
+  ""selected_predicate_values"": {
+    ""UGPA >="": 3.0,
+    ""UGPA <="": 3.5
+  }
+}
+```"
+google/gemma-3-1b-it,dcc83ea841ab6100d6b47a070329e1ba4cf78752,top_k_05,subspace_lm,experiments/exports/gemini3_flash_remaining_20261003_finite/flash_minimal_omnitune_top_k/logs/top_k_05/run_1/MEPS1/MEPS1/subspace_lm.log,mps,2766,279,"```json
+{
+  ""patterns_observed"": ""Prior subspace suggests a focus on the 'AGE16X' and 'FAMS1231' predicates.  The 'AGE16X' range is relatively narrow, and the 'FAMS1231' range is also constrained.  A subspace focusing on a wider range of 'AGE16X' values, combined with a broader 'FAMS1231' range, offers a better chance of satisfying the constraints."",
+  ""selected_predicate_subspace"": {
+    ""AGE16X"": [12, 18],
+    ""FAMS1231"": [5, 10]
+  },
+  ""reasoning_concise"": ""Considering the constraints and the existing subspace, a broader range for 'AGE16X' (12-18) and 'FAMS1231' (5-10) provides a larger pool of potential values, increasing the likelihood of satisfying the target constraints.  The narrower range for 'AGE16X' limits the potential for significant distance increases."",
+  ""breakthrough_potential"": 0.8,
+  ""expected_efficiency"": 0.7,
+  ""novelty_score"": 0.2
+}
+```"
+google/gemma-3-1b-it,dcc83ea841ab6100d6b47a070329e1ba4cf78752,top_k_05,assignment_lm,experiments/exports/gemini3_flash_remaining_20261003_finite/flash_minimal_omnitune_top_k/logs/top_k_05/run_1/MEPS1/MEPS1/assignment_lm.log,mps,2890,459,"```json
+{
+  ""reasoning_concise"": ""The current subspace allows for a reasonable refinement. The 'AGE16X' and 'FAMS1231' predicates are relatively close to the target values. The 'SEX' predicate is a categorical predicate, and the 'OBTOTV16' predicate is numerical.  The 'RACEV1X' predicate is categorical.  The 'AGE16X' and 'FAMS1231' values are within the valid range.  The 'SEX' value is 1, which is lower than the target of 5.  The 'RACEV1X' value is 1, which is lower than the target of 3.  Therefore, a refinement is needed to reduce the distance."",
+  ""selected_refinement"": ""SELECT * FROM df WHERE \""AGE16X\"" >= 12 AND \""FAMS1231\"" >= 5 ORDER BY \""OBTOTV16\"" DESC"",
+  ""selected_predicate_values"": {
+    ""AGE16X >="": [18.0, 19.0, 20.0, 21.0, 22.0, 23.0, 24.0, 25.0, 26.0, 27.0, 28.0, 29.0, 30.0, 31.0, 32.0, 33.0, 34.0, 35.0, 36.0, 37.0, 38.0, 39.0, 40.0]"",
+    ""FAMS1231 >="": [1.0, 2.0, 3.0, 4.0, 5.0]"",
+    ""SEX"": [""F""],
+    ""OBTOTV16"": [10.0, 20.0, 30.0, 40.0, 50.0]
+  }
+}
+```"
+google/gemma-3-1b-it,dcc83ea841ab6100d6b47a070329e1ba4cf78752,top_k_07,subspace_lm,experiments/exports/gemini3_flash_remaining_20261003_finite/flash_minimal_omnitune_top_k/logs/top_k_07/run_1/TPC-H1/TPC-H1/subspace_lm.log,mps,3220,247,"```json
+{
+  ""patterns_observed"": ""Prior subspace shows a strong tendency to favor regions with high revenue and low quantity.  The 'QUANTITY >=' predicate is frequently used, but the 'REGION_NAME' predicate is often used in combination with 'MIDDLE EAST'.  The 'ORDERPRIORITY' predicate is frequently used, but the 'MKTSEGMENT' predicate is rarely used."",
+  ""selected_predicate_subspace"": {
+    ""QUANTITY >="": [""10"", ""50""],
+    ""REGION_NAME"": [""MIDDLE EAST""]
+  },
+  ""reasoning_concise"": ""The prior subspace demonstrates a strong preference for regions with high revenue and low quantity, suggesting a focus on high-value transactions. The 'QUANTITY >=' predicate is frequently used, indicating a desire to capture high-value orders. The 'REGION_NAME' predicate is used in combination with 'MIDDLE EAST', potentially indicating a targeted approach to specific regions."",
+  ""breakthrough_potential"": 0.8,
+  ""expected_efficiency"": 0.7,
+  ""novelty_score"": 0.2
+}
+```
+"
+google/gemma-3-1b-it,dcc83ea841ab6100d6b47a070329e1ba4cf78752,top_k_07,assignment_lm,experiments/exports/gemini3_flash_remaining_20261003_finite/flash_minimal_omnitune_top_k/logs/top_k_07/run_1/TPC-H1/TPC-H1/assignment_lm.log,mps,3605,375,"```json
+{
+  ""reasoning_concise"": ""The current subspace is limited to the numerical predicates and the specified range for the quantity. The constraint 'QUANTITY > = 10' and 'QUANTITY < = 25' are not met.  Therefore, a refinement is needed to adjust the values within the specified ranges to satisfy these constraints.  The current skyline is significantly worse than the target, indicating a need for adjustments."",
+  ""selected_refinement"": ""SELECT * FROM df WHERE \""REGION_NAME\"" IN ('MIDDLE EAST') AND \""QUANTITY\"" >= 10 AND \""QUANTITY\"" <= 25"",
+  ""selected_predicate_values"": {
+    ""QUANTITY >="": [1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0, 10.0],
+    ""QUANTITY <="": [25.0, 26.0, 27.0, 28.0, 29.0, 30.0, 31.0, 32.0, 33.0, 34.0, 35.0, 36.0, 37.0, 38.0, 39.0, 40.0, 41.0, 42.0, 43.0, 44.0, 45.0, 46.0, 47.0, 48.0, 49.0, 50.0]
+  }
+}
+```"

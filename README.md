@@ -2,6 +2,10 @@
 
 ![OmniTune](assets/omni.png)
 
+**[Experiment results and raw CSVs](results/README.md)** · [File index with row counts and checksums](results/index.csv)
+
+[Original benchmarks](results/00_benchmarks/) · [Reasoning](results/01_reasoning/) · [Hill climbing](results/02_hill_climbing/) · [Wizard](results/03a_wizard/) · [Auxiliary SQL](results/03b_auxiliary_sql/) · [Model size](results/04_model_size/)
+
 OmniTune is a **universal framework for SQL query refinement** based on **LLM‑driven Optimization by Prompting (OPRO)**. Given a database, an input SQL query, and user‑defined notions of refinement distance and constraint deviation, OmniTune searches for refined queries that remain close to the original while approximately satisfying user constraints.
 
 OmniTune implements the **two‑step OPRO scheme** introduced in the paper:

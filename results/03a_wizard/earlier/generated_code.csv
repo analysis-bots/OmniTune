@@ -1,0 +1,1747 @@
+dataset,case,rep,policy,model,request,python,usage,events,initial_error,preview_error,seed,initial_formula,retry_formula,retry_usage
+Olist,1,1,first,gpt-4o-mini,"- The output should contain AT LEAST 4 distinct product segments.
+- The average order value across returned segments should be AT LEAST 500.","def get_constraints_satisfaction_objective(d_in: dict[str, pd.DataFrame], original_query: str):
+    # Outer function that takes in the dataset and original query
+    def constraints_satisfaction_objective(refined_query: str) -> float:
+        # Execute the refined query
+        sql_engine = SQLEngineAdvanced(d_in)
+        resp_df, error = sql_engine.execute(refined_query)
+        
+        if error:
+            return 1.0  # If there's an error in execution, return maximum score
+        
+        # Constraint 1: At least 4 distinct product segments
+        distinct_segments = resp_df['segment'].nunique()
+        constraint_1_deviation = max(0, 4 - distinct_segments) / 4  # Normalize deviation (0 to 1)
+
+        # Constraint 2: Average order value across returned segments at least 500
+        avg_order_value = resp_df['avg_price'].mean()
+        constraint_2_deviation = max(0, 500 - avg_order_value) / 500  # Normalize deviation (0 to 1)
+
+        # Final score is the average of the deviations
+        final_score = (constraint_1_deviation + constraint_2_deviation) / 2
+
+        return final_score
+
+    return constraints_satisfaction_objective",,"[{""model"":""gpt-4o-mini-2024-07-18"",""tokens"":{""completion_tokens"":12,""prompt_tokens"":1488,""total_tokens"":1500,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}},""tools"":[""get_columns_and_types""]},{""model"":""gpt-4o-mini-2024-07-18"",""tokens"":{""completion_tokens"":51,""prompt_tokens"":1558,""total_tokens"":1609,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":1536}},""tools"":[""get_specific_column_info"",""get_specific_column_info""]},{""model"":""gpt-4o-mini-2024-07-18"",""tokens"":{""completion_tokens"":444,""prompt_tokens"":1671,""total_tokens"":2115,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":1536}},""tools"":[]}]",,,,,,
+Olist,1,2,first,gpt-4o-mini,"- The output should contain AT LEAST 4 distinct product segments.
+- The average order value across returned segments should be AT LEAST 500.","def get_constraints_satisfaction_objective(d_in: dict[str, pd.DataFrame], original_query: str):
+    def constraints_satisfaction_objective(refined_query: str) -> float:
+        # Execute the refined query to get the result dataframe
+        sql_engine = SQLEngineAdvanced(d_in)
+        resp_df, error = sql_engine.execute(refined_query)
+        if error:
+            return 1.0  # Return a high deviation score if there's an error
+
+        # Calculate the number of distinct segments
+        distinct_segments_count = resp_df['segment'].nunique()
+
+        # Calculate the average order value
+        average_order_value = resp_df['avg_price'].mean() if not resp_df.empty else 0
+
+        # Define the constraints
+        constraints = {
+            'distinct_segments': 4,
+            'average_order_value': 500
+        }
+
+        # Calculate deviations
+        deviations = []
+        
+        # Deviation for the distinct segments constraint
+        if distinct_segments_count < constraints['distinct_segments']:
+            distinct_segments_deviation = constraints['distinct_segments'] - distinct_segments_count
+            deviations.append(distinct_segments_deviation)
+
+        # Deviation for the average order value constraint
+        if average_order_value < constraints['average_order_value']:
+            average_order_value_deviation = constraints['average_order_value'] - average_order_value
+            # Normalizing the deviation based on the assumed range of average_order_value
+            max_avg_price = 450  # Based on the info provided
+            avg_value_deviation_normalized = average_order_value_deviation / max_avg_price
+            deviations.append(avg_value_deviation_normalized)
+
+        # Normalize the total deviations
+        total_deviation_score = sum(deviations) / len(constraints)
+        normalized_score = min(total_deviation_score, 1.0)  # Ensure it does not exceed 1
+
+        return normalized_score
+
+    return constraints_satisfaction_objective",,"[{""model"":""gpt-4o-mini-2024-07-18"",""tokens"":{""completion_tokens"":12,""prompt_tokens"":1488,""total_tokens"":1500,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":1408}},""tools"":[""get_columns_and_types""]},{""model"":""gpt-4o-mini-2024-07-18"",""tokens"":{""completion_tokens"":51,""prompt_tokens"":1558,""total_tokens"":1609,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":1536}},""tools"":[""get_specific_column_info"",""get_specific_column_info""]},{""model"":""gpt-4o-mini-2024-07-18"",""tokens"":{""completion_tokens"":481,""prompt_tokens"":1671,""total_tokens"":2152,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":1536}},""tools"":[]}]",,,,,,
+Olist,1,3,first,gpt-4o-mini,"- The output should contain AT LEAST 4 distinct product segments.
+- The average order value across returned segments should be AT LEAST 500.","def get_constraints_satisfaction_objective(d_in: dict[str, pd.DataFrame], original_query: str):
+    def constraints_satisfaction_objective(refined_query: str) -> float:
+        # Execute the refined query to get the result dataframe
+        sql_engine = SQLEngineAdvanced(d_in)
+        resp_df, error = sql_engine.execute(refined_query)
+        if error:
+            return 1.0  # Return the worst score in case of an error
+        
+        # Calculate the number of distinct product segments
+        num_segments = resp_df['segment'].nunique()
+        segment_constraint_deviation = max(0, 4 - num_segments) / 4  # Normalize to [0, 1]
+
+        # Calculate the average order value across returned segments
+        average_order_value = resp_df['avg_price'].mean()
+        avg_value_constraint_deviation = max(0, 500 - average_order_value) / 500  # Normalize to [0, 1]
+
+        # Final constraint deviation score
+        total_deviation_score = (segment_constraint_deviation + avg_value_constraint_deviation) / 2
+
+        return total_deviation_score
+
+    return constraints_satisfaction_objective",,"[{""model"":""gpt-4o-mini-2024-07-18"",""tokens"":{""completion_tokens"":12,""prompt_tokens"":1488,""total_tokens"":1500,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":1408}},""tools"":[""get_columns_and_types""]},{""model"":""gpt-4o-mini-2024-07-18"",""tokens"":{""completion_tokens"":68,""prompt_tokens"":1558,""total_tokens"":1626,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":1408}},""tools"":[""get_specific_column_info"",""get_specific_column_info"",""get_specific_column_info""]},{""model"":""gpt-4o-mini-2024-07-18"",""tokens"":{""completion_tokens"":431,""prompt_tokens"":1709,""total_tokens"":2140,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":1536}},""tools"":[]}]",,,,,,
+HomesForSale,2,1,first,gpt-4o-mini,"- The output should contain AT LEAST 6 distinct cities.
+- The average price-per-square-foot across returned properties should be AT MOST 520.","import pandas as pd
+
+def get_constraints_satisfaction_objective(d_in: dict[str, pd.DataFrame], original_query: str):
+    constraints = {
+        ""distinct_cities"": 6,  # The output should contain AT LEAST 6 distinct cities.
+        ""max_avg_price_per_sqft"": 520  # The average price-per-square-foot should be AT MOST 520.
+    }
+    
+    def constraints_satisfaction_objective(refined_query: str) -> float:
+        sql_engine = SQLEngineAdvanced(d_in)
+        resp_df, error = sql_engine.execute(refined_query)
+        
+        if error:
+            return ""An error occurred: "" + resp_df
+        
+        # Evaluate constraints
+        deviation_scores = []
+        
+        # Constraint 1: Check distinct cities
+        distinct_cities_count = resp_df['city'].nunique()
+        if distinct_cities_count < constraints[""distinct_cities""]:
+            deviation_scores.append((constraints[""distinct_cities""] - distinct_cities_count) / constraints[""distinct_cities""])
+        else:
+            deviation_scores.append(0)
+
+        # Constraint 2: Check average price per square foot
+        if not resp_df.empty:
+            avg_price_per_sqft = (resp_df['price'] / resp_df['sqft']).mean()
+            if avg_price_per_sqft > constraints[""max_avg_price_per_sqft""]:
+                deviation_scores.append((avg_price_per_sqft - constraints[""max_avg_price_per_sqft""]) / avg_price_per_sqft)
+            else:
+                deviation_scores.append(0)
+        else:
+            deviation_scores.append(1)  # If the result is empty, we consider it as unsatisfied constraint.
+
+        # Normalize the final score
+        total_deviation = sum(deviation_scores)
+        normalized_score = total_deviation / len(constraints)
+
+        return normalized_score
+
+    return constraints_satisfaction_objective",,"[{""model"":""gpt-4o-mini-2024-07-18"",""tokens"":{""completion_tokens"":12,""prompt_tokens"":1487,""total_tokens"":1499,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}},""tools"":[""get_columns_and_types""]},{""model"":""gpt-4o-mini-2024-07-18"",""tokens"":{""completion_tokens"":17,""prompt_tokens"":1556,""total_tokens"":1573,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":1408}},""tools"":[""get_specific_column_info""]},{""model"":""gpt-4o-mini-2024-07-18"",""tokens"":{""completion_tokens"":558,""prompt_tokens"":1613,""total_tokens"":2171,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":1536}},""tools"":[]}]",,,,,,
+HomesForSale,2,2,first,gpt-4o-mini,"- The output should contain AT LEAST 6 distinct cities.
+- The average price-per-square-foot across returned properties should be AT MOST 520.","def get_constraints_satisfaction_objective(d_in: dict[str, pd.DataFrame], original_query: str):
+    def constraints_satisfaction_objective(refined_query: str) -> float:
+        # Execute the refined query
+        sql_engine = SQLEngineAdvanced(d_in)
+        resp_df, error = sql_engine.execute(refined_query)
+        
+        if error:
+            return ""An error occurred: "" + resp_df
+        
+        # Calculate the number of distinct cities
+        distinct_cities = resp_df['city'].nunique()
+        
+        # Calculate the average price-per-square-foot
+        avg_price_per_sqft = (resp_df['price'] / resp_df['sqft']).mean() if not resp_df.empty else 0
+        
+        # Define the constraints
+        constraints = {
+            'at_least_6_distinct_cities': max(0, 6 - distinct_cities),  # Deviation if less than 6 distinct cities
+            'at_most_520_avg_price_per_sqft': max(0, avg_price_per_sqft - 520)  # Deviation if greater than 520
+        }
+        
+        # Normalize the deviations
+        normalized_scores = {
+            'at_least_6_distinct_cities': constraints['at_least_6_distinct_cities'] / 6,
+            'at_most_520_avg_price_per_sqft': constraints['at_most_520_avg_price_per_sqft'] / (avg_price_per_sqft if avg_price_per_sqft > 520 else 1)
+        }
+        
+        # Calculate the overall constraint deviation score
+        overall_score = sum(normalized_scores.values()) / len(normalized_scores)
+        
+        return overall_score
+    
+    return constraints_satisfaction_objective",,"[{""model"":""gpt-4o-mini-2024-07-18"",""tokens"":{""completion_tokens"":12,""prompt_tokens"":1487,""total_tokens"":1499,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":1408}},""tools"":[""get_columns_and_types""]},{""model"":""gpt-4o-mini-2024-07-18"",""tokens"":{""completion_tokens"":17,""prompt_tokens"":1556,""total_tokens"":1573,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":1536}},""tools"":[""get_specific_column_info""]},{""model"":""gpt-4o-mini-2024-07-18"",""tokens"":{""completion_tokens"":589,""prompt_tokens"":1613,""total_tokens"":2202,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":1536}},""tools"":[]}]",,,,,,
+HomesForSale,2,3,first,gpt-4o-mini,"- The output should contain AT LEAST 6 distinct cities.
+- The average price-per-square-foot across returned properties should be AT MOST 520.","def get_constraints_satisfaction_objective(d_in: dict[str, pd.DataFrame], original_query: str):
+    def constraints_satisfaction_objective(refined_query: str) -> float:
+        # Execute the refined query using SQLEngineAdvanced
+        sql_engine = SQLEngineAdvanced(d_in)
+        resp_df, error = sql_engine.execute(refined_query)
+        if error:
+            return 1.0  # If there's an error, we assume the worst case
+
+        # Constraint 1: At least 6 distinct cities
+        distinct_cities_count = resp_df['city'].nunique()
+        constraint_1_score = max(0, 6 - distinct_cities_count) / 6  # Normalizing to [0, 1]
+
+        # Constraint 2: Average price-per-square-foot should be at most 520
+        if resp_df['sqft'].sum() > 0:  # To avoid division by zero
+            average_price_per_sqft = (resp_df['price'].sum() / resp_df['sqft'].sum())
+            constraint_2_score = max(0, average_price_per_sqft - 520) / average_price_per_sqft  # Normalizing to [0, 1]
+        else:
+            constraint_2_score = 1.0  # If no properties, assume worst case
+
+        # Calculate final score as an average of the two constraints
+        final_score = (constraint_1_score + constraint_2_score) / 2
+
+        return final_score
+
+    return constraints_satisfaction_objective",,"[{""model"":""gpt-4o-mini-2024-07-18"",""tokens"":{""completion_tokens"":12,""prompt_tokens"":1487,""total_tokens"":1499,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":1408}},""tools"":[""get_columns_and_types""]},{""model"":""gpt-4o-mini-2024-07-18"",""tokens"":{""completion_tokens"":68,""prompt_tokens"":1556,""total_tokens"":1624,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":1536}},""tools"":[""get_specific_column_info"",""get_specific_column_info"",""get_specific_column_info""]},{""model"":""gpt-4o-mini-2024-07-18"",""tokens"":{""completion_tokens"":526,""prompt_tokens"":1711,""total_tokens"":2237,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":1536}},""tools"":[]}]",,,,,,
+Texas payroll,3,1,first,gpt-4o-mini,"- The minimum total monthly support across returned ethnicity groups should be AT LEAST 3500000.
+- The ratio max(avg_annual) / min(avg_annual) across returned groups should be AT MOST 1.15.","def get_constraints_satisfaction_objective(d_in: dict[str, pd.DataFrame], original_query: str):
+    def constraints_satisfaction_objective(refined_query: str) -> float:
+        sql_engine = SQLEngineAdvanced(d_in)
+        resp_df, error = sql_engine.execute(refined_query)
+        
+        if error:
+            return ""An error occurred: "" + str(resp_df)
+        
+        # Calculate total monthly support
+        total_monthly_support = resp_df['total_monthly'].sum()
+        
+        # Calculate avg_annual values
+        avg_annual_values = resp_df['avg_annual']
+        max_avg_annual = avg_annual_values.max()
+        min_avg_annual = avg_annual_values.min()
+        
+        # Constraint 1: Total monthly support should be at least 3,500,000
+        constraint_1_deviation = max(0, 3500000 - total_monthly_support)
+        
+        # Constraint 2: Ratio max(avg_annual) / min(avg_annual) should be at most 1.15
+        if min_avg_annual > 0:  # avoid division by zero
+            ratio = max_avg_annual / min_avg_annual
+            constraint_2_deviation = max(0, ratio - 1.15)
+        else:
+            constraint_2_deviation = 1  # if min_avg_annual is 0, deviation is maximal
+        
+        # Normalize the deviations
+        total_constraints = 2
+        normalized_constraint_1 = constraint_1_deviation / 3500000 if total_monthly_support < 3500000 else 0
+        normalized_constraint_2 = constraint_2_deviation / 1.15 if ratio > 1.15 else 0
+        
+        # Overall deviation score
+        overall_deviation_score = (normalized_constraint_1 + normalized_constraint_2) / total_constraints
+        
+        return overall_deviation_score
+    
+    return constraints_satisfaction_objective",,"[{""model"":""gpt-4o-mini-2024-07-18"",""tokens"":{""completion_tokens"":12,""prompt_tokens"":1493,""total_tokens"":1505,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}},""tools"":[""get_columns_and_types""]},{""model"":""gpt-4o-mini-2024-07-18"",""tokens"":{""completion_tokens"":54,""prompt_tokens"":1563,""total_tokens"":1617,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":1408}},""tools"":[""get_specific_column_info"",""get_specific_column_info""]},{""model"":""gpt-4o-mini-2024-07-18"",""tokens"":{""completion_tokens"":630,""prompt_tokens"":1697,""total_tokens"":2327,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":1536}},""tools"":[]}]",,,,,,
+Texas payroll,3,2,first,gpt-4o-mini,"- The minimum total monthly support across returned ethnicity groups should be AT LEAST 3500000.
+- The ratio max(avg_annual) / min(avg_annual) across returned groups should be AT MOST 1.15.","import pandas as pd
+
+def get_constraints_satisfaction_objective(d_in: dict[str, pd.DataFrame], original_query: str):
+    def constraints_satisfaction_objective(refined_query: str) -> float:
+        # Execute the refined query to get the result dataframe
+        sql_engine = SQLEngineAdvanced(d_in)
+        resp_df, error = sql_engine.execute(refined_query)
+        if error:
+            return ""An error occurred: "" + resp_df
+        
+        # Calculate total monthly support
+        total_monthly_support = resp_df['total_monthly'].sum()
+        
+        # Constraint 1: Total monthly support should be at least 3500000
+        constraint1_deviation = max(0, 3500000 - total_monthly_support)
+
+        # Calculate the ratio of max(avg_annual) / min(avg_annual)
+        max_avg_annual = resp_df['avg_annual'].max()
+        min_avg_annual = resp_df['avg_annual'].min()
+        ratio = max_avg_annual / min_avg_annual if min_avg_annual > 0 else float('inf')
+        
+        # Constraint 2: Ratio should be at most 1.15
+        constraint2_deviation = max(0, ratio - 1.15)
+
+        # Normalize the constraints deviation scores
+        total_constraints = 2
+        max_constraint1 = 3500000
+        max_constraint2 = float('inf')  # No upper limit, so we normalize it differently
+
+        # Normalize deviations
+        normalized_constraint1 = constraint1_deviation / max_constraint1 if max_constraint1 > 0 else 0
+        normalized_constraint2 = constraint2_deviation / (max_constraint2 - 1.15) if max_constraint2 > 1.15 else 0
+        
+        # Final score as average of normalized scores
+        final_score = (normalized_constraint1 + normalized_constraint2) / total_constraints
+        
+        return final_score
+    
+    return constraints_satisfaction_objective",,"[{""model"":""gpt-4o-mini-2024-07-18"",""tokens"":{""completion_tokens"":12,""prompt_tokens"":1493,""total_tokens"":1505,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":1408}},""tools"":[""get_columns_and_types""]},{""model"":""gpt-4o-mini-2024-07-18"",""tokens"":{""completion_tokens"":54,""prompt_tokens"":1563,""total_tokens"":1617,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":1536}},""tools"":[""get_specific_column_info"",""get_specific_column_info""]},{""model"":""gpt-4o-mini-2024-07-18"",""tokens"":{""completion_tokens"":594,""prompt_tokens"":1697,""total_tokens"":2291,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":1536}},""tools"":[]}]",,,,,,
+Texas payroll,3,3,first,gpt-4o-mini,"- The minimum total monthly support across returned ethnicity groups should be AT LEAST 3500000.
+- The ratio max(avg_annual) / min(avg_annual) across returned groups should be AT MOST 1.15.","def get_constraints_satisfaction_objective(d_in: dict[str, pd.DataFrame], original_query: str):
+    def constraints_satisfaction_objective(refined_query: str) -> float:
+        # Execute the refined query
+        sql_engine = SQLEngineAdvanced(d_in)
+        resp_df, error = sql_engine.execute(refined_query)
+        
+        if error:
+            return ""An error occurred: "" + resp_df
+        
+        # Calculate total monthly support
+        total_monthly_support = resp_df['total_monthly'].sum()
+        
+        # Constraints
+        constraints = {
+            'min_total_monthly': 3500000,
+            'max_ratio': 1.15
+        }
+        
+        # Calculate deviations
+        deviations = []
+        
+        # Constraint 1: Minimum total monthly support
+        if total_monthly_support < constraints['min_total_monthly']:
+            deviations.append(constraints['min_total_monthly'] - total_monthly_support)
+        else:
+            deviations.append(0)  # No deviation if constraint is satisfied
+        
+        # Constraint 2: Ratio max(avg_annual) / min(avg_annual)
+        if not resp_df.empty:
+            max_avg_annual = resp_df['avg_annual'].max()
+            min_avg_annual = resp_df['avg_annual'].min()
+            if min_avg_annual > 0:  # Avoid division by zero
+                ratio = max_avg_annual / min_avg_annual
+                if ratio > constraints['max_ratio']:
+                    deviations.append(ratio - constraints['max_ratio'])
+                else:
+                    deviations.append(0)  # No deviation if constraint is satisfied
+            else:
+                deviations.append(1)  # If min_avg_annual is 0, treat as unsatisfied
+        else:
+            deviations.append(1)  # No data case, treat as unsatisfied
+        
+        # Normalize deviations
+        normalized_deviations = [deviation / max(deviation, 1) for deviation in deviations]
+        
+        # Average normalized score
+        constraint_deviation_score = sum(normalized_deviations) / len(normalized_deviations)
+        
+        return constraint_deviation_score
+    
+    return constraints_satisfaction_objective",,"[{""model"":""gpt-4o-mini-2024-07-18"",""tokens"":{""completion_tokens"":12,""prompt_tokens"":1493,""total_tokens"":1505,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":1408}},""tools"":[""get_columns_and_types""]},{""model"":""gpt-4o-mini-2024-07-18"",""tokens"":{""completion_tokens"":54,""prompt_tokens"":1563,""total_tokens"":1617,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":1536}},""tools"":[""get_specific_column_info"",""get_specific_column_info""]},{""model"":""gpt-4o-mini-2024-07-18"",""tokens"":{""completion_tokens"":689,""prompt_tokens"":1697,""total_tokens"":2386,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":1664}},""tools"":[]}]",,,,,,
+LawStudents1,4,1,first,gpt-4o-mini,"- The smallest returned region must contain at least 500 students.
+- The coefficient of variation of the region sizes (sample standard deviation divided by the mean) must be at most 0.4.
+- The sample standard deviation of the regional average UGPA values must be at most 0.05.","import pandas as pd
+
+def get_constraints_satisfaction_objective(d_in: dict[str, pd.DataFrame], original_query: str):
+    def constraints_satisfaction_objective(refined_query: str) -> float:
+        # Execute the refined query to get the result DataFrame
+        sql_engine = SQLEngineAdvanced(d_in)
+        resp_df, error = sql_engine.execute(refined_query)
+        if error:
+            return 1.0  # If there's an error executing the query, return the worst score
+        
+        # Initialize deviation scores
+        size_deviation = 0.0
+        cv_deviation = 0.0
+        gpa_deviation = 0.0
+        
+        # Constraint 1: The smallest returned region must contain at least 500 students.
+        min_size_required = 500
+        min_size = resp_df['size'].min()
+        if min_size < min_size_required:
+            size_deviation = (min_size_required - min_size) / min_size_required
+            
+        # Constraint 2: Coefficient of variation of the region sizes must be at most 0.4.
+        sizes = resp_df['size']
+        mean_size = sizes.mean()
+        if mean_size > 0:  # Prevent division by zero
+            std_dev_size = sizes.std()
+            cv = std_dev_size / mean_size
+            if cv > 0.4:
+                cv_deviation = (cv - 0.4) / cv  # Normalize to [0, 1]
+        
+        # Constraint 3: Sample standard deviation of the regional average UGPA values must be at most 0.05.
+        avg_gpas = resp_df['avg_gpa']
+        std_dev_gpa = avg_gpas.std()
+        if std_dev_gpa > 0.05:
+            gpa_deviation = (std_dev_gpa - 0.05) / std_dev_gpa  # Normalize to [0, 1]
+        
+        # Calculate the final normalized score
+        total_deviation = size_deviation + cv_deviation + gpa_deviation
+        num_constraints = 3
+        
+        # Normalize the score by the number of constraints
+        final_score = total_deviation / num_constraints
+        
+        # Ensure the score is between 0 and 1
+        return min(final_score, 1.0)
+
+    return constraints_satisfaction_objective",,"[{""model"":""gpt-4o-mini-2024-07-18"",""tokens"":{""completion_tokens"":12,""prompt_tokens"":1546,""total_tokens"":1558,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":1408}},""tools"":[""get_columns_and_types""]},{""model"":""gpt-4o-mini-2024-07-18"",""tokens"":{""completion_tokens"":52,""prompt_tokens"":1619,""total_tokens"":1671,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":1536}},""tools"":[""get_specific_column_info"",""get_specific_column_info""]},{""model"":""gpt-4o-mini-2024-07-18"",""tokens"":{""completion_tokens"":698,""prompt_tokens"":1754,""total_tokens"":2452,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":1536}},""tools"":[]}]",,,,,,
+LawStudents1,4,2,first,gpt-4o-mini,"- The smallest returned region must contain at least 500 students.
+- The coefficient of variation of the region sizes (sample standard deviation divided by the mean) must be at most 0.4.
+- The sample standard deviation of the regional average UGPA values must be at most 0.05.","import pandas as pd
+
+def get_constraints_satisfaction_objective(d_in: dict[str, pd.DataFrame], original_query: str):
+    def constraints_satisfaction_objective(refined_query: str) -> float:
+        # Execute the refined query
+        sql_engine = SQLEngineAdvanced(d_in)
+        resp_df, error = sql_engine.execute(refined_query)
+        
+        if error:
+            return ""An error occurred: "" + str(resp_df)
+        
+        # Initialize deviation scores
+        deviation_scores = []
+        
+        # Constraint 1: The smallest returned region must contain at least 500 students.
+        min_required_size = 500
+        actual_min_size = resp_df['size'].min()
+        if actual_min_size < min_required_size:
+            deviation_scores.append((min_required_size - actual_min_size) / min_required_size)
+        else:
+            deviation_scores.append(0.0)
+        
+        # Constraint 2: The coefficient of variation of the region sizes must be at most 0.4.
+        size_mean = resp_df['size'].mean()
+        size_std = resp_df['size'].std()
+        if size_mean > 0:  # Prevent division by zero
+            coefficient_of_variation = size_std / size_mean
+        else:
+            coefficient_of_variation = 1.0  # Not a valid case, but set to max deviation
+        
+        if coefficient_of_variation > 0.4:
+            deviation_scores.append((coefficient_of_variation - 0.4) / 0.4)
+        else:
+            deviation_scores.append(0.0)
+
+        # Constraint 3: The sample standard deviation of the regional average UGPA values must be at most 0.05.
+        gpa_std = resp_df['avg_gpa'].std()
+        if gpa_std > 0.05:
+            deviation_scores.append((gpa_std - 0.05) / 0.05)
+        else:
+            deviation_scores.append(0.0)
+
+        # Normalize the final score
+        total_deviation = sum(deviation_scores)
+        normalized_score = total_deviation / len(deviation_scores)
+        
+        return min(normalized_score, 1.0)  # Ensure the score does not exceed 1.0
+    
+    return constraints_satisfaction_objective",,"[{""model"":""gpt-4o-mini-2024-07-18"",""tokens"":{""completion_tokens"":12,""prompt_tokens"":1546,""total_tokens"":1558,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":1408}},""tools"":[""get_columns_and_types""]},{""model"":""gpt-4o-mini-2024-07-18"",""tokens"":{""completion_tokens"":52,""prompt_tokens"":1619,""total_tokens"":1671,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":1536}},""tools"":[""get_specific_column_info"",""get_specific_column_info""]},{""model"":""gpt-4o-mini-2024-07-18"",""tokens"":{""completion_tokens"":650,""prompt_tokens"":1754,""total_tokens"":2404,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":1664}},""tools"":[]}]",,,,,,
+LawStudents1,4,3,first,gpt-4o-mini,"- The smallest returned region must contain at least 500 students.
+- The coefficient of variation of the region sizes (sample standard deviation divided by the mean) must be at most 0.4.
+- The sample standard deviation of the regional average UGPA values must be at most 0.05.","import pandas as pd
+
+def get_constraints_satisfaction_objective(d_in: dict[str, pd.DataFrame], original_query: str):
+    def constraints_satisfaction_objective(refined_query: str) -> float:
+        sql_engine = SQLEngineAdvanced(d_in)
+        resp_df, error = sql_engine.execute(refined_query)
+        if error:
+            return ""An error occurred: "" + str(resp_df)
+
+        # Constraint 1: The smallest returned region must contain at least 500 students.
+        min_students_constraint = 500
+        min_size = resp_df['size'].min()
+        constraint_1_deviation = max(0, min_students_constraint - min_size)
+
+        # Constraint 2: The coefficient of variation of the region sizes must be at most 0.4.
+        sizes = resp_df['size']
+        mean_size = sizes.mean()
+        std_dev_size = sizes.std()
+        if mean_size > 0:
+            coef_variation = std_dev_size / mean_size
+        else:
+            coef_variation = float('inf')  # Prevent division by zero
+        constraint_2_deviation = max(0, coef_variation - 0.4)
+
+        # Constraint 3: The sample standard deviation of the regional average UGPA values must be at most 0.05.
+        avg_gpa_std_dev = resp_df['avg_gpa'].std()
+        constraint_3_deviation = max(0, avg_gpa_std_dev - 0.05)
+
+        # Normalize deviations
+        deviations = [constraint_1_deviation, constraint_2_deviation, constraint_3_deviation]
+        normalized_deviations = [min(dev / max(1, deviation) if deviation > 0 else 1.0, 1.0) for dev in deviations]
+
+        # Calculate final score as the average of normalized deviations
+        final_deviation_score = sum(normalized_deviations) / len(normalized_deviations)
+        
+        return final_deviation_score
+
+    return constraints_satisfaction_objective",,"[{""model"":""gpt-4o-mini-2024-07-18"",""tokens"":{""completion_tokens"":12,""prompt_tokens"":1546,""total_tokens"":1558,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}},""tools"":[""get_columns_and_types""]},{""model"":""gpt-4o-mini-2024-07-18"",""tokens"":{""completion_tokens"":52,""prompt_tokens"":1619,""total_tokens"":1671,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":1536}},""tools"":[""get_specific_column_info"",""get_specific_column_info""]},{""model"":""gpt-4o-mini-2024-07-18"",""tokens"":{""completion_tokens"":648,""prompt_tokens"":1754,""total_tokens"":2402,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":1664}},""tools"":[]}]",,,,,,
+Olist,1,1,review_all,gpt-4o-mini-2024-07-18,"- The output should contain AT LEAST 4 distinct product segments.
+- The average order value across returned segments should be AT LEAST 500.","def get_constraints_satisfaction_objective(d_in: dict[str, pd.DataFrame], original_query: str):
+    # Outer function that takes in the dataset and original query
+    def constraints_satisfaction_objective(refined_query: str) -> float:
+        # Execute the refined query
+        sql_engine = SQLEngineAdvanced(d_in)
+        resp_df, error = sql_engine.execute(refined_query)
+        
+        if error or resp_df.empty:
+            return 1.0  # If there's an error in execution or empty output, return maximum score
+        
+        # Constraint 1: At least 4 distinct product segments
+        distinct_segments = resp_df['segment'].nunique()
+        constraint_1_deviation = max(0, 4 - distinct_segments) / 4  # Normalize deviation (0 to 1)
+
+        # Constraint 2: Average order value across returned segments at least 500
+        avg_order_value = resp_df['avg_price'].mean()
+        constraint_2_deviation = max(0, 500 - avg_order_value) / 500  # Normalize deviation (0 to 1)
+
+        # Final score is the average of the deviations
+        final_score = (constraint_1_deviation + constraint_2_deviation) / 2
+
+        return final_score
+
+    return constraints_satisfaction_objective","{""completion_tokens"":279,""prompt_tokens"":558,""total_tokens"":837,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}",,,,,,,
+Olist,1,2,review_all,gpt-4o-mini-2024-07-18,"- The output should contain AT LEAST 4 distinct product segments.
+- The average order value across returned segments should be AT LEAST 500.","def get_constraints_satisfaction_objective(d_in: dict[str, pd.DataFrame], original_query: str):
+    def constraints_satisfaction_objective(refined_query: str) -> float:
+        # Execute the refined query to get the result dataframe
+        sql_engine = SQLEngineAdvanced(d_in)
+        resp_df, error = sql_engine.execute(refined_query)
+        if error or resp_df.empty:
+            return 1.0  # Return a high deviation score if there's an error or empty output
+
+        # Calculate the number of distinct segments
+        distinct_segments_count = resp_df['segment'].nunique()
+
+        # Calculate the average order value
+        average_order_value = resp_df['avg_price'].mean()
+
+        # Define the constraints
+        constraints = {
+            'distinct_segments': 4,
+            'average_order_value': 500
+        }
+
+        # Calculate deviations
+        deviations = []
+        
+        # Deviation for the distinct segments constraint
+        if distinct_segments_count < constraints['distinct_segments']:
+            distinct_segments_deviation = constraints['distinct_segments'] - distinct_segments_count
+            deviations.append(distinct_segments_deviation / constraints['distinct_segments'])
+
+        # Deviation for the average order value constraint
+        if average_order_value < constraints['average_order_value']:
+            average_order_value_deviation = constraints['average_order_value'] - average_order_value
+            avg_value_deviation_normalized = average_order_value_deviation / constraints['average_order_value']
+            deviations.append(avg_value_deviation_normalized)
+
+        # Normalize the total deviations
+        if deviations:
+            total_deviation_score = sum(deviations) / len(deviations)
+        else:
+            total_deviation_score = 0.0  # No deviations means full satisfaction
+
+        normalized_score = min(total_deviation_score, 1.0)  # Ensure it does not exceed 1
+
+        return normalized_score
+
+    return constraints_satisfaction_objective","{""completion_tokens"":398,""prompt_tokens"":684,""total_tokens"":1082,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}",,,,,,,
+Olist,1,3,review_all,gpt-4o-mini-2024-07-18,"- The output should contain AT LEAST 4 distinct product segments.
+- The average order value across returned segments should be AT LEAST 500.","def get_constraints_satisfaction_objective(d_in: dict[str, pd.DataFrame], original_query: str):
+    def constraints_satisfaction_objective(refined_query: str) -> float:
+        # Execute the refined query to get the result dataframe
+        sql_engine = SQLEngineAdvanced(d_in)
+        resp_df, error = sql_engine.execute(refined_query)
+        if error or resp_df.empty:
+            return 1.0  # Return the worst score in case of an error or empty output
+        
+        # Calculate the number of distinct product segments
+        num_segments = resp_df['segment'].nunique()
+        segment_constraint_deviation = max(0, 4 - num_segments) / 4  # Normalize to [0, 1]
+
+        # Calculate the average order value across returned segments
+        average_order_value = resp_df['avg_price'].mean()
+        avg_value_constraint_deviation = max(0, 500 - average_order_value) / 500  # Normalize to [0, 1]
+
+        # Final constraint deviation score
+        total_deviation_score = (segment_constraint_deviation + avg_value_constraint_deviation) / 2
+
+        return total_deviation_score
+
+    return constraints_satisfaction_objective","{""completion_tokens"":257,""prompt_tokens"":536,""total_tokens"":793,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}",,,,,,,
+HomesForSale,2,1,review_all,gpt-4o-mini-2024-07-18,"- The output should contain AT LEAST 6 distinct cities.
+- The average price-per-square-foot across returned properties should be AT MOST 520.","import pandas as pd
+
+def get_constraints_satisfaction_objective(d_in: dict[str, pd.DataFrame], original_query: str):
+    constraints = {
+        ""distinct_cities"": 6,  # The output should contain AT LEAST 6 distinct cities.
+        ""max_avg_price_per_sqft"": 520  # The average price-per-square-foot should be AT MOST 520.
+    }
+    
+    def constraints_satisfaction_objective(refined_query: str) -> float:
+        sql_engine = SQLEngineAdvanced(d_in)
+        resp_df, error = sql_engine.execute(refined_query)
+        
+        if error or resp_df.empty:
+            return 1.0  # Return 1.0 on SQL error or empty output
+        
+        # Evaluate constraints
+        deviation_scores = []
+        
+        # Constraint 1: Check distinct cities
+        distinct_cities_count = resp_df['city'].nunique()
+        if distinct_cities_count < constraints[""distinct_cities""]:
+            deviation_scores.append((constraints[""distinct_cities""] - distinct_cities_count) / constraints[""distinct_cities""])
+        else:
+            deviation_scores.append(0)
+
+        # Constraint 2: Check average price per square foot
+        avg_price_per_sqft = (resp_df['price'] / resp_df['sqft']).mean()
+        if avg_price_per_sqft > constraints[""max_avg_price_per_sqft""]:
+            deviation_scores.append((avg_price_per_sqft - constraints[""max_avg_price_per_sqft""]) / avg_price_per_sqft)
+        else:
+            deviation_scores.append(0)
+
+        # Normalize the final score
+        total_deviation = sum(deviation_scores)
+        normalized_score = total_deviation / len(constraints)
+
+        return min(normalized_score, 1.0)  # Ensure the score is clipped to [0, 1]
+
+    return constraints_satisfaction_objective","{""completion_tokens"":390,""prompt_tokens"":676,""total_tokens"":1066,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}",,,,,,,
+HomesForSale,2,2,review_all,gpt-4o-mini-2024-07-18,"- The output should contain AT LEAST 6 distinct cities.
+- The average price-per-square-foot across returned properties should be AT MOST 520.","def get_constraints_satisfaction_objective(d_in: dict[str, pd.DataFrame], original_query: str):
+    def constraints_satisfaction_objective(refined_query: str) -> float:
+        # Execute the refined query
+        sql_engine = SQLEngineAdvanced(d_in)
+        resp_df, error = sql_engine.execute(refined_query)
+        
+        if error or resp_df.empty:
+            return 1.0  # Return 1.0 on SQL error or empty output
+        
+        # Calculate the number of distinct cities
+        distinct_cities = resp_df['city'].nunique()
+        
+        # Calculate the average price-per-square-foot
+        avg_price_per_sqft = (resp_df['price'] / resp_df['sqft']).mean()
+        
+        # Define the constraints
+        constraints = {
+            'at_least_6_distinct_cities': max(0, 6 - distinct_cities),  # Deviation if less than 6 distinct cities
+            'at_most_520_avg_price_per_sqft': max(0, avg_price_per_sqft - 520)  # Deviation if greater than 520
+        }
+        
+        # Normalize the deviations
+        normalized_scores = {
+            'at_least_6_distinct_cities': constraints['at_least_6_distinct_cities'] / 6,
+            'at_most_520_avg_price_per_sqft': constraints['at_most_520_avg_price_per_sqft'] / (avg_price_per_sqft if avg_price_per_sqft > 520 else 1)
+        }
+        
+        # Calculate the overall constraint deviation score
+        overall_score = sum(normalized_scores.values()) / len(normalized_scores)
+        
+        return overall_score
+    
+    return constraints_satisfaction_objective","{""completion_tokens"":369,""prompt_tokens"":651,""total_tokens"":1020,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}",,,,,,,
+HomesForSale,2,3,review_all,gpt-4o-mini-2024-07-18,"- The output should contain AT LEAST 6 distinct cities.
+- The average price-per-square-foot across returned properties should be AT MOST 520.","def get_constraints_satisfaction_objective(d_in: dict[str, pd.DataFrame], original_query: str):
+    def constraints_satisfaction_objective(refined_query: str) -> float:
+        # Execute the refined query using SQLEngineAdvanced
+        sql_engine = SQLEngineAdvanced(d_in)
+        resp_df, error = sql_engine.execute(refined_query)
+        if error or resp_df.empty:
+            return 1.0  # If there's an error or no results, we assume the worst case
+
+        # Constraint 1: At least 6 distinct cities
+        distinct_cities_count = resp_df['city'].nunique()
+        constraint_1_score = max(0, 6 - distinct_cities_count) / 6  # Normalizing to [0, 1]
+
+        # Constraint 2: Average price-per-square-foot should be at most 520
+        if resp_df['sqft'].sum() > 0:  # To avoid division by zero
+            average_price_per_sqft = (resp_df['price'].sum() / resp_df['sqft'].sum())
+            constraint_2_score = max(0, average_price_per_sqft - 520) / 520  # Normalizing to [0, 1]
+        else:
+            constraint_2_score = 1.0  # If no properties, assume worst case
+
+        # Calculate final score as an average of the two constraints
+        final_score = (constraint_1_score + constraint_2_score) / 2
+
+        return final_score
+
+    return constraints_satisfaction_objective","{""completion_tokens"":332,""prompt_tokens"":614,""total_tokens"":946,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}",,,,,,,
+Texas payroll,3,1,review_all,gpt-4o-mini-2024-07-18,"- The minimum total monthly support across returned ethnicity groups should be AT LEAST 3500000.
+- The ratio max(avg_annual) / min(avg_annual) across returned groups should be AT MOST 1.15.","def get_constraints_satisfaction_objective(d_in: dict[str, pd.DataFrame], original_query: str):
+    def constraints_satisfaction_objective(refined_query: str) -> float:
+        sql_engine = SQLEngineAdvanced(d_in)
+        resp_df, error = sql_engine.execute(refined_query)
+        
+        if error or resp_df.empty:
+            return 1.0
+        
+        # Calculate total monthly support
+        total_monthly_support = resp_df['total_monthly'].sum()
+        
+        # Calculate avg_annual values
+        avg_annual_values = resp_df['avg_annual']
+        max_avg_annual = avg_annual_values.max()
+        min_avg_annual = avg_annual_values.min()
+        
+        # Constraint 1: Total monthly support should be at least 3,500,000
+        constraint_1_deviation = max(0, 3500000 - total_monthly_support)
+        
+        # Constraint 2: Ratio max(avg_annual) / min(avg_annual) should be at most 1.15
+        if min_avg_annual > 0:  # avoid division by zero
+            ratio = max_avg_annual / min_avg_annual
+            constraint_2_deviation = max(0, ratio - 1.15)
+        else:
+            constraint_2_deviation = 1  # if min_avg_annual is 0, deviation is maximal
+        
+        # Normalize the deviations
+        total_constraints = 2
+        normalized_constraint_1 = constraint_1_deviation / 3500000 if total_monthly_support < 3500000 else 0
+        normalized_constraint_2 = constraint_2_deviation / 1.15 if ratio > 1.15 else 0
+        
+        # Overall deviation score
+        overall_deviation_score = (normalized_constraint_1 + normalized_constraint_2) / total_constraints
+        
+        return overall_deviation_score
+    
+    return constraints_satisfaction_objective","{""completion_tokens"":407,""prompt_tokens"":713,""total_tokens"":1120,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}",,,,,,,
+Texas payroll,3,2,review_all,gpt-4o-mini-2024-07-18,"- The minimum total monthly support across returned ethnicity groups should be AT LEAST 3500000.
+- The ratio max(avg_annual) / min(avg_annual) across returned groups should be AT MOST 1.15.","import pandas as pd
+
+def get_constraints_satisfaction_objective(d_in: dict[str, pd.DataFrame], original_query: str):
+    def constraints_satisfaction_objective(refined_query: str) -> float:
+        # Execute the refined query to get the result dataframe
+        sql_engine = SQLEngineAdvanced(d_in)
+        resp_df, error = sql_engine.execute(refined_query)
+        if error or resp_df.empty:
+            return 1.0
+        
+        # Calculate total monthly support
+        total_monthly_support = resp_df['total_monthly'].sum()
+        
+        # Constraint 1: Total monthly support should be at least 3500000
+        constraint1_deviation = max(0, 3500000 - total_monthly_support)
+
+        # Calculate the ratio of max(avg_annual) / min(avg_annual)
+        max_avg_annual = resp_df['avg_annual'].max()
+        min_avg_annual = resp_df['avg_annual'].min()
+        ratio = max_avg_annual / min_avg_annual if min_avg_annual > 0 else float('inf')
+        
+        # Constraint 2: Ratio should be at most 1.15
+        constraint2_deviation = max(0, ratio - 1.15)
+
+        # Normalize the constraints deviation scores
+        total_constraints = 2
+        max_constraint1 = 3500000
+        max_constraint2 = 1.15  # Upper limit for the ratio constraint
+
+        # Normalize deviations
+        normalized_constraint1 = min(constraint1_deviation / max_constraint1, 1.0)
+        normalized_constraint2 = min(constraint2_deviation / (max_constraint2 - 1.15), 1.0) if max_constraint2 > 1.15 else 0
+        
+        # Final score as average of normalized scores
+        final_score = (normalized_constraint1 + normalized_constraint2) / total_constraints
+        
+        return final_score
+    
+    return constraints_satisfaction_objective","{""completion_tokens"":414,""prompt_tokens"":717,""total_tokens"":1131,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}",,,,,,,
+Texas payroll,3,3,review_all,gpt-4o-mini-2024-07-18,"- The minimum total monthly support across returned ethnicity groups should be AT LEAST 3500000.
+- The ratio max(avg_annual) / min(avg_annual) across returned groups should be AT MOST 1.15.","def get_constraints_satisfaction_objective(d_in: dict[str, pd.DataFrame], original_query: str):
+    def constraints_satisfaction_objective(refined_query: str) -> float:
+        # Execute the refined query
+        sql_engine = SQLEngineAdvanced(d_in)
+        resp_df, error = sql_engine.execute(refined_query)
+        
+        if error or resp_df.empty:
+            return 1.0  # Return 1.0 on SQL error or empty output
+        
+        # Calculate total monthly support
+        total_monthly_support = resp_df['total_monthly'].sum()
+        
+        # Constraints
+        constraints = {
+            'min_total_monthly': 3500000,
+            'max_ratio': 1.15
+        }
+        
+        # Calculate deviations
+        deviations = []
+        
+        # Constraint 1: Minimum total monthly support
+        if total_monthly_support < constraints['min_total_monthly']:
+            deviations.append((constraints['min_total_monthly'] - total_monthly_support) / constraints['min_total_monthly'])
+        else:
+            deviations.append(0)  # No deviation if constraint is satisfied
+        
+        # Constraint 2: Ratio max(avg_annual) / min(avg_annual)
+        max_avg_annual = resp_df['avg_annual'].max()
+        min_avg_annual = resp_df['avg_annual'].min()
+        
+        if min_avg_annual > 0:  # Avoid division by zero
+            ratio = max_avg_annual / min_avg_annual
+            if ratio > constraints['max_ratio']:
+                deviations.append((ratio - constraints['max_ratio']) / constraints['max_ratio'])
+            else:
+                deviations.append(0)  # No deviation if constraint is satisfied
+        else:
+            deviations.append(1)  # If min_avg_annual is 0, treat as unsatisfied
+        
+        # Normalize deviations and clip to [0, 1]
+        normalized_deviations = [min(max(deviation, 0), 1) for deviation in deviations]
+        
+        # Average normalized score
+        constraint_deviation_score = sum(normalized_deviations) / len(normalized_deviations)
+        
+        return constraint_deviation_score
+    
+    return constraints_satisfaction_objective","{""completion_tokens"":464,""prompt_tokens"":758,""total_tokens"":1222,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}",,,,,,,
+LawStudents1,4,1,review_all,gpt-4o-mini-2024-07-18,"- The smallest returned region must contain at least 500 students.
+- The coefficient of variation of the region sizes (sample standard deviation divided by the mean) must be at most 0.4.
+- The sample standard deviation of the regional average UGPA values must be at most 0.05.","import pandas as pd
+
+def get_constraints_satisfaction_objective(d_in: dict[str, pd.DataFrame], original_query: str):
+    def constraints_satisfaction_objective(refined_query: str) -> float:
+        # Execute the refined query to get the result DataFrame
+        sql_engine = SQLEngineAdvanced(d_in)
+        resp_df, error = sql_engine.execute(refined_query)
+        if error or resp_df.empty:
+            return 1.0  # If there's an error executing the query or the output is empty, return the worst score
+        
+        # Initialize deviation scores
+        size_deviation = 0.0
+        cv_deviation = 0.0
+        gpa_deviation = 0.0
+        
+        # Constraint 1: The smallest returned region must contain at least 500 students.
+        min_size_required = 500
+        min_size = resp_df['size'].min()
+        if min_size < min_size_required:
+            size_deviation = (min_size_required - min_size) / min_size_required
+            
+        # Constraint 2: Coefficient of variation of the region sizes must be at most 0.4.
+        sizes = resp_df['size']
+        mean_size = sizes.mean()
+        if mean_size > 0:  # Prevent division by zero
+            std_dev_size = sizes.std()
+            cv = std_dev_size / mean_size
+            if cv > 0.4:
+                cv_deviation = (cv - 0.4) / cv  # Normalize to [0, 1]
+        
+        # Constraint 3: Sample standard deviation of the regional average UGPA values must be at most 0.05.
+        avg_gpas = resp_df['avg_gpa']
+        std_dev_gpa = avg_gpas.std()
+        if std_dev_gpa > 0.05:
+            gpa_deviation = (std_dev_gpa - 0.05) / std_dev_gpa  # Normalize to [0, 1]
+        
+        # Calculate the total deviation while clipping to [0, 1]
+        total_deviation = min(size_deviation, 1.0) + min(cv_deviation, 1.0) + min(gpa_deviation, 1.0)
+        num_constraints = 3
+        
+        # Normalize the score by the number of constraints
+        final_score = total_deviation / num_constraints
+        
+        # Ensure the score is between 0 and 1
+        return min(final_score, 1.0)
+
+    return constraints_satisfaction_objective","{""completion_tokens"":532,""prompt_tokens"":816,""total_tokens"":1348,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}",,,,,,,
+LawStudents1,4,2,review_all,gpt-4o-mini-2024-07-18,"- The smallest returned region must contain at least 500 students.
+- The coefficient of variation of the region sizes (sample standard deviation divided by the mean) must be at most 0.4.
+- The sample standard deviation of the regional average UGPA values must be at most 0.05.","import pandas as pd
+
+def get_constraints_satisfaction_objective(d_in: dict[str, pd.DataFrame], original_query: str):
+    def constraints_satisfaction_objective(refined_query: str) -> float:
+        # Execute the refined query
+        sql_engine = SQLEngineAdvanced(d_in)
+        resp_df, error = sql_engine.execute(refined_query)
+        
+        if error or resp_df.empty:
+            return 1.0  # Return 1.0 on SQL error or empty output
+        
+        # Initialize deviation scores
+        deviation_scores = []
+        
+        # Constraint 1: The smallest returned region must contain at least 500 students.
+        min_required_size = 500
+        actual_min_size = resp_df['size'].min()
+        if actual_min_size < min_required_size:
+            deviation_scores.append((min_required_size - actual_min_size) / min_required_size)
+        else:
+            deviation_scores.append(0.0)
+        
+        # Constraint 2: The coefficient of variation of the region sizes must be at most 0.4.
+        size_mean = resp_df['size'].mean()
+        size_std = resp_df['size'].std()
+        if size_mean > 0:  # Prevent division by zero
+            coefficient_of_variation = size_std / size_mean
+        else:
+            coefficient_of_variation = 1.0  # Not a valid case, but set to max deviation
+        
+        if coefficient_of_variation > 0.4:
+            deviation_scores.append((coefficient_of_variation - 0.4) / 0.4)
+        else:
+            deviation_scores.append(0.0)
+
+        # Constraint 3: The sample standard deviation of the regional average UGPA values must be at most 0.05.
+        gpa_std = resp_df['avg_gpa'].std()
+        if gpa_std > 0.05:
+            deviation_scores.append((gpa_std - 0.05) / 0.05)
+        else:
+            deviation_scores.append(0.0)
+
+        # Normalize the final score
+        total_deviation = sum(deviation_scores)
+        normalized_score = total_deviation / len(deviation_scores)
+        
+        return min(normalized_score, 1.0)  # Ensure the score does not exceed 1.0
+    
+    return constraints_satisfaction_objective","{""completion_tokens"":489,""prompt_tokens"":799,""total_tokens"":1288,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}",,,,,,,
+LawStudents1,4,3,review_all,gpt-4o-mini-2024-07-18,"- The smallest returned region must contain at least 500 students.
+- The coefficient of variation of the region sizes (sample standard deviation divided by the mean) must be at most 0.4.
+- The sample standard deviation of the regional average UGPA values must be at most 0.05.","import pandas as pd
+
+def get_constraints_satisfaction_objective(d_in: dict[str, pd.DataFrame], original_query: str):
+    def constraints_satisfaction_objective(refined_query: str) -> float:
+        sql_engine = SQLEngineAdvanced(d_in)
+        resp_df, error = sql_engine.execute(refined_query)
+        if error or resp_df.empty:
+            return 1.0
+
+        # Constraint 1: The smallest returned region must contain at least 500 students.
+        min_students_constraint = 500
+        min_size = resp_df['size'].min()
+        constraint_1_deviation = max(0, min_students_constraint - min_size)
+
+        # Constraint 2: The coefficient of variation of the region sizes must be at most 0.4.
+        sizes = resp_df['size']
+        mean_size = sizes.mean()
+        std_dev_size = sizes.std()
+        if mean_size > 0:
+            coef_variation = std_dev_size / mean_size
+        else:
+            coef_variation = float('inf')  # Prevent division by zero
+        constraint_2_deviation = max(0, coef_variation - 0.4)
+
+        # Constraint 3: The sample standard deviation of the regional average UGPA values must be at most 0.05.
+        avg_gpa_std_dev = resp_df['avg_gpa'].std()
+        constraint_3_deviation = max(0, avg_gpa_std_dev - 0.05)
+
+        # Normalize deviations
+        deviations = [constraint_1_deviation, constraint_2_deviation, constraint_3_deviation]
+        normalized_deviations = [
+            min(dev / max(1, dev) if dev > 0 else 1.0, 1.0) for dev in deviations
+        ]
+
+        # Calculate final score as the average of normalized deviations
+        final_deviation_score = sum(normalized_deviations) / len(normalized_deviations)
+        
+        return final_deviation_score
+
+    return constraints_satisfaction_objective","{""completion_tokens"":426,""prompt_tokens"":755,""total_tokens"":1181,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}",,,NameError: name 'deviation' is not defined,,,,
+Olist,1,1,plan_first,gpt-4o-mini-2024-07-18,"- The output should contain AT LEAST 4 distinct product segments.
+- The average order value across returned segments should be AT LEAST 500.","import pandas as pd
+
+def get_constraints_satisfaction_objective(d_in, original_query):
+    def refined_query(df):
+        # Execute the original query to get the initial result
+        error, result = SQLEngineAdvanced(d_in).execute(original_query)
+        if error or result.empty:
+            return 1.0
+        
+        # Calculate the number of distinct segments
+        distinct_segments = df['segment'].nunique()
+        # Condition 1: At least 4 distinct product segments
+        condition_1_target = 4
+        condition_1_score = max(0, condition_1_target - distinct_segments) / abs(condition_1_target)
+        
+        # Calculate the average order value across returned segments
+        avg_order_value = df.groupby('segment')['price'].mean().mean()
+        # Condition 2: Average order value at least 500
+        condition_2_target = 500
+        condition_2_score = max(0, condition_2_target - avg_order_value) / abs(condition_2_target)
+        
+        # Calculate the arithmetic mean of the scores
+        mean_score = (condition_1_score + condition_2_score) / 2
+        
+        return mean_score
+    
+    return refined_query","[{""completion_tokens"":433,""prompt_tokens"":181,""total_tokens"":614,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}},{""completion_tokens"":255,""prompt_tokens"":758,""total_tokens"":1013,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}]",,,,,,,
+Olist,1,2,plan_first,gpt-4o-mini-2024-07-18,"- The output should contain AT LEAST 4 distinct product segments.
+- The average order value across returned segments should be AT LEAST 500.","import pandas as pd
+
+def get_constraints_satisfaction_objective(d_in, original_query):
+    def refined_query(df):
+        # Group by segment and customer, calculating count and average price
+        result = df.groupby(['segment', 'customer']).agg(
+            cnt=('price', 'count'),
+            avg_price=('price', 'mean')
+        ).reset_index()
+
+        # Check for average price condition
+        avg_price_condition = (result['avg_price'] >= 500)
+        avg_price_satisfaction = avg_price_condition.mean()  # Proportion of segments satisfying the condition
+
+        # Check for distinct product segments condition
+        distinct_segments_count = result['segment'].nunique()
+        distinct_segments_satisfaction = max(0, (distinct_segments_count - 4) / abs(4))  # Shortfall if less than 4
+
+        # Calculate shortfall or excess for average price condition
+        avg_price_shortfall = max(0, (500 - result['avg_price'].mean()) / abs(500)) if result['avg_price'].mean() < 500 else 0
+
+        # Compute the final satisfaction score
+        satisfaction_score = (avg_price_shortfall + distinct_segments_satisfaction) / 2
+
+        # Execute the refined query using the provided engine
+        try:
+            error, output = SQLEngineAdvanced(d_in).execute(original_query)
+            if error or output.empty:
+                return 1.0
+        except Exception:
+            return 1.0
+
+        return float(satisfaction_score)
+
+    return refined_query","[{""completion_tokens"":538,""prompt_tokens"":181,""total_tokens"":719,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}},{""completion_tokens"":321,""prompt_tokens"":863,""total_tokens"":1184,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}]",,,,,,,
+Olist,1,3,plan_first,gpt-4o-mini-2024-07-18,"- The output should contain AT LEAST 4 distinct product segments.
+- The average order value across returned segments should be AT LEAST 500.","import pandas as pd
+
+def get_constraints_satisfaction_objective(d_in, original_query):
+    def refined_query(df):
+        # Group by 'segment' and calculate required statistics
+        result = df.groupby('segment').agg(
+            customer=('customer', 'nunique'),
+            cnt=('cnt', 'sum'),
+            avg_price=('avg_price', 'mean')
+        ).reset_index()
+
+        # Condition 1: At least 4 distinct product segments
+        condition_1 = result['segment'].nunique() >= 4
+        shortfall_1 = max(0, 4 - result['segment'].nunique()) / 4
+
+        # Condition 2: Average order value across returned segments at least 500
+        avg_order_value = result['avg_price'].mean()
+        condition_2 = avg_order_value >= 500
+        shortfall_2 = max(0, 500 - avg_order_value) / 500
+
+        # Calculate the overall satisfaction score
+        satisfaction_score = (shortfall_1 + shortfall_2) / 2
+
+        # Execute the query using the provided engine
+        try:
+            df_result, error = SQLEngineAdvanced(d_in).execute(original_query)
+            if error or df_result.empty:
+                return 1.0
+        except Exception:
+            return 1.0
+
+        return float(satisfaction_score)
+
+    return refined_query","[{""completion_tokens"":383,""prompt_tokens"":181,""total_tokens"":564,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}},{""completion_tokens"":293,""prompt_tokens"":708,""total_tokens"":1001,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}]",,,,,,,
+HomesForSale,2,1,plan_first,gpt-4o-mini-2024-07-18,"- The output should contain AT LEAST 6 distinct cities.
+- The average price-per-square-foot across returned properties should be AT MOST 520.","import pandas as pd
+
+def get_constraints_satisfaction_objective(d_in, original_query):
+    def refined_query(df):
+        try:
+            # Calculate price-per-square-foot
+            df['price_per_sqft'] = df['price'] / df['sqft']
+            
+            # Calculate average price-per-square-foot
+            avg_price_per_sqft = df['price_per_sqft'].mean()
+            
+            # Calculate distinct cities
+            distinct_cities_count = df['city'].nunique()
+            
+            # Define targets
+            target_avg_price_per_sqft = 520
+            target_distinct_cities = 6
+            
+            # Calculate shortfall/excess for average price-per-square-foot
+            avg_price_per_sqft_shortfall = max(0, avg_price_per_sqft - target_avg_price_per_sqft) / abs(target_avg_price_per_sqft)
+            
+            # Calculate shortfall/excess for distinct cities
+            distinct_cities_shortfall = max(0, target_distinct_cities - distinct_cities_count) / abs(target_distinct_cities)
+            
+            # Compute the overall satisfaction score
+            overall_score = (avg_price_per_sqft_shortfall + distinct_cities_shortfall) / 2
+            
+            return overall_score
+        
+        except Exception as e:
+            return 1.0  # Return 1.0 on error or empty output
+
+    return refined_query","[{""completion_tokens"":394,""prompt_tokens"":181,""total_tokens"":575,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}},{""completion_tokens"":289,""prompt_tokens"":719,""total_tokens"":1008,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}]",,,,,,,
+HomesForSale,2,2,plan_first,gpt-4o-mini-2024-07-18,"- The output should contain AT LEAST 6 distinct cities.
+- The average price-per-square-foot across returned properties should be AT MOST 520.","import pandas as pd
+
+def get_constraints_satisfaction_objective(d_in, original_query):
+    def refined_query(df):
+        # Execute the original query to get the filtered dataframe
+        error, result_df = SQLEngineAdvanced(d_in).execute(original_query)
+        if error or result_df.empty:
+            return 1.0
+        
+        # Calculate the number of distinct cities
+        distinct_cities_count = result_df['city'].nunique()
+        city_condition_score = max(0, (6 - distinct_cities_count) / 6)  # Shortfall if less than 6
+        
+        # Calculate the average price-per-square-foot
+        avg_price_per_sqft = (result_df['price'] / result_df['sqft']).mean()
+        price_condition_score = max(0, (avg_price_per_sqft - 520) / 520)  # Excess if above 520
+        
+        # Compute the arithmetic mean of the condition scores
+        mean_score = (city_condition_score + price_condition_score) / 2
+        
+        return mean_score
+    
+    return refined_query","[{""completion_tokens"":293,""prompt_tokens"":181,""total_tokens"":474,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}},{""completion_tokens"":227,""prompt_tokens"":618,""total_tokens"":845,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}]",,,,,,,
+HomesForSale,2,3,plan_first,gpt-4o-mini-2024-07-18,"- The output should contain AT LEAST 6 distinct cities.
+- The average price-per-square-foot across returned properties should be AT MOST 520.","import pandas as pd
+
+def get_constraints_satisfaction_objective(d_in, original_query):
+    def refined_query():
+        # Execute the original query to get the initial dataframe
+        df, error = SQLEngineAdvanced(d_in).execute(original_query)
+        if error or df.empty:
+            return 1.0
+        
+        # Condition 1: At least 6 distinct cities
+        distinct_cities_count = df['city'].nunique()
+        condition1_target = 6
+        condition1_score = max(0, condition1_target - distinct_cities_count) / condition1_target
+        
+        # Condition 2: Average price-per-square-foot across returned properties should be at most 520
+        df['price_per_sqft'] = df['price'] / df['sqft']
+        average_price_per_sqft = df['price_per_sqft'].mean()
+        condition2_target = 520
+        condition2_score = max(0, average_price_per_sqft - condition2_target) / condition2_target
+        
+        # Calculate the mean of the condition scores
+        mean_score = (condition1_score + condition2_score) / 2
+        
+        return mean_score
+    
+    return refined_query","[{""completion_tokens"":294,""prompt_tokens"":181,""total_tokens"":475,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}},{""completion_tokens"":251,""prompt_tokens"":619,""total_tokens"":870,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}]",,,,,,,
+Texas payroll,3,1,plan_first,gpt-4o-mini-2024-07-18,"- The minimum total monthly support across returned ethnicity groups should be AT LEAST 3500000.
+- The ratio max(avg_annual) / min(avg_annual) across returned groups should be AT MOST 1.15.","import pandas as pd
+
+def get_constraints_satisfaction_objective(d_in, original_query):
+    def refined_query(df):
+        # Execute the original query to get the relevant dataframe
+        try:
+            df, error = SQLEngineAdvanced(d_in).execute(original_query)
+            if error or df.empty:
+                return 1.0
+            
+            # Condition 1: Minimum total monthly support should be at least 3500000
+            min_total_monthly = df['total_monthly'].min()
+            target_1 = 3500000
+            shortfall_1 = max(0, target_1 - min_total_monthly) / abs(target_1)
+            
+            # Condition 2: Ratio max(avg_annual) / min(avg_annual) should be at most 1.15
+            max_avg_annual = df['avg_annual'].max()
+            min_avg_annual = df['avg_annual'].min()
+            ratio = max_avg_annual / min_avg_annual if min_avg_annual > 0 else float('inf')
+            target_2 = 1.15
+            excess_2 = max(0, ratio - target_2) / abs(target_2)
+            
+            # Calculate the mean of shortfalls/excesses
+            satisfaction_score = (shortfall_1 + excess_2) / 2
+            
+            return satisfaction_score
+        
+        except Exception as e:
+            return 1.0
+
+    return refined_query","[{""completion_tokens"":379,""prompt_tokens"":198,""total_tokens"":577,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}},{""completion_tokens"":307,""prompt_tokens"":721,""total_tokens"":1028,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}]",,,,,,,
+Texas payroll,3,2,plan_first,gpt-4o-mini-2024-07-18,"- The minimum total monthly support across returned ethnicity groups should be AT LEAST 3500000.
+- The ratio max(avg_annual) / min(avg_annual) across returned groups should be AT MOST 1.15.","import pandas as pd
+
+def get_constraints_satisfaction_objective(d_in, original_query):
+    def refined_query():
+        df, error = SQLEngineAdvanced(d_in).execute(original_query)
+        if error or df.empty:
+            return 1.0
+        
+        # Constraint 1: Minimum total monthly support should be AT LEAST 3500000
+        min_total_monthly = df['total_monthly'].min()
+        target_1 = 3500000
+        shortfall_1 = max(0, target_1 - min_total_monthly) / abs(target_1)
+        
+        # Constraint 2: Ratio max(avg_annual) / min(avg_annual) should be AT MOST 1.15
+        max_avg_annual = df['avg_annual'].max()
+        min_avg_annual = df['avg_annual'].min()
+        ratio = max_avg_annual / min_avg_annual if min_avg_annual > 0 else float('inf')
+        target_2 = 1.15
+        excess_2 = max(0, ratio - target_2) / abs(target_2)
+        
+        # Compute the arithmetic mean of the shortfalls/excesses
+        mean_satisfaction = (shortfall_1 + excess_2) / 2
+        
+        return mean_satisfaction
+    
+    return refined_query","[{""completion_tokens"":333,""prompt_tokens"":198,""total_tokens"":531,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}},{""completion_tokens"":283,""prompt_tokens"":675,""total_tokens"":958,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}]",,,,,,,
+Texas payroll,3,3,plan_first,gpt-4o-mini-2024-07-18,"- The minimum total monthly support across returned ethnicity groups should be AT LEAST 3500000.
+- The ratio max(avg_annual) / min(avg_annual) across returned groups should be AT MOST 1.15.","import pandas as pd
+
+def get_constraints_satisfaction_objective(d_in, original_query):
+    def refined_query(df):
+        # Execute the original query to get the filtered dataframe
+        df, error = SQLEngineAdvanced(d_in).execute(original_query)
+        if error or df.empty:
+            return 1.0
+        
+        # Constraint 1: Minimum Total Monthly Support
+        total_monthly_sum = df['total_monthly'].sum()
+        target_1 = 3500000
+        shortfall_1 = max(0, target_1 - total_monthly_sum) / abs(target_1)
+        
+        # Constraint 2: Ratio of Max to Min Average Annual
+        avg_annual_max = df['avg_annual'].max()
+        avg_annual_min = df['avg_annual'].min()
+        ratio = avg_annual_max / avg_annual_min if avg_annual_min != 0 else float('inf')
+        target_2 = 1.15
+        excess_2 = max(0, ratio - target_2) / abs(target_2)
+        
+        # Calculate the mean of the shortfall/excess values
+        satisfaction_score = (shortfall_1 + excess_2) / 2
+        
+        return float(satisfaction_score)
+    
+    return refined_query","[{""completion_tokens"":319,""prompt_tokens"":198,""total_tokens"":517,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}},{""completion_tokens"":274,""prompt_tokens"":661,""total_tokens"":935,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}]",,,,,,,
+LawStudents1,4,1,plan_first,gpt-4o-mini-2024-07-18,"- The smallest returned region must contain at least 500 students.
+- The coefficient of variation of the region sizes (sample standard deviation divided by the mean) must be at most 0.4.
+- The sample standard deviation of the regional average UGPA values must be at most 0.05.","import pandas as pd
+
+def get_constraints_satisfaction_objective(d_in, original_query):
+    def refined_query():
+        df, error = SQLEngineAdvanced(d_in).execute(original_query)
+        if error or df.empty:
+            return 1.0
+        
+        # Condition 1: The smallest returned region must contain at least 500 students.
+        condition1 = (df['size'] >= 500).mean()  # Proportion of regions meeting the condition
+        shortfall1 = max(0, 500 - df['size'].min()) / 500  # Positive shortfall
+        excess1 = max(0, df['size'].min() - 500) / 500  # Positive excess
+        score1 = (shortfall1 + excess1) / 2
+        
+        # Condition 2: The coefficient of variation of the region sizes must be at most 0.4.
+        cv_size = df['size'].std() / df['size'].mean() if df['size'].mean() > 0 else float('inf')
+        shortfall2 = max(0, cv_size - 0.4) / 0.4  # Positive shortfall
+        score2 = shortfall2
+        
+        # Condition 3: The sample standard deviation of the regional average UGPA values must be at most 0.05.
+        std_avg_gpa = df['avg_gpa'].std()
+        shortfall3 = max(0, std_avg_gpa - 0.05) / 0.05  # Positive shortfall
+        score3 = shortfall3
+        
+        # Calculate the overall score as the arithmetic mean of the individual scores
+        overall_score = (score1 + score2 + score3) / 3
+        
+        return overall_score
+    
+    return refined_query","[{""completion_tokens"":442,""prompt_tokens"":215,""total_tokens"":657,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}},{""completion_tokens"":381,""prompt_tokens"":801,""total_tokens"":1182,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}]",,,,,,,
+LawStudents1,4,2,plan_first,gpt-4o-mini-2024-07-18,"- The smallest returned region must contain at least 500 students.
+- The coefficient of variation of the region sizes (sample standard deviation divided by the mean) must be at most 0.4.
+- The sample standard deviation of the regional average UGPA values must be at most 0.05.","import pandas as pd
+
+def get_constraints_satisfaction_objective(d_in, original_query):
+    def refined_query():
+        df, error = SQLEngineAdvanced(d_in).execute(original_query)
+        if error or df.empty:
+            return 1.0
+        
+        # Condition 1: The smallest returned region must contain at least 500 students.
+        min_size = df['size'].min()
+        condition_1_shortfall = max(0, 500 - min_size) / 500
+        
+        # Condition 2: The coefficient of variation of the region sizes must be at most 0.4.
+        size_std = df['size'].std()
+        size_mean = df['size'].mean()
+        if size_mean > 0:
+            coefficient_of_variation = size_std / size_mean
+            condition_2_shortfall = max(0, coefficient_of_variation - 0.4) / 0.4
+        else:
+            condition_2_shortfall = 1.0  # If mean is 0, we consider it as failing the condition.
+        
+        # Condition 3: The sample standard deviation of the regional average UGPA values must be at most 0.05.
+        avg_gpa_std = df['avg_gpa'].std()
+        condition_3_shortfall = max(0, avg_gpa_std - 0.05) / 0.05
+        
+        # Calculate the arithmetic mean of the shortfalls
+        shortfall_mean = (condition_1_shortfall + condition_2_shortfall + condition_3_shortfall) / 3
+        
+        return shortfall_mean
+
+    return refined_query","[{""completion_tokens"":452,""prompt_tokens"":215,""total_tokens"":667,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}},{""completion_tokens"":344,""prompt_tokens"":811,""total_tokens"":1155,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}]",,,,,,,
+LawStudents1,4,3,plan_first,gpt-4o-mini-2024-07-18,"- The smallest returned region must contain at least 500 students.
+- The coefficient of variation of the region sizes (sample standard deviation divided by the mean) must be at most 0.4.
+- The sample standard deviation of the regional average UGPA values must be at most 0.05.","import pandas as pd
+
+def get_constraints_satisfaction_objective(d_in, original_query):
+    def refined_query():
+        df, error = SQLEngineAdvanced(d_in).execute(original_query)
+        if error or df.empty:
+            return 1.0
+        
+        # Constraint 1: The smallest returned region must contain at least 500 students.
+        min_size = df['size'].min()
+        constraint_1_score = max(0, (500 - min_size) / 500) if min_size < 500 else 0
+        
+        # Constraint 2: The coefficient of variation of the region sizes must be at most 0.4.
+        mean_size = df['size'].mean()
+        std_size = df['size'].std()
+        coeff_of_variation = std_size / mean_size if mean_size > 0 else float('inf')
+        constraint_2_score = max(0, (coeff_of_variation - 0.4) / 0.4) if coeff_of_variation > 0.4 else 0
+        
+        # Constraint 3: The sample standard deviation of the regional average UGPA values must be at most 0.05.
+        std_avg_gpa = df['avg_gpa'].std()
+        constraint_3_score = max(0, (std_avg_gpa - 0.05) / 0.05) if std_avg_gpa > 0.05 else 0
+        
+        # Calculate the arithmetic mean of the scores
+        overall_score = (constraint_1_score + constraint_2_score + constraint_3_score) / 3
+        
+        return overall_score
+    
+    return refined_query","[{""completion_tokens"":426,""prompt_tokens"":215,""total_tokens"":641,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}},{""completion_tokens"":346,""prompt_tokens"":785,""total_tokens"":1131,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}]",,,,,,,
+Olist,1,1,structured,gpt-4o-mini-2024-07-18,"- The output should contain AT LEAST 4 distinct product segments.
+- The average order value across returned segments should be AT LEAST 500.","def get_constraints_satisfaction_objective(d_in, original_query):
+    def evaluate(refined_query):
+        df, error = SQLEngineAdvanced(d_in).execute(refined_query)
+        if error or df.empty:
+            return 1.0
+        checks = [
+            ((df['segment']).nunique(), 4.0, -1),
+            ((df['avg_price']).mean(), 500.0, -1),
+        ]
+        deviations = []
+        for value, target, direction in checks:
+            if pd.isna(value) or abs(value) == float('inf'):
+                return 1.0
+            violation = direction * (float(value) - target)
+            deviations.append(min(1.0, max(0.0, violation / (abs(target) or 1.0))))
+        return sum(deviations) / len(deviations)
+    return evaluate
+","{""completion_tokens"":42,""prompt_tokens"":263,""total_tokens"":305,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}",,Missing or unsupported expression,,,"{""rules"": [{""expr"": ""nunique(segment)"", ""comparison"": "">="", ""target"": 4}, {""expr"": ""mean(avg_price)"", ""comparison"": "">="", ""target"": 500}]}",,
+Olist,1,2,structured,gpt-4o-mini-2024-07-18,"- The output should contain AT LEAST 4 distinct product segments.
+- The average order value across returned segments should be AT LEAST 500.","def get_constraints_satisfaction_objective(d_in, original_query):
+    def evaluate(refined_query):
+        df, error = SQLEngineAdvanced(d_in).execute(refined_query)
+        if error or df.empty:
+            return 1.0
+        checks = [
+            ((df['segment']).nunique(), 4.0, -1),
+            ((df['avg_price']).mean(), 500.0, -1),
+        ]
+        deviations = []
+        for value, target, direction in checks:
+            if pd.isna(value) or abs(value) == float('inf'):
+                return 1.0
+            violation = direction * (float(value) - target)
+            deviations.append(min(1.0, max(0.0, violation / (abs(target) or 1.0))))
+        return sum(deviations) / len(deviations)
+    return evaluate
+","{""completion_tokens"":42,""prompt_tokens"":263,""total_tokens"":305,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}",,Invalid scalar or target,,,"{""rules"": [{""expr"": ""segment"", ""comparison"": "">="", ""target"": 4}, {""expr"": [""mean"", ""avg_price""], ""comparison"": "">="", ""target"": 500}]}","{""rules"": [{""expr"": [""nunique"", ""segment""], ""comparison"": "">="", ""target"": 4}, {""expr"": [""mean"", ""avg_price""], ""comparison"": "">="", ""target"": 500}]}","{""completion_tokens"":46,""prompt_tokens"":357,""total_tokens"":403,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}"
+Olist,1,3,structured,gpt-4o-mini-2024-07-18,"- The output should contain AT LEAST 4 distinct product segments.
+- The average order value across returned segments should be AT LEAST 500.","def get_constraints_satisfaction_objective(d_in, original_query):
+    def evaluate(refined_query):
+        df, error = SQLEngineAdvanced(d_in).execute(refined_query)
+        if error or df.empty:
+            return 1.0
+        checks = [
+            ((df['segment']).nunique(), 4.0, -1),
+            ((df['avg_price']).mean(), 500.0, -1),
+        ]
+        deviations = []
+        for value, target, direction in checks:
+            if pd.isna(value) or abs(value) == float('inf'):
+                return 1.0
+            violation = direction * (float(value) - target)
+            deviations.append(min(1.0, max(0.0, violation / (abs(target) or 1.0))))
+        return sum(deviations) / len(deviations)
+    return evaluate
+","{""completion_tokens"":42,""prompt_tokens"":263,""total_tokens"":305,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}",,Invalid scalar or target,,,"{""rules"": [{""expr"": ""segment"", ""comparison"": "">="", ""target"": 4}, {""expr"": [""mean"", ""avg_price""], ""comparison"": "">="", ""target"": 500}]}","{""rules"": [{""expr"": [""nunique"", ""segment""], ""comparison"": "">="", ""target"": 4}, {""expr"": [""mean"", ""avg_price""], ""comparison"": "">="", ""target"": 500}]}","{""completion_tokens"":46,""prompt_tokens"":357,""total_tokens"":403,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}"
+HomesForSale,2,1,structured,gpt-4o-mini-2024-07-18,"- The output should contain AT LEAST 6 distinct cities.
+- The average price-per-square-foot across returned properties should be AT MOST 520.","def get_constraints_satisfaction_objective(d_in, original_query):
+    def evaluate(refined_query):
+        df, error = SQLEngineAdvanced(d_in).execute(refined_query)
+        if error or df.empty:
+            return 1.0
+        checks = [
+            ((df['city']).nunique(), 6.0, -1),
+            (((df['price'] / df['sqft'])).mean(), 520.0, 1),
+        ]
+        deviations = []
+        for value, target, direction in checks:
+            if pd.isna(value) or abs(value) == float('inf'):
+                return 1.0
+            violation = direction * (float(value) - target)
+            deviations.append(min(1.0, max(0.0, violation / (abs(target) or 1.0))))
+        return sum(deviations) / len(deviations)
+    return evaluate
+","{""completion_tokens"":51,""prompt_tokens"":263,""total_tokens"":314,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}",,Missing or unsupported expression,,,"{""rules"": [{""expr"": ""nunique(city)"", ""comparison"": "">="", ""target"": 6}, {""expr"": [""mean"", [""divide"", ""price"", ""sqft""]], ""comparison"": ""<="", ""target"": 520}]}",,
+HomesForSale,2,2,structured,gpt-4o-mini-2024-07-18,"- The output should contain AT LEAST 6 distinct cities.
+- The average price-per-square-foot across returned properties should be AT MOST 520.","def get_constraints_satisfaction_objective(d_in, original_query):
+    def evaluate(refined_query):
+        df, error = SQLEngineAdvanced(d_in).execute(refined_query)
+        if error or df.empty:
+            return 1.0
+        checks = [
+            ((df['city']).nunique(), 6.0, -1),
+            (((df['price'] / df['sqft'])).mean(), 520.0, 1),
+        ]
+        deviations = []
+        for value, target, direction in checks:
+            if pd.isna(value) or abs(value) == float('inf'):
+                return 1.0
+            violation = direction * (float(value) - target)
+            deviations.append(min(1.0, max(0.0, violation / (abs(target) or 1.0))))
+        return sum(deviations) / len(deviations)
+    return evaluate
+","{""completion_tokens"":51,""prompt_tokens"":263,""total_tokens"":314,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}",,Missing or unsupported expression,,,"{""rules"": [{""expr"": ""nunique(city)"", ""comparison"": "">="", ""target"": 6}, {""expr"": [""mean"", [""divide"", ""price"", ""sqft""]], ""comparison"": ""<="", ""target"": 520}]}",,
+HomesForSale,2,3,structured,gpt-4o-mini-2024-07-18,"- The output should contain AT LEAST 6 distinct cities.
+- The average price-per-square-foot across returned properties should be AT MOST 520.","def get_constraints_satisfaction_objective(d_in, original_query):
+    def evaluate(refined_query):
+        df, error = SQLEngineAdvanced(d_in).execute(refined_query)
+        if error or df.empty:
+            return 1.0
+        checks = [
+            ((df['city']).nunique(), 6.0, -1),
+            (((df['price'] / df['sqft'])).mean(), 520.0, 1),
+        ]
+        deviations = []
+        for value, target, direction in checks:
+            if pd.isna(value) or abs(value) == float('inf'):
+                return 1.0
+            violation = direction * (float(value) - target)
+            deviations.append(min(1.0, max(0.0, violation / (abs(target) or 1.0))))
+        return sum(deviations) / len(deviations)
+    return evaluate
+","{""completion_tokens"":49,""prompt_tokens"":263,""total_tokens"":312,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}",,Invalid scalar or target,,,"{""rules"": [{""expr"": ""city"", ""comparison"": "">="", ""target"": 6}, {""expr"": [""mean"", [""divide"", ""price"", ""sqft""]], ""comparison"": ""<="", ""target"": 520}]}","{""rules"": [{""expr"": [""nunique"", ""city""], ""comparison"": "">="", ""target"": 6}, {""expr"": [""mean"", [""divide"", ""price"", ""sqft""]], ""comparison"": ""<="", ""target"": 520}]}","{""completion_tokens"":53,""prompt_tokens"":364,""total_tokens"":417,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}"
+Texas payroll,3,1,structured,gpt-4o-mini-2024-07-18,"- The minimum total monthly support across returned ethnicity groups should be AT LEAST 3500000.
+- The ratio max(avg_annual) / min(avg_annual) across returned groups should be AT MOST 1.15.","def get_constraints_satisfaction_objective(d_in, original_query):
+    def evaluate(refined_query):
+        df, error = SQLEngineAdvanced(d_in).execute(refined_query)
+        if error or df.empty:
+            return 1.0
+        checks = [
+            ((df['total_monthly']).min(), 3500000.0, -1),
+            (((df['avg_annual']).max() / (df['avg_annual']).min()), 1.15, 1),
+        ]
+        deviations = []
+        for value, target, direction in checks:
+            if pd.isna(value) or abs(value) == float('inf'):
+                return 1.0
+            violation = direction * (float(value) - target)
+            deviations.append(min(1.0, max(0.0, violation / (abs(target) or 1.0))))
+        return sum(deviations) / len(deviations)
+    return evaluate
+","{""completion_tokens"":52,""prompt_tokens"":280,""total_tokens"":332,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}",,Missing or unsupported expression,,,"{""rules"":[{""expr"":""min(total_monthly)"",""comparison"":"">="",""target"":3500000},{""expr"":[""divide"",""max(avg_annual)"",""min(avg_annual)""],""comparison"":""<="",""target"":1.15}]}",,
+Texas payroll,3,2,structured,gpt-4o-mini-2024-07-18,"- The minimum total monthly support across returned ethnicity groups should be AT LEAST 3500000.
+- The ratio max(avg_annual) / min(avg_annual) across returned groups should be AT MOST 1.15.","def get_constraints_satisfaction_objective(d_in, original_query):
+    def evaluate(refined_query):
+        df, error = SQLEngineAdvanced(d_in).execute(refined_query)
+        if error or df.empty:
+            return 1.0
+        checks = [
+            ((df['total_monthly']).min(), 3500000.0, -1),
+            (((df['avg_annual']).max() / (df['avg_annual']).min()), 1.15, 1),
+        ]
+        deviations = []
+        for value, target, direction in checks:
+            if pd.isna(value) or abs(value) == float('inf'):
+                return 1.0
+            violation = direction * (float(value) - target)
+            deviations.append(min(1.0, max(0.0, violation / (abs(target) or 1.0))))
+        return sum(deviations) / len(deviations)
+    return evaluate
+","{""completion_tokens"":55,""prompt_tokens"":280,""total_tokens"":335,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}",,,,,"{""rules"":[{""expr"":[""min"",""total_monthly""],""comparison"":"">="",""target"":3500000},{""expr"":[""divide"",[""max"",""avg_annual""],[""min"",""avg_annual""]],""comparison"":""<="",""target"":1.15}]}",,
+Texas payroll,3,3,structured,gpt-4o-mini-2024-07-18,"- The minimum total monthly support across returned ethnicity groups should be AT LEAST 3500000.
+- The ratio max(avg_annual) / min(avg_annual) across returned groups should be AT MOST 1.15.","def get_constraints_satisfaction_objective(d_in, original_query):
+    def evaluate(refined_query):
+        df, error = SQLEngineAdvanced(d_in).execute(refined_query)
+        if error or df.empty:
+            return 1.0
+        checks = [
+            ((df['total_monthly']).min(), 3500000.0, -1),
+            (((df['avg_annual']).max() / (df['avg_annual']).min()), 1.15, 1),
+        ]
+        deviations = []
+        for value, target, direction in checks:
+            if pd.isna(value) or abs(value) == float('inf'):
+                return 1.0
+            violation = direction * (float(value) - target)
+            deviations.append(min(1.0, max(0.0, violation / (abs(target) or 1.0))))
+        return sum(deviations) / len(deviations)
+    return evaluate
+","{""completion_tokens"":55,""prompt_tokens"":280,""total_tokens"":335,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}",,,,,"{""rules"":[{""expr"":[""min"",""total_monthly""],""comparison"":"">="",""target"":3500000},{""expr"":[""divide"",[""max"",""avg_annual""],[""min"",""avg_annual""]],""comparison"":""<="",""target"":1.15}]}",,
+LawStudents1,4,1,structured,gpt-4o-mini-2024-07-18,"- The smallest returned region must contain at least 500 students.
+- The coefficient of variation of the region sizes (sample standard deviation divided by the mean) must be at most 0.4.
+- The sample standard deviation of the regional average UGPA values must be at most 0.05.","def get_constraints_satisfaction_objective(d_in, original_query):
+    def evaluate(refined_query):
+        df, error = SQLEngineAdvanced(d_in).execute(refined_query)
+        if error or df.empty:
+            return 1.0
+        checks = [
+            ((df['size']).min(), 500.0, -1),
+            (((df['size']).std() / (df['size']).mean()), 0.4, 1),
+            ((df['avg_gpa']).std(), 0.05, 1),
+        ]
+        deviations = []
+        for value, target, direction in checks:
+            if pd.isna(value) or abs(value) == float('inf'):
+                return 1.0
+            violation = direction * (float(value) - target)
+            deviations.append(min(1.0, max(0.0, violation / (abs(target) or 1.0))))
+        return sum(deviations) / len(deviations)
+    return evaluate
+","{""completion_tokens"":64,""prompt_tokens"":297,""total_tokens"":361,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}",,Missing or unsupported expression,,,"{""rules"":[{""expr"":""min(size)"",""comparison"":"">="",""target"":500},{""expr"":[""std(size)"",""divide"", ""mean(size)""],""comparison"":""<="",""target"":0.4},{""expr"":""std(avg_gpa)"",""comparison"":""<="",""target"":0.05}]}",,
+LawStudents1,4,2,structured,gpt-4o-mini-2024-07-18,"- The smallest returned region must contain at least 500 students.
+- The coefficient of variation of the region sizes (sample standard deviation divided by the mean) must be at most 0.4.
+- The sample standard deviation of the regional average UGPA values must be at most 0.05.","def get_constraints_satisfaction_objective(d_in, original_query):
+    def evaluate(refined_query):
+        df, error = SQLEngineAdvanced(d_in).execute(refined_query)
+        if error or df.empty:
+            return 1.0
+        checks = [
+            ((df['size']).min(), 500.0, -1),
+            (((df['size']).std() / (df['size']).mean()), 0.4, 1),
+            ((df['avg_gpa']).std(), 0.05, 1),
+        ]
+        deviations = []
+        for value, target, direction in checks:
+            if pd.isna(value) or abs(value) == float('inf'):
+                return 1.0
+            violation = direction * (float(value) - target)
+            deviations.append(min(1.0, max(0.0, violation / (abs(target) or 1.0))))
+        return sum(deviations) / len(deviations)
+    return evaluate
+","{""completion_tokens"":64,""prompt_tokens"":297,""total_tokens"":361,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}",,Missing or unsupported expression,,,"{""rules"":[{""expr"":""min(size)"",""comparison"":"">="",""target"":500},{""expr"":[""std(size)"",""divide"", ""mean(size)""],""comparison"":""<="",""target"":0.4},{""expr"":""std(avg_gpa)"",""comparison"":""<="",""target"":0.05}]}",,
+LawStudents1,4,3,structured,gpt-4o-mini-2024-07-18,"- The smallest returned region must contain at least 500 students.
+- The coefficient of variation of the region sizes (sample standard deviation divided by the mean) must be at most 0.4.
+- The sample standard deviation of the regional average UGPA values must be at most 0.05.","def get_constraints_satisfaction_objective(d_in, original_query):
+    def evaluate(refined_query):
+        df, error = SQLEngineAdvanced(d_in).execute(refined_query)
+        if error or df.empty:
+            return 1.0
+        checks = [
+            ((df['size']).min(), 500.0, -1),
+            (((df['size']).std() / (df['size']).mean()), 0.4, 1),
+            ((df['avg_gpa']).std(), 0.05, 1),
+        ]
+        deviations = []
+        for value, target, direction in checks:
+            if pd.isna(value) or abs(value) == float('inf'):
+                return 1.0
+            violation = direction * (float(value) - target)
+            deviations.append(min(1.0, max(0.0, violation / (abs(target) or 1.0))))
+        return sum(deviations) / len(deviations)
+    return evaluate
+","{""completion_tokens"":64,""prompt_tokens"":297,""total_tokens"":361,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}",,Missing or unsupported expression,,,"{""rules"":[{""expr"":""min(size)"",""comparison"":"">="",""target"":500},{""expr"":[""std(size)"",""divide"", ""mean(size)""],""comparison"":""<="",""target"":0.4},{""expr"":""std(avg_gpa)"",""comparison"":""<="",""target"":0.05}]}",,
+Olist,1,1,structured_confirm,gpt-4o-mini-2024-07-18,"- The output should contain AT LEAST 4 distinct product segments.
+- The average order value across returned segments should be AT LEAST 500.","def get_constraints_satisfaction_objective(d_in, original_query):
+    def evaluate(refined_query):
+        df, error = SQLEngineAdvanced(d_in).execute(refined_query)
+        if error or df.empty:
+            return 1.0
+        checks = [
+            ((df['segment']).nunique(), 4.0, -1),
+            ((df['avg_price']).mean(), 500.0, -1),
+        ]
+        deviations = []
+        for value, target, direction in checks:
+            if pd.isna(value) or abs(value) == float('inf'):
+                return 1.0
+            violation = direction * (float(value) - target)
+            deviations.append(min(1.0, max(0.0, violation / (abs(target) or 1.0))))
+        return sum(deviations) / len(deviations)
+    return evaluate
+","{""completion_tokens"":42,""prompt_tokens"":263,""total_tokens"":305,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}",,,,20261314,"{""rules"": [{""expr"": ""segment"", ""comparison"": "">="", ""target"": 4}, {""expr"": [""mean"", ""avg_price""], ""comparison"": "">="", ""target"": 500}]}","{""rules"": [{""expr"": [""nunique"", ""segment""], ""comparison"": "">="", ""target"": 4}, {""expr"": [""mean"", ""avg_price""], ""comparison"": "">="", ""target"": 500}]}","{""completion_tokens"":46,""prompt_tokens"":357,""total_tokens"":403,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}"
+Olist,1,2,structured_confirm,gpt-4o-mini-2024-07-18,"- The output should contain AT LEAST 4 distinct product segments.
+- The average order value across returned segments should be AT LEAST 500.","def get_constraints_satisfaction_objective(d_in, original_query):
+    def evaluate(refined_query):
+        df, error = SQLEngineAdvanced(d_in).execute(refined_query)
+        if error or df.empty:
+            return 1.0
+        checks = [
+            ((df['cnt']).count(), 4.0, -1),
+            ((df['avg_price']).mean(), 500.0, -1),
+        ]
+        deviations = []
+        for value, target, direction in checks:
+            if pd.isna(value) or abs(value) == float('inf'):
+                return 1.0
+            violation = direction * (float(value) - target)
+            deviations.append(min(1.0, max(0.0, violation / (abs(target) or 1.0))))
+        return sum(deviations) / len(deviations)
+    return evaluate
+","{""completion_tokens"":40,""prompt_tokens"":263,""total_tokens"":303,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}",,,,20261315,"{""rules"": [{""expr"": ""cnt"", ""comparison"": "">="", ""target"": 4}, {""expr"": ""mean(avg_price)"", ""comparison"": "">="", ""target"": 500}]}","{""rules"": [{""expr"": [""count"", ""cnt""], ""comparison"": "">="", ""target"": 4}, {""expr"": [""mean"", ""avg_price""], ""comparison"": "">="", ""target"": 500}]}","{""completion_tokens"":45,""prompt_tokens"":355,""total_tokens"":400,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}"
+Olist,1,3,structured_confirm,gpt-4o-mini-2024-07-18,"- The output should contain AT LEAST 4 distinct product segments.
+- The average order value across returned segments should be AT LEAST 500.","def get_constraints_satisfaction_objective(d_in, original_query):
+    def evaluate(refined_query):
+        df, error = SQLEngineAdvanced(d_in).execute(refined_query)
+        if error or df.empty:
+            return 1.0
+        checks = [
+            ((df['segment']).nunique(), 4.0, -1),
+            ((df['avg_price']).mean(), 500.0, -1),
+        ]
+        deviations = []
+        for value, target, direction in checks:
+            if pd.isna(value) or abs(value) == float('inf'):
+                return 1.0
+            violation = direction * (float(value) - target)
+            deviations.append(min(1.0, max(0.0, violation / (abs(target) or 1.0))))
+        return sum(deviations) / len(deviations)
+    return evaluate
+","{""completion_tokens"":42,""prompt_tokens"":263,""total_tokens"":305,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}",,,,20261316,"{""rules"": [{""expr"": ""segment"", ""comparison"": "">="", ""target"": 4}, {""expr"": [""mean"", ""avg_price""], ""comparison"": "">="", ""target"": 500}]}","{""rules"": [{""expr"": [""nunique"", ""segment""], ""comparison"": "">="", ""target"": 4}, {""expr"": [""mean"", ""avg_price""], ""comparison"": "">="", ""target"": 500}]}","{""completion_tokens"":46,""prompt_tokens"":357,""total_tokens"":403,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}"
+HomesForSale,2,1,structured_confirm,gpt-4o-mini-2024-07-18,"- The output should contain AT LEAST 6 distinct cities.
+- The average price-per-square-foot across returned properties should be AT MOST 520.","def get_constraints_satisfaction_objective(d_in, original_query):
+    def evaluate(refined_query):
+        df, error = SQLEngineAdvanced(d_in).execute(refined_query)
+        if error or df.empty:
+            return 1.0
+        checks = [
+            ((df['city']).nunique(), 6.0, -1),
+            (((df['price'] / df['sqft'])).mean(), 520.0, 1),
+        ]
+        deviations = []
+        for value, target, direction in checks:
+            if pd.isna(value) or abs(value) == float('inf'):
+                return 1.0
+            violation = direction * (float(value) - target)
+            deviations.append(min(1.0, max(0.0, violation / (abs(target) or 1.0))))
+        return sum(deviations) / len(deviations)
+    return evaluate
+","{""completion_tokens"":51,""prompt_tokens"":263,""total_tokens"":314,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}",,,,20261314,"{""rules"": [{""expr"": ""nunique(city)"", ""comparison"": "">="", ""target"": 6}, {""expr"": [""mean"", [""divide"", ""price"", ""sqft""]], ""comparison"": ""<="", ""target"": 520}]}",,
+HomesForSale,2,2,structured_confirm,gpt-4o-mini-2024-07-18,"- The output should contain AT LEAST 6 distinct cities.
+- The average price-per-square-foot across returned properties should be AT MOST 520.","def get_constraints_satisfaction_objective(d_in, original_query):
+    def evaluate(refined_query):
+        df, error = SQLEngineAdvanced(d_in).execute(refined_query)
+        if error or df.empty:
+            return 1.0
+        checks = [
+            ((df['city']).nunique(), 6.0, -1),
+            (((df['price'] / df['sqft'])).mean(), 520.0, 1),
+        ]
+        deviations = []
+        for value, target, direction in checks:
+            if pd.isna(value) or abs(value) == float('inf'):
+                return 1.0
+            violation = direction * (float(value) - target)
+            deviations.append(min(1.0, max(0.0, violation / (abs(target) or 1.0))))
+        return sum(deviations) / len(deviations)
+    return evaluate
+","{""completion_tokens"":51,""prompt_tokens"":263,""total_tokens"":314,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}",,,,20261315,"{""rules"": [{""expr"": ""nunique(city)"", ""comparison"": "">="", ""target"": 6}, {""expr"": [""mean"", [""divide"", ""price"", ""sqft""]], ""comparison"": ""<="", ""target"": 520}]}",,
+HomesForSale,2,3,structured_confirm,gpt-4o-mini-2024-07-18,"- The output should contain AT LEAST 6 distinct cities.
+- The average price-per-square-foot across returned properties should be AT MOST 520.","def get_constraints_satisfaction_objective(d_in, original_query):
+    def evaluate(refined_query):
+        df, error = SQLEngineAdvanced(d_in).execute(refined_query)
+        if error or df.empty:
+            return 1.0
+        checks = [
+            ((df['city']).nunique(), 6.0, -1),
+            (((df['price'] / df['sqft'])).mean(), 520.0, 1),
+        ]
+        deviations = []
+        for value, target, direction in checks:
+            if pd.isna(value) or abs(value) == float('inf'):
+                return 1.0
+            violation = direction * (float(value) - target)
+            deviations.append(min(1.0, max(0.0, violation / (abs(target) or 1.0))))
+        return sum(deviations) / len(deviations)
+    return evaluate
+","{""completion_tokens"":51,""prompt_tokens"":263,""total_tokens"":314,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}",,,,20261316,"{""rules"": [{""expr"": ""nunique(city)"", ""comparison"": "">="", ""target"": 6}, {""expr"": [""mean"", [""divide"", ""price"", ""sqft""]], ""comparison"": ""<="", ""target"": 520}]}",,
+Texas payroll,3,1,structured_confirm,gpt-4o-mini-2024-07-18,"- The minimum total monthly support across returned ethnicity groups should be AT LEAST 3500000.
+- The ratio max(avg_annual) / min(avg_annual) across returned groups should be AT MOST 1.15.",,"{""completion_tokens"":64,""prompt_tokens"":280,""total_tokens"":344,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}",,,,20261314,"{""rules"": [{""expr"": [""min"", ""total_monthly""], ""comparison"": "">="", ""target"": 3500000}, {""expr"": [""/"", [""max"", ""avg_annual""], [""min"", ""avg_annual""]], ""comparison"": ""<="", ""target"": 1.15}]}","{""rules"": [{""expr"": [""min"", ""total_monthly""], ""comparison"": "">="", ""target"": 3500000}, {""expr"": [""/"", [""max"", [""avg_annual""]], [""min"", [""avg_annual""]]], ""comparison"": ""<="", ""target"": 1.15}]}","{""completion_tokens"":65,""prompt_tokens"":397,""total_tokens"":462,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}"
+Texas payroll,3,2,structured_confirm,gpt-4o-mini-2024-07-18,"- The minimum total monthly support across returned ethnicity groups should be AT LEAST 3500000.
+- The ratio max(avg_annual) / min(avg_annual) across returned groups should be AT MOST 1.15.","def get_constraints_satisfaction_objective(d_in, original_query):
+    def evaluate(refined_query):
+        df, error = SQLEngineAdvanced(d_in).execute(refined_query)
+        if error or df.empty:
+            return 1.0
+        checks = [
+            ((df['total_monthly']).min(), 3500000.0, -1),
+            (((df['avg_annual']).max() / (df['avg_annual']).min()), 1.15, 1),
+        ]
+        deviations = []
+        for value, target, direction in checks:
+            if pd.isna(value) or abs(value) == float('inf'):
+                return 1.0
+            violation = direction * (float(value) - target)
+            deviations.append(min(1.0, max(0.0, violation / (abs(target) or 1.0))))
+        return sum(deviations) / len(deviations)
+    return evaluate
+","{""completion_tokens"":52,""prompt_tokens"":280,""total_tokens"":332,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}",,,,20261315,"{""rules"":[{""expr"":""min(total_monthly)"",""comparison"":"">="",""target"":3500000},{""expr"":[""divide"",""max(avg_annual)"",""min(avg_annual)""],""comparison"":""<="",""target"":1.15}]}",,
+Texas payroll,3,3,structured_confirm,gpt-4o-mini-2024-07-18,"- The minimum total monthly support across returned ethnicity groups should be AT LEAST 3500000.
+- The ratio max(avg_annual) / min(avg_annual) across returned groups should be AT MOST 1.15.","def get_constraints_satisfaction_objective(d_in, original_query):
+    def evaluate(refined_query):
+        df, error = SQLEngineAdvanced(d_in).execute(refined_query)
+        if error or df.empty:
+            return 1.0
+        checks = [
+            ((df['total_monthly']).min(), 3500000.0, -1),
+            (((df['avg_annual']).max() / (df['avg_annual']).min()), 1.15, 1),
+        ]
+        deviations = []
+        for value, target, direction in checks:
+            if pd.isna(value) or abs(value) == float('inf'):
+                return 1.0
+            violation = direction * (float(value) - target)
+            deviations.append(min(1.0, max(0.0, violation / (abs(target) or 1.0))))
+        return sum(deviations) / len(deviations)
+    return evaluate
+","{""completion_tokens"":52,""prompt_tokens"":280,""total_tokens"":332,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}",,,,20261316,"{""rules"":[{""expr"":""min(total_monthly)"",""comparison"":"">="",""target"":3500000},{""expr"":[""divide"",""max(avg_annual)"",""min(avg_annual)""],""comparison"":""<="",""target"":1.15}]}",,
+LawStudents1,4,1,structured_confirm,gpt-4o-mini-2024-07-18,"- The smallest returned region must contain at least 500 students.
+- The coefficient of variation of the region sizes (sample standard deviation divided by the mean) must be at most 0.4.
+- The sample standard deviation of the regional average UGPA values must be at most 0.05.","def get_constraints_satisfaction_objective(d_in, original_query):
+    def evaluate(refined_query):
+        df, error = SQLEngineAdvanced(d_in).execute(refined_query)
+        if error or df.empty:
+            return 1.0
+        checks = [
+            ((df['size']).min(), 500.0, -1),
+            ((df['size']).std(), 0.4, 1),
+            ((df['avg_gpa']).std(), 0.05, 1),
+        ]
+        deviations = []
+        for value, target, direction in checks:
+            if pd.isna(value) or abs(value) == float('inf'):
+                return 1.0
+            violation = direction * (float(value) - target)
+            deviations.append(min(1.0, max(0.0, violation / (abs(target) or 1.0))))
+        return sum(deviations) / len(deviations)
+    return evaluate
+","{""completion_tokens"":58,""prompt_tokens"":297,""total_tokens"":355,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}",,,,20261314,"{""rules"":[{""expr"":""min(size)"",""comparison"":"">="",""target"":500},{""expr"":[""std"",""size""],""comparison"":""<="",""target"":0.4},{""expr"":[""std"",""avg_gpa""],""comparison"":""<="",""target"":0.05}]}",,
+LawStudents1,4,2,structured_confirm,gpt-4o-mini-2024-07-18,"- The smallest returned region must contain at least 500 students.
+- The coefficient of variation of the region sizes (sample standard deviation divided by the mean) must be at most 0.4.
+- The sample standard deviation of the regional average UGPA values must be at most 0.05.","def get_constraints_satisfaction_objective(d_in, original_query):
+    def evaluate(refined_query):
+        df, error = SQLEngineAdvanced(d_in).execute(refined_query)
+        if error or df.empty:
+            return 1.0
+        checks = [
+            ((df['size']).min(), 500.0, -1),
+            ((df['size']).std(), 0.4, 1),
+            ((df['avg_gpa']).std(), 0.05, 1),
+        ]
+        deviations = []
+        for value, target, direction in checks:
+            if pd.isna(value) or abs(value) == float('inf'):
+                return 1.0
+            violation = direction * (float(value) - target)
+            deviations.append(min(1.0, max(0.0, violation / (abs(target) or 1.0))))
+        return sum(deviations) / len(deviations)
+    return evaluate
+","{""completion_tokens"":58,""prompt_tokens"":297,""total_tokens"":355,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}",,,,20261315,"{""rules"":[{""expr"":""min(size)"",""comparison"":"">="",""target"":500},{""expr"":[""std"",""size""],""comparison"":""<="",""target"":0.4},{""expr"":[""std"",""avg_gpa""],""comparison"":""<="",""target"":0.05}]}",,
+LawStudents1,4,3,structured_confirm,gpt-4o-mini-2024-07-18,"- The smallest returned region must contain at least 500 students.
+- The coefficient of variation of the region sizes (sample standard deviation divided by the mean) must be at most 0.4.
+- The sample standard deviation of the regional average UGPA values must be at most 0.05.","def get_constraints_satisfaction_objective(d_in, original_query):
+    def evaluate(refined_query):
+        df, error = SQLEngineAdvanced(d_in).execute(refined_query)
+        if error or df.empty:
+            return 1.0
+        checks = [
+            ((df['size']).min(), 500.0, -1),
+            (((df['size']).std() / (df['size']).mean()), 0.4, 1),
+            ((df['avg_gpa']).std(), 0.05, 1),
+        ]
+        deviations = []
+        for value, target, direction in checks:
+            if pd.isna(value) or abs(value) == float('inf'):
+                return 1.0
+            violation = direction * (float(value) - target)
+            deviations.append(min(1.0, max(0.0, violation / (abs(target) or 1.0))))
+        return sum(deviations) / len(deviations)
+    return evaluate
+","{""completion_tokens"":64,""prompt_tokens"":297,""total_tokens"":361,""completion_tokens_details"":{""accepted_prediction_tokens"":0,""audio_tokens"":0,""reasoning_tokens"":0,""rejected_prediction_tokens"":0},""prompt_tokens_details"":{""audio_tokens"":0,""cached_tokens"":0}}",,,,20261316,"{""rules"":[{""expr"":""min(size)"",""comparison"":"">="",""target"":500},{""expr"":[""std(size)"",""divide"", ""mean(size)""],""comparison"":""<="",""target"":0.4},{""expr"":""std(avg_gpa)"",""comparison"":""<="",""target"":0.05}]}",,

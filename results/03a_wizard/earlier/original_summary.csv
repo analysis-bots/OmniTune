@@ -1,0 +1,8 @@
+dataset,decisions,correct,inputs,consistent,unanimously_correct,false_accept,false_reject,invalid
+Olist,27,27,9,9,9,0,0,0
+HomesForSale,27,26,9,8,8,1,0,0
+Texas payroll,27,18,9,4,3,7,0,2
+LawStudents1,27,17,9,0,0,1,0,9
+Original three,81,71,27,21,20,8,0,2
+Post-hoc three,81,70,27,17,17,2,0,9
+All four,108,88,36,21,20,9,0,11

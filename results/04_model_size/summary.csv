@@ -1,0 +1,4 @@
+size,runs,successes,in_region_successes,valid_regions,inside,feasible_candidates,inside_feasible,capped,input_tokens,output_tokens,success_rate
+3,24,22,22,48,138,63,60,0,670677,9496,0.9166666666666666
+8,24,21,19,48,135,50,46,0,660096,9805,0.875
+14,24,21,21,46,128,71,68,0,614263,9894,0.875

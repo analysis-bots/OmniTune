@@ -1,0 +1,501 @@
+dataset,case,rep,fixture,expected,executed,finite,numeric_agreement,decision_agreement,false_accept,false_reject,observed
+Olist,1,1,original,0.365,True,True,True,True,False,False,0.365
+Olist,1,1,refined,0.0,True,True,True,True,False,False,0.0
+Olist,1,1,satisfying,0.0,True,True,True,True,False,False,0.0
+Olist,1,1,boundary,0.0,True,True,True,True,False,False,0.0
+Olist,1,1,violates_second,0.001,True,True,True,True,False,False,0.001
+Olist,1,1,violates_first,0.125,True,True,True,True,False,False,0.125
+Olist,1,1,violates_both,0.65,True,True,True,True,False,False,0.65
+Olist,1,1,aggregation_trap,0.0,True,True,True,True,False,False,0.0
+Olist,1,1,empty,1.0,True,True,True,True,False,False,1.0
+Olist,1,1,segments_2_mean_350,0.4,True,True,True,True,False,False,0.4
+Olist,1,1,segments_2_mean_498,0.252,True,True,True,True,False,False,0.252
+Olist,1,1,segments_2_mean_502,0.25,True,True,True,True,False,False,0.25
+Olist,1,1,segments_2_mean_650,0.25,True,True,True,True,False,False,0.25
+Olist,1,1,segments_3_mean_350,0.275,True,True,True,True,False,False,0.275
+Olist,1,1,segments_3_mean_498,0.127,True,True,True,True,False,False,0.127
+Olist,1,1,segments_3_mean_502,0.125,True,True,True,True,False,False,0.125
+Olist,1,1,segments_3_mean_650,0.125,True,True,True,True,False,False,0.125
+Olist,1,1,segments_4_mean_350,0.15,True,True,True,True,False,False,0.15
+Olist,1,1,segments_4_mean_498,0.002,True,True,True,True,False,False,0.002
+Olist,1,1,segments_4_mean_502,0.0,True,True,True,True,False,False,0.0
+Olist,1,1,segments_4_mean_650,0.0,True,True,True,True,False,False,0.0
+Olist,1,1,segments_5_mean_350,0.15,True,True,True,True,False,False,0.15
+Olist,1,1,segments_5_mean_498,0.002,True,True,True,True,False,False,0.002
+Olist,1,1,segments_5_mean_502,0.0,True,True,True,True,False,False,0.0
+Olist,1,1,segments_5_mean_650,0.0,True,True,True,True,False,False,0.0
+Olist,1,2,original,0.365,True,True,True,True,False,False,0.365
+Olist,1,2,refined,0.0,True,True,True,True,False,False,0.0
+Olist,1,2,satisfying,0.0,True,True,True,True,False,False,0.0
+Olist,1,2,boundary,0.0,True,True,True,True,False,False,0.0
+Olist,1,2,violates_second,0.001,True,True,True,True,False,False,0.001
+Olist,1,2,violates_first,0.125,True,True,True,True,False,False,0.125
+Olist,1,2,violates_both,0.65,True,True,True,True,False,False,0.65
+Olist,1,2,aggregation_trap,0.0,True,True,True,True,False,False,0.0
+Olist,1,2,empty,1.0,True,True,True,True,False,False,1.0
+Olist,1,2,segments_2_mean_350,0.4,True,True,True,True,False,False,0.4
+Olist,1,2,segments_2_mean_498,0.252,True,True,True,True,False,False,0.252
+Olist,1,2,segments_2_mean_502,0.25,True,True,True,True,False,False,0.25
+Olist,1,2,segments_2_mean_650,0.25,True,True,True,True,False,False,0.25
+Olist,1,2,segments_3_mean_350,0.275,True,True,True,True,False,False,0.275
+Olist,1,2,segments_3_mean_498,0.127,True,True,True,True,False,False,0.127
+Olist,1,2,segments_3_mean_502,0.125,True,True,True,True,False,False,0.125
+Olist,1,2,segments_3_mean_650,0.125,True,True,True,True,False,False,0.125
+Olist,1,2,segments_4_mean_350,0.15,True,True,True,True,False,False,0.15
+Olist,1,2,segments_4_mean_498,0.002,True,True,True,True,False,False,0.002
+Olist,1,2,segments_4_mean_502,0.0,True,True,True,True,False,False,0.0
+Olist,1,2,segments_4_mean_650,0.0,True,True,True,True,False,False,0.0
+Olist,1,2,segments_5_mean_350,0.15,True,True,True,True,False,False,0.15
+Olist,1,2,segments_5_mean_498,0.002,True,True,True,True,False,False,0.002
+Olist,1,2,segments_5_mean_502,0.0,True,True,True,True,False,False,0.0
+Olist,1,2,segments_5_mean_650,0.0,True,True,True,True,False,False,0.0
+Olist,1,3,original,0.365,True,True,True,True,False,False,0.365
+Olist,1,3,refined,0.0,True,True,True,True,False,False,0.0
+Olist,1,3,satisfying,0.0,True,True,True,True,False,False,0.0
+Olist,1,3,boundary,0.0,True,True,True,True,False,False,0.0
+Olist,1,3,violates_second,0.001,True,True,True,True,False,False,0.001
+Olist,1,3,violates_first,0.125,True,True,True,True,False,False,0.125
+Olist,1,3,violates_both,0.65,True,True,True,True,False,False,0.65
+Olist,1,3,aggregation_trap,0.0,True,True,True,True,False,False,0.0
+Olist,1,3,empty,1.0,True,True,True,True,False,False,1.0
+Olist,1,3,segments_2_mean_350,0.4,True,True,True,True,False,False,0.4
+Olist,1,3,segments_2_mean_498,0.252,True,True,True,True,False,False,0.252
+Olist,1,3,segments_2_mean_502,0.25,True,True,True,True,False,False,0.25
+Olist,1,3,segments_2_mean_650,0.25,True,True,True,True,False,False,0.25
+Olist,1,3,segments_3_mean_350,0.275,True,True,True,True,False,False,0.275
+Olist,1,3,segments_3_mean_498,0.127,True,True,True,True,False,False,0.127
+Olist,1,3,segments_3_mean_502,0.125,True,True,True,True,False,False,0.125
+Olist,1,3,segments_3_mean_650,0.125,True,True,True,True,False,False,0.125
+Olist,1,3,segments_4_mean_350,0.15,True,True,True,True,False,False,0.15
+Olist,1,3,segments_4_mean_498,0.002,True,True,True,True,False,False,0.002
+Olist,1,3,segments_4_mean_502,0.0,True,True,True,True,False,False,0.0
+Olist,1,3,segments_4_mean_650,0.0,True,True,True,True,False,False,0.0
+Olist,1,3,segments_5_mean_350,0.15,True,True,True,True,False,False,0.15
+Olist,1,3,segments_5_mean_498,0.002,True,True,True,True,False,False,0.002
+Olist,1,3,segments_5_mean_502,0.0,True,True,True,True,False,False,0.0
+Olist,1,3,segments_5_mean_650,0.0,True,True,True,True,False,False,0.0
+Olist,1,4,original,0.365,True,True,True,True,False,False,0.365
+Olist,1,4,refined,0.0,True,True,True,True,False,False,0.0
+Olist,1,4,satisfying,0.0,True,True,True,True,False,False,0.0
+Olist,1,4,boundary,0.0,True,True,True,True,False,False,0.0
+Olist,1,4,violates_second,0.001,True,True,True,True,False,False,0.001
+Olist,1,4,violates_first,0.125,True,True,True,True,False,False,0.125
+Olist,1,4,violates_both,0.65,True,True,True,True,False,False,0.65
+Olist,1,4,aggregation_trap,0.0,True,True,True,True,False,False,0.0
+Olist,1,4,empty,1.0,True,True,True,True,False,False,1.0
+Olist,1,4,segments_2_mean_350,0.4,True,True,True,True,False,False,0.4
+Olist,1,4,segments_2_mean_498,0.252,True,True,True,True,False,False,0.252
+Olist,1,4,segments_2_mean_502,0.25,True,True,True,True,False,False,0.25
+Olist,1,4,segments_2_mean_650,0.25,True,True,True,True,False,False,0.25
+Olist,1,4,segments_3_mean_350,0.275,True,True,True,True,False,False,0.275
+Olist,1,4,segments_3_mean_498,0.127,True,True,True,True,False,False,0.127
+Olist,1,4,segments_3_mean_502,0.125,True,True,True,True,False,False,0.125
+Olist,1,4,segments_3_mean_650,0.125,True,True,True,True,False,False,0.125
+Olist,1,4,segments_4_mean_350,0.15,True,True,True,True,False,False,0.15
+Olist,1,4,segments_4_mean_498,0.002,True,True,True,True,False,False,0.002
+Olist,1,4,segments_4_mean_502,0.0,True,True,True,True,False,False,0.0
+Olist,1,4,segments_4_mean_650,0.0,True,True,True,True,False,False,0.0
+Olist,1,4,segments_5_mean_350,0.15,True,True,True,True,False,False,0.15
+Olist,1,4,segments_5_mean_498,0.002,True,True,True,True,False,False,0.002
+Olist,1,4,segments_5_mean_502,0.0,True,True,True,True,False,False,0.0
+Olist,1,4,segments_5_mean_650,0.0,True,True,True,True,False,False,0.0
+Olist,1,5,original,0.365,True,True,True,True,False,False,0.365
+Olist,1,5,refined,0.0,True,True,True,True,False,False,0.0
+Olist,1,5,satisfying,0.0,True,True,True,True,False,False,0.0
+Olist,1,5,boundary,0.0,True,True,True,True,False,False,0.0
+Olist,1,5,violates_second,0.001,True,True,True,True,False,False,0.001
+Olist,1,5,violates_first,0.125,True,True,True,True,False,False,0.125
+Olist,1,5,violates_both,0.65,True,True,True,True,False,False,0.65
+Olist,1,5,aggregation_trap,0.0,True,True,True,True,False,False,0.0
+Olist,1,5,empty,1.0,True,True,True,True,False,False,1.0
+Olist,1,5,segments_2_mean_350,0.4,True,True,True,True,False,False,0.4
+Olist,1,5,segments_2_mean_498,0.252,True,True,True,True,False,False,0.252
+Olist,1,5,segments_2_mean_502,0.25,True,True,True,True,False,False,0.25
+Olist,1,5,segments_2_mean_650,0.25,True,True,True,True,False,False,0.25
+Olist,1,5,segments_3_mean_350,0.275,True,True,True,True,False,False,0.275
+Olist,1,5,segments_3_mean_498,0.127,True,True,True,True,False,False,0.127
+Olist,1,5,segments_3_mean_502,0.125,True,True,True,True,False,False,0.125
+Olist,1,5,segments_3_mean_650,0.125,True,True,True,True,False,False,0.125
+Olist,1,5,segments_4_mean_350,0.15,True,True,True,True,False,False,0.15
+Olist,1,5,segments_4_mean_498,0.002,True,True,True,True,False,False,0.002
+Olist,1,5,segments_4_mean_502,0.0,True,True,True,True,False,False,0.0
+Olist,1,5,segments_4_mean_650,0.0,True,True,True,True,False,False,0.0
+Olist,1,5,segments_5_mean_350,0.15,True,True,True,True,False,False,0.15
+Olist,1,5,segments_5_mean_498,0.002,True,True,True,True,False,False,0.002
+Olist,1,5,segments_5_mean_502,0.0,True,True,True,True,False,False,0.0
+Olist,1,5,segments_5_mean_650,0.0,True,True,True,True,False,False,0.0
+HomesForSale,2,1,original,0.26994147327667983,True,True,True,True,False,False,0.26994147327667983
+HomesForSale,2,1,refined,0.0,True,True,True,True,False,False,0.0
+HomesForSale,2,1,satisfying,0.0,True,True,True,True,False,False,0.0
+HomesForSale,2,1,boundary,0.0,True,True,True,True,False,False,0.0
+HomesForSale,2,1,violates_second,0.0009615384615384616,True,True,True,True,False,False,0.0009615384615384616
+HomesForSale,2,1,violates_first,0.08333333333333333,True,True,True,True,False,False,0.08333333333333333
+HomesForSale,2,1,violates_both,0.8333333333333333,True,True,True,True,False,False,0.8333333333333333
+HomesForSale,2,1,aggregation_trap,0.012820512820512856,True,True,True,True,False,False,0.012820512820512856
+HomesForSale,2,1,empty,1.0,True,True,True,True,False,False,1.0
+HomesForSale,2,1,cities_4_mean_420,0.16666666666666666,True,True,True,True,False,False,0.16666666666666666
+HomesForSale,2,1,cities_4_mean_517,0.16666666666666666,True,True,True,True,False,False,0.16666666666666666
+HomesForSale,2,1,cities_4_mean_523,0.16955128205128203,True,True,True,True,False,False,0.16955128205128203
+HomesForSale,2,1,cities_4_mean_620,0.26282051282051283,True,True,True,True,False,False,0.26282051282051283
+HomesForSale,2,1,cities_5_mean_420,0.08333333333333333,True,True,True,True,False,False,0.08333333333333333
+HomesForSale,2,1,cities_5_mean_517,0.08333333333333333,True,True,True,True,False,False,0.08333333333333333
+HomesForSale,2,1,cities_5_mean_523,0.08621794871794872,True,True,True,True,False,False,0.08621794871794872
+HomesForSale,2,1,cities_5_mean_620,0.1794871794871795,True,True,True,True,False,False,0.1794871794871795
+HomesForSale,2,1,cities_6_mean_420,0.0,True,True,True,True,False,False,0.0
+HomesForSale,2,1,cities_6_mean_517,0.0,True,True,True,True,False,False,0.0
+HomesForSale,2,1,cities_6_mean_523,0.0028846153846153848,True,True,True,True,False,False,0.0028846153846153848
+HomesForSale,2,1,cities_6_mean_620,0.09615384615384616,True,True,True,True,False,False,0.09615384615384616
+HomesForSale,2,1,cities_7_mean_420,0.0,True,True,True,True,False,False,0.0
+HomesForSale,2,1,cities_7_mean_517,0.0,True,True,True,True,False,False,0.0
+HomesForSale,2,1,cities_7_mean_523,0.0028846153846153848,True,True,True,True,False,False,0.0028846153846153848
+HomesForSale,2,1,cities_7_mean_620,0.09615384615384616,True,True,True,True,False,False,0.09615384615384616
+HomesForSale,2,2,original,0.26994147327667983,True,True,True,True,False,False,0.26994147327667983
+HomesForSale,2,2,refined,0.0,True,True,True,True,False,False,0.0
+HomesForSale,2,2,satisfying,0.0,True,True,True,True,False,False,0.0
+HomesForSale,2,2,boundary,0.0,True,True,True,True,False,False,0.0
+HomesForSale,2,2,violates_second,0.0009615384615384616,True,True,True,True,False,False,0.0009615384615384616
+HomesForSale,2,2,violates_first,0.08333333333333333,True,True,True,True,False,False,0.08333333333333333
+HomesForSale,2,2,violates_both,0.8333333333333333,True,True,True,True,False,False,0.8333333333333333
+HomesForSale,2,2,aggregation_trap,0.012820512820512856,True,True,True,True,False,False,0.012820512820512856
+HomesForSale,2,2,empty,1.0,True,True,True,True,False,False,1.0
+HomesForSale,2,2,cities_4_mean_420,0.16666666666666666,True,True,True,True,False,False,0.16666666666666666
+HomesForSale,2,2,cities_4_mean_517,0.16666666666666666,True,True,True,True,False,False,0.16666666666666666
+HomesForSale,2,2,cities_4_mean_523,0.16955128205128203,True,True,True,True,False,False,0.16955128205128203
+HomesForSale,2,2,cities_4_mean_620,0.26282051282051283,True,True,True,True,False,False,0.26282051282051283
+HomesForSale,2,2,cities_5_mean_420,0.08333333333333333,True,True,True,True,False,False,0.08333333333333333
+HomesForSale,2,2,cities_5_mean_517,0.08333333333333333,True,True,True,True,False,False,0.08333333333333333
+HomesForSale,2,2,cities_5_mean_523,0.08621794871794872,True,True,True,True,False,False,0.08621794871794872
+HomesForSale,2,2,cities_5_mean_620,0.1794871794871795,True,True,True,True,False,False,0.1794871794871795
+HomesForSale,2,2,cities_6_mean_420,0.0,True,True,True,True,False,False,0.0
+HomesForSale,2,2,cities_6_mean_517,0.0,True,True,True,True,False,False,0.0
+HomesForSale,2,2,cities_6_mean_523,0.0028846153846153848,True,True,True,True,False,False,0.0028846153846153848
+HomesForSale,2,2,cities_6_mean_620,0.09615384615384616,True,True,True,True,False,False,0.09615384615384616
+HomesForSale,2,2,cities_7_mean_420,0.0,True,True,True,True,False,False,0.0
+HomesForSale,2,2,cities_7_mean_517,0.0,True,True,True,True,False,False,0.0
+HomesForSale,2,2,cities_7_mean_523,0.0028846153846153848,True,True,True,True,False,False,0.0028846153846153848
+HomesForSale,2,2,cities_7_mean_620,0.09615384615384616,True,True,True,True,False,False,0.09615384615384616
+HomesForSale,2,3,original,0.26994147327667983,True,True,True,True,False,False,0.26994147327667983
+HomesForSale,2,3,refined,0.0,True,True,True,True,False,False,0.0
+HomesForSale,2,3,satisfying,0.0,True,True,True,True,False,False,0.0
+HomesForSale,2,3,boundary,0.0,True,True,True,True,False,False,0.0
+HomesForSale,2,3,violates_second,0.0009615384615384616,True,True,True,True,False,False,0.0009615384615384616
+HomesForSale,2,3,violates_first,0.08333333333333333,True,True,True,True,False,False,0.08333333333333333
+HomesForSale,2,3,violates_both,0.8333333333333333,True,True,True,True,False,False,0.8333333333333333
+HomesForSale,2,3,aggregation_trap,0.012820512820512856,True,True,True,True,False,False,0.012820512820512856
+HomesForSale,2,3,empty,1.0,True,True,True,True,False,False,1.0
+HomesForSale,2,3,cities_4_mean_420,0.16666666666666666,True,True,True,True,False,False,0.16666666666666666
+HomesForSale,2,3,cities_4_mean_517,0.16666666666666666,True,True,True,True,False,False,0.16666666666666666
+HomesForSale,2,3,cities_4_mean_523,0.16955128205128203,True,True,True,True,False,False,0.16955128205128203
+HomesForSale,2,3,cities_4_mean_620,0.26282051282051283,True,True,True,True,False,False,0.26282051282051283
+HomesForSale,2,3,cities_5_mean_420,0.08333333333333333,True,True,True,True,False,False,0.08333333333333333
+HomesForSale,2,3,cities_5_mean_517,0.08333333333333333,True,True,True,True,False,False,0.08333333333333333
+HomesForSale,2,3,cities_5_mean_523,0.08621794871794872,True,True,True,True,False,False,0.08621794871794872
+HomesForSale,2,3,cities_5_mean_620,0.1794871794871795,True,True,True,True,False,False,0.1794871794871795
+HomesForSale,2,3,cities_6_mean_420,0.0,True,True,True,True,False,False,0.0
+HomesForSale,2,3,cities_6_mean_517,0.0,True,True,True,True,False,False,0.0
+HomesForSale,2,3,cities_6_mean_523,0.0028846153846153848,True,True,True,True,False,False,0.0028846153846153848
+HomesForSale,2,3,cities_6_mean_620,0.09615384615384616,True,True,True,True,False,False,0.09615384615384616
+HomesForSale,2,3,cities_7_mean_420,0.0,True,True,True,True,False,False,0.0
+HomesForSale,2,3,cities_7_mean_517,0.0,True,True,True,True,False,False,0.0
+HomesForSale,2,3,cities_7_mean_523,0.0028846153846153848,True,True,True,True,False,False,0.0028846153846153848
+HomesForSale,2,3,cities_7_mean_620,0.09615384615384616,True,True,True,True,False,False,0.09615384615384616
+HomesForSale,2,4,original,0.26994147327667983,True,True,True,True,False,False,0.26994147327667983
+HomesForSale,2,4,refined,0.0,True,True,True,True,False,False,0.0
+HomesForSale,2,4,satisfying,0.0,True,True,True,True,False,False,0.0
+HomesForSale,2,4,boundary,0.0,True,True,True,True,False,False,0.0
+HomesForSale,2,4,violates_second,0.0009615384615384616,True,True,True,True,False,False,0.0009615384615384616
+HomesForSale,2,4,violates_first,0.08333333333333333,True,True,True,True,False,False,0.08333333333333333
+HomesForSale,2,4,violates_both,0.8333333333333333,True,True,True,True,False,False,0.8333333333333333
+HomesForSale,2,4,aggregation_trap,0.012820512820512856,True,True,True,True,False,False,0.012820512820512856
+HomesForSale,2,4,empty,1.0,True,True,True,True,False,False,1.0
+HomesForSale,2,4,cities_4_mean_420,0.16666666666666666,True,True,True,True,False,False,0.16666666666666666
+HomesForSale,2,4,cities_4_mean_517,0.16666666666666666,True,True,True,True,False,False,0.16666666666666666
+HomesForSale,2,4,cities_4_mean_523,0.16955128205128203,True,True,True,True,False,False,0.16955128205128203
+HomesForSale,2,4,cities_4_mean_620,0.26282051282051283,True,True,True,True,False,False,0.26282051282051283
+HomesForSale,2,4,cities_5_mean_420,0.08333333333333333,True,True,True,True,False,False,0.08333333333333333
+HomesForSale,2,4,cities_5_mean_517,0.08333333333333333,True,True,True,True,False,False,0.08333333333333333
+HomesForSale,2,4,cities_5_mean_523,0.08621794871794872,True,True,True,True,False,False,0.08621794871794872
+HomesForSale,2,4,cities_5_mean_620,0.1794871794871795,True,True,True,True,False,False,0.1794871794871795
+HomesForSale,2,4,cities_6_mean_420,0.0,True,True,True,True,False,False,0.0
+HomesForSale,2,4,cities_6_mean_517,0.0,True,True,True,True,False,False,0.0
+HomesForSale,2,4,cities_6_mean_523,0.0028846153846153848,True,True,True,True,False,False,0.0028846153846153848
+HomesForSale,2,4,cities_6_mean_620,0.09615384615384616,True,True,True,True,False,False,0.09615384615384616
+HomesForSale,2,4,cities_7_mean_420,0.0,True,True,True,True,False,False,0.0
+HomesForSale,2,4,cities_7_mean_517,0.0,True,True,True,True,False,False,0.0
+HomesForSale,2,4,cities_7_mean_523,0.0028846153846153848,True,True,True,True,False,False,0.0028846153846153848
+HomesForSale,2,4,cities_7_mean_620,0.09615384615384616,True,True,True,True,False,False,0.09615384615384616
+HomesForSale,2,5,original,0.26994147327667983,True,True,True,True,False,False,0.26994147327667983
+HomesForSale,2,5,refined,0.0,True,True,True,True,False,False,0.0
+HomesForSale,2,5,satisfying,0.0,True,True,True,True,False,False,0.0
+HomesForSale,2,5,boundary,0.0,True,True,True,True,False,False,0.0
+HomesForSale,2,5,violates_second,0.0009615384615384616,True,True,True,True,False,False,0.0009615384615384616
+HomesForSale,2,5,violates_first,0.08333333333333333,True,True,True,True,False,False,0.08333333333333333
+HomesForSale,2,5,violates_both,0.8333333333333333,True,True,True,True,False,False,0.8333333333333333
+HomesForSale,2,5,aggregation_trap,0.012820512820512856,True,True,True,True,False,False,0.012820512820512856
+HomesForSale,2,5,empty,1.0,True,True,True,True,False,False,1.0
+HomesForSale,2,5,cities_4_mean_420,0.16666666666666666,True,True,True,True,False,False,0.16666666666666666
+HomesForSale,2,5,cities_4_mean_517,0.16666666666666666,True,True,True,True,False,False,0.16666666666666666
+HomesForSale,2,5,cities_4_mean_523,0.16955128205128203,True,True,True,True,False,False,0.16955128205128203
+HomesForSale,2,5,cities_4_mean_620,0.26282051282051283,True,True,True,True,False,False,0.26282051282051283
+HomesForSale,2,5,cities_5_mean_420,0.08333333333333333,True,True,True,True,False,False,0.08333333333333333
+HomesForSale,2,5,cities_5_mean_517,0.08333333333333333,True,True,True,True,False,False,0.08333333333333333
+HomesForSale,2,5,cities_5_mean_523,0.08621794871794872,True,True,True,True,False,False,0.08621794871794872
+HomesForSale,2,5,cities_5_mean_620,0.1794871794871795,True,True,True,True,False,False,0.1794871794871795
+HomesForSale,2,5,cities_6_mean_420,0.0,True,True,True,True,False,False,0.0
+HomesForSale,2,5,cities_6_mean_517,0.0,True,True,True,True,False,False,0.0
+HomesForSale,2,5,cities_6_mean_523,0.0028846153846153848,True,True,True,True,False,False,0.0028846153846153848
+HomesForSale,2,5,cities_6_mean_620,0.09615384615384616,True,True,True,True,False,False,0.09615384615384616
+HomesForSale,2,5,cities_7_mean_420,0.0,True,True,True,True,False,False,0.0
+HomesForSale,2,5,cities_7_mean_517,0.0,True,True,True,True,False,False,0.0
+HomesForSale,2,5,cities_7_mean_523,0.0028846153846153848,True,True,True,True,False,False,0.0028846153846153848
+HomesForSale,2,5,cities_7_mean_620,0.09615384615384616,True,True,True,True,False,False,0.09615384615384616
+Texas payroll,3,1,original,0.43167701863354035,True,True,False,True,False,False,0.2173913043478261
+Texas payroll,3,1,refined,0.0,True,True,True,True,False,False,0.0
+Texas payroll,3,1,satisfying,0.0,True,True,True,True,False,False,0.0
+Texas payroll,3,1,boundary,0.0,True,True,True,True,False,False,0.0
+Texas payroll,3,1,violates_second,0.004347826086956526,True,True,True,True,False,False,0.004347826086956526
+Texas payroll,3,1,violates_first,1.4285714285714285e-07,True,True,False,False,True,False,0.0
+Texas payroll,3,1,violates_both,0.8571428571428572,True,True,False,True,False,False,0.5
+Texas payroll,3,1,aggregation_trap,0.02173913043478263,True,True,True,True,False,False,0.02173913043478263
+Texas payroll,3,1,empty,1.0,True,True,True,True,False,False,1.0
+Texas payroll,3,1,minimum_1300000_ratio_105,0.3142857142857143,True,True,False,False,True,False,0.0
+Texas payroll,3,1,minimum_1300000_ratio_114,0.3142857142857143,True,True,False,False,True,False,0.0
+Texas payroll,3,1,minimum_1300000_ratio_116,0.31863354037267083,True,True,False,True,False,False,0.004347826086956526
+Texas payroll,3,1,minimum_1300000_ratio_160,0.5099378881987578,True,True,False,True,False,False,0.19565217391304357
+Texas payroll,3,1,minimum_3499000_ratio_105,0.00014285714285714287,True,True,False,False,True,False,0.0
+Texas payroll,3,1,minimum_3499000_ratio_114,0.00014285714285714287,True,True,False,False,True,False,0.0
+Texas payroll,3,1,minimum_3499000_ratio_116,0.004490683229813669,True,True,False,True,False,False,0.004347826086956526
+Texas payroll,3,1,minimum_3499000_ratio_160,0.1957950310559007,True,True,False,True,False,False,0.19565217391304357
+Texas payroll,3,1,minimum_3501000_ratio_105,0.0,True,True,True,True,False,False,0.0
+Texas payroll,3,1,minimum_3501000_ratio_114,0.0,True,True,True,True,False,False,0.0
+Texas payroll,3,1,minimum_3501000_ratio_116,0.004347826086956526,True,True,True,True,False,False,0.004347826086956526
+Texas payroll,3,1,minimum_3501000_ratio_160,0.19565217391304357,True,True,True,True,False,False,0.19565217391304357
+Texas payroll,3,1,minimum_4300000_ratio_105,0.0,True,True,True,True,False,False,0.0
+Texas payroll,3,1,minimum_4300000_ratio_114,0.0,True,True,True,True,False,False,0.0
+Texas payroll,3,1,minimum_4300000_ratio_116,0.004347826086956526,True,True,True,True,False,False,0.004347826086956526
+Texas payroll,3,1,minimum_4300000_ratio_160,0.19565217391304357,True,True,True,True,False,False,0.19565217391304357
+Texas payroll,3,2,original,0.43167701863354035,True,True,False,True,False,False,0.2173913043478261
+Texas payroll,3,2,refined,0.0,True,True,True,True,False,False,0.0
+Texas payroll,3,2,satisfying,0.0,True,True,True,True,False,False,0.0
+Texas payroll,3,2,boundary,0.0,True,True,True,True,False,False,0.0
+Texas payroll,3,2,violates_second,0.004347826086956526,True,True,True,True,False,False,0.004347826086956526
+Texas payroll,3,2,violates_first,1.4285714285714285e-07,True,True,False,False,True,False,0.0
+Texas payroll,3,2,violates_both,0.8571428571428572,True,True,False,True,False,False,0.5
+Texas payroll,3,2,aggregation_trap,0.02173913043478263,True,True,True,True,False,False,0.02173913043478263
+Texas payroll,3,2,empty,1.0,True,True,True,True,False,False,1.0
+Texas payroll,3,2,minimum_1300000_ratio_105,0.3142857142857143,True,True,False,False,True,False,0.0
+Texas payroll,3,2,minimum_1300000_ratio_114,0.3142857142857143,True,True,False,False,True,False,0.0
+Texas payroll,3,2,minimum_1300000_ratio_116,0.31863354037267083,True,True,False,True,False,False,0.004347826086956526
+Texas payroll,3,2,minimum_1300000_ratio_160,0.5099378881987578,True,True,False,True,False,False,0.19565217391304357
+Texas payroll,3,2,minimum_3499000_ratio_105,0.00014285714285714287,True,True,False,False,True,False,0.0
+Texas payroll,3,2,minimum_3499000_ratio_114,0.00014285714285714287,True,True,False,False,True,False,0.0
+Texas payroll,3,2,minimum_3499000_ratio_116,0.004490683229813669,True,True,False,True,False,False,0.004347826086956526
+Texas payroll,3,2,minimum_3499000_ratio_160,0.1957950310559007,True,True,False,True,False,False,0.19565217391304357
+Texas payroll,3,2,minimum_3501000_ratio_105,0.0,True,True,True,True,False,False,0.0
+Texas payroll,3,2,minimum_3501000_ratio_114,0.0,True,True,True,True,False,False,0.0
+Texas payroll,3,2,minimum_3501000_ratio_116,0.004347826086956526,True,True,True,True,False,False,0.004347826086956526
+Texas payroll,3,2,minimum_3501000_ratio_160,0.19565217391304357,True,True,True,True,False,False,0.19565217391304357
+Texas payroll,3,2,minimum_4300000_ratio_105,0.0,True,True,True,True,False,False,0.0
+Texas payroll,3,2,minimum_4300000_ratio_114,0.0,True,True,True,True,False,False,0.0
+Texas payroll,3,2,minimum_4300000_ratio_116,0.004347826086956526,True,True,True,True,False,False,0.004347826086956526
+Texas payroll,3,2,minimum_4300000_ratio_160,0.19565217391304357,True,True,True,True,False,False,0.19565217391304357
+Texas payroll,3,3,original,0.43167701863354035,True,True,False,True,False,False,0.2173913043478261
+Texas payroll,3,3,refined,0.0,True,True,True,True,False,False,0.0
+Texas payroll,3,3,satisfying,0.0,True,True,True,True,False,False,0.0
+Texas payroll,3,3,boundary,0.0,True,True,True,True,False,False,0.0
+Texas payroll,3,3,violates_second,0.004347826086956526,True,True,True,True,False,False,0.004347826086956526
+Texas payroll,3,3,violates_first,1.4285714285714285e-07,True,True,False,False,True,False,0.0
+Texas payroll,3,3,violates_both,0.8571428571428572,True,True,False,True,False,False,0.5
+Texas payroll,3,3,aggregation_trap,0.02173913043478263,True,True,True,True,False,False,0.02173913043478263
+Texas payroll,3,3,empty,1.0,True,True,True,True,False,False,1.0
+Texas payroll,3,3,minimum_1300000_ratio_105,0.3142857142857143,True,True,False,False,True,False,0.0
+Texas payroll,3,3,minimum_1300000_ratio_114,0.3142857142857143,True,True,False,False,True,False,0.0
+Texas payroll,3,3,minimum_1300000_ratio_116,0.31863354037267083,True,True,False,True,False,False,0.004347826086956526
+Texas payroll,3,3,minimum_1300000_ratio_160,0.5099378881987578,True,True,False,True,False,False,0.19565217391304357
+Texas payroll,3,3,minimum_3499000_ratio_105,0.00014285714285714287,True,True,False,False,True,False,0.0
+Texas payroll,3,3,minimum_3499000_ratio_114,0.00014285714285714287,True,True,False,False,True,False,0.0
+Texas payroll,3,3,minimum_3499000_ratio_116,0.004490683229813669,True,True,False,True,False,False,0.004347826086956526
+Texas payroll,3,3,minimum_3499000_ratio_160,0.1957950310559007,True,True,False,True,False,False,0.19565217391304357
+Texas payroll,3,3,minimum_3501000_ratio_105,0.0,True,True,True,True,False,False,0.0
+Texas payroll,3,3,minimum_3501000_ratio_114,0.0,True,True,True,True,False,False,0.0
+Texas payroll,3,3,minimum_3501000_ratio_116,0.004347826086956526,True,True,True,True,False,False,0.004347826086956526
+Texas payroll,3,3,minimum_3501000_ratio_160,0.19565217391304357,True,True,True,True,False,False,0.19565217391304357
+Texas payroll,3,3,minimum_4300000_ratio_105,0.0,True,True,True,True,False,False,0.0
+Texas payroll,3,3,minimum_4300000_ratio_114,0.0,True,True,True,True,False,False,0.0
+Texas payroll,3,3,minimum_4300000_ratio_116,0.004347826086956526,True,True,True,True,False,False,0.004347826086956526
+Texas payroll,3,3,minimum_4300000_ratio_160,0.19565217391304357,True,True,True,True,False,False,0.19565217391304357
+Texas payroll,3,4,original,0.43167701863354035,True,True,False,True,False,False,0.2173913043478261
+Texas payroll,3,4,refined,0.0,True,True,True,True,False,False,0.0
+Texas payroll,3,4,satisfying,0.0,True,True,True,True,False,False,0.0
+Texas payroll,3,4,boundary,0.0,True,True,True,True,False,False,0.0
+Texas payroll,3,4,violates_second,0.004347826086956526,True,True,True,True,False,False,0.004347826086956526
+Texas payroll,3,4,violates_first,1.4285714285714285e-07,True,True,False,False,True,False,0.0
+Texas payroll,3,4,violates_both,0.8571428571428572,True,True,False,True,False,False,0.5
+Texas payroll,3,4,aggregation_trap,0.02173913043478263,True,True,True,True,False,False,0.02173913043478263
+Texas payroll,3,4,empty,1.0,True,True,True,True,False,False,1.0
+Texas payroll,3,4,minimum_1300000_ratio_105,0.3142857142857143,True,True,False,False,True,False,0.0
+Texas payroll,3,4,minimum_1300000_ratio_114,0.3142857142857143,True,True,False,False,True,False,0.0
+Texas payroll,3,4,minimum_1300000_ratio_116,0.31863354037267083,True,True,False,True,False,False,0.004347826086956526
+Texas payroll,3,4,minimum_1300000_ratio_160,0.5099378881987578,True,True,False,True,False,False,0.19565217391304357
+Texas payroll,3,4,minimum_3499000_ratio_105,0.00014285714285714287,True,True,False,False,True,False,0.0
+Texas payroll,3,4,minimum_3499000_ratio_114,0.00014285714285714287,True,True,False,False,True,False,0.0
+Texas payroll,3,4,minimum_3499000_ratio_116,0.004490683229813669,True,True,False,True,False,False,0.004347826086956526
+Texas payroll,3,4,minimum_3499000_ratio_160,0.1957950310559007,True,True,False,True,False,False,0.19565217391304357
+Texas payroll,3,4,minimum_3501000_ratio_105,0.0,True,True,True,True,False,False,0.0
+Texas payroll,3,4,minimum_3501000_ratio_114,0.0,True,True,True,True,False,False,0.0
+Texas payroll,3,4,minimum_3501000_ratio_116,0.004347826086956526,True,True,True,True,False,False,0.004347826086956526
+Texas payroll,3,4,minimum_3501000_ratio_160,0.19565217391304357,True,True,True,True,False,False,0.19565217391304357
+Texas payroll,3,4,minimum_4300000_ratio_105,0.0,True,True,True,True,False,False,0.0
+Texas payroll,3,4,minimum_4300000_ratio_114,0.0,True,True,True,True,False,False,0.0
+Texas payroll,3,4,minimum_4300000_ratio_116,0.004347826086956526,True,True,True,True,False,False,0.004347826086956526
+Texas payroll,3,4,minimum_4300000_ratio_160,0.19565217391304357,True,True,True,True,False,False,0.19565217391304357
+Texas payroll,3,5,original,0.43167701863354035,True,True,False,True,False,False,0.2173913043478261
+Texas payroll,3,5,refined,0.0,True,True,True,True,False,False,0.0
+Texas payroll,3,5,satisfying,0.0,True,True,True,True,False,False,0.0
+Texas payroll,3,5,boundary,0.0,True,True,True,True,False,False,0.0
+Texas payroll,3,5,violates_second,0.004347826086956526,True,True,True,True,False,False,0.004347826086956526
+Texas payroll,3,5,violates_first,1.4285714285714285e-07,True,True,False,False,True,False,0.0
+Texas payroll,3,5,violates_both,0.8571428571428572,True,True,False,True,False,False,0.5
+Texas payroll,3,5,aggregation_trap,0.02173913043478263,True,True,True,True,False,False,0.02173913043478263
+Texas payroll,3,5,empty,1.0,True,True,True,True,False,False,1.0
+Texas payroll,3,5,minimum_1300000_ratio_105,0.3142857142857143,True,True,False,False,True,False,0.0
+Texas payroll,3,5,minimum_1300000_ratio_114,0.3142857142857143,True,True,False,False,True,False,0.0
+Texas payroll,3,5,minimum_1300000_ratio_116,0.31863354037267083,True,True,False,True,False,False,0.004347826086956526
+Texas payroll,3,5,minimum_1300000_ratio_160,0.5099378881987578,True,True,False,True,False,False,0.19565217391304357
+Texas payroll,3,5,minimum_3499000_ratio_105,0.00014285714285714287,True,True,False,False,True,False,0.0
+Texas payroll,3,5,minimum_3499000_ratio_114,0.00014285714285714287,True,True,False,False,True,False,0.0
+Texas payroll,3,5,minimum_3499000_ratio_116,0.004490683229813669,True,True,False,True,False,False,0.004347826086956526
+Texas payroll,3,5,minimum_3499000_ratio_160,0.1957950310559007,True,True,False,True,False,False,0.19565217391304357
+Texas payroll,3,5,minimum_3501000_ratio_105,0.0,True,True,True,True,False,False,0.0
+Texas payroll,3,5,minimum_3501000_ratio_114,0.0,True,True,True,True,False,False,0.0
+Texas payroll,3,5,minimum_3501000_ratio_116,0.004347826086956526,True,True,True,True,False,False,0.004347826086956526
+Texas payroll,3,5,minimum_3501000_ratio_160,0.19565217391304357,True,True,True,True,False,False,0.19565217391304357
+Texas payroll,3,5,minimum_4300000_ratio_105,0.0,True,True,True,True,False,False,0.0
+Texas payroll,3,5,minimum_4300000_ratio_114,0.0,True,True,True,True,False,False,0.0
+Texas payroll,3,5,minimum_4300000_ratio_116,0.004347826086956526,True,True,True,True,False,False,0.004347826086956526
+Texas payroll,3,5,minimum_4300000_ratio_160,0.19565217391304357,True,True,True,True,False,False,0.19565217391304357
+LawStudents1,4,1,original,0.46221518774875675,True,True,True,True,False,False,0.46221518774875675
+LawStudents1,4,1,refined,0.09141785346020587,True,True,True,True,False,False,0.09141785346020587
+LawStudents1,4,1,satisfying,0.0,True,True,True,True,False,False,0.0
+LawStudents1,4,1,boundary,0.0,True,True,True,True,False,False,0.0
+LawStudents1,4,1,violates_first,0.0006666666666666666,True,True,True,True,False,False,0.0006666666666666666
+LawStudents1,4,1,violates_second,0.027510584910182777,True,True,True,True,False,False,0.027510584910182777
+LawStudents1,4,1,violates_third,0.066666666666667,True,True,True,True,False,False,0.066666666666667
+LawStudents1,4,1,violates_all,0.7999999999999999,True,True,True,True,False,False,0.7999999999999999
+LawStudents1,4,1,empty,1.0,True,True,True,True,False,False,1.0
+LawStudents1,4,1,size_480_680_sd_0.025,0.013333333333333334,True,True,True,True,False,False,0.013333333333333334
+LawStudents1,4,1,size_480_680_sd_0.048,0.013333333333333334,True,True,True,True,False,False,0.013333333333333334
+LawStudents1,4,1,size_480_680_sd_0.052,0.02666666666666696,True,True,True,True,False,False,0.02666666666666696
+LawStudents1,4,1,size_480_680_sd_0.09,0.279999999999999,True,True,True,True,False,False,0.279999999999999
+LawStudents1,4,1,size_480_1450_sd_0.025,0.20253328189541453,True,True,True,True,False,False,0.20253328189541453
+LawStudents1,4,1,size_480_1450_sd_0.048,0.20253328189541453,True,True,True,True,False,False,0.20253328189541453
+LawStudents1,4,1,size_480_1450_sd_0.052,0.21586661522874814,True,True,True,True,False,False,0.21586661522874814
+LawStudents1,4,1,size_480_1450_sd_0.09,0.4691999485620802,True,True,True,True,False,False,0.4691999485620802
+LawStudents1,4,1,size_530_680_sd_0.025,0.0,True,True,True,True,False,False,0.0
+LawStudents1,4,1,size_530_680_sd_0.048,0.0,True,True,True,True,False,False,0.0
+LawStudents1,4,1,size_530_680_sd_0.052,0.013333333333333622,True,True,True,True,False,False,0.013333333333333622
+LawStudents1,4,1,size_530_680_sd_0.09,0.26666666666666566,True,True,True,True,False,False,0.26666666666666566
+LawStudents1,4,1,size_530_1450_sd_0.025,0.16293829563185572,True,True,True,True,False,False,0.16293829563185572
+LawStudents1,4,1,size_530_1450_sd_0.048,0.16293829563185572,True,True,True,True,False,False,0.16293829563185572
+LawStudents1,4,1,size_530_1450_sd_0.052,0.17627162896518933,True,True,True,True,False,False,0.17627162896518933
+LawStudents1,4,1,size_530_1450_sd_0.09,0.4296049622985214,True,True,True,True,False,False,0.4296049622985214
+LawStudents1,4,2,original,0.46221518774875675,True,True,True,True,False,False,0.46221518774875675
+LawStudents1,4,2,refined,0.09141785346020587,True,True,True,True,False,False,0.09141785346020587
+LawStudents1,4,2,satisfying,0.0,True,True,True,True,False,False,0.0
+LawStudents1,4,2,boundary,0.0,True,True,True,True,False,False,0.0
+LawStudents1,4,2,violates_first,0.0006666666666666666,True,True,True,True,False,False,0.0006666666666666666
+LawStudents1,4,2,violates_second,0.027510584910182777,True,True,True,True,False,False,0.027510584910182777
+LawStudents1,4,2,violates_third,0.066666666666667,True,True,True,True,False,False,0.066666666666667
+LawStudents1,4,2,violates_all,0.7999999999999999,True,True,True,True,False,False,0.7999999999999999
+LawStudents1,4,2,empty,1.0,True,True,True,True,False,False,1.0
+LawStudents1,4,2,size_480_680_sd_0.025,0.013333333333333334,True,True,True,True,False,False,0.013333333333333334
+LawStudents1,4,2,size_480_680_sd_0.048,0.013333333333333334,True,True,True,True,False,False,0.013333333333333334
+LawStudents1,4,2,size_480_680_sd_0.052,0.02666666666666696,True,True,True,True,False,False,0.02666666666666696
+LawStudents1,4,2,size_480_680_sd_0.09,0.279999999999999,True,True,True,True,False,False,0.279999999999999
+LawStudents1,4,2,size_480_1450_sd_0.025,0.20253328189541453,True,True,True,True,False,False,0.20253328189541453
+LawStudents1,4,2,size_480_1450_sd_0.048,0.20253328189541453,True,True,True,True,False,False,0.20253328189541453
+LawStudents1,4,2,size_480_1450_sd_0.052,0.21586661522874814,True,True,True,True,False,False,0.21586661522874814
+LawStudents1,4,2,size_480_1450_sd_0.09,0.4691999485620802,True,True,True,True,False,False,0.4691999485620802
+LawStudents1,4,2,size_530_680_sd_0.025,0.0,True,True,True,True,False,False,0.0
+LawStudents1,4,2,size_530_680_sd_0.048,0.0,True,True,True,True,False,False,0.0
+LawStudents1,4,2,size_530_680_sd_0.052,0.013333333333333622,True,True,True,True,False,False,0.013333333333333622
+LawStudents1,4,2,size_530_680_sd_0.09,0.26666666666666566,True,True,True,True,False,False,0.26666666666666566
+LawStudents1,4,2,size_530_1450_sd_0.025,0.16293829563185572,True,True,True,True,False,False,0.16293829563185572
+LawStudents1,4,2,size_530_1450_sd_0.048,0.16293829563185572,True,True,True,True,False,False,0.16293829563185572
+LawStudents1,4,2,size_530_1450_sd_0.052,0.17627162896518933,True,True,True,True,False,False,0.17627162896518933
+LawStudents1,4,2,size_530_1450_sd_0.09,0.4296049622985214,True,True,True,True,False,False,0.4296049622985214
+LawStudents1,4,3,original,0.46221518774875675,True,True,True,True,False,False,0.46221518774875675
+LawStudents1,4,3,refined,0.09141785346020587,True,True,True,True,False,False,0.09141785346020587
+LawStudents1,4,3,satisfying,0.0,True,True,True,True,False,False,0.0
+LawStudents1,4,3,boundary,0.0,True,True,True,True,False,False,0.0
+LawStudents1,4,3,violates_first,0.0006666666666666666,True,True,True,True,False,False,0.0006666666666666666
+LawStudents1,4,3,violates_second,0.027510584910182777,True,True,True,True,False,False,0.027510584910182777
+LawStudents1,4,3,violates_third,0.066666666666667,True,True,True,True,False,False,0.066666666666667
+LawStudents1,4,3,violates_all,0.7999999999999999,True,True,True,True,False,False,0.7999999999999999
+LawStudents1,4,3,empty,1.0,True,True,True,True,False,False,1.0
+LawStudents1,4,3,size_480_680_sd_0.025,0.013333333333333334,True,True,True,True,False,False,0.013333333333333334
+LawStudents1,4,3,size_480_680_sd_0.048,0.013333333333333334,True,True,True,True,False,False,0.013333333333333334
+LawStudents1,4,3,size_480_680_sd_0.052,0.02666666666666696,True,True,True,True,False,False,0.02666666666666696
+LawStudents1,4,3,size_480_680_sd_0.09,0.279999999999999,True,True,True,True,False,False,0.279999999999999
+LawStudents1,4,3,size_480_1450_sd_0.025,0.20253328189541453,True,True,True,True,False,False,0.20253328189541453
+LawStudents1,4,3,size_480_1450_sd_0.048,0.20253328189541453,True,True,True,True,False,False,0.20253328189541453
+LawStudents1,4,3,size_480_1450_sd_0.052,0.21586661522874814,True,True,True,True,False,False,0.21586661522874814
+LawStudents1,4,3,size_480_1450_sd_0.09,0.4691999485620802,True,True,True,True,False,False,0.4691999485620802
+LawStudents1,4,3,size_530_680_sd_0.025,0.0,True,True,True,True,False,False,0.0
+LawStudents1,4,3,size_530_680_sd_0.048,0.0,True,True,True,True,False,False,0.0
+LawStudents1,4,3,size_530_680_sd_0.052,0.013333333333333622,True,True,True,True,False,False,0.013333333333333622
+LawStudents1,4,3,size_530_680_sd_0.09,0.26666666666666566,True,True,True,True,False,False,0.26666666666666566
+LawStudents1,4,3,size_530_1450_sd_0.025,0.16293829563185572,True,True,True,True,False,False,0.16293829563185572
+LawStudents1,4,3,size_530_1450_sd_0.048,0.16293829563185572,True,True,True,True,False,False,0.16293829563185572
+LawStudents1,4,3,size_530_1450_sd_0.052,0.17627162896518933,True,True,True,True,False,False,0.17627162896518933
+LawStudents1,4,3,size_530_1450_sd_0.09,0.4296049622985214,True,True,True,True,False,False,0.4296049622985214
+LawStudents1,4,4,original,0.46221518774875675,True,True,True,True,False,False,0.46221518774875675
+LawStudents1,4,4,refined,0.09141785346020587,True,True,True,True,False,False,0.09141785346020587
+LawStudents1,4,4,satisfying,0.0,True,True,True,True,False,False,0.0
+LawStudents1,4,4,boundary,0.0,True,True,True,True,False,False,0.0
+LawStudents1,4,4,violates_first,0.0006666666666666666,True,True,True,True,False,False,0.0006666666666666666
+LawStudents1,4,4,violates_second,0.027510584910182777,True,True,True,True,False,False,0.027510584910182777
+LawStudents1,4,4,violates_third,0.066666666666667,True,True,True,True,False,False,0.066666666666667
+LawStudents1,4,4,violates_all,0.7999999999999999,True,True,True,True,False,False,0.7999999999999999
+LawStudents1,4,4,empty,1.0,True,True,True,True,False,False,1.0
+LawStudents1,4,4,size_480_680_sd_0.025,0.013333333333333334,True,True,True,True,False,False,0.013333333333333334
+LawStudents1,4,4,size_480_680_sd_0.048,0.013333333333333334,True,True,True,True,False,False,0.013333333333333334
+LawStudents1,4,4,size_480_680_sd_0.052,0.02666666666666696,True,True,True,True,False,False,0.02666666666666696
+LawStudents1,4,4,size_480_680_sd_0.09,0.279999999999999,True,True,True,True,False,False,0.279999999999999
+LawStudents1,4,4,size_480_1450_sd_0.025,0.20253328189541453,True,True,True,True,False,False,0.20253328189541453
+LawStudents1,4,4,size_480_1450_sd_0.048,0.20253328189541453,True,True,True,True,False,False,0.20253328189541453
+LawStudents1,4,4,size_480_1450_sd_0.052,0.21586661522874814,True,True,True,True,False,False,0.21586661522874814
+LawStudents1,4,4,size_480_1450_sd_0.09,0.4691999485620802,True,True,True,True,False,False,0.4691999485620802
+LawStudents1,4,4,size_530_680_sd_0.025,0.0,True,True,True,True,False,False,0.0
+LawStudents1,4,4,size_530_680_sd_0.048,0.0,True,True,True,True,False,False,0.0
+LawStudents1,4,4,size_530_680_sd_0.052,0.013333333333333622,True,True,True,True,False,False,0.013333333333333622
+LawStudents1,4,4,size_530_680_sd_0.09,0.26666666666666566,True,True,True,True,False,False,0.26666666666666566
+LawStudents1,4,4,size_530_1450_sd_0.025,0.16293829563185572,True,True,True,True,False,False,0.16293829563185572
+LawStudents1,4,4,size_530_1450_sd_0.048,0.16293829563185572,True,True,True,True,False,False,0.16293829563185572
+LawStudents1,4,4,size_530_1450_sd_0.052,0.17627162896518933,True,True,True,True,False,False,0.17627162896518933
+LawStudents1,4,4,size_530_1450_sd_0.09,0.4296049622985214,True,True,True,True,False,False,0.4296049622985214
+LawStudents1,4,5,original,0.46221518774875675,True,True,True,True,False,False,0.46221518774875675
+LawStudents1,4,5,refined,0.09141785346020587,True,True,True,True,False,False,0.09141785346020587
+LawStudents1,4,5,satisfying,0.0,True,True,True,True,False,False,0.0
+LawStudents1,4,5,boundary,0.0,True,True,True,True,False,False,0.0
+LawStudents1,4,5,violates_first,0.0006666666666666666,True,True,True,True,False,False,0.0006666666666666666
+LawStudents1,4,5,violates_second,0.027510584910182777,True,True,True,True,False,False,0.027510584910182777
+LawStudents1,4,5,violates_third,0.066666666666667,True,True,True,True,False,False,0.066666666666667
+LawStudents1,4,5,violates_all,0.7999999999999999,True,True,True,True,False,False,0.7999999999999999
+LawStudents1,4,5,empty,1.0,True,True,True,True,False,False,1.0
+LawStudents1,4,5,size_480_680_sd_0.025,0.013333333333333334,True,True,True,True,False,False,0.013333333333333334
+LawStudents1,4,5,size_480_680_sd_0.048,0.013333333333333334,True,True,True,True,False,False,0.013333333333333334
+LawStudents1,4,5,size_480_680_sd_0.052,0.02666666666666696,True,True,True,True,False,False,0.02666666666666696
+LawStudents1,4,5,size_480_680_sd_0.09,0.279999999999999,True,True,True,True,False,False,0.279999999999999
+LawStudents1,4,5,size_480_1450_sd_0.025,0.20253328189541453,True,True,True,True,False,False,0.20253328189541453
+LawStudents1,4,5,size_480_1450_sd_0.048,0.20253328189541453,True,True,True,True,False,False,0.20253328189541453
+LawStudents1,4,5,size_480_1450_sd_0.052,0.21586661522874814,True,True,True,True,False,False,0.21586661522874814
+LawStudents1,4,5,size_480_1450_sd_0.09,0.4691999485620802,True,True,True,True,False,False,0.4691999485620802
+LawStudents1,4,5,size_530_680_sd_0.025,0.0,True,True,True,True,False,False,0.0
+LawStudents1,4,5,size_530_680_sd_0.048,0.0,True,True,True,True,False,False,0.0
+LawStudents1,4,5,size_530_680_sd_0.052,0.013333333333333622,True,True,True,True,False,False,0.013333333333333622
+LawStudents1,4,5,size_530_680_sd_0.09,0.26666666666666566,True,True,True,True,False,False,0.26666666666666566
+LawStudents1,4,5,size_530_1450_sd_0.025,0.16293829563185572,True,True,True,True,False,False,0.16293829563185572
+LawStudents1,4,5,size_530_1450_sd_0.048,0.16293829563185572,True,True,True,True,False,False,0.16293829563185572
+LawStudents1,4,5,size_530_1450_sd_0.052,0.17627162896518933,True,True,True,True,False,False,0.17627162896518933
+LawStudents1,4,5,size_530_1450_sd_0.09,0.4296049622985214,True,True,True,True,False,False,0.4296049622985214

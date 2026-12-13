@@ -1,0 +1,8 @@
+model,arm,benchmark,trials,expected,successes,success_rate,full_category_complete,selection_complete,mean_trial_optimality,full_category_best_of_five_optimality,complete_tasks_with_five_repeats,output_cap_failures,api_calls,input_tokens,output_tokens,reasoning_tokens,cached_tokens,ledger_cost_usd
+gemini-3.1-flash-lite,flash_minimal_no_assignment,top_k,40,40,35,0.875,True,True,0.7739496324649277,0.9520458198151938,8,0,157,491978,32065,0,0,0.17109200000000002
+gemini-3.1-flash-lite,flash_minimal_no_assignment,range,40,40,35,0.875,True,True,0.46634544107582554,0.6501110106576637,8,0,159,491151,32370,0,0,0.17134275
+gemini-3.1-flash-lite,flash_minimal_no_assignment,diversity,40,40,30,0.75,True,True,0.671642607399255,0.9332518126560562,8,0,157,513658,33182,0,0,0.17818750000000005
+gemini-3.1-flash-lite,flash_minimal_no_assignment,complex,40,40,38,0.95,True,True,0.8464971888328356,0.9306722498456703,8,0,148,477837,31141,0,0,0.16617075000000006
+gemini-3.1-flash-lite,flash_minimal_complete_history_no_skyline,top_k,25,25,23,0.92,False,True,0.7043165836704134,,5,0,372,7895618,70288,0,6063002,0.7151610499999986
+gemini-3.1-flash-lite,flash_minimal_summary_no_skyline,diversity,19,19,19,1,False,True,0.9274992755375285,,3,0,282,679931,56325,0,0,0.2544702499999998
+gemini-3.1-flash-lite,flash_minimal_summary_no_skyline,complex,25,25,25,1,False,True,0.5204999998309862,,5,0,372,866717,92394,0,0,0.3552702500000002

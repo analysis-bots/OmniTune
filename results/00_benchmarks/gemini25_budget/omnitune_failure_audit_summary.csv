@@ -1,0 +1,17 @@
+task_id,task,trials,successes,capped_trials,trials_with_valid_candidate,trials_with_empty_candidates_below_epsilon,selected_empty_trials
+complex_01,LawStudents1,5,0,0,0,0,0
+complex_02,LawStudents2,5,0,0,0,0,0
+complex_03,TexasTribune1,5,5,0,5,0,0
+complex_04,TexasTribune2,5,0,0,0,5,5
+complex_05,TPCH1,5,5,0,5,0,0
+complex_06,TPCH2,5,0,0,0,0,0
+complex_07,TPCH3,5,0,0,0,0,0
+complex_08,TPCH4,5,0,0,0,0,0
+diversity_01,Healthcare1,5,0,5,0,0,0
+diversity_02,Healthcare2,5,0,5,0,0,0
+diversity_03,ACSIncome1,5,0,0,0,0,0
+diversity_04,ACSIncome2,5,0,5,0,0,0
+diversity_05,COMPAS1,5,5,0,5,0,0
+diversity_06,COMPAS2,5,0,5,0,0,0
+diversity_07,Students1,5,5,0,5,0,0
+diversity_08,Students2,5,0,0,0,0,0

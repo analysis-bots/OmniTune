@@ -1,0 +1,5 @@
+plot_label,task,benchmark,dataset,rows,query_instance,search_space,epsilon,log_path,omnitune_queries_until_success,omnitune_total_queries_in_run,exploration_reduction
+TexasTribune2,Texas Tribune2,range,Texas Tribune,151647,range selection,256,0.05,experiments/logs/log_dir_sep_25_gpt_4_mini_range_v1/Texas Tribune2/refinements.log,6,6,42.666666666666664
+Fraud1,Fraud Detection1,range,Fraud Detection,50000,range selection,256,0.05,experiments/logs/log_dir_sep_25_gpt_4_mini_range_strict_eps/Fraud Detection1/refinements.log,6,6,42.666666666666664
+MEPS2,MEPS2,top_k,MEPS,34656,top-k selection,1001,0.4,experiments/logs/log_dir_oct_16_gpt_41_mini_stress_test_top_k/MEPS2/refinements.log,7,9,143.0
+COMPAS1,COMPAS1,diversity,COMPAS,11757,diversity selection,6636,0.0,experiments/logs/log_dir_oct_16_gpt_41_mini_stress_test_diversity/COMPAS1/refinements.log,7,8,948.0

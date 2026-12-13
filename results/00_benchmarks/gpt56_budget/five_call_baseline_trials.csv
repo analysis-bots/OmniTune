@@ -1,0 +1,2251 @@
+arm,task_id,benchmark,run,baseline_call_cap,success,optimality,selected_sql,domain_issues,prefix_response_cost_usd
+luna_high_baseline,top_k_01,top_k,1,5,True,0.18939393932219925,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'No Major') AND ""Space Walks"" >= 0 AND ""Space Walks"" <= 0
+ORDER BY ""Space Flight (hr)"" DESC;",[],0.023943890000000002
+luna_high_baseline,top_k_01,top_k,1,25,True,0.18939393932219925,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'No Major') AND ""Space Walks"" >= 0 AND ""Space Walks"" <= 0
+ORDER BY ""Space Flight (hr)"" DESC;",[],0.10909493
+luna_high_baseline,top_k_01,top_k,2,5,True,0.1262626262147994,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'No Major', 'Medicine') AND ""Space Walks"" >= 0 AND ""Space Walks"" <= 0
+ORDER BY ""Space Flight (hr)"" DESC;",[],0.028447919999999995
+luna_high_baseline,top_k_01,top_k,2,25,True,0.18939393932219925,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'No Major') AND ""Space Walks"" >= 0 AND ""Space Walks"" <= 0
+ORDER BY ""Space Flight (hr)"" DESC;",[],0.10987041999999998
+luna_high_baseline,top_k_01,top_k,3,5,True,0.24410774401527902,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aeronautical Engineering', 'Aerospace Engineering', 'Medicine', 'Physics') AND ""Space Walks"" >= 0 AND ""Space Walks"" <= 4
+ORDER BY ""Space Flight (hr)"" DESC;",[],0.030486139999999995
+luna_high_baseline,top_k_01,top_k,3,25,True,0.31039562277804883,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aeronautical Engineering', 'Aerospace Engineering', 'Physics') AND ""Space Walks"" >= 1 AND ""Space Walks"" <= 4
+ORDER BY ""Space Flight (hr)"" DESC;",[],0.14386462
+luna_high_baseline,top_k_01,top_k,4,5,True,0.09469696966109963,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'No Major', 'Medicine', 'Physics') AND ""Space Walks"" >= 0 AND ""Space Walks"" <= 0
+ORDER BY ""Space Flight (hr)"" DESC;",[],0.028886400000000003
+luna_high_baseline,top_k_01,top_k,4,25,True,0.17887205380429932,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'No Major', 'Aerospace Engineering', 'Medicine') AND ""Space Walks"" >= 0 AND ""Space Walks"" <= 2
+ORDER BY ""Space Flight (hr)"" DESC;",[],0.12886009
+luna_high_baseline,top_k_01,top_k,5,5,True,0.1473063972505994,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'No Major', 'Aeronautical Engineering', 'Aerospace Engineering', 'Medicine', 'Physics') AND ""Space Walks"" >= 0 AND ""Space Walks"" <= 2
+ORDER BY ""Space Flight (hr)"" DESC;",[],0.029205739999999997
+luna_high_baseline,top_k_01,top_k,5,25,True,0.263047137947499,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'No Major', 'Aerospace Engineering', 'Physics') AND ""Space Walks"" >= 0 AND ""Space Walks"" <= 4
+ORDER BY ""Space Flight (hr)"" DESC;",[],0.1193123
+luna_high_baseline,top_k_02,top_k,1,5,False,0.0,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Astronautics', 'No Major', 'Aeronautical Engineering', 'Aerospace Engineering') AND ""Space Walks"" >= 0 AND ""Space Walks"" <= 0
+ORDER BY ""Space Flight (hr)"" DESC;",[],0.024376760000000004
+luna_high_baseline,top_k_02,top_k,1,25,True,0.5599999997759999,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautical Engineering', 'Aerospace Engineering') AND ""Space Walks"" >= 1 AND ""Space Walks"" <= 2
+ORDER BY ""Space Flight (hr)"" DESC;",[],0.11444362
+luna_high_baseline,top_k_02,top_k,2,5,False,0.0,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Astronautics', 'No Major', 'Aeronautical Engineering', 'Aerospace Engineering') AND ""Space Walks"" >= 0 AND ""Space Walks"" <= 0
+ORDER BY ""Space Flight (hr)"" DESC;",[],0.027104279999999998
+luna_high_baseline,top_k_02,top_k,2,25,True,0.9999999996,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 2 AND ""Space Walks"" <= 5
+ORDER BY ""Space Flight (hr)"" DESC;",[],0.07727662999999997
+luna_high_baseline,top_k_02,top_k,3,5,False,0.0,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Astronautics', 'No Major', 'Aeronautical Engineering', 'Aerospace Engineering') AND ""Space Walks"" >= 0 AND ""Space Walks"" <= 0
+ORDER BY ""Space Flight (hr)"" DESC;",[],0.02525094
+luna_high_baseline,top_k_02,top_k,3,25,True,0.9999999996,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 2 AND ""Space Walks"" <= 5
+ORDER BY ""Space Flight (hr)"" DESC;",[],0.10501814
+luna_high_baseline,top_k_02,top_k,4,5,False,0.0,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautical Engineering', 'Aerospace Engineering') AND ""Space Walks"" >= 0 AND ""Space Walks"" <= 5
+ORDER BY ""Space Flight (hr)"" DESC;",[],0.023129709999999998
+luna_high_baseline,top_k_02,top_k,4,25,True,0.5599999997759999,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautical Engineering', 'Aerospace Engineering') AND ""Space Walks"" >= 1 AND ""Space Walks"" <= 2
+ORDER BY ""Space Flight (hr)"" DESC;",[],0.07808435999999996
+luna_high_baseline,top_k_02,top_k,5,5,False,0.0,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('No Major', 'Aerospace Engineering') AND ""Space Walks"" >= 0 AND ""Space Walks"" <= 5
+ORDER BY ""Space Flight (hr)"" DESC;",[],0.026381909999999998
+luna_high_baseline,top_k_02,top_k,5,25,True,0.9999999996,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 2 AND ""Space Walks"" <= 5
+ORDER BY ""Space Flight (hr)"" DESC;",[],0.09195143
+luna_high_baseline,top_k_03,top_k,1,5,True,0.879999999648,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE', 'GL', 'FW', 'SE') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.5
+ORDER BY ""LSAT"" DESC;",[],0.02158111
+luna_high_baseline,top_k_03,top_k,1,25,True,0.9999999996,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.5
+ORDER BY ""LSAT"" DESC;",[],0.07746545999999997
+luna_high_baseline,top_k_03,top_k,2,5,True,0.879999999648,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE', 'GL', 'FW', 'SE') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.5
+ORDER BY ""LSAT"" DESC;",[],0.013148609999999998
+luna_high_baseline,top_k_03,top_k,2,25,True,0.9999999996,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.5
+ORDER BY ""LSAT"" DESC;",[],0.05911593
+luna_high_baseline,top_k_03,top_k,3,5,True,0.879999999648,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE', 'GL', 'FW', 'SE') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.5
+ORDER BY ""LSAT"" DESC;",[],0.01336824
+luna_high_baseline,top_k_03,top_k,3,25,True,0.9999999996,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'GL') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.5
+ORDER BY ""LSAT"" DESC;",[],0.05002007
+luna_high_baseline,top_k_03,top_k,4,5,True,0.9333333329599999,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE', 'SE') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.5
+ORDER BY ""LSAT"" DESC;",[],0.011991039999999998
+luna_high_baseline,top_k_03,top_k,4,25,True,0.9999999996,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'GL') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.5
+ORDER BY ""LSAT"" DESC;",[],0.06599501
+luna_high_baseline,top_k_03,top_k,5,5,True,0.879999999648,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE', 'GL', 'FW', 'SE') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.5
+ORDER BY ""LSAT"" DESC;",[],0.01737591
+luna_high_baseline,top_k_03,top_k,5,25,True,0.9999999996,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.5
+ORDER BY ""LSAT"" DESC;",[],0.07431538999999998
+luna_high_baseline,top_k_04,top_k,1,5,False,0.0,"SELECT * FROM df
+WHERE ""region_first"" IN ('NE', 'Mt') AND ""UGPA"" >= 3.3 AND ""UGPA"" <= 3.9
+ORDER BY ""LSAT"" DESC;",[],0.016180209999999997
+luna_high_baseline,top_k_04,top_k,1,25,True,0.8417508414674238,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt', 'FW') AND ""UGPA"" >= 3.3 AND ""UGPA"" <= 3.9
+ORDER BY ""LSAT"" DESC;",[],0.059342759999999994
+luna_high_baseline,top_k_04,top_k,2,5,True,0.6810921960143873,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt', 'NE', 'FW', 'NW', 'PO') AND ""UGPA"" >= 3.8 AND ""UGPA"" <= 4.0
+ORDER BY ""LSAT"" DESC;",[],0.01763429
+luna_high_baseline,top_k_04,top_k,2,25,True,0.7065605548075043,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt', 'FW', 'NW', 'PO') AND ""UGPA"" >= 3.8 AND ""UGPA"" <= 3.9
+ORDER BY ""LSAT"" DESC;",[],0.07428671
+luna_high_baseline,top_k_04,top_k,3,5,True,0.8331174995036554,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt', 'FW') AND ""UGPA"" >= 3.3 AND ""UGPA"" <= 4.0
+ORDER BY ""LSAT"" DESC;",[],0.024540519999999996
+luna_high_baseline,top_k_04,top_k,3,25,True,0.8331174995036554,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt', 'FW') AND ""UGPA"" >= 3.3 AND ""UGPA"" <= 4.0
+ORDER BY ""LSAT"" DESC;",[],0.10430697
+luna_high_baseline,top_k_04,top_k,4,5,True,0.8417508414674238,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt', 'FW') AND ""UGPA"" >= 3.3 AND ""UGPA"" <= 3.9
+ORDER BY ""LSAT"" DESC;",[],0.01483804
+luna_high_baseline,top_k_04,top_k,4,25,True,0.8417508414674238,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt', 'FW') AND ""UGPA"" >= 3.3 AND ""UGPA"" <= 3.9
+ORDER BY ""LSAT"" DESC;",[],0.05959571
+luna_high_baseline,top_k_04,top_k,5,5,False,0.0,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt', 'NE') AND ""UGPA"" >= 3.3 AND ""UGPA"" <= 3.9
+ORDER BY ""LSAT"" DESC;",[],0.00993907
+luna_high_baseline,top_k_04,top_k,5,25,True,0.7856341187029289,"SELECT * FROM df
+WHERE ""region_first"" IN ('MS', 'NE', 'Mt') AND ""UGPA"" >= 3.3 AND ""UGPA"" <= 3.9
+ORDER BY ""LSAT"" DESC;",[],0.04945509
+luna_high_baseline,top_k_05,top_k,1,5,True,0.30797101432537805,"SELECT * FROM df
+WHERE ""AGE16X"" >= 2.0 AND ""FAMS1231"" >= 2.0
+ORDER BY ""OBTOTV16"" DESC;",[],0.007498169999999999
+luna_high_baseline,top_k_05,top_k,1,25,True,0.9782608690335538,"SELECT * FROM df
+WHERE ""AGE16X"" >= 12.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC;",[],0.024585830000000003
+luna_high_baseline,top_k_05,top_k,2,5,True,0.4347826084593573,"SELECT * FROM df
+WHERE ""AGE16X"" >= 0 AND ""FAMS1231"" >= 4
+ORDER BY ""OBTOTV16"" DESC;",[],0.012818429999999999
+luna_high_baseline,top_k_05,top_k,2,25,True,0.9782608690335538,"SELECT * FROM df
+WHERE ""AGE16X"" >= 12 AND ""FAMS1231"" >= 4
+ORDER BY ""OBTOTV16"" DESC;",[],0.049346240000000006
+luna_high_baseline,top_k_05,top_k,3,5,True,0.5434782605741966,"SELECT * FROM df
+WHERE ""AGE16X"" >= 12 AND ""FAMS1231"" >= 0
+ORDER BY ""OBTOTV16"" DESC;",[],0.01034156
+luna_high_baseline,top_k_05,top_k,3,25,True,0.9782608690335538,"SELECT * FROM df
+WHERE ""AGE16X"" >= 12 AND ""FAMS1231"" >= 4
+ORDER BY ""OBTOTV16"" DESC;",[],0.03549346
+luna_high_baseline,top_k_05,top_k,4,5,True,0.9782608690335538,"SELECT * FROM df
+WHERE ""AGE16X"" >= 12.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC;",[],0.01099399
+luna_high_baseline,top_k_05,top_k,4,25,True,0.9782608690335538,"SELECT * FROM df
+WHERE ""AGE16X"" >= 12.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC;",[],0.048836830000000005
+luna_high_baseline,top_k_05,top_k,5,5,True,0.32608695634451795,"SELECT * FROM df
+WHERE ""AGE16X"" >= 0 AND ""FAMS1231"" >= 3
+ORDER BY ""OBTOTV16"" DESC;",[],0.008758219999999999
+luna_high_baseline,top_k_05,top_k,5,25,True,0.8695652169187146,"SELECT * FROM df
+WHERE ""AGE16X"" >= 12 AND ""FAMS1231"" >= 7
+ORDER BY ""OBTOTV16"" DESC;",[],0.03309753
+luna_high_baseline,top_k_06,top_k,1,5,False,0.0,"SELECT * FROM df
+WHERE ""AGE16X"" >= 0.0 AND ""FAMS1231"" >= 0.0
+ORDER BY ""OBTOTV16"" DESC;",[],0.010327399999999999
+luna_high_baseline,top_k_06,top_k,1,25,True,0.9020618552051227,"SELECT * FROM df
+WHERE ""AGE16X"" >= 52.0 AND ""FAMS1231"" >= 5.0
+ORDER BY ""OBTOTV16"" DESC;",[],0.04371031999999999
+luna_high_baseline,top_k_06,top_k,2,5,False,0.0,"SELECT * FROM df
+WHERE ""AGE16X"" >= 0.0 AND ""FAMS1231"" >= 0.0
+ORDER BY ""OBTOTV16"" DESC;",[],0.00836422
+luna_high_baseline,top_k_06,top_k,2,25,False,0.0,"SELECT * FROM df
+WHERE ""AGE16X"" >= 0.0 AND ""FAMS1231"" >= 0.0
+ORDER BY ""OBTOTV16"" DESC;",[],0.023514989999999996
+luna_high_baseline,top_k_06,top_k,3,5,False,0.0,"SELECT * FROM df
+WHERE ""AGE16X"" >= 0 AND ""FAMS1231"" >= 0
+ORDER BY ""OBTOTV16"" DESC;",[],0.0076536899999999995
+luna_high_baseline,top_k_06,top_k,3,25,False,0.0,"SELECT * FROM df
+WHERE ""AGE16X"" >= 0 AND ""FAMS1231"" >= 0
+ORDER BY ""OBTOTV16"" DESC;",[],0.025179740000000003
+luna_high_baseline,top_k_06,top_k,4,5,True,0.9020618552051227,"SELECT * FROM df
+WHERE ""AGE16X"" >= 52 AND ""FAMS1231"" >= 5
+ORDER BY ""OBTOTV16"" DESC;",[],0.00695168
+luna_high_baseline,top_k_06,top_k,4,25,True,0.9020618552051227,"SELECT * FROM df
+WHERE ""AGE16X"" >= 52 AND ""FAMS1231"" >= 5
+ORDER BY ""OBTOTV16"" DESC;",[],0.044353069999999994
+luna_high_baseline,top_k_06,top_k,5,5,False,0.0,"SELECT * FROM df
+WHERE ""AGE16X"" >= 0 AND ""FAMS1231"" >= 0
+ORDER BY ""OBTOTV16"" DESC;",[],0.00823662
+luna_high_baseline,top_k_06,top_k,5,25,False,0.0,"SELECT * FROM df
+WHERE ""AGE16X"" >= 0 AND ""FAMS1231"" >= 0
+ORDER BY ""OBTOTV16"" DESC;",[],0.04697697
+luna_high_baseline,top_k_07,top_k,1,5,True,0.7705479449415932,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'MIDDLE EAST', 'AMERICA', 'ASIA') AND ""QUANTITY"" >= 10 AND ""QUANTITY"" <= 25
+ORDER BY ""REVENUE1"" DESC;",[],0.015030839999999998
+luna_high_baseline,top_k_07,top_k,1,25,True,0.8287671230038468,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'MIDDLE EAST') AND ""QUANTITY"" >= 10 AND ""QUANTITY"" <= 27
+ORDER BY ""REVENUE1"" DESC;",[],0.07356433999999999
+luna_high_baseline,top_k_07,top_k,2,5,True,0.7716894974526177,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'MIDDLE EAST', 'AMERICA') AND ""QUANTITY"" >= 10 AND ""QUANTITY"" <= 27
+ORDER BY ""REVENUE1"" DESC;",[],0.017571209999999997
+luna_high_baseline,top_k_07,top_k,2,25,True,0.8287671230038468,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'MIDDLE EAST') AND ""QUANTITY"" >= 10 AND ""QUANTITY"" <= 27
+ORDER BY ""REVENUE1"" DESC;",[],0.06428301
+luna_high_baseline,top_k_07,top_k,3,5,True,0.3082191779766372,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'MIDDLE EAST', 'EUROPE', 'AMERICA', 'ASIA') AND ""QUANTITY"" >= 1 AND ""QUANTITY"" <= 35
+ORDER BY ""REVENUE1"" DESC;",[],0.01163794
+luna_high_baseline,top_k_07,top_k,3,25,True,0.6335616436186433,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'MIDDLE EAST', 'AMERICA', 'ASIA') AND ""QUANTITY"" >= 10 AND ""QUANTITY"" <= 35
+ORDER BY ""REVENUE1"" DESC;",[],0.052451759999999986
+luna_high_baseline,top_k_07,top_k,4,5,True,0.4452054792995871,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'MIDDLE EAST', 'EUROPE', 'AMERICA', 'ASIA') AND ""QUANTITY"" >= 1 AND ""QUANTITY"" <= 25
+ORDER BY ""REVENUE1"" DESC;",[],0.01532892
+luna_high_baseline,top_k_07,top_k,4,25,True,0.8561643832684368,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST', 'AMERICA') AND ""QUANTITY"" >= 10 AND ""QUANTITY"" <= 25
+ORDER BY ""REVENUE1"" DESC;",[],0.06899223999999998
+luna_high_baseline,top_k_07,top_k,5,5,True,0.5273972600933571,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'MIDDLE EAST') AND ""QUANTITY"" >= 10 AND ""QUANTITY"" <= 49
+ORDER BY ""REVENUE1"" DESC;",[],0.01752115
+luna_high_baseline,top_k_07,top_k,5,25,True,0.5410958902256521,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'MIDDLE EAST') AND ""QUANTITY"" >= 10 AND ""QUANTITY"" <= 48
+ORDER BY ""REVENUE1"" DESC;",[],0.07034847000000001
+luna_high_baseline,top_k_08,top_k,1,5,True,0.0,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'MIDDLE EAST', 'EUROPE', 'AMERICA', 'ASIA')
+AND ""QUANTITY"" >= 5 AND ""QUANTITY"" <= 48
+ORDER BY ""REVENUE1"" DESC;",[],0.02613729
+luna_high_baseline,top_k_08,top_k,1,25,True,0.0,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA')
+AND ""QUANTITY"" >= 5 AND ""QUANTITY"" <= 50
+ORDER BY ""REVENUE1"" DESC;",[],0.08821346000000001
+luna_high_baseline,top_k_08,top_k,2,5,True,0.6493506491236037,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'MIDDLE EAST', 'EUROPE', 'AMERICA', 'ASIA')
+AND ""QUANTITY"" >= 6 AND ""QUANTITY"" <= 8
+ORDER BY ""REVENUE1"" DESC;",[],0.019665819999999997
+luna_high_baseline,top_k_08,top_k,2,25,True,0.999000998651698,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA')
+AND ""QUANTITY"" >= 5 AND ""QUANTITY"" <= 8
+ORDER BY ""REVENUE1"" DESC;",[],0.07330681
+luna_high_baseline,top_k_08,top_k,3,5,True,0.0,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'MIDDLE EAST', 'EUROPE', 'AMERICA', 'ASIA')
+AND ""QUANTITY"" >= 5 AND ""QUANTITY"" <= 48
+ORDER BY ""REVENUE1"" DESC;",[],0.01786232
+luna_high_baseline,top_k_08,top_k,3,25,True,0.0,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'MIDDLE EAST', 'EUROPE', 'AMERICA', 'ASIA')
+AND ""QUANTITY"" >= 5 AND ""QUANTITY"" <= 35
+ORDER BY ""REVENUE1"" DESC;",[],0.06369496999999998
+luna_high_baseline,top_k_08,top_k,4,5,True,0.7192807190292224,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'MIDDLE EAST', 'EUROPE', 'AMERICA', 'ASIA')
+AND ""QUANTITY"" >= 5 AND ""QUANTITY"" <= 8
+ORDER BY ""REVENUE1"" DESC;",[],0.02822835
+luna_high_baseline,top_k_08,top_k,4,25,True,0.8741258738202358,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'ASIA')
+AND ""QUANTITY"" >= 5 AND ""QUANTITY"" <= 7
+ORDER BY ""REVENUE1"" DESC;",[],0.09218486
+luna_high_baseline,top_k_08,top_k,5,5,True,0.8741258738202358,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AMERICA', 'ASIA')
+AND ""QUANTITY"" >= 5 AND ""QUANTITY"" <= 7
+ORDER BY ""REVENUE1"" DESC;",[],0.019840069999999998
+luna_high_baseline,top_k_08,top_k,5,25,True,0.999000998651698,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA')
+AND ""QUANTITY"" >= 5 AND ""QUANTITY"" <= 8
+ORDER BY ""REVENUE1"" DESC;",[],0.07248327
+luna_high_baseline,range_01,range,1,5,False,0.0,"SELECT * FROM df
+WHERE ""ANNUAL"" > 50000.0 AND ""ANNUAL"" < 52627.7;",[],0.012512579999999999
+luna_high_baseline,range_01,range,1,25,False,0.0,"SELECT * FROM df
+WHERE ""ANNUAL"" > 39570.86 AND ""ANNUAL"" < 125000.0;",[],0.05601601
+luna_high_baseline,range_01,range,2,5,False,0.0,"SELECT * FROM df
+WHERE ""ANNUAL"" > 50000.0 AND ""ANNUAL"" < 87045.38;",[],0.02084523
+luna_high_baseline,range_01,range,2,25,False,0.0,"SELECT * FROM df
+WHERE ""ANNUAL"" > 70387.22 AND ""ANNUAL"" < 87045.38;","[""ANNUAL >""]",0.0891286
+luna_high_baseline,range_01,range,3,5,False,0.0,"SELECT * FROM df
+WHERE ""ANNUAL"" > 50000.0 AND ""ANNUAL"" < 87045.38;",[],0.02267703
+luna_high_baseline,range_01,range,3,25,False,0.0,"SELECT * FROM df
+WHERE ""ANNUAL"" > 58837.82 AND ""ANNUAL"" < 71999.9;","[""ANNUAL <""]",0.10843221999999997
+luna_high_baseline,range_01,range,4,5,False,0.0,"SELECT * FROM df
+WHERE ""ANNUAL"" > 50000.0 AND ""ANNUAL"" < 52627.7;",[],0.020581799999999997
+luna_high_baseline,range_01,range,4,25,True,0.25580319037066995,"SELECT * FROM df
+WHERE ""ANNUAL"" > 46458.02 AND ""ANNUAL"" < 56867.9;",[],0.07893114999999998
+luna_high_baseline,range_01,range,5,5,True,0.15088772874568582,"SELECT * FROM df
+WHERE ""ANNUAL"" > 71999.9 AND ""ANNUAL"" < 87045.38;",[],0.028924729999999996
+luna_high_baseline,range_01,range,5,25,True,0.42075849917531827,"SELECT * FROM df
+WHERE ""ANNUAL"" > 58837.82 AND ""ANNUAL"" < 87045.38;",[],0.09536399999999999
+luna_high_baseline,range_02,range,1,5,True,0.5669128334616176,"SELECT * FROM df
+WHERE ""ANNUAL"" > 98090.9 AND ""ANNUAL"" < 140000.0;",[],0.019155290000000002
+luna_high_baseline,range_02,range,1,25,True,0.8957371871497717,"SELECT * FROM df
+WHERE ""ANNUAL"" > 85000.0 AND ""ANNUAL"" < 190010.9;",[],0.06883223999999999
+luna_high_baseline,range_02,range,2,5,True,0.7180633855462535,"SELECT * FROM df
+WHERE ""ANNUAL"" > 93176.9 AND ""ANNUAL"" < 140000;",[],0.024956249999999996
+luna_high_baseline,range_02,range,2,25,True,0.8957371871497717,"SELECT * FROM df
+WHERE ""ANNUAL"" > 85000 AND ""ANNUAL"" < 190010.9;",[],0.08452282
+luna_high_baseline,range_02,range,3,5,True,0.5669128334616176,"SELECT * FROM df
+WHERE ""ANNUAL"" > 98090.9 AND ""ANNUAL"" < 140000.0;",[],0.017340719999999997
+luna_high_baseline,range_02,range,3,25,True,0.8957371871497717,"SELECT * FROM df
+WHERE ""ANNUAL"" > 85000.0 AND ""ANNUAL"" < 190010.9;",[],0.06009127
+luna_high_baseline,range_02,range,4,5,True,0.7180633855462535,"SELECT * FROM df
+WHERE ""ANNUAL"" > 93176.9 AND ""ANNUAL"" < 140000.0;",[],0.01829119
+luna_high_baseline,range_02,range,4,25,True,0.8957371871497717,"SELECT * FROM df
+WHERE ""ANNUAL"" > 85000.0 AND ""ANNUAL"" < 190010.9;",[],0.09776349000000001
+luna_high_baseline,range_02,range,5,5,False,0.0,"SELECT * FROM df
+WHERE ""ANNUAL"" > 85000.0 AND ""ANNUAL"" < 172089.02;",[],0.01370735
+luna_high_baseline,range_02,range,5,25,True,0.8957371871497717,"SELECT * FROM df
+WHERE ""ANNUAL"" > 85000.0 AND ""ANNUAL"" < 190010.9;",[],0.057882099999999985
+luna_high_baseline,range_03,range,1,5,True,0.6043084433078857,"SELECT * FROM df
+WHERE ""RawScore"" >= 32.9 AND ""RawScore"" <= 45.0;",[],0.02129577
+luna_high_baseline,range_03,range,1,25,True,1.0,"SELECT * FROM df
+WHERE ""RawScore"" >= 29.9 AND ""RawScore"" <= 45.0;",[],0.058501419999999985
+luna_high_baseline,range_03,range,2,5,True,1.0,"SELECT * FROM df
+WHERE ""RawScore"" >= 29.9 AND ""RawScore"" <= 45.0;",[],0.01592749
+luna_high_baseline,range_03,range,2,25,True,1.0,"SELECT * FROM df
+WHERE ""RawScore"" >= 29.9 AND ""RawScore"" <= 45.0;",[],0.05709030999999999
+luna_high_baseline,range_03,range,3,5,True,0.9998557880185016,"SELECT * FROM df
+WHERE ""RawScore"" >= 30.9 AND ""RawScore"" <= 45.0;",[],0.01606525
+luna_high_baseline,range_03,range,3,25,True,1.0,"SELECT * FROM df
+WHERE ""RawScore"" >= 29.9 AND ""RawScore"" <= 45.9;",[],0.048305129999999995
+luna_high_baseline,range_03,range,4,5,True,1.0,"SELECT * FROM df
+WHERE ""RawScore"" >= 29.9 AND ""RawScore"" <= 45.0;",[],0.0188136
+luna_high_baseline,range_03,range,4,25,True,1.0,"SELECT * FROM df
+WHERE ""RawScore"" >= 29.9 AND ""RawScore"" <= 45.0;",[],0.06040582999999998
+luna_high_baseline,range_03,range,5,5,True,0.6043084433078857,"SELECT * FROM df
+WHERE ""RawScore"" >= 32.9 AND ""RawScore"" <= 45.0;",[],0.01792185
+luna_high_baseline,range_03,range,5,25,True,1.0,"SELECT * FROM df
+WHERE ""RawScore"" >= 29.9 AND ""RawScore"" <= 45.0;",[],0.04789225
+luna_high_baseline,range_04,range,1,5,True,0.9281674566141076,"SELECT * FROM df
+WHERE ""RawScore"" >= 31.9 AND ""RawScore"" <= 40.0;",[],0.01623918
+luna_high_baseline,range_04,range,1,25,True,0.9281674566141076,"SELECT * FROM df
+WHERE ""RawScore"" >= 31.9 AND ""RawScore"" <= 40.0;",[],0.06826480999999998
+luna_high_baseline,range_04,range,2,5,True,0.9281674566141076,"SELECT * FROM df
+WHERE ""RawScore"" >= 31.9 AND ""RawScore"" <= 40.0;",[],0.0245031
+luna_high_baseline,range_04,range,2,25,False,0.0,"SELECT * FROM df
+WHERE ""RawScore"" >= 30.9 AND ""RawScore"" <= 37.9;","[""RawScore <=""]",0.06379767
+luna_high_baseline,range_04,range,3,5,True,0.9281674566141076,"SELECT * FROM df
+WHERE ""RawScore"" >= 31.9 AND ""RawScore"" <= 40.0;",[],0.014039049999999999
+luna_high_baseline,range_04,range,3,25,True,0.9281674566141076,"SELECT * FROM df
+WHERE ""RawScore"" >= 31.9 AND ""RawScore"" <= 40.0;",[],0.05589376000000001
+luna_high_baseline,range_04,range,4,5,True,0.9281674566141076,"SELECT * FROM df
+WHERE ""RawScore"" >= 31.9 AND ""RawScore"" <= 40.0;",[],0.01538873
+luna_high_baseline,range_04,range,4,25,True,0.9281674566141076,"SELECT * FROM df
+WHERE ""RawScore"" >= 31.9 AND ""RawScore"" <= 40.0;",[],0.04406796999999999
+luna_high_baseline,range_04,range,5,5,False,0.0,"SELECT * FROM df
+WHERE ""RawScore"" >= 30.0 AND ""RawScore"" <= 33.9;","[""RawScore <=""]",0.02120611
+luna_high_baseline,range_04,range,5,25,False,0.0,"SELECT * FROM df
+WHERE ""RawScore"" >= 30.9 AND ""RawScore"" <= 37.9;","[""RawScore <=""]",0.07220286000000001
+luna_high_baseline,range_05,range,1,5,True,0.4897723993344534,"SELECT * FROM df
+WHERE ""price"" >= 5599999.9 AND ""price"" <= 6000000.0",[],0.03834328
+luna_high_baseline,range_05,range,1,25,True,0.4897723993344534,"SELECT * FROM df
+WHERE ""price"" >= 5599999.9 AND ""price"" <= 6000000.0",[],0.11864490999999999
+luna_high_baseline,range_05,range,2,5,True,0.4897723993344534,"SELECT * FROM df
+WHERE ""price"" >= 5599999.9 AND ""price"" <= 6000000.0",[],0.028071640000000002
+luna_high_baseline,range_05,range,2,25,False,0.0,"SELECT * FROM df
+WHERE ""price"" >= 5000000.0 AND ""price"" <= 5599999.9","[""price <=""]",0.11434525000000001
+luna_high_baseline,range_05,range,3,5,True,0.4897723993344534,"SELECT * FROM df
+WHERE ""price"" >= 5599999.9 AND ""price"" <= 6000000.0",[],0.0203482
+luna_high_baseline,range_05,range,3,25,True,0.4897723993344534,"SELECT * FROM df
+WHERE ""price"" >= 5599999.9 AND ""price"" <= 6000000.0",[],0.12209874000000001
+luna_high_baseline,range_05,range,4,5,False,0.0,"SELECT * FROM df
+WHERE ""price"" >= 5000000.0 AND ""price"" <= 5599999.9","[""price <=""]",0.0311583
+luna_high_baseline,range_05,range,4,25,False,0.0,"SELECT * FROM df
+WHERE ""price"" >= 5000000.0 AND ""price"" <= 5599999.9","[""price <=""]",0.09353500999999997
+luna_high_baseline,range_05,range,5,5,False,0.0,"SELECT * FROM df
+WHERE ""price"" >= 5000000.0 AND ""price"" <= 5599999.9","[""price <=""]",0.02800984
+luna_high_baseline,range_05,range,5,25,False,0.0,"SELECT * FROM df
+WHERE ""price"" >= 5000000.0 AND ""price"" <= 5599999.9","[""price <=""]",0.11118617999999998
+luna_high_baseline,range_06,range,1,5,False,0.0,"SELECT * FROM df
+WHERE ""area"" >= 6359.9 AND ""area"" <= 7699.9","[""area <=""]",0.043124220000000005
+luna_high_baseline,range_06,range,1,25,False,0.0,"SELECT * FROM df
+WHERE ""area"" >= 6359.9 AND ""area"" <= 8249.9","[""area <=""]",0.12435969000000004
+luna_high_baseline,range_06,range,2,5,False,0.0,"SELECT * FROM df
+WHERE ""area"" >= 6749.9 AND ""area"" <= 9499.9","[""area <=""]",0.0332791
+luna_high_baseline,range_06,range,2,25,False,0.0,"SELECT * FROM df
+WHERE ""area"" >= 6359.9 AND ""area"" <= 8249.9","[""area <=""]",0.10070871
+luna_high_baseline,range_06,range,3,5,True,0.40260736154380755,"SELECT * FROM df
+WHERE ""area"" >= 7199.9 AND ""area"" <= 10000",[],0.0471151
+luna_high_baseline,range_06,range,3,25,False,0.0,"SELECT * FROM df
+WHERE ""area"" >= 6359.9 AND ""area"" <= 8249.9","[""area <=""]",0.13001200000000002
+luna_high_baseline,range_06,range,4,5,False,0.0,"SELECT * FROM df
+WHERE ""area"" >= 6359.9 AND ""area"" <= 8249.9","[""area <=""]",0.018708629999999997
+luna_high_baseline,range_06,range,4,25,False,0.0,"SELECT * FROM df
+WHERE ""area"" >= 6359.9 AND ""area"" <= 8249.9","[""area <=""]",0.08192779
+luna_high_baseline,range_06,range,5,5,True,0.40260736154380755,"SELECT * FROM df
+WHERE ""area"" >= 7199.9 AND ""area"" <= 10000.0",[],0.02669675
+luna_high_baseline,range_06,range,5,25,False,0.0,"SELECT * FROM df
+WHERE ""area"" >= 6359.9 AND ""area"" <= 8249.9","[""area <=""]",0.11109849999999999
+luna_high_baseline,range_07,range,1,5,True,0.7181767640485984,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 492.8 AND ""Transaction_Amount"" <= 1000.0",[],0.00717663
+luna_high_baseline,range_07,range,1,25,True,0.7181767640485984,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 492.8 AND ""Transaction_Amount"" <= 1000.0",[],0.043465800000000006
+luna_high_baseline,range_07,range,2,5,True,0.7181767640485984,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 492.8 AND ""Transaction_Amount"" <= 1000.0",[],0.008702749999999999
+luna_high_baseline,range_07,range,2,25,True,0.7181767640485984,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 492.8 AND ""Transaction_Amount"" <= 1000.0",[],0.04595890999999999
+luna_high_baseline,range_07,range,3,5,True,0.7181767640485984,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 492.8 AND ""Transaction_Amount"" <= 1000.0",[],0.01115196
+luna_high_baseline,range_07,range,3,25,True,0.7181767640485984,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 492.8 AND ""Transaction_Amount"" <= 1000.0",[],0.044581739999999995
+luna_high_baseline,range_07,range,4,5,True,0.7181767640485984,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 492.8 AND ""Transaction_Amount"" <= 1000.0",[],0.010120370000000002
+luna_high_baseline,range_07,range,4,25,True,0.7181767640485984,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 492.8 AND ""Transaction_Amount"" <= 1000.0",[],0.05105229000000001
+luna_high_baseline,range_07,range,5,5,True,0.7181767640485984,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 492.8 AND ""Transaction_Amount"" <= 1000.0",[],0.018766799999999997
+luna_high_baseline,range_07,range,5,25,True,0.7181767640485984,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 492.8 AND ""Transaction_Amount"" <= 1000.0",[],0.06331068999999999
+luna_high_baseline,range_08,range,1,5,True,0.5413105407090852,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 463.4 AND ""Transaction_Amount"" <= 800.0",[],0.02489501
+luna_high_baseline,range_08,range,1,25,True,0.5413105407090852,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 463.4 AND ""Transaction_Amount"" <= 800.0",[],0.06836131
+luna_high_baseline,range_08,range,2,5,True,0.5413105407090852,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 463.4 AND ""Transaction_Amount"" <= 800.0",[],0.0068461799999999995
+luna_high_baseline,range_08,range,2,25,True,0.5413105407090852,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 463.4 AND ""Transaction_Amount"" <= 800.0",[],0.05954455
+luna_high_baseline,range_08,range,3,5,True,0.5413105407090852,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 463.4 AND ""Transaction_Amount"" <= 800.0",[],0.016518439999999995
+luna_high_baseline,range_08,range,3,25,True,0.5413105407090852,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 463.4 AND ""Transaction_Amount"" <= 800.0",[],0.07482546999999996
+luna_high_baseline,range_08,range,4,5,True,0.5413105407090852,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 463.4 AND ""Transaction_Amount"" <= 800.0",[],0.010515069999999998
+luna_high_baseline,range_08,range,4,25,True,0.5413105407090852,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 463.4 AND ""Transaction_Amount"" <= 800.0",[],0.04977307
+luna_high_baseline,range_08,range,5,5,True,0.5413105407090852,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 463.4 AND ""Transaction_Amount"" <= 800.0",[],0.01045412
+luna_high_baseline,range_08,range,5,25,True,0.5413105407090852,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 463.4 AND ""Transaction_Amount"" <= 800.0",[],0.05948159
+luna_high_baseline,diversity_01,diversity,1,5,True,0.9999999989473685,"SELECT * FROM df
+WHERE ""income"" >= 170.0 AND ""num_children"" >= 3.0 AND ""county"" IN ('county2','county3');",[],0.011017639999999999
+luna_high_baseline,diversity_01,diversity,1,25,True,0.9999999989473685,"SELECT * FROM df
+WHERE ""income"" >= 170.0 AND ""num_children"" >= 3.0 AND ""county"" IN ('county2','county3');",[],0.049558910000000005
+luna_high_baseline,diversity_01,diversity,2,5,True,0.9999999989473685,"SELECT * FROM df
+WHERE ""income"" >= 170.0 AND ""num_children"" >= 3 AND ""county"" IN ('county2','county3');",[],0.00536058
+luna_high_baseline,diversity_01,diversity,2,25,True,0.9999999989473685,"SELECT * FROM df
+WHERE ""income"" >= 170.0 AND ""num_children"" >= 3 AND ""county"" IN ('county2','county3');",[],0.04114420000000001
+luna_high_baseline,diversity_01,diversity,3,5,True,0.9999999989473685,"SELECT * FROM df
+WHERE ""income"" >= 170.0 AND ""num_children"" >= 3 AND ""county"" IN ('county2','county3');",[],0.007100619999999999
+luna_high_baseline,diversity_01,diversity,3,25,True,0.9999999989473685,"SELECT * FROM df
+WHERE ""income"" >= 170.0 AND ""num_children"" >= 3 AND ""county"" IN ('county2','county3');",[],0.054229599999999996
+luna_high_baseline,diversity_01,diversity,4,5,True,0.9999999989473685,"SELECT * FROM df
+WHERE ""income"" >= 170.0 AND ""num_children"" >= 3 AND ""county"" IN ('county2','county3');",[],0.009741999999999999
+luna_high_baseline,diversity_01,diversity,4,25,True,0.9999999989473685,"SELECT * FROM df
+WHERE ""income"" >= 170.0 AND ""num_children"" >= 3 AND ""county"" IN ('county2','county3');",[],0.04593274
+luna_high_baseline,diversity_01,diversity,5,5,True,0.9999999989473685,"SELECT * FROM df
+WHERE ""income"" >= 170.0 AND ""num_children"" >= 3 AND ""county"" IN ('county2','county3');",[],0.0067918399999999995
+luna_high_baseline,diversity_01,diversity,5,25,True,0.9999999989473685,"SELECT * FROM df
+WHERE ""income"" >= 170.0 AND ""num_children"" >= 3 AND ""county"" IN ('county2','county3');",[],0.04942
+luna_high_baseline,diversity_02,diversity,1,5,True,0.9565217380907373,"SELECT * FROM df
+WHERE ""income"" <= 160.0 AND ""complications"" >= 4.0 AND ""num_children"" >= 3.0;",[],0.010724979999999999
+luna_high_baseline,diversity_02,diversity,1,25,True,0.9661835738290274,"SELECT * FROM df
+WHERE ""income"" <= 250.0 AND ""complications"" >= 4.0 AND ""num_children"" >= 4.0;",[],0.051191129999999994
+luna_high_baseline,diversity_02,diversity,2,5,True,0.9661835738290274,"SELECT * FROM df
+WHERE ""income"" <= 250 AND ""complications"" >= 4 AND ""num_children"" >= 4;",[],0.010482729999999999
+luna_high_baseline,diversity_02,diversity,2,25,True,0.9661835738290274,"SELECT * FROM df
+WHERE ""income"" <= 250 AND ""complications"" >= 4 AND ""num_children"" >= 4;",[],0.04820152
+luna_high_baseline,diversity_02,diversity,3,5,True,0.9661835738290274,"SELECT * FROM df
+WHERE ""income"" <= 250.0 AND ""complications"" >= 4.0 AND ""num_children"" >= 4.0;",[],0.007754839999999999
+luna_high_baseline,diversity_02,diversity,3,25,True,0.9661835738290274,"SELECT * FROM df
+WHERE ""income"" <= 250.0 AND ""complications"" >= 4.0 AND ""num_children"" >= 4.0;",[],0.049652520000000006
+luna_high_baseline,diversity_02,diversity,4,5,True,0.9661835738290274,"SELECT * FROM df
+WHERE ""income"" <= 250.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",[],0.010999479999999999
+luna_high_baseline,diversity_02,diversity,4,25,True,0.9661835738290274,"SELECT * FROM df
+WHERE ""income"" <= 250.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",[],0.05843105999999999
+luna_high_baseline,diversity_02,diversity,5,5,True,0.9661835738290274,"SELECT * FROM df
+WHERE ""income"" <= 250.0 AND ""complications"" >= 4.0 AND ""num_children"" >= 4.0;",[],0.008133959999999999
+luna_high_baseline,diversity_02,diversity,5,25,True,0.9661835738290274,"SELECT * FROM df
+WHERE ""income"" <= 250.0 AND ""complications"" >= 4.0 AND ""num_children"" >= 4.0;",[],0.048679019999999996
+luna_high_baseline,diversity_03,diversity,1,5,True,0.965513911022189,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 40 AND ""education_num"" >= 12
+AND ""workclass"" IN ('Local_gov');",[],0.01498229
+luna_high_baseline,diversity_03,diversity,1,25,True,0.965513911022189,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 40 AND ""education_num"" >= 12
+AND ""workclass"" IN ('Local_gov');",[],0.09391454999999999
+luna_high_baseline,diversity_03,diversity,2,5,False,0.0,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 45.0 AND ""education_num"" >= 10.0 
+AND ""workclass"" IN ('Local_gov');",[],0.032099180000000005
+luna_high_baseline,diversity_03,diversity,2,25,True,0.965513911022189,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 40.0 AND ""education_num"" >= 12.0 
+AND ""workclass"" IN ('Local_gov');",[],0.09810505
+luna_high_baseline,diversity_03,diversity,3,5,True,0.965513911022189,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 40.0 AND ""education_num"" >= 12.0
+AND ""workclass"" IN ('Local_gov');",[],0.02880552
+luna_high_baseline,diversity_03,diversity,3,25,True,0.965513911022189,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 40.0 AND ""education_num"" >= 12.0
+AND ""workclass"" IN ('Local_gov');",[],0.08317454999999997
+luna_high_baseline,diversity_03,diversity,4,5,True,0.965513911022189,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 40.0 AND ""education_num"" >= 12.0 
+AND ""workclass"" IN ('Local_gov');",[],0.02181596
+luna_high_baseline,diversity_03,diversity,4,25,True,0.965513911022189,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 40.0 AND ""education_num"" >= 12.0 
+AND ""workclass"" IN ('Local_gov');",[],0.08279031999999999
+luna_high_baseline,diversity_03,diversity,5,5,True,0.965513911022189,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 40.0 AND ""education_num"" >= 12.0 
+AND ""workclass"" IN ('Local_gov');",[],0.01666103
+luna_high_baseline,diversity_03,diversity,5,25,True,0.965513911022189,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 40.0 AND ""education_num"" >= 12.0 
+AND ""workclass"" IN ('Local_gov');",[],0.08732588000000001
+luna_high_baseline,diversity_04,diversity,1,5,True,1.0,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 25.0 AND ""education_num"" >= 10.0 
+AND ""workclass"" IN ('Local_gov','State_gov','Federal_gov');",[],0.02903141
+luna_high_baseline,diversity_04,diversity,1,25,True,1.0,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 25.0 AND ""education_num"" >= 10.0 
+AND ""workclass"" IN ('Local_gov','State_gov','Federal_gov');",[],0.10284736000000001
+luna_high_baseline,diversity_04,diversity,2,5,True,1.0,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 25.0 AND ""education_num"" >= 10.0
+AND ""workclass"" IN ('Local_gov','State_gov','Federal_gov');",[],0.012375919999999999
+luna_high_baseline,diversity_04,diversity,2,25,True,1.0,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 25.0 AND ""education_num"" >= 10.0
+AND ""workclass"" IN ('Local_gov','State_gov','Federal_gov');",[],0.06255389000000001
+luna_high_baseline,diversity_04,diversity,3,5,True,1.0,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 25.0 AND ""education_num"" >= 10.0
+AND ""workclass"" IN ('Local_gov','State_gov','Federal_gov');",[],0.027917009999999996
+luna_high_baseline,diversity_04,diversity,3,25,True,1.0,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 25.0 AND ""education_num"" >= 10.0
+AND ""workclass"" IN ('Local_gov','State_gov','Federal_gov');",[],0.09446385999999997
+luna_high_baseline,diversity_04,diversity,4,5,True,1.0,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 25.0 AND ""education_num"" >= 10.0
+AND ""workclass"" IN ('Local_gov','State_gov','Federal_gov');",[],0.02167998
+luna_high_baseline,diversity_04,diversity,4,25,True,1.0,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 25.0 AND ""education_num"" >= 10.0
+AND ""workclass"" IN ('Local_gov','State_gov','Federal_gov');",[],0.10616504
+luna_high_baseline,diversity_04,diversity,5,5,True,1.0,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 25.0 AND ""education_num"" >= 10.0
+AND ""workclass"" IN ('Local_gov','State_gov','Federal_gov');",[],0.027280779999999998
+luna_high_baseline,diversity_04,diversity,5,25,True,1.0,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 25.0 AND ""education_num"" >= 10.0
+AND ""workclass"" IN ('Local_gov','State_gov','Federal_gov');",[],0.08371979
+luna_high_baseline,diversity_05,diversity,1,5,False,0.0,"SELECT * FROM df
+WHERE ""age"" >= 30.0 AND ""decile_score"" >= 6.0 AND ""c_charge_degree"" IN ('O','M');",[],0.02114128
+luna_high_baseline,diversity_05,diversity,1,25,True,1.0,"SELECT * FROM df
+WHERE ""age"" >= 32.0 AND ""decile_score"" >= 5.0 AND ""c_charge_degree"" IN ('O','M');",[],0.08791493999999998
+luna_high_baseline,diversity_05,diversity,2,5,False,0.0,"SELECT * FROM df
+WHERE ""age"" >= 34.0 AND ""decile_score"" >= 4.0 AND ""c_charge_degree"" IN ('O','M');",[],0.02185894
+luna_high_baseline,diversity_05,diversity,2,25,True,1.0,"SELECT * FROM df
+WHERE ""age"" >= 32.0 AND ""decile_score"" >= 5.0 AND ""c_charge_degree"" IN ('O','M');",[],0.07215458
+luna_high_baseline,diversity_05,diversity,3,5,True,0.9017857165401787,"SELECT * FROM df
+WHERE ""age"" >= 29.0 AND ""decile_score"" >= 6.0 AND ""c_charge_degree"" IN ('O','M');",[],0.01582302
+luna_high_baseline,diversity_05,diversity,3,25,True,1.0,"SELECT * FROM df
+WHERE ""age"" >= 32.0 AND ""decile_score"" >= 5.0 AND ""c_charge_degree"" IN ('O','M');",[],0.07948994000000001
+luna_high_baseline,diversity_05,diversity,4,5,True,1.0,"SELECT * FROM df
+WHERE ""age"" >= 32.0 AND ""decile_score"" >= 5.0 AND ""c_charge_degree"" IN ('O','M');",[],0.010891910000000001
+luna_high_baseline,diversity_05,diversity,4,25,True,1.0,"SELECT * FROM df
+WHERE ""age"" >= 32.0 AND ""decile_score"" >= 5.0 AND ""c_charge_degree"" IN ('O','M');",[],0.10014941000000002
+luna_high_baseline,diversity_05,diversity,5,5,False,0.0,"SELECT * FROM df
+WHERE ""age"" >= 34.0 AND ""decile_score"" >= 4.0 AND ""c_charge_degree"" IN ('O','M');",[],0.01898096
+luna_high_baseline,diversity_05,diversity,5,25,True,0.9107142879910715,"SELECT * FROM df
+WHERE ""age"" >= 38.0 AND ""decile_score"" >= 3.0 AND ""c_charge_degree"" IN ('O','M');",[],0.11943907000000001
+luna_high_baseline,diversity_06,diversity,1,5,True,0.9787626951839433,"SELECT * FROM df
+WHERE ""age"" >= 30.0 AND ""decile_score"" >= 4.0 AND ""c_charge_degree"" IN ('M');",[],0.014498879999999999
+luna_high_baseline,diversity_06,diversity,1,25,True,0.9787626951839433,"SELECT * FROM df
+WHERE ""age"" >= 30.0 AND ""decile_score"" >= 4.0 AND ""c_charge_degree"" IN ('M');",[],0.06619396999999999
+luna_high_baseline,diversity_06,diversity,2,5,True,0.9787626951839433,"SELECT * FROM df
+WHERE ""age"" >= 30.0 AND ""decile_score"" >= 4.0 AND ""c_charge_degree"" IN ('M');",[],0.02343748
+luna_high_baseline,diversity_06,diversity,2,25,True,0.9787626951839433,"SELECT * FROM df
+WHERE ""age"" >= 30.0 AND ""decile_score"" >= 4.0 AND ""c_charge_degree"" IN ('M');",[],0.08169686999999999
+luna_high_baseline,diversity_06,diversity,3,5,True,0.9787626951839433,"SELECT * FROM df
+WHERE ""age"" >= 30.0 AND ""decile_score"" >= 4.0 AND ""c_charge_degree"" IN ('M');",[],0.017264810000000002
+luna_high_baseline,diversity_06,diversity,3,25,True,0.9787626951839433,"SELECT * FROM df
+WHERE ""age"" >= 30.0 AND ""decile_score"" >= 4.0 AND ""c_charge_degree"" IN ('M');",[],0.06565016
+luna_high_baseline,diversity_06,diversity,4,5,True,0.9787626951839433,"SELECT * FROM df
+WHERE ""age"" >= 30.0 AND ""decile_score"" >= 4.0 AND ""c_charge_degree"" IN ('M');",[],0.016317979999999996
+luna_high_baseline,diversity_06,diversity,4,25,True,0.9787626951839433,"SELECT * FROM df
+WHERE ""age"" >= 30.0 AND ""decile_score"" >= 4.0 AND ""c_charge_degree"" IN ('M');",[],0.06973437
+luna_high_baseline,diversity_06,diversity,5,5,True,0.9787626951839433,"SELECT * FROM df
+WHERE ""age"" >= 30.0 AND ""decile_score"" >= 4.0 AND ""c_charge_degree"" IN ('M');",[],0.027048649999999997
+luna_high_baseline,diversity_06,diversity,5,25,True,0.9787626951839433,"SELECT * FROM df
+WHERE ""age"" >= 30.0 AND ""decile_score"" >= 4.0 AND ""c_charge_degree"" IN ('M');",[],0.07337021
+luna_high_baseline,diversity_07,diversity,1,5,True,0.9370816588442122,"SELECT * FROM df
+WHERE ""math_score"" >= 50.0 AND ""writing_score"" >= 60.0
+AND ""parental_level_of_education"" IN ('some_college', 'masters_degree', 'associates_degree');",[],0.034086
+luna_high_baseline,diversity_07,diversity,1,25,True,0.9370816588442122,"SELECT * FROM df
+WHERE ""math_score"" >= 50.0 AND ""writing_score"" >= 60.0
+AND ""parental_level_of_education"" IN ('some_college', 'masters_degree', 'associates_degree');",[],0.14052765999999997
+luna_high_baseline,diversity_07,diversity,2,5,False,0.0,"SELECT * FROM df
+WHERE ""math_score"" >= 55.0 AND ""writing_score"" >= 60.0
+AND ""parental_level_of_education"" IN ('bachelors_degree', 'some_college', 'masters_degree', 'high_school');",[],0.02373186
+luna_high_baseline,diversity_07,diversity,2,25,True,0.9370816588442122,"SELECT * FROM df
+WHERE ""math_score"" >= 50.0 AND ""writing_score"" >= 60.0
+AND ""parental_level_of_education"" IN ('some_college', 'masters_degree', 'associates_degree');",[],0.11379127000000001
+luna_high_baseline,diversity_07,diversity,3,5,True,0.9370816588442122,"SELECT * FROM df
+WHERE ""math_score"" >= 50.0 AND ""writing_score"" >= 60.0
+AND ""parental_level_of_education"" IN ('some_college', 'masters_degree', 'associates_degree');",[],0.020530269999999996
+luna_high_baseline,diversity_07,diversity,3,25,True,0.9370816588442122,"SELECT * FROM df
+WHERE ""math_score"" >= 50.0 AND ""writing_score"" >= 60.0
+AND ""parental_level_of_education"" IN ('some_college', 'masters_degree', 'associates_degree');",[],0.114617
+luna_high_baseline,diversity_07,diversity,4,5,True,0.9370816588442122,"SELECT * FROM df
+WHERE ""math_score"" >= 50.0 AND ""writing_score"" >= 60.0
+AND ""parental_level_of_education"" IN ('some_college', 'masters_degree', 'associates_degree');",[],0.03044652
+luna_high_baseline,diversity_07,diversity,4,25,True,0.9370816588442122,"SELECT * FROM df
+WHERE ""math_score"" >= 50.0 AND ""writing_score"" >= 60.0
+AND ""parental_level_of_education"" IN ('some_college', 'masters_degree', 'associates_degree');",[],0.13628326999999998
+luna_high_baseline,diversity_07,diversity,5,5,True,0.9370816588442122,"SELECT * FROM df
+WHERE ""math_score"" >= 50.0 AND ""writing_score"" >= 60.0
+AND ""parental_level_of_education"" IN ('masters_degree', 'associates_degree', 'some_college');",[],0.02909269
+luna_high_baseline,diversity_07,diversity,5,25,True,0.9370816588442122,"SELECT * FROM df
+WHERE ""math_score"" >= 50.0 AND ""writing_score"" >= 60.0
+AND ""parental_level_of_education"" IN ('masters_degree', 'associates_degree', 'some_college');",[],0.10345776999999999
+luna_high_baseline,diversity_08,diversity,1,5,True,0.9999999986666667,"SELECT * FROM df WHERE ""math_score"" >= 50.0 AND ""parental_level_of_education"" IN ('some_college', 'associates_degree', 'high_school');",[],0.02232631
+luna_high_baseline,diversity_08,diversity,1,25,True,0.9999999986666667,"SELECT * FROM df WHERE ""math_score"" >= 50.0 AND ""parental_level_of_education"" IN ('some_college', 'associates_degree', 'high_school');",[],0.12257902
+luna_high_baseline,diversity_08,diversity,2,5,True,0.9999999986666667,"SELECT * FROM df WHERE ""math_score"" >= 50.0 AND ""parental_level_of_education"" IN ('associates_degree', 'high_school', 'some_college');",[],0.01766051
+luna_high_baseline,diversity_08,diversity,2,25,True,0.9999999986666667,"SELECT * FROM df WHERE ""math_score"" >= 50.0 AND ""parental_level_of_education"" IN ('associates_degree', 'high_school', 'some_college');",[],0.10210189
+luna_high_baseline,diversity_08,diversity,3,5,True,0.9999999986666667,"SELECT * FROM df WHERE ""math_score"" >= 60.0 AND ""parental_level_of_education"" IN ('some_college', 'associates_degree', 'high_school', 'some_high_school');",[],0.026653439999999997
+luna_high_baseline,diversity_08,diversity,3,25,True,0.9999999986666667,"SELECT * FROM df WHERE ""math_score"" >= 60.0 AND ""parental_level_of_education"" IN ('some_college', 'associates_degree', 'high_school', 'some_high_school');",[],0.12497609999999998
+luna_high_baseline,diversity_08,diversity,4,5,True,0.9999999986666667,"SELECT * FROM df WHERE ""math_score"" >= 50.0 AND ""parental_level_of_education"" IN ('associates_degree', 'high_school', 'some_college');",[],0.02163913
+luna_high_baseline,diversity_08,diversity,4,25,True,0.9999999986666667,"SELECT * FROM df WHERE ""math_score"" >= 50.0 AND ""parental_level_of_education"" IN ('associates_degree', 'high_school', 'some_college');",[],0.10766941999999997
+luna_high_baseline,diversity_08,diversity,5,5,True,0.9999999986666667,"SELECT * FROM df WHERE ""math_score"" >= 50.0 AND ""parental_level_of_education"" IN ('high_school', 'associates_degree', 'some_high_school');",[],0.02323997
+luna_high_baseline,diversity_08,diversity,5,25,True,0.9999999986666667,"SELECT * FROM df WHERE ""math_score"" >= 50.0 AND ""parental_level_of_education"" IN ('high_school', 'associates_degree', 'some_high_school');",[],0.11401528000000001
+luna_high_baseline,complex_01,complex,1,5,True,0.8035714281696429,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 30.0 AND UGPA > 3.0
+GROUP BY region",[],0.00777556
+luna_high_baseline,complex_01,complex,1,25,True,0.8035714281696429,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 30.0 AND UGPA > 3.0
+GROUP BY region",[],0.06512614
+luna_high_baseline,complex_01,complex,2,5,True,0.5660714282883929,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 11.0 AND UGPA > 3.0
+GROUP BY region",[],0.01586473
+luna_high_baseline,complex_01,complex,2,25,True,0.7839285710366071,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 25.0 AND UGPA > 3.3
+GROUP BY region",[],0.06185553
+luna_high_baseline,complex_01,complex,3,5,True,0.8035714281696429,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 30.0 AND UGPA > 3.0
+GROUP BY region",[],0.01471678
+luna_high_baseline,complex_01,complex,3,25,True,0.8035714281696429,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 30.0 AND UGPA > 3.0
+GROUP BY region",[],0.07772239999999997
+luna_high_baseline,complex_01,complex,4,5,True,0.6785714282321429,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 20.0 AND UGPA > 3.0
+GROUP BY region",[],0.01361932
+luna_high_baseline,complex_01,complex,4,25,True,0.7410714282008929,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 25.0 AND UGPA > 3.0
+GROUP BY region",[],0.06471494000000001
+luna_high_baseline,complex_01,complex,5,5,True,0.8464285710053571,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 30.0 AND UGPA > 3.3
+GROUP BY region",[],0.01248643
+luna_high_baseline,complex_01,complex,5,25,True,0.8464285710053571,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 30.0 AND UGPA > 3.3
+GROUP BY region",[],0.07229392
+luna_high_baseline,complex_02,complex,1,5,True,0.7564102560320513,"SELECT region, gender, AVG(UGPA) AS avg_gpa, AVG(sander_index) AS avg_sander, COUNT(*) AS size FROM df WHERE LSAT > 20.0 AND ZFYA > -1.0 GROUP BY region, gender",[],0.01103229
+luna_high_baseline,complex_02,complex,1,25,True,0.794871794474359,"SELECT region, gender, AVG(UGPA) AS avg_gpa, AVG(sander_index) AS avg_sander, COUNT(*) AS size FROM df WHERE LSAT > 23.0 AND ZFYA > 0.5 GROUP BY region, gender",[],0.029068550000000002
+luna_high_baseline,complex_02,complex,2,5,True,0.8846153841730768,"SELECT region, gender, AVG(UGPA) AS avg_gpa, AVG(sander_index) AS avg_sander, COUNT(*) AS size FROM df WHERE LSAT > 30.0 AND ZFYA > 0.5 GROUP BY region, gender",[],0.008918039999999999
+luna_high_baseline,complex_02,complex,2,25,True,0.8846153841730768,"SELECT region, gender, AVG(UGPA) AS avg_gpa, AVG(sander_index) AS avg_sander, COUNT(*) AS size FROM df WHERE LSAT > 30.0 AND ZFYA > 0.5 GROUP BY region, gender",[],0.058327229999999994
+luna_high_baseline,complex_02,complex,3,5,True,0.9743589738717948,"SELECT region, gender, AVG(UGPA) AS avg_gpa, AVG(sander_index) AS avg_sander, COUNT(*) AS size FROM df WHERE LSAT > 37.0 AND ZFYA > -0.5 GROUP BY region, gender",[],0.008415969999999998
+luna_high_baseline,complex_02,complex,3,25,True,0.9743589738717948,"SELECT region, gender, AVG(UGPA) AS avg_gpa, AVG(sander_index) AS avg_sander, COUNT(*) AS size FROM df WHERE LSAT > 37.0 AND ZFYA > -0.5 GROUP BY region, gender",[],0.05568966999999999
+luna_high_baseline,complex_02,complex,4,5,True,0.8846153841730768,"SELECT region, gender, AVG(UGPA) AS avg_gpa, AVG(sander_index) AS avg_sander, COUNT(*) AS size FROM df WHERE LSAT > 30.0 AND ZFYA > 0.5 GROUP BY region, gender",[],0.00876867
+luna_high_baseline,complex_02,complex,4,25,True,0.8846153841730768,"SELECT region, gender, AVG(UGPA) AS avg_gpa, AVG(sander_index) AS avg_sander, COUNT(*) AS size FROM df WHERE LSAT > 30.0 AND ZFYA > 0.5 GROUP BY region, gender",[],0.06485441
+luna_high_baseline,complex_02,complex,5,5,True,0.6538461535192307,"SELECT region, gender, AVG(UGPA) AS avg_gpa, AVG(sander_index) AS avg_sander, COUNT(*) AS size FROM df WHERE LSAT > 12.0 AND ZFYA > 0.5 GROUP BY region, gender",[],0.00874627
+luna_high_baseline,complex_02,complex,5,25,True,0.8974358969871795,"SELECT region, gender, AVG(UGPA) AS avg_gpa, AVG(sander_index) AS avg_sander, COUNT(*) AS size FROM df WHERE LSAT > 31.0 AND ZFYA > 0.5 GROUP BY region, gender",[],0.026658099999999997
+luna_high_baseline,complex_03,complex,1,5,True,0.42857142835714285,"SELECT AGENCY, GENDER, AVG(ANNUAL) AS avg_annual, SUM(HRSWKD) AS total_hours FROM df
+WHERE MONTHLY > 8000.0 AND HRSWKD > 0.0
+GROUP BY AGENCY, GENDER",[],0.010956899999999999
+luna_high_baseline,complex_03,complex,1,25,True,0.6342857139685715,"SELECT AGENCY, GENDER, AVG(ANNUAL) AS avg_annual, SUM(HRSWKD) AS total_hours FROM df
+WHERE MONTHLY > 11000.0 AND HRSWKD > 21.0
+GROUP BY AGENCY, GENDER",[],0.02350003
+luna_high_baseline,complex_03,complex,2,5,True,0.9085714281171429,"SELECT AGENCY, GENDER, AVG(ANNUAL) AS avg_annual, SUM(HRSWKD) AS total_hours FROM df
+WHERE MONTHLY > 8000.0 AND HRSWKD > 24.0
+GROUP BY AGENCY, GENDER",[],0.00950728
+luna_high_baseline,complex_03,complex,2,25,True,0.9085714281171429,"SELECT AGENCY, GENDER, AVG(ANNUAL) AS avg_annual, SUM(HRSWKD) AS total_hours FROM df
+WHERE MONTHLY > 8000.0 AND HRSWKD > 24.0
+GROUP BY AGENCY, GENDER",[],0.0306904
+luna_high_baseline,complex_03,complex,3,5,True,0.28571428557142853,"SELECT AGENCY, GENDER, AVG(ANNUAL) AS avg_annual, SUM(HRSWKD) AS total_hours FROM df
+WHERE MONTHLY > 10000.0 AND HRSWKD > 0.0
+GROUP BY AGENCY, GENDER",[],0.010858350000000001
+luna_high_baseline,complex_03,complex,3,25,True,0.6742857139485715,"SELECT AGENCY, GENDER, AVG(ANNUAL) AS avg_annual, SUM(HRSWKD) AS total_hours FROM df
+WHERE MONTHLY > 11000.0 AND HRSWKD > 23.0
+GROUP BY AGENCY, GENDER",[],0.0221219
+luna_high_baseline,complex_03,complex,4,5,True,0.30571428556142854,"SELECT AGENCY, GENDER, AVG(ANNUAL) AS avg_annual, SUM(HRSWKD) AS total_hours FROM df
+WHERE MONTHLY > 10000.0 AND HRSWKD > 1.0
+GROUP BY AGENCY, GENDER",[],0.012023230000000001
+luna_high_baseline,complex_03,complex,4,25,True,0.6342857139685715,"SELECT AGENCY, GENDER, AVG(ANNUAL) AS avg_annual, SUM(HRSWKD) AS total_hours FROM df
+WHERE MONTHLY > 11000.0 AND HRSWKD > 21.0
+GROUP BY AGENCY, GENDER",[],0.026082249999999994
+luna_high_baseline,complex_03,complex,5,5,True,0.8285714281571428,"SELECT AGENCY, GENDER, AVG(ANNUAL) AS avg_annual, SUM(HRSWKD) AS total_hours FROM df
+WHERE MONTHLY > 8000.0 AND HRSWKD > 20.0
+GROUP BY AGENCY, GENDER",[],0.011316030000000001
+luna_high_baseline,complex_03,complex,5,25,True,0.8285714281571428,"SELECT AGENCY, GENDER, AVG(ANNUAL) AS avg_annual, SUM(HRSWKD) AS total_hours FROM df
+WHERE MONTHLY > 8000.0 AND HRSWKD > 20.0
+GROUP BY AGENCY, GENDER",[],0.042320399999999994
+luna_high_baseline,complex_04,complex,1,5,True,0.49999999975,"SELECT ETHNICITY,
+       AVG(ANNUAL)       AS avg_annual,
+       SUM(MONTHLY)      AS total_monthly,
+       COUNT(*)          AS size
+FROM df
+WHERE HRSWKD > 0.0 AND ANNUAL > 50000.0
+GROUP BY ETHNICITY",[],0.01316347
+luna_high_baseline,complex_04,complex,1,25,True,0.78749999960625,"SELECT ETHNICITY,
+       AVG(ANNUAL)       AS avg_annual,
+       SUM(MONTHLY)      AS total_monthly,
+       COUNT(*)          AS size
+FROM df
+WHERE HRSWKD > 27.0 AND ANNUAL > 55000.0
+GROUP BY ETHNICITY",[],0.04280734
+luna_high_baseline,complex_04,complex,2,5,False,0.0,"SELECT ETHNICITY,
+       AVG(ANNUAL)       AS avg_annual,
+       SUM(MONTHLY)      AS total_monthly,
+       COUNT(*)          AS size
+FROM df
+WHERE HRSWKD > 40.0 AND ANNUAL > 75000.0
+GROUP BY ETHNICITY",[],0.010552369999999998
+luna_high_baseline,complex_04,complex,2,25,False,0.0,"SELECT ETHNICITY,
+       AVG(ANNUAL)       AS avg_annual,
+       SUM(MONTHLY)      AS total_monthly,
+       COUNT(*)          AS size
+FROM df
+WHERE HRSWKD > 40.0 AND ANNUAL > 75000.0
+GROUP BY ETHNICITY",[],0.027277639999999995
+luna_high_baseline,complex_04,complex,3,5,False,0.0,"SELECT ETHNICITY,
+       AVG(ANNUAL)       AS avg_annual,
+       SUM(MONTHLY)      AS total_monthly,
+       COUNT(*)          AS size
+FROM df
+WHERE HRSWKD > 40.0 AND ANNUAL > 75000.0
+GROUP BY ETHNICITY",[],0.011047539999999998
+luna_high_baseline,complex_04,complex,3,25,False,0.0,"SELECT ETHNICITY,
+       AVG(ANNUAL)       AS avg_annual,
+       SUM(MONTHLY)      AS total_monthly,
+       COUNT(*)          AS size
+FROM df
+WHERE HRSWKD > 40.0 AND ANNUAL > 75000.0
+GROUP BY ETHNICITY",[],0.03767170999999999
+luna_high_baseline,complex_04,complex,4,5,False,0.0,"SELECT ETHNICITY,
+       AVG(ANNUAL)       AS avg_annual,
+       SUM(MONTHLY)      AS total_monthly,
+       COUNT(*)          AS size
+FROM df
+WHERE HRSWKD > 40.0 AND ANNUAL > 75000.0
+GROUP BY ETHNICITY",[],0.00895938
+luna_high_baseline,complex_04,complex,4,25,False,0.0,"SELECT ETHNICITY,
+       AVG(ANNUAL)       AS avg_annual,
+       SUM(MONTHLY)      AS total_monthly,
+       COUNT(*)          AS size
+FROM df
+WHERE HRSWKD > 40.0 AND ANNUAL > 75000.0
+GROUP BY ETHNICITY",[],0.029793309999999996
+luna_high_baseline,complex_04,complex,5,5,False,0.0,"SELECT ETHNICITY,
+       AVG(ANNUAL)       AS avg_annual,
+       SUM(MONTHLY)      AS total_monthly,
+       COUNT(*)          AS size
+FROM df
+WHERE HRSWKD > 40.0 AND ANNUAL > 85000.0
+GROUP BY ETHNICITY",[],0.008243330000000002
+luna_high_baseline,complex_04,complex,5,25,False,0.0,"SELECT ETHNICITY,
+       AVG(ANNUAL)       AS avg_annual,
+       SUM(MONTHLY)      AS total_monthly,
+       COUNT(*)          AS size
+FROM df
+WHERE HRSWKD > 40.0 AND ANNUAL > 75000.0
+GROUP BY ETHNICITY",[],0.03325391
+luna_high_baseline,complex_05,complex,1,5,True,0.7685185182623457,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 6
+   AND AVG(o.TOTALPRICE) >= 70000
+   AND AVG(o.TOTALPRICE) <= 140000",[],0.0243176
+luna_high_baseline,complex_05,complex,1,25,True,0.9259259256172839,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 4
+   AND AVG(o.TOTALPRICE) >= 40000
+   AND AVG(o.TOTALPRICE) <= 80000",[],0.09474808
+luna_high_baseline,complex_05,complex,2,5,True,0.8240740737993827,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 2
+   AND AVG(o.TOTALPRICE) >= 50000
+   AND AVG(o.TOTALPRICE) <= 100000",[],0.0262644
+luna_high_baseline,complex_05,complex,2,25,True,0.9305555552453703,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 5
+   AND AVG(o.TOTALPRICE) >= 40000
+   AND AVG(o.TOTALPRICE) <= 90000",[],0.1060337
+luna_high_baseline,complex_05,complex,3,5,True,0.8425925923117283,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*) AS num_orders,
+  AVG(o.TOTALPRICE) AS avg_order_total
+FROM customer c
+JOIN orders o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 1.0
+   AND AVG(o.TOTALPRICE) >= 40000.0
+   AND AVG(o.TOTALPRICE) <= 100000.0",[],0.01776972
+luna_high_baseline,complex_05,complex,3,25,True,0.9444444441296297,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*) AS num_orders,
+  AVG(o.TOTALPRICE) AS avg_order_total
+FROM customer c
+JOIN orders o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 3
+   AND AVG(o.TOTALPRICE) >= 30000.0
+   AND AVG(o.TOTALPRICE) <= 80000.0",[],0.09201242
+luna_high_baseline,complex_05,complex,4,5,True,0.8888888885925925,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*) AS num_orders,
+  AVG(o.TOTALPRICE) AS avg_order_total
+FROM customer c
+JOIN orders o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 6
+   AND AVG(o.TOTALPRICE) >= 30000.0
+   AND AVG(o.TOTALPRICE) <= 160000.0",[],0.02087528
+luna_high_baseline,complex_05,complex,4,25,True,0.9675925922700617,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*) AS num_orders,
+  AVG(o.TOTALPRICE) AS avg_order_total
+FROM customer c
+JOIN orders o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 5
+   AND AVG(o.TOTALPRICE) >= 30000.0
+   AND AVG(o.TOTALPRICE) <= 90000.0",[],0.08874381999999999
+luna_high_baseline,complex_05,complex,5,5,True,0.9305555552453703,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 6
+   AND AVG(o.TOTALPRICE) >= 30000.0
+   AND AVG(o.TOTALPRICE) <= 130000.0",[],0.01151885
+luna_high_baseline,complex_05,complex,5,25,True,0.9675925922700617,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 5.0
+   AND AVG(o.TOTALPRICE) >= 30000.0
+   AND AVG(o.TOTALPRICE) <= 90000.0",[],0.06931345
+luna_high_baseline,complex_06,complex,1,5,True,0.3166666665875,"SELECT
+  s.NAME                                   AS supplier,
+  COUNT(*)                                    AS num_items
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+GROUP BY s.NAME, s.SUPPKEY
+HAVING COUNT(*) >= 30 AND AVG(l.DISCOUNT) <= 0.17;",[],0.028161690000000003
+luna_high_baseline,complex_06,complex,1,25,True,0.8444444442333334,"SELECT
+  s.NAME                                   AS supplier,
+  COUNT(*)                                    AS num_items
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+GROUP BY s.NAME, s.SUPPKEY
+HAVING COUNT(*) >= 35 AND AVG(l.DISCOUNT) <= 0.06999999999999999;",[],0.12256519999999999
+luna_high_baseline,complex_06,complex,2,5,False,0.0,"SELECT
+  s.NAME AS supplier,
+  COUNT(*) AS num_items
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+GROUP BY s.NAME, s.SUPPKEY
+HAVING COUNT(*) >= 45.0 AND AVG(l.DISCOUNT) <= 0.06999999999999999;",[],0.025875959999999996
+luna_high_baseline,complex_06,complex,2,25,True,0.8444444442333334,"SELECT
+  s.NAME AS supplier,
+  COUNT(*) AS num_items
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+GROUP BY s.NAME, s.SUPPKEY
+HAVING COUNT(*) >= 35.0 AND AVG(l.DISCOUNT) <= 0.06999999999999999;",[],0.09469695999999998
+luna_high_baseline,complex_06,complex,3,5,False,0.0,"SELECT
+  s.NAME                                   AS supplier,
+  COUNT(*)                                    AS num_items
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+GROUP BY s.NAME, s.SUPPKEY
+HAVING COUNT(*) >= 45 AND AVG(l.DISCOUNT) <= 0.20999999999999996;",[],0.0230821
+luna_high_baseline,complex_06,complex,3,25,True,0.8444444442333334,"SELECT
+  s.NAME                                   AS supplier,
+  COUNT(*)                                    AS num_items
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+GROUP BY s.NAME, s.SUPPKEY
+HAVING COUNT(*) >= 35 AND AVG(l.DISCOUNT) <= 0.06999999999999999;",[],0.10819109
+luna_high_baseline,complex_06,complex,4,5,False,0.0,"SELECT
+  s.NAME                                   AS supplier,
+  COUNT(*)                                 AS num_items
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+GROUP BY s.NAME, s.SUPPKEY
+HAVING COUNT(*) >= 45 AND AVG(l.DISCOUNT) <= 0.21;",[],0.01704039
+luna_high_baseline,complex_06,complex,4,25,True,0.8444444442333334,"SELECT
+  s.NAME                                   AS supplier,
+  COUNT(*)                                 AS num_items
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+GROUP BY s.NAME, s.SUPPKEY
+HAVING COUNT(*) >= 35 AND AVG(l.DISCOUNT) <= 0.06999999999999999;",[],0.1024494
+luna_high_baseline,complex_06,complex,5,5,False,0.0,"SELECT
+  s.NAME                                   AS supplier,
+  COUNT(*)                                    AS num_items
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+GROUP BY s.NAME, s.SUPPKEY
+HAVING COUNT(*) >= 45.0 AND AVG(l.DISCOUNT) <= 0.20999999999999996;",[],0.026343719999999998
+luna_high_baseline,complex_06,complex,5,25,True,0.8444444442333334,"SELECT
+  s.NAME                                   AS supplier,
+  COUNT(*)                                    AS num_items
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+GROUP BY s.NAME, s.SUPPKEY
+HAVING COUNT(*) >= 35.0 AND AVG(l.DISCOUNT) <= 0.06999999999999999;",[],0.14354681
+luna_high_baseline,complex_07,complex,1,5,True,0.966666666425,"SELECT s.NAME AS supplier, l.SHIPMODE AS shipmode, COUNT(*) AS num_lines, AVG(l.DISCOUNT) AS avg_discount FROM supplier s JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY WHERE l.QUANTITY >= 5 AND l.SHIPMODE IN ('AIR','RAIL') GROUP BY s.NAME, l.SHIPMODE HAVING COUNT(*) >= 15 AND AVG(l.DISCOUNT) <= 0.08;",[],0.01393203
+luna_high_baseline,complex_07,complex,1,25,True,0.966666666425,"SELECT s.NAME AS supplier, l.SHIPMODE AS shipmode, COUNT(*) AS num_lines, AVG(l.DISCOUNT) AS avg_discount FROM supplier s JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY WHERE l.QUANTITY >= 5 AND l.SHIPMODE IN ('AIR','RAIL') GROUP BY s.NAME, l.SHIPMODE HAVING COUNT(*) >= 15 AND AVG(l.DISCOUNT) <= 0.08;",[],0.09735045
+luna_high_baseline,complex_07,complex,2,5,True,0.966666666425,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                  AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15
+   AND AVG(l.DISCOUNT) <= 0.08;",[],0.015036059999999999
+luna_high_baseline,complex_07,complex,2,25,True,0.966666666425,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                  AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15
+   AND AVG(l.DISCOUNT) <= 0.08;",[],0.09512758999999998
+luna_high_baseline,complex_07,complex,3,5,True,0.966666666425,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                  AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15
+   AND AVG(l.DISCOUNT) <= 0.08;",[],0.015601040000000002
+luna_high_baseline,complex_07,complex,3,25,True,0.966666666425,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                  AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15
+   AND AVG(l.DISCOUNT) <= 0.08;",[],0.07673793000000001
+luna_high_baseline,complex_07,complex,4,5,True,0.966666666425,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                  AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15
+   AND AVG(l.DISCOUNT) <= 0.08;",[],0.01068825
+luna_high_baseline,complex_07,complex,4,25,True,0.966666666425,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                  AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15
+   AND AVG(l.DISCOUNT) <= 0.08;",[],0.08757933000000001
+luna_high_baseline,complex_07,complex,5,5,True,0.966666666425,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                  AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15
+   AND AVG(l.DISCOUNT) <= 0.08;",[],0.011360199999999999
+luna_high_baseline,complex_07,complex,5,25,True,0.966666666425,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                  AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15
+   AND AVG(l.DISCOUNT) <= 0.08;",[],0.08987073
+luna_high_baseline,complex_08,complex,1,5,True,0.6888888887166666,"SELECT
+  c.MKTSEGMENT              AS segment,
+  o.ORDERPRIORITY           AS priority,
+  COUNT(*)                    AS num_orders,
+  AVG(o.TOTALPRICE)         AS avg_totalprice
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+WHERE o.ORDERSTATUS IN ('F','O')
+  AND c.ACCTBAL >= 0.0
+GROUP BY c.MKTSEGMENT, o.ORDERPRIORITY
+HAVING COUNT(*) >= 300.0
+   AND AVG(o.TOTALPRICE) >= 100000.0;",[],0.016002509999999998
+luna_high_baseline,complex_08,complex,1,25,True,0.9944444441958333,"SELECT
+  c.MKTSEGMENT              AS segment,
+  o.ORDERPRIORITY           AS priority,
+  COUNT(*)                    AS num_orders,
+  AVG(o.TOTALPRICE)         AS avg_totalprice
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+WHERE o.ORDERSTATUS IN ('F','O')
+  AND c.ACCTBAL >= 5.0
+GROUP BY c.MKTSEGMENT, o.ORDERPRIORITY
+HAVING COUNT(*) >= 500.0
+   AND AVG(o.TOTALPRICE) >= 140000.0;",[],0.09368980999999998
+luna_high_baseline,complex_08,complex,2,5,True,0.9055555553291667,"SELECT
+  c.MKTSEGMENT              AS segment,
+  o.ORDERPRIORITY           AS priority,
+  COUNT(*)                    AS num_orders,
+  AVG(o.TOTALPRICE)         AS avg_totalprice
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+WHERE o.ORDERSTATUS IN ('F','O')
+  AND c.ACCTBAL >= 5.0
+GROUP BY c.MKTSEGMENT, o.ORDERPRIORITY
+HAVING COUNT(*) >= 100.0
+   AND AVG(o.TOTALPRICE) >= 100000.0;",[],0.025376569999999998
+luna_high_baseline,complex_08,complex,2,25,True,0.9944444441958333,"SELECT
+  c.MKTSEGMENT              AS segment,
+  o.ORDERPRIORITY           AS priority,
+  COUNT(*)                  AS num_orders,
+  AVG(o.TOTALPRICE)         AS avg_totalprice
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+WHERE o.ORDERSTATUS IN ('F','O')
+  AND c.ACCTBAL >= 5.0
+GROUP BY c.MKTSEGMENT, o.ORDERPRIORITY
+HAVING COUNT(*) >= 500.0
+   AND AVG(o.TOTALPRICE) >= 140000.0;",[],0.10614411
+luna_high_baseline,complex_08,complex,3,5,True,0.6888888887166666,"SELECT
+  c.MKTSEGMENT              AS segment,
+  o.ORDERPRIORITY           AS priority,
+  COUNT(*)                  AS num_orders,
+  AVG(o.TOTALPRICE)         AS avg_totalprice
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+WHERE o.ORDERSTATUS IN ('F','O')
+  AND c.ACCTBAL >= 0.0
+GROUP BY c.MKTSEGMENT, o.ORDERPRIORITY
+HAVING COUNT(*) >= 300.0
+   AND AVG(o.TOTALPRICE) >= 100000.0;",[],0.01757437
+luna_high_baseline,complex_08,complex,3,25,True,0.9944444441958333,"SELECT
+  c.MKTSEGMENT              AS segment,
+  o.ORDERPRIORITY           AS priority,
+  COUNT(*)                  AS num_orders,
+  AVG(o.TOTALPRICE)         AS avg_totalprice
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+WHERE o.ORDERSTATUS IN ('F','O')
+  AND c.ACCTBAL >= 5.0
+GROUP BY c.MKTSEGMENT, o.ORDERPRIORITY
+HAVING COUNT(*) >= 500.0
+   AND AVG(o.TOTALPRICE) >= 140000.0;",[],0.08568417999999998
+luna_high_baseline,complex_08,complex,4,5,True,0.9222222219916667,"SELECT
+  c.MKTSEGMENT              AS segment,
+  o.ORDERPRIORITY           AS priority,
+  COUNT(*)                  AS num_orders,
+  AVG(o.TOTALPRICE)         AS avg_totalprice
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+WHERE o.ORDERSTATUS IN ('F', 'O')
+  AND c.ACCTBAL >= 5.0
+GROUP BY c.MKTSEGMENT, o.ORDERPRIORITY
+HAVING COUNT(*) >= 200.0
+   AND AVG(o.TOTALPRICE) >= 100000.0;",[],0.0189828
+luna_high_baseline,complex_08,complex,4,25,True,0.9944444441958333,"SELECT
+  c.MKTSEGMENT              AS segment,
+  o.ORDERPRIORITY           AS priority,
+  COUNT(*)                  AS num_orders,
+  AVG(o.TOTALPRICE)         AS avg_totalprice
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+WHERE o.ORDERSTATUS IN ('F', 'O')
+  AND c.ACCTBAL >= 5.0
+GROUP BY c.MKTSEGMENT, o.ORDERPRIORITY
+HAVING COUNT(*) >= 500.0
+   AND AVG(o.TOTALPRICE) >= 140000.0;",[],0.08569215000000001
+luna_high_baseline,complex_08,complex,5,5,True,0.6888888887166666,"SELECT
+  c.MKTSEGMENT              AS segment,
+  o.ORDERPRIORITY           AS priority,
+  COUNT(*)                  AS num_orders,
+  AVG(o.TOTALPRICE)         AS avg_totalprice
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+WHERE o.ORDERSTATUS IN ('F', 'O')
+  AND c.ACCTBAL >= 0.0
+GROUP BY c.MKTSEGMENT, o.ORDERPRIORITY
+HAVING COUNT(*) >= 300.0
+   AND AVG(o.TOTALPRICE) >= 100000.0;",[],0.020197789999999997
+luna_high_baseline,complex_08,complex,5,25,True,0.9722222219791666,"SELECT
+  c.MKTSEGMENT              AS segment,
+  o.ORDERPRIORITY           AS priority,
+  COUNT(*)                  AS num_orders,
+  AVG(o.TOTALPRICE)         AS avg_totalprice
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+WHERE o.ORDERSTATUS IN ('F', 'O')
+  AND c.ACCTBAL >= 5.0
+GROUP BY c.MKTSEGMENT, o.ORDERPRIORITY
+HAVING COUNT(*) >= 500.0
+   AND AVG(o.TOTALPRICE) >= 100000.0;",[],0.09734129999999999
+luna_low_baseline,top_k_01,top_k,1,5,False,0.0,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aeronautical Engineering', 'Aerospace Engineering', 'Medicine', 'Physics') AND ""Space Walks"" >= 2 AND ""Space Walks"" <= 10
+ORDER BY ""Space Flight (hr)"" DESC;",[],0.00349871
+luna_low_baseline,top_k_01,top_k,1,25,True,0.8333333330176768,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aeronautical Engineering', 'Aerospace Engineering', 'Medicine', 'Physics') AND ""Space Walks"" >= 8 AND ""Space Walks"" <= 9
+ORDER BY ""Space Flight (hr)"" DESC;",[],0.017670639999999998
+luna_low_baseline,top_k_01,top_k,2,5,False,0.0,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'No Major', 'Aeronautical Engineering', 'Aerospace Engineering', 'Medicine', 'Physics') AND ""Space Walks"" >= 6 AND ""Space Walks"" <= 10
+ORDER BY ""Space Flight (hr)"" DESC;",[],0.00433076
+luna_low_baseline,top_k_01,top_k,2,25,False,0.0,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'No Major', 'Aeronautical Engineering', 'Aerospace Engineering', 'Medicine', 'Physics') AND ""Space Walks"" >= 5 AND ""Space Walks"" <= 9
+ORDER BY ""Space Flight (hr)"" DESC;",[],0.0176416
+luna_low_baseline,top_k_01,top_k,3,5,False,0.0,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'No Major', 'Physics') AND ""Space Walks"" >= 0 AND ""Space Walks"" <= 9
+ORDER BY ""Space Flight (hr)"" DESC;",[],0.00394802
+luna_low_baseline,top_k_01,top_k,3,25,False,0.0,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'No Major', 'Physics') AND ""Space Walks"" >= 0 AND ""Space Walks"" <= 9
+ORDER BY ""Space Flight (hr)"" DESC;",[],0.01733409
+luna_low_baseline,top_k_01,top_k,4,5,False,0.0,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering', 'Medicine', 'Physics') AND ""Space Walks"" >= 0 AND ""Space Walks"" <= 9
+ORDER BY ""Space Flight (hr)"" DESC;",[],0.00372679
+luna_low_baseline,top_k_01,top_k,4,25,True,0.9469696966109963,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'No Major') AND ""Space Walks"" >= 8 AND ""Space Walks"" <= 9
+ORDER BY ""Space Flight (hr)"" DESC;",[],0.018415880000000003
+luna_low_baseline,top_k_01,top_k,5,5,False,0.0,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'No Major', 'Aeronautical Engineering', 'Aerospace Engineering', 'Medicine', 'Physics') AND ""Space Walks"" >= 6 AND ""Space Walks"" <= 10
+ORDER BY ""Space Flight (hr)"" DESC;",[],0.0037729
+luna_low_baseline,top_k_01,top_k,5,25,True,0.9469696966109963,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'No Major') AND ""Space Walks"" >= 8 AND ""Space Walks"" <= 9
+ORDER BY ""Space Flight (hr)"" DESC;",[],0.016860370000000003
+luna_low_baseline,top_k_02,top_k,1,5,True,0.9999999996,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'Astronautics') AND ""Space Walks"" >= 2.0 AND ""Space Walks"" <= 5.0
+ORDER BY ""Space Flight (hr)"" DESC;",[],0.0032016399999999995
+luna_low_baseline,top_k_02,top_k,1,25,True,0.9999999996,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'Astronautics') AND ""Space Walks"" >= 2.0 AND ""Space Walks"" <= 5.0
+ORDER BY ""Space Flight (hr)"" DESC;",[],0.01615805
+luna_low_baseline,top_k_02,top_k,2,5,False,0.0,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Astronautics', 'No Major', 'Aeronautical Engineering', 'Aerospace Engineering') AND ""Space Walks"" >= 0 AND ""Space Walks"" <= 5
+ORDER BY ""Space Flight (hr)"" DESC;",[],0.0030722600000000003
+luna_low_baseline,top_k_02,top_k,2,25,True,0.9999999996,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 2 AND ""Space Walks"" <= 5
+ORDER BY ""Space Flight (hr)"" DESC;",[],0.01577345
+luna_low_baseline,top_k_02,top_k,3,5,False,0.0,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautical Engineering', 'Aerospace Engineering') AND ""Space Walks"" >= 1 AND ""Space Walks"" <= 5
+ORDER BY ""Space Flight (hr)"" DESC;",[],0.00333815
+luna_low_baseline,top_k_02,top_k,3,25,True,0.9999999996,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 2 AND ""Space Walks"" <= 5
+ORDER BY ""Space Flight (hr)"" DESC;",[],0.015805709999999997
+luna_low_baseline,top_k_02,top_k,4,5,False,0.0,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Astronautics', 'No Major', 'Aeronautical Engineering', 'Aerospace Engineering') AND ""Space Walks"" >= 0 AND ""Space Walks"" <= 10
+ORDER BY ""Space Flight (hr)"" DESC;",[],0.0032075899999999997
+luna_low_baseline,top_k_02,top_k,4,25,True,0.759999999696,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'Astronautics') AND ""Space Walks"" >= 2 AND ""Space Walks"" <= 8
+ORDER BY ""Space Flight (hr)"" DESC;",[],0.0159305
+luna_low_baseline,top_k_02,top_k,5,5,False,0.0,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautical Engineering', 'Aerospace Engineering') AND ""Space Walks"" >= 0 AND ""Space Walks"" <= 10
+ORDER BY ""Space Flight (hr)"" DESC;",[],0.0033170099999999996
+luna_low_baseline,top_k_02,top_k,5,25,False,0.0,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 0 AND ""Space Walks"" <= 10
+ORDER BY ""Space Flight (hr)"" DESC;",[],0.015865459999999998
+luna_low_baseline,top_k_03,top_k,1,5,True,0.879999999648,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE', 'GL', 'FW', 'SE') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.5
+ORDER BY ""LSAT"" DESC;",[],0.004039609999999999
+luna_low_baseline,top_k_03,top_k,1,25,True,0.879999999648,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE', 'GL', 'FW', 'SE') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.5
+ORDER BY ""LSAT"" DESC;",[],0.01494072
+luna_low_baseline,top_k_03,top_k,2,5,True,0.8095238091999999,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE') AND ""UGPA"" >= 2.0 AND ""UGPA"" <= 4.0
+ORDER BY ""LSAT"" DESC;",[],0.0034516
+luna_low_baseline,top_k_03,top_k,2,25,True,0.8095238091999999,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE') AND ""UGPA"" >= 2.0 AND ""UGPA"" <= 4.0
+ORDER BY ""LSAT"" DESC;",[],0.01406736
+luna_low_baseline,top_k_03,top_k,3,5,True,0.94285714248,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 4.0
+ORDER BY ""LSAT"" DESC;",[],0.00301306
+luna_low_baseline,top_k_03,top_k,3,25,True,0.94285714248,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 4.0
+ORDER BY ""LSAT"" DESC;",[],0.014634800000000002
+luna_low_baseline,top_k_03,top_k,4,5,True,0.93333333296,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE') AND ""UGPA"" >= 2.5 AND ""UGPA"" <= 3.5
+ORDER BY ""LSAT"" DESC;",[],0.0033946899999999997
+luna_low_baseline,top_k_03,top_k,4,25,True,0.9999999996,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'GL') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.5
+ORDER BY ""LSAT"" DESC;",[],0.013806249999999999
+luna_low_baseline,top_k_03,top_k,5,5,True,0.879999999648,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE', 'GL', 'FW', 'SE') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.5
+ORDER BY ""LSAT"" DESC;",[],0.00331774
+luna_low_baseline,top_k_03,top_k,5,25,True,0.9999999996,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.5
+ORDER BY ""LSAT"" DESC;",[],0.00588112
+luna_low_baseline,top_k_04,top_k,1,5,False,0.0,"SELECT * FROM df
+WHERE ""region_first"" IN ('GL', 'MS', 'NE', 'NG', 'SE', 'Mt', 'FW', 'SC', 'MW', 'NW', 'PO') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 4.0
+ORDER BY ""LSAT"" DESC;",[],0.01016882
+luna_low_baseline,top_k_04,top_k,1,25,True,0.8417508414674238,"SELECT * FROM df
+WHERE ""region_first"" IN ('MS', 'Mt') AND ""UGPA"" >= 3.3 AND ""UGPA"" <= 3.9
+ORDER BY ""LSAT"" DESC;",[],0.029119
+luna_low_baseline,top_k_04,top_k,2,5,True,0.8025083779957491,"SELECT * FROM df
+WHERE ""region_first"" IN ('MS', 'Mt') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 4.0
+ORDER BY ""LSAT"" DESC;",[],0.005056540000000001
+luna_low_baseline,top_k_04,top_k,2,25,True,0.8025083779957491,"SELECT * FROM df
+WHERE ""region_first"" IN ('MS', 'Mt') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 4.0
+ORDER BY ""LSAT"" DESC;",[],0.02679737
+luna_low_baseline,top_k_04,top_k,3,5,False,0.0,"SELECT * FROM df
+WHERE ""region_first"" IN ('GL', 'MS', 'NE', 'NG', 'SE', 'Mt', 'FW', 'SC', 'MW', 'NW', 'PO') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 4.0
+ORDER BY ""LSAT"" DESC;",[],0.0047468
+luna_low_baseline,top_k_04,top_k,3,25,True,0.8417508414674238,"SELECT * FROM df
+WHERE ""region_first"" IN ('MS', 'Mt') AND ""UGPA"" >= 3.3 AND ""UGPA"" <= 3.9
+ORDER BY ""LSAT"" DESC;",[],0.019785100000000003
+luna_low_baseline,top_k_04,top_k,4,5,False,0.0,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt', 'GL') AND ""UGPA"" >= 3.3 AND ""UGPA"" <= 4.0
+ORDER BY ""LSAT"" DESC;",[],0.00510276
+luna_low_baseline,top_k_04,top_k,4,25,True,0.8315478009647884,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt', 'MS') AND ""UGPA"" >= 3.2 AND ""UGPA"" <= 3.9
+ORDER BY ""LSAT"" DESC;",[],0.026230989999999996
+luna_low_baseline,top_k_04,top_k,5,5,False,0.0,"SELECT * FROM df
+WHERE ""region_first"" IN ('GL', 'MS', 'NE', 'NG', 'SE', 'Mt', 'FW', 'SC', 'MW', 'NW', 'PO') AND ""UGPA"" >= 0.0 AND ""UGPA"" <= 4.0
+ORDER BY ""LSAT"" DESC;",[],0.00487938
+luna_low_baseline,top_k_04,top_k,5,25,False,0.0,"SELECT * FROM df
+WHERE ""region_first"" IN ('GL', 'MS', 'NE', 'NG', 'SE', 'Mt', 'FW', 'SC', 'MW', 'NW', 'PO') AND ""UGPA"" >= 0.0 AND ""UGPA"" <= 4.0
+ORDER BY ""LSAT"" DESC;",[],0.00487938
+luna_low_baseline,top_k_05,top_k,1,5,True,0.5434782605741966,"SELECT * FROM df
+WHERE ""AGE16X"" >= 12.0 AND ""FAMS1231"" >= 10.0
+ORDER BY ""OBTOTV16"" DESC;",[],0.00360699
+luna_low_baseline,top_k_05,top_k,1,25,True,0.8695652169187146,"SELECT * FROM df
+WHERE ""AGE16X"" >= 12.0 AND ""FAMS1231"" >= 3.0
+ORDER BY ""OBTOTV16"" DESC;",[],0.015957950000000002
+luna_low_baseline,top_k_05,top_k,2,5,True,0.7608695648038751,"SELECT * FROM df
+WHERE ""AGE16X"" >= 12.0 AND ""FAMS1231"" >= 2.0
+ORDER BY ""OBTOTV16"" DESC;",[],0.0026994799999999998
+luna_low_baseline,top_k_05,top_k,2,25,True,0.9782608690335538,"SELECT * FROM df
+WHERE ""AGE16X"" >= 12.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC;",[],0.014167579999999999
+luna_low_baseline,top_k_05,top_k,3,5,True,0.9782608690335538,"SELECT * FROM df
+WHERE ""AGE16X"" >= 12.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC;",[],0.00254734
+luna_low_baseline,top_k_05,top_k,3,25,True,0.9782608690335538,"SELECT * FROM df
+WHERE ""AGE16X"" >= 12.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC;",[],0.0148903
+luna_low_baseline,top_k_05,top_k,4,5,True,0.8695652169187146,"SELECT * FROM df
+WHERE ""AGE16X"" >= 12.0 AND ""FAMS1231"" >= 3.0
+ORDER BY ""OBTOTV16"" DESC;",[],0.00303092
+luna_low_baseline,top_k_05,top_k,4,25,True,0.9782608690335538,"SELECT * FROM df
+WHERE ""AGE16X"" >= 12.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC;",[],0.01532708
+luna_low_baseline,top_k_05,top_k,5,5,True,0.9782608690335538,"SELECT * FROM df
+WHERE ""AGE16X"" >= 12.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC;",[],0.00265613
+luna_low_baseline,top_k_05,top_k,5,25,True,0.9782608690335538,"SELECT * FROM df
+WHERE ""AGE16X"" >= 12.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC;",[],0.013589720000000001
+luna_low_baseline,top_k_06,top_k,1,5,False,0.0,"SELECT * FROM df
+WHERE ""AGE16X"" >= 0 AND ""FAMS1231"" >= 0
+ORDER BY ""OBTOTV16"" DESC;",[],0.00314426
+luna_low_baseline,top_k_06,top_k,1,25,True,0.9020618552051227,"SELECT * FROM df
+WHERE ""AGE16X"" >= 52 AND ""FAMS1231"" >= 5
+ORDER BY ""OBTOTV16"" DESC;",[],0.013803490000000002
+luna_low_baseline,top_k_06,top_k,2,5,False,0.0,"SELECT * FROM df
+WHERE ""AGE16X"" >= 0 AND ""FAMS1231"" >= 0
+ORDER BY ""OBTOTV16"" DESC;",[],0.00231892
+luna_low_baseline,top_k_06,top_k,2,25,True,0.8822363199258894,"SELECT * FROM df
+WHERE ""AGE16X"" >= 50 AND ""FAMS1231"" >= 5
+ORDER BY ""OBTOTV16"" DESC;",[],0.013236780000000002
+luna_low_baseline,top_k_06,top_k,3,5,False,0.0,"SELECT * FROM df
+WHERE ""AGE16X"" >= 0 AND ""FAMS1231"" >= 0
+ORDER BY ""OBTOTV16"" DESC;",[],0.0019992599999999997
+luna_low_baseline,top_k_06,top_k,3,25,True,0.9020618552051227,"SELECT * FROM df
+WHERE ""AGE16X"" >= 52 AND ""FAMS1231"" >= 5
+ORDER BY ""OBTOTV16"" DESC;",[],0.012736739999999998
+luna_low_baseline,top_k_06,top_k,4,5,False,0.0,"SELECT * FROM df
+WHERE ""AGE16X"" >= 0.0 AND ""FAMS1231"" >= 0.0
+ORDER BY ""OBTOTV16"" DESC;",[],0.0020074900000000002
+luna_low_baseline,top_k_06,top_k,4,25,True,0.892149087565506,"SELECT * FROM df
+WHERE ""AGE16X"" >= 51.0 AND ""FAMS1231"" >= 5.0
+ORDER BY ""OBTOTV16"" DESC;",[],0.013299789999999999
+luna_low_baseline,top_k_06,top_k,5,5,False,0.0,"SELECT * FROM df
+WHERE ""AGE16X"" >= 0 AND ""FAMS1231"" >= 0
+ORDER BY ""OBTOTV16"" DESC;",[],0.0027515499999999997
+luna_low_baseline,top_k_06,top_k,5,25,True,0.9020618552051227,"SELECT * FROM df
+WHERE ""AGE16X"" >= 52 AND ""FAMS1231"" >= 5
+ORDER BY ""OBTOTV16"" DESC;",[],0.012770209999999999
+luna_low_baseline,top_k_07,top_k,1,5,True,0.7534246572762245,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'MIDDLE EAST', 'EUROPE', 'AMERICA', 'ASIA') AND ""QUANTITY"" >= 10 AND ""QUANTITY"" <= 25
+ORDER BY ""REVENUE1"" DESC;",[],0.0039033999999999996
+luna_low_baseline,top_k_07,top_k,1,25,True,0.7990867577172076,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'MIDDLE EAST', 'AMERICA') AND ""QUANTITY"" >= 10 AND ""QUANTITY"" <= 25
+ORDER BY ""REVENUE1"" DESC;",[],0.015694419999999997
+luna_low_baseline,top_k_07,top_k,2,5,True,0.6849315066147494,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'MIDDLE EAST', 'EUROPE', 'AMERICA', 'ASIA') AND ""QUANTITY"" >= 10 AND ""QUANTITY"" <= 20
+ORDER BY ""REVENUE1"" DESC;",[],0.00344066
+luna_low_baseline,top_k_07,top_k,2,25,True,0.7534246572762245,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'MIDDLE EAST', 'EUROPE', 'AMERICA', 'ASIA') AND ""QUANTITY"" >= 10 AND ""QUANTITY"" <= 25
+ORDER BY ""REVENUE1"" DESC;",[],0.01666663
+luna_low_baseline,top_k_07,top_k,3,5,True,0.7990867577172076,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST', 'EUROPE', 'AMERICA') AND ""QUANTITY"" >= 10.0 AND ""QUANTITY"" <= 25.0
+ORDER BY ""REVENUE1"" DESC;",[],0.0031169299999999995
+luna_low_baseline,top_k_07,top_k,3,25,True,0.8561643832684368,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST', 'AMERICA') AND ""QUANTITY"" >= 10.0 AND ""QUANTITY"" <= 25.0
+ORDER BY ""REVENUE1"" DESC;",[],0.01684642
+luna_low_baseline,top_k_07,top_k,4,5,True,0.7534246572762245,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'MIDDLE EAST', 'EUROPE', 'AMERICA', 'ASIA') AND ""QUANTITY"" >= 10 AND ""QUANTITY"" <= 25
+ORDER BY ""REVENUE1"" DESC;",[],0.0035367199999999997
+luna_low_baseline,top_k_07,top_k,4,25,True,0.8561643832684368,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST', 'AMERICA') AND ""QUANTITY"" >= 10 AND ""QUANTITY"" <= 25
+ORDER BY ""REVENUE1"" DESC;",[],0.01638926
+luna_low_baseline,top_k_07,top_k,5,5,True,0.5821917806225371,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'MIDDLE EAST', 'EUROPE', 'AMERICA', 'ASIA') AND ""QUANTITY"" >= 5.0 AND ""QUANTITY"" <= 25.0
+ORDER BY ""REVENUE1"" DESC;",[],0.00372378
+luna_low_baseline,top_k_07,top_k,5,25,True,0.7876712326069618,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'MIDDLE EAST') AND ""QUANTITY"" >= 10.0 AND ""QUANTITY"" <= 30.0
+ORDER BY ""REVENUE1"" DESC;",[],0.01784796
+luna_low_baseline,top_k_08,top_k,1,5,True,0.4395604394067471,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'MIDDLE EAST', 'EUROPE', 'AMERICA', 'ASIA')
+AND ""QUANTITY"" >= 1.0 AND ""QUANTITY"" <= 8.0
+ORDER BY ""REVENUE1"" DESC;",[],0.0043981
+luna_low_baseline,top_k_08,top_k,1,25,True,0.8741258738202358,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AMERICA', 'ASIA')
+AND ""QUANTITY"" >= 5.0 AND ""QUANTITY"" <= 7.0
+ORDER BY ""REVENUE1"" DESC;",[],0.01689433
+luna_low_baseline,top_k_08,top_k,2,5,True,0.7192807190292224,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'MIDDLE EAST', 'EUROPE', 'AMERICA', 'ASIA')
+AND ""QUANTITY"" >= 5.0 AND ""QUANTITY"" <= 8.0
+ORDER BY ""REVENUE1"" DESC;",[],0.00302217
+luna_low_baseline,top_k_08,top_k,2,25,True,0.8741258738202358,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA', 'MIDDLE EAST')
+AND ""QUANTITY"" >= 5.0 AND ""QUANTITY"" <= 7.0
+ORDER BY ""REVENUE1"" DESC;",[],0.015895509999999998
+luna_low_baseline,top_k_08,top_k,3,5,True,0.7192807190292224,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'MIDDLE EAST', 'EUROPE', 'AMERICA', 'ASIA')
+AND ""QUANTITY"" >= 5 AND ""QUANTITY"" <= 8
+ORDER BY ""REVENUE1"" DESC;",[],0.00344232
+luna_low_baseline,top_k_08,top_k,3,25,True,0.8741258738202358,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA', 'EUROPE')
+AND ""QUANTITY"" >= 5 AND ""QUANTITY"" <= 7
+ORDER BY ""REVENUE1"" DESC;",[],0.015687990000000002
+luna_low_baseline,top_k_08,top_k,4,5,True,0.0,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'EUROPE', 'AMERICA', 'ASIA')
+AND ""QUANTITY"" >= 1 AND ""QUANTITY"" <= 50
+ORDER BY ""REVENUE1"" DESC;",[],0.00375434
+luna_low_baseline,top_k_08,top_k,4,25,True,0.8741258738202358,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA', 'EUROPE')
+AND ""QUANTITY"" >= 5 AND ""QUANTITY"" <= 7
+ORDER BY ""REVENUE1"" DESC;",[],0.01602027
+luna_low_baseline,top_k_08,top_k,5,5,True,0.6493506491236037,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'MIDDLE EAST', 'EUROPE', 'AMERICA', 'ASIA')
+AND ""QUANTITY"" >= 4.0 AND ""QUANTITY"" <= 8.0
+ORDER BY ""REVENUE1"" DESC;",[],0.0034077599999999993
+luna_low_baseline,top_k_08,top_k,5,25,True,0.7192807190292224,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'MIDDLE EAST', 'EUROPE', 'AMERICA', 'ASIA')
+AND ""QUANTITY"" >= 5.0 AND ""QUANTITY"" <= 8.0
+ORDER BY ""REVENUE1"" DESC;",[],0.01719198
+luna_low_baseline,diversity_01,diversity,1,5,True,0.9999999989473685,"SELECT * FROM df
+WHERE ""income"" >= 170.0 AND ""num_children"" >= 3 AND ""county"" IN ('county2','county3');",[],0.0033081499999999997
+luna_low_baseline,diversity_01,diversity,1,25,True,0.9999999989473685,"SELECT * FROM df
+WHERE ""income"" >= 170.0 AND ""num_children"" >= 3 AND ""county"" IN ('county2','county3');",[],0.01502065
+luna_low_baseline,diversity_01,diversity,2,5,True,0.9999999989473685,"SELECT * FROM df
+WHERE ""income"" >= 170.0 AND ""num_children"" >= 3 AND ""county"" IN ('county2','county3');",[],0.00291398
+luna_low_baseline,diversity_01,diversity,2,25,True,0.9999999989473685,"SELECT * FROM df
+WHERE ""income"" >= 170.0 AND ""num_children"" >= 3 AND ""county"" IN ('county2','county3');",[],0.014912710000000003
+luna_low_baseline,diversity_01,diversity,3,5,True,0.9999999989473685,"SELECT * FROM df
+WHERE ""income"" >= 170.0 AND ""num_children"" >= 3 AND ""county"" IN ('county2','county3');",[],0.00303751
+luna_low_baseline,diversity_01,diversity,3,25,True,0.9999999989473685,"SELECT * FROM df
+WHERE ""income"" >= 170.0 AND ""num_children"" >= 3 AND ""county"" IN ('county2','county3');",[],0.016816719999999997
+luna_low_baseline,diversity_01,diversity,4,5,True,0.9999999989473685,"SELECT * FROM df
+WHERE ""income"" >= 170.0 AND ""num_children"" >= 3 AND ""county"" IN ('county2','county3');",[],0.00315935
+luna_low_baseline,diversity_01,diversity,4,25,True,0.9999999989473685,"SELECT * FROM df
+WHERE ""income"" >= 170.0 AND ""num_children"" >= 3 AND ""county"" IN ('county2','county3');",[],0.01636954
+luna_low_baseline,diversity_01,diversity,5,5,True,0.9999999989473685,"SELECT * FROM df
+WHERE ""income"" >= 170.0 AND ""num_children"" >= 3 AND ""county"" IN ('county2','county3');",[],0.00319312
+luna_low_baseline,diversity_01,diversity,5,25,True,0.9999999989473685,"SELECT * FROM df
+WHERE ""income"" >= 170.0 AND ""num_children"" >= 3 AND ""county"" IN ('county2','county3');",[],0.015367339999999998
+luna_low_baseline,diversity_02,diversity,1,5,True,0.9565217380907373,"SELECT * FROM df
+WHERE ""income"" <= 160.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",[],0.00357237
+luna_low_baseline,diversity_02,diversity,1,25,True,0.9661835738290274,"SELECT * FROM df
+WHERE ""income"" <= 250.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",[],0.017256229999999997
+luna_low_baseline,diversity_02,diversity,2,5,True,0.9565217380907373,"SELECT * FROM df
+WHERE ""income"" <= 160.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",[],0.00269524
+luna_low_baseline,diversity_02,diversity,2,25,True,0.9661835738290274,"SELECT * FROM df
+WHERE ""income"" <= 250.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",[],0.016058049999999997
+luna_low_baseline,diversity_02,diversity,3,5,True,0.9565217380907373,"SELECT * FROM df
+WHERE ""income"" <= 160.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",[],0.00277285
+luna_low_baseline,diversity_02,diversity,3,25,True,0.9661835738290274,"SELECT * FROM df
+WHERE ""income"" <= 250.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",[],0.0162268
+luna_low_baseline,diversity_02,diversity,4,5,True,0.9565217380907373,"SELECT * FROM df
+WHERE ""income"" <= 160.0 AND ""complications"" >= 4.0 AND ""num_children"" >= 3.0;",[],0.00376739
+luna_low_baseline,diversity_02,diversity,4,25,True,0.9661835738290274,"SELECT * FROM df
+WHERE ""income"" <= 250.0 AND ""complications"" >= 4.0 AND ""num_children"" >= 4.0;",[],0.017807649999999998
+luna_low_baseline,diversity_02,diversity,5,5,True,0.9057971004647133,"SELECT * FROM df
+WHERE ""income"" <= 250.0 AND ""complications"" >= 6.0 AND ""num_children"" >= 3.0;",[],0.0029593799999999997
+luna_low_baseline,diversity_02,diversity,5,25,True,0.9239130424740075,"SELECT * FROM df
+WHERE ""income"" <= 200.0 AND ""complications"" >= 5.0 AND ""num_children"" >= 3.0;",[],0.016909439999999998
+luna_low_baseline,diversity_03,diversity,1,5,True,0.965513911022189,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 40.0 AND ""education_num"" >= 12.0 
+AND ""workclass"" IN ('Local_gov');",[],0.00560971
+luna_low_baseline,diversity_03,diversity,1,25,True,0.965513911022189,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 40.0 AND ""education_num"" >= 12.0 
+AND ""workclass"" IN ('Local_gov');",[],0.0217259
+luna_low_baseline,diversity_03,diversity,2,5,True,0.965513911022189,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 40.0 AND ""education_num"" >= 12.0 
+AND ""workclass"" IN ('Local_gov');",[],0.00403248
+luna_low_baseline,diversity_03,diversity,2,25,True,0.965513911022189,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 40.0 AND ""education_num"" >= 12.0 
+AND ""workclass"" IN ('Local_gov');",[],0.019863780000000004
+luna_low_baseline,diversity_03,diversity,3,5,False,0.0,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 41.0 AND ""education_num"" >= 10.0 
+AND ""workclass"" IN ('Local_gov');",[],0.00305035
+luna_low_baseline,diversity_03,diversity,3,25,True,0.965513911022189,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 40.0 AND ""education_num"" >= 12.0 
+AND ""workclass"" IN ('Local_gov');",[],0.018994350000000004
+luna_low_baseline,diversity_03,diversity,4,5,True,0.965513911022189,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 40.0 AND ""education_num"" >= 12.0 
+AND ""workclass"" IN ('Local_gov');",[],0.004146459999999999
+luna_low_baseline,diversity_03,diversity,4,25,True,0.965513911022189,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 40.0 AND ""education_num"" >= 12.0 
+AND ""workclass"" IN ('Local_gov');",[],0.02024202
+luna_low_baseline,diversity_03,diversity,5,5,True,0.965513911022189,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 40.0 AND ""education_num"" >= 12.0
+AND ""workclass"" IN ('Local_gov');",[],0.00405205
+luna_low_baseline,diversity_03,diversity,5,25,True,0.965513911022189,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 40.0 AND ""education_num"" >= 12.0
+AND ""workclass"" IN ('Local_gov');",[],0.019261819999999995
+luna_low_baseline,diversity_04,diversity,1,5,True,1.0,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 25.0 AND ""education_num"" >= 10.0 
+AND ""workclass"" IN ('Local_gov','State_gov','Federal_gov');",[],0.0052004
+luna_low_baseline,diversity_04,diversity,1,25,True,1.0,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 25.0 AND ""education_num"" >= 10.0 
+AND ""workclass"" IN ('Local_gov','State_gov','Federal_gov');",[],0.021415240000000006
+luna_low_baseline,diversity_04,diversity,2,5,False,0.0,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 20.0 AND ""education_num"" >= 11.0 
+AND ""workclass"" IN ('Local_gov','State_gov','Federal_gov');",[],0.00484933
+luna_low_baseline,diversity_04,diversity,2,25,True,1.0,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 25.0 AND ""education_num"" >= 10.0 
+AND ""workclass"" IN ('Local_gov','State_gov','Federal_gov');",[],0.018105649999999997
+luna_low_baseline,diversity_04,diversity,3,5,True,1.0,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 25.0 AND ""education_num"" >= 10.0
+AND ""workclass"" IN ('Local_gov','State_gov','Federal_gov');",[],0.00551483
+luna_low_baseline,diversity_04,diversity,3,25,True,1.0,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 25.0 AND ""education_num"" >= 10.0
+AND ""workclass"" IN ('Local_gov','State_gov','Federal_gov');",[],0.02036033
+luna_low_baseline,diversity_04,diversity,4,5,False,0.0,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 25.0 AND ""education_num"" >= 12.0 
+AND ""workclass"" IN ('Local_gov','State_gov','Federal_gov','Private');",[],0.0051975300000000006
+luna_low_baseline,diversity_04,diversity,4,25,True,1.0,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 25.0 AND ""education_num"" >= 10.0 
+AND ""workclass"" IN ('Local_gov','State_gov','Federal_gov');",[],0.02422688
+luna_low_baseline,diversity_04,diversity,5,5,True,1.0,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 25.0 AND ""education_num"" >= 10.0 
+AND ""workclass"" IN ('Local_gov','State_gov','Federal_gov');",[],0.00533971
+luna_low_baseline,diversity_04,diversity,5,25,True,1.0,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 25.0 AND ""education_num"" >= 10.0 
+AND ""workclass"" IN ('Local_gov','State_gov','Federal_gov');",[],0.019788989999999996
+luna_low_baseline,diversity_05,diversity,1,5,True,1.0,"SELECT * FROM df
+WHERE ""age"" >= 32.0 AND ""decile_score"" >= 5.0 AND ""c_charge_degree"" IN ('O','M');",[],0.00506216
+luna_low_baseline,diversity_05,diversity,1,25,True,1.0,"SELECT * FROM df
+WHERE ""age"" >= 32.0 AND ""decile_score"" >= 5.0 AND ""c_charge_degree"" IN ('O','M');",[],0.018083430000000005
+luna_low_baseline,diversity_05,diversity,2,5,False,0.0,"SELECT * FROM df
+WHERE ""age"" >= 34.0 AND ""decile_score"" >= 4.0 AND ""c_charge_degree"" IN ('O','M');",[],0.0037064499999999996
+luna_low_baseline,diversity_05,diversity,2,25,True,0.9107142879910715,"SELECT * FROM df
+WHERE ""age"" >= 38.0 AND ""decile_score"" >= 3.0 AND ""c_charge_degree"" IN ('O','M');",[],0.01903503
+luna_low_baseline,diversity_05,diversity,3,5,False,0.0,"SELECT * FROM df
+WHERE ""age"" >= 30.0 AND ""decile_score"" >= 5.0 AND ""c_charge_degree"" IN ('O','M');",[],0.00393669
+luna_low_baseline,diversity_05,diversity,3,25,True,1.0,"SELECT * FROM df
+WHERE ""age"" >= 32.0 AND ""decile_score"" >= 5.0 AND ""c_charge_degree"" IN ('O','M');",[],0.018741749999999995
+luna_low_baseline,diversity_05,diversity,4,5,True,0.9017857165401787,"SELECT * FROM df
+WHERE ""age"" >= 29.0 AND ""decile_score"" >= 6.0 AND ""c_charge_degree"" IN ('O','M');",[],0.00439074
+luna_low_baseline,diversity_05,diversity,4,25,True,0.9017857165401787,"SELECT * FROM df
+WHERE ""age"" >= 29.0 AND ""decile_score"" >= 6.0 AND ""c_charge_degree"" IN ('O','M');",[],0.018903519999999997
+luna_low_baseline,diversity_05,diversity,5,5,False,0.0,"SELECT * FROM df
+WHERE ""age"" >= 30.0 AND ""decile_score"" >= 5.0 AND ""c_charge_degree"" IN ('O','M');",[],0.00417719
+luna_low_baseline,diversity_05,diversity,5,25,True,1.0,"SELECT * FROM df
+WHERE ""age"" >= 32.0 AND ""decile_score"" >= 5.0 AND ""c_charge_degree"" IN ('O','M');",[],0.019647900000000006
+luna_low_baseline,diversity_06,diversity,1,5,True,0.8771929815327795,"SELECT * FROM df
+WHERE ""age"" >= 38.0 AND ""decile_score"" >= 2.0 AND ""c_charge_degree"" IN ('M');",[],0.0047675899999999995
+luna_low_baseline,diversity_06,diversity,1,25,True,0.9279778383583613,"SELECT * FROM df
+WHERE ""age"" >= 34.0 AND ""decile_score"" >= 3.0 AND ""c_charge_degree"" IN ('M');",[],0.019487320000000002
+luna_low_baseline,diversity_06,diversity,2,5,True,0.9787626951839433,"SELECT * FROM df
+WHERE ""age"" >= 30.0 AND ""decile_score"" >= 4.0 AND ""c_charge_degree"" IN ('M');",[],0.0037530499999999995
+luna_low_baseline,diversity_06,diversity,2,25,True,0.9787626951839433,"SELECT * FROM df
+WHERE ""age"" >= 30.0 AND ""decile_score"" >= 4.0 AND ""c_charge_degree"" IN ('M');",[],0.01718536
+luna_low_baseline,diversity_06,diversity,3,5,True,0.9787626951839433,"SELECT * FROM df
+WHERE ""age"" >= 30.0 AND ""decile_score"" >= 4.0 AND ""c_charge_degree"" IN ('M');",[],0.00298871
+luna_low_baseline,diversity_06,diversity,3,25,True,0.9787626951839433,"SELECT * FROM df
+WHERE ""age"" >= 30.0 AND ""decile_score"" >= 4.0 AND ""c_charge_degree"" IN ('M');",[],0.015596849999999999
+luna_low_baseline,diversity_06,diversity,4,5,True,0.9787626951839433,"SELECT * FROM df
+WHERE ""age"" >= 30.0 AND ""decile_score"" >= 4.0 AND ""c_charge_degree"" IN ('M');",[],0.0038723700000000004
+luna_low_baseline,diversity_06,diversity,4,25,True,0.9787626951839433,"SELECT * FROM df
+WHERE ""age"" >= 30.0 AND ""decile_score"" >= 4.0 AND ""c_charge_degree"" IN ('M');",[],0.018186019999999997
+luna_low_baseline,diversity_06,diversity,5,5,False,0.0,"SELECT * FROM df
+WHERE ""age"" >= 18.0 AND ""decile_score"" >= 6.0 AND ""c_charge_degree"" IN ('M');",[],0.00380993
+luna_low_baseline,diversity_06,diversity,5,25,False,0.0,"SELECT * FROM df
+WHERE ""age"" >= 26.0 AND ""decile_score"" >= 5.0 AND ""c_charge_degree"" IN ('M');",[],0.016647519999999996
+luna_low_baseline,diversity_07,diversity,1,5,False,0.0,"SELECT * FROM df
+WHERE ""math_score"" >= 50.0 AND ""writing_score"" >= 60.0 
+AND ""parental_level_of_education"" IN ('bachelors_degree', 'some_college', 'masters_degree', 'associates_degree', 'high_school', 'some_high_school');",[],0.00416917
+luna_low_baseline,diversity_07,diversity,1,25,False,0.0,"SELECT * FROM df
+WHERE ""math_score"" >= 40.0 AND ""writing_score"" >= 65.0
+AND ""parental_level_of_education"" IN ('bachelors_degree', 'some_college', 'masters_degree', 'associates_degree', 'high_school', 'some_high_school');",[],0.019694710000000004
+luna_low_baseline,diversity_07,diversity,2,5,False,0.0,"SELECT * FROM df
+WHERE ""math_score"" >= 50.0 AND ""writing_score"" >= 60.0 
+AND ""parental_level_of_education"" IN ('bachelors_degree', 'some_college', 'masters_degree', 'associates_degree', 'high_school', 'some_high_school');",[],0.00438152
+luna_low_baseline,diversity_07,diversity,2,25,False,0.0,"SELECT * FROM df
+WHERE ""math_score"" >= 0.0 AND ""writing_score"" >= 65.0 
+AND ""parental_level_of_education"" IN ('bachelors_degree', 'some_college', 'masters_degree', 'associates_degree', 'high_school', 'some_high_school');",[],0.02022863
+luna_low_baseline,diversity_07,diversity,3,5,False,0.0,"SELECT * FROM df
+WHERE ""math_score"" >= 50.0 AND ""writing_score"" >= 60.0 
+AND ""parental_level_of_education"" IN ('bachelors_degree', 'some_college', 'masters_degree', 'associates_degree', 'high_school', 'some_high_school');",[],0.00401468
+luna_low_baseline,diversity_07,diversity,3,25,False,0.0,"SELECT * FROM df
+WHERE ""math_score"" >= 55.0 AND ""writing_score"" >= 70.0
+AND ""parental_level_of_education"" IN ('bachelors_degree', 'some_college', 'masters_degree', 'associates_degree', 'high_school', 'some_high_school');",[],0.0200523
+luna_low_baseline,diversity_07,diversity,4,5,False,0.0,"SELECT * FROM df
+WHERE ""math_score"" >= 50.0 AND ""writing_score"" >= 60.0
+AND ""parental_level_of_education"" IN ('bachelors_degree', 'some_college', 'masters_degree', 'associates_degree', 'high_school', 'some_high_school');",[],0.00400901
+luna_low_baseline,diversity_07,diversity,4,25,False,0.0,"SELECT * FROM df
+WHERE ""math_score"" >= 70.0 AND ""writing_score"" >= 65.0
+AND ""parental_level_of_education"" IN ('bachelors_degree', 'some_college', 'masters_degree', 'associates_degree', 'high_school', 'some_high_school');",[],0.020342540000000003
+luna_low_baseline,diversity_07,diversity,5,5,False,0.0,"SELECT * FROM df
+WHERE ""math_score"" >= 50.0 AND ""writing_score"" >= 60.0
+AND ""parental_level_of_education"" IN ('bachelors_degree', 'some_college', 'masters_degree', 'associates_degree');",[],0.00439015
+luna_low_baseline,diversity_07,diversity,5,25,False,0.0,"SELECT * FROM df
+WHERE ""math_score"" >= 50.0 AND ""writing_score"" >= 60.0
+AND ""parental_level_of_education"" IN ('bachelors_degree', 'some_college', 'masters_degree', 'associates_degree');",[],0.02005483
+luna_low_baseline,diversity_08,diversity,1,5,False,0.0,"SELECT * FROM df WHERE ""math_score"" >= 60.0 AND ""parental_level_of_education"" IN ('bachelors_degree', 'some_college', 'masters_degree', 'associates_degree', 'high_school', 'some_high_school');",[],0.00496464
+luna_low_baseline,diversity_08,diversity,1,25,True,0.9333333320888889,"SELECT * FROM df WHERE ""math_score"" >= 60.0 AND ""parental_level_of_education"" IN ('some_college', 'masters_degree', 'associates_degree', 'high_school', 'some_high_school');",[],0.0195858
+luna_low_baseline,diversity_08,diversity,2,5,True,0.9999999986666667,"SELECT * FROM df WHERE ""math_score"" >= 50.0 AND ""parental_level_of_education"" IN ('associates_degree', 'high_school', 'some_high_school');",[],0.00376704
+luna_low_baseline,diversity_08,diversity,2,25,True,0.9999999986666667,"SELECT * FROM df WHERE ""math_score"" >= 50.0 AND ""parental_level_of_education"" IN ('associates_degree', 'high_school', 'some_high_school');",[],0.019643030000000006
+luna_low_baseline,diversity_08,diversity,3,5,True,0.9333333320888889,"SELECT * FROM df WHERE ""math_score"" >= 60.0 AND ""parental_level_of_education"" IN ('some_college', 'masters_degree', 'associates_degree', 'high_school', 'some_high_school');",[],0.00449196
+luna_low_baseline,diversity_08,diversity,3,25,True,0.9999999986666667,"SELECT * FROM df WHERE ""math_score"" >= 60.0 AND ""parental_level_of_education"" IN ('some_college', 'associates_degree', 'high_school', 'some_high_school');",[],0.017248879999999998
+luna_low_baseline,diversity_08,diversity,4,5,False,0.0,"SELECT * FROM df WHERE ""math_score"" >= 65.0 AND ""parental_level_of_education"" IN ('bachelors_degree', 'some_college', 'masters_degree', 'associates_degree', 'high_school', 'some_high_school');",[],0.004515829999999999
+luna_low_baseline,diversity_08,diversity,4,25,True,0.9999999986666667,"SELECT * FROM df WHERE ""math_score"" >= 60.0 AND ""parental_level_of_education"" IN ('some_college', 'associates_degree', 'high_school', 'some_high_school');",[],0.019118930000000003
+luna_low_baseline,diversity_08,diversity,5,5,True,0.9999999986666667,"SELECT * FROM df WHERE ""math_score"" >= 50.0 AND ""parental_level_of_education"" IN ('associates_degree', 'high_school', 'some_college');",[],0.00411826
+luna_low_baseline,diversity_08,diversity,5,25,True,0.9999999986666667,"SELECT * FROM df WHERE ""math_score"" >= 50.0 AND ""parental_level_of_education"" IN ('associates_degree', 'high_school', 'some_college');",[],0.01990642
+luna_low_baseline,range_01,range,1,5,False,0.0,"SELECT * FROM df
+WHERE ""ANNUAL"" > 50000.0 AND ""ANNUAL"" < 87045.38;",[],0.0035594499999999996
+luna_low_baseline,range_01,range,1,25,False,0.0,"SELECT * FROM df
+WHERE ""ANNUAL"" > 50000.0 AND ""ANNUAL"" < 87045.38;",[],0.016030239999999998
+luna_low_baseline,range_01,range,2,5,False,0.0,"SELECT * FROM df
+WHERE ""ANNUAL"" > 49040.54 AND ""ANNUAL"" < 125000.0;",[],0.0035224399999999995
+luna_low_baseline,range_01,range,2,25,False,0.0,"SELECT * FROM df
+WHERE ""ANNUAL"" > 49040.54 AND ""ANNUAL"" < 125000.0;",[],0.01567316
+luna_low_baseline,range_01,range,3,5,False,0.0,"SELECT * FROM df
+WHERE ""ANNUAL"" > 50000 AND ""ANNUAL"" < 125000;",[],0.00260426
+luna_low_baseline,range_01,range,3,25,False,0.0,"SELECT * FROM df
+WHERE ""ANNUAL"" > 50000.0 AND ""ANNUAL"" < 52627.7;",[],0.012433719999999997
+luna_low_baseline,range_01,range,4,5,False,0.0,"SELECT * FROM df
+WHERE ""ANNUAL"" > 50000.0 AND ""ANNUAL"" < 87045.38;",[],0.0031732099999999997
+luna_low_baseline,range_01,range,4,25,True,0.6844479020161702,"SELECT * FROM df
+WHERE ""ANNUAL"" > 44566.7 AND ""ANNUAL"" < 87045.38;",[],0.0150014
+luna_low_baseline,range_01,range,5,5,False,0.0,"SELECT * FROM df
+WHERE ""ANNUAL"" > 52678.7 AND ""ANNUAL"" < 125000.0;",[],0.00314938
+luna_low_baseline,range_01,range,5,25,False,0.0,"SELECT * FROM df
+WHERE ""ANNUAL"" > 52678.7 AND ""ANNUAL"" < 125000.0;",[],0.0151323
+luna_low_baseline,range_02,range,1,5,False,0.0,"SELECT * FROM df
+WHERE ""ANNUAL"" > 93176.9 AND ""ANNUAL"" < 125999.9;","[""ANNUAL <""]",0.0033216699999999997
+luna_low_baseline,range_02,range,1,25,True,0.7180633855462535,"SELECT * FROM df
+WHERE ""ANNUAL"" > 93176.9 AND ""ANNUAL"" < 140000.0;",[],0.015891219999999998
+luna_low_baseline,range_02,range,2,5,False,0.0,"SELECT * FROM df
+WHERE ""ANNUAL"" > 88577.9 AND ""ANNUAL"" < 140000.0;",[],0.0030957599999999995
+luna_low_baseline,range_02,range,2,25,True,0.7180633855462535,"SELECT * FROM df
+WHERE ""ANNUAL"" > 93176.9 AND ""ANNUAL"" < 140000.0;",[],0.015025579999999998
+luna_low_baseline,range_02,range,3,5,True,0.7180633855462535,"SELECT * FROM df
+WHERE ""ANNUAL"" > 93176.9 AND ""ANNUAL"" < 140000;",[],0.00312844
+luna_low_baseline,range_02,range,3,25,True,0.8957371871497717,"SELECT * FROM df
+WHERE ""ANNUAL"" > 85000 AND ""ANNUAL"" < 190010.9;",[],0.016280540000000003
+luna_low_baseline,range_02,range,4,5,True,0.7180633855462535,"SELECT * FROM df
+WHERE ""ANNUAL"" > 93176.9 AND ""ANNUAL"" < 140000.0;",[],0.00436978
+luna_low_baseline,range_02,range,4,25,True,0.7180633855462535,"SELECT * FROM df
+WHERE ""ANNUAL"" > 93176.9 AND ""ANNUAL"" < 140000.0;",[],0.017913050000000003
+luna_low_baseline,range_02,range,5,5,True,0.7180633855462535,"SELECT * FROM df
+WHERE ""ANNUAL"" > 93176.9 AND ""ANNUAL"" < 140000.0;",[],0.0036583200000000005
+luna_low_baseline,range_02,range,5,25,True,0.7180633855462535,"SELECT * FROM df
+WHERE ""ANNUAL"" > 93176.9 AND ""ANNUAL"" < 140000.0;",[],0.013439439999999997
+luna_low_baseline,range_03,range,1,5,True,1.0,"SELECT * FROM df
+WHERE ""RawScore"" >= 29.9 AND ""RawScore"" <= 45.0;",[],0.00391204
+luna_low_baseline,range_03,range,1,25,True,1.0,"SELECT * FROM df
+WHERE ""RawScore"" >= 29.9 AND ""RawScore"" <= 45.0;",[],0.016197749999999997
+luna_low_baseline,range_03,range,2,5,True,1.0,"SELECT * FROM df
+WHERE ""RawScore"" >= 29.9 AND ""RawScore"" <= 45.0;",[],0.00333276
+luna_low_baseline,range_03,range,2,25,True,1.0,"SELECT * FROM df
+WHERE ""RawScore"" >= 29.9 AND ""RawScore"" <= 45.0;",[],0.014486259999999999
+luna_low_baseline,range_03,range,3,5,True,1.0,"SELECT * FROM df
+WHERE ""RawScore"" >= 29.9 AND ""RawScore"" <= 45.0;",[],0.00284783
+luna_low_baseline,range_03,range,3,25,True,1.0,"SELECT * FROM df
+WHERE ""RawScore"" >= 29.9 AND ""RawScore"" <= 45.0;",[],0.01398339
+luna_low_baseline,range_03,range,4,5,False,0.0,"SELECT * FROM df
+WHERE ""RawScore"" >= 28.0 AND ""RawScore"" <= 45.9;",[],0.0030032400000000003
+luna_low_baseline,range_03,range,4,25,True,1.0,"SELECT * FROM df
+WHERE ""RawScore"" >= 29.9 AND ""RawScore"" <= 45.0;",[],0.01405287
+luna_low_baseline,range_03,range,5,5,True,1.0,"SELECT * FROM df
+WHERE ""RawScore"" >= 29.9 AND ""RawScore"" <= 45.0;",[],0.003511179999999999
+luna_low_baseline,range_03,range,5,25,True,1.0,"SELECT * FROM df
+WHERE ""RawScore"" >= 29.9 AND ""RawScore"" <= 45.0;",[],0.01482206
+luna_low_baseline,range_04,range,1,5,True,0.9281674566141076,"SELECT * FROM df
+WHERE ""RawScore"" >= 31.9 AND ""RawScore"" <= 40.9;",[],0.0036188999999999995
+luna_low_baseline,range_04,range,1,25,True,0.9281674566141076,"SELECT * FROM df
+WHERE ""RawScore"" >= 31.9 AND ""RawScore"" <= 40.9;",[],0.014081559999999996
+luna_low_baseline,range_04,range,2,5,True,0.9281674566141076,"SELECT * FROM df
+WHERE ""RawScore"" >= 31.9 AND ""RawScore"" <= 40.0;",[],0.00318759
+luna_low_baseline,range_04,range,2,25,True,0.9281674566141076,"SELECT * FROM df
+WHERE ""RawScore"" >= 31.9 AND ""RawScore"" <= 40.0;",[],0.014258519999999998
+luna_low_baseline,range_04,range,3,5,True,0.9281674566141076,"SELECT * FROM df
+WHERE ""RawScore"" >= 31.9 AND ""RawScore"" <= 40.0;",[],0.00329651
+luna_low_baseline,range_04,range,3,25,True,0.9281674566141076,"SELECT * FROM df
+WHERE ""RawScore"" >= 31.9 AND ""RawScore"" <= 40.0;",[],0.014621810000000002
+luna_low_baseline,range_04,range,4,5,False,0.0,"SELECT * FROM df
+WHERE ""RawScore"" >= 30.0 AND ""RawScore"" <= 40.9;",[],0.0024691
+luna_low_baseline,range_04,range,4,25,True,0.9281674566141076,"SELECT * FROM df
+WHERE ""RawScore"" >= 31.9 AND ""RawScore"" <= 40.9;",[],0.01368807
+luna_low_baseline,range_04,range,5,5,True,0.25801669969310087,"SELECT * FROM df
+WHERE ""RawScore"" >= 35.9 AND ""RawScore"" <= 40.0;",[],0.0037832200000000003
+luna_low_baseline,range_04,range,5,25,True,0.9281674566141076,"SELECT * FROM df
+WHERE ""RawScore"" >= 31.9 AND ""RawScore"" <= 40.0;",[],0.014523529999999998
+luna_low_baseline,range_05,range,1,5,False,0.0,"SELECT * FROM df
+WHERE ""price"" >= 5599999.9 AND ""price"" <= 5949999.9","[""price <=""]",0.00373607
+luna_low_baseline,range_05,range,1,25,False,0.0,"SELECT * FROM df
+WHERE ""price"" >= 5000000.0 AND ""price"" <= 5599999.9","[""price <=""]",0.01841045
+luna_low_baseline,range_05,range,2,5,True,0.4897723993344534,"SELECT * FROM df
+WHERE ""price"" >= 5599999.9 AND ""price"" <= 6000000.0",[],0.00403672
+luna_low_baseline,range_05,range,2,25,True,0.4897723993344534,"SELECT * FROM df
+WHERE ""price"" >= 5599999.9 AND ""price"" <= 6000000.0",[],0.01710633
+luna_low_baseline,range_05,range,3,5,False,0.0,"SELECT * FROM df
+WHERE ""price"" >= 5249999.9 AND ""price"" <= 5949999.9","[""price <=""]",0.0040358899999999994
+luna_low_baseline,range_05,range,3,25,False,0.0,"SELECT * FROM df
+WHERE ""price"" >= 5000000.0 AND ""price"" <= 5599999.9","[""price <=""]",0.017996150000000002
+luna_low_baseline,range_05,range,4,5,False,0.0,"SELECT * FROM df
+WHERE ""price"" >= 5000000.0 AND ""price"" <= 5949999.9","[""price <=""]",0.0038791299999999997
+luna_low_baseline,range_05,range,4,25,False,0.0,"SELECT * FROM df
+WHERE ""price"" >= 5000000.0 AND ""price"" <= 5599999.9","[""price <=""]",0.017757839999999997
+luna_low_baseline,range_05,range,5,5,True,0.4897723993344534,"SELECT * FROM df
+WHERE ""price"" >= 5599999.9 AND ""price"" <= 6000000.0",[],0.0034909
+luna_low_baseline,range_05,range,5,25,True,0.4897723993344534,"SELECT * FROM df
+WHERE ""price"" >= 5599999.9 AND ""price"" <= 6000000.0",[],0.015382940000000003
+luna_low_baseline,range_06,range,1,5,False,0.0,"SELECT * FROM df
+WHERE ""area"" >= 6749.9 AND ""area"" <= 9499.9","[""area <=""]",0.00350343
+luna_low_baseline,range_06,range,1,25,False,0.0,"SELECT * FROM df
+WHERE ""area"" >= 6749.9 AND ""area"" <= 9499.9","[""area <=""]",0.01439538
+luna_low_baseline,range_06,range,2,5,False,0.0,"SELECT * FROM df
+WHERE ""area"" >= 6749.9 AND ""area"" <= 9499.9","[""area <=""]",0.00364634
+luna_low_baseline,range_06,range,2,25,False,0.0,"SELECT * FROM df
+WHERE ""area"" >= 6749.9 AND ""area"" <= 9499.9","[""area <=""]",0.01620587
+luna_low_baseline,range_06,range,3,5,False,0.0,"SELECT * FROM df
+WHERE ""area"" >= 6749.9 AND ""area"" <= 9499.9","[""area <=""]",0.00327331
+luna_low_baseline,range_06,range,3,25,False,0.0,"SELECT * FROM df
+WHERE ""area"" >= 6749.9 AND ""area"" <= 9499.9","[""area <=""]",0.014458869999999999
+luna_low_baseline,range_06,range,4,5,True,0.40260736154380755,"SELECT * FROM df
+WHERE ""area"" >= 7199.9 AND ""area"" <= 10000",[],0.0034497
+luna_low_baseline,range_06,range,4,25,False,0.0,"SELECT * FROM df
+WHERE ""area"" >= 6749.9 AND ""area"" <= 9499.9","[""area <=""]",0.017708649999999996
+luna_low_baseline,range_06,range,5,5,True,0.40260736154380755,"SELECT * FROM df
+WHERE ""area"" >= 7199.9 AND ""area"" <= 10000",[],0.0028768399999999994
+luna_low_baseline,range_06,range,5,25,False,0.0,"SELECT * FROM df
+WHERE ""area"" >= 6749.9 AND ""area"" <= 9499.9","[""area <=""]",0.01296149
+luna_low_baseline,range_07,range,1,5,True,0.7181767640485984,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 492.8 AND ""Transaction_Amount"" <= 1000.0",[],0.00359437
+luna_low_baseline,range_07,range,1,25,True,0.7181767640485984,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 492.8 AND ""Transaction_Amount"" <= 1000.0",[],0.01579382
+luna_low_baseline,range_07,range,2,5,True,0.7181767640485984,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 492.8 AND ""Transaction_Amount"" <= 1000.0",[],0.0030563099999999996
+luna_low_baseline,range_07,range,2,25,True,0.7181767640485984,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 492.8 AND ""Transaction_Amount"" <= 1000.0",[],0.01493041
+luna_low_baseline,range_07,range,3,5,True,0.7181767640485984,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 492.8 AND ""Transaction_Amount"" <= 1000.0",[],0.00327472
+luna_low_baseline,range_07,range,3,25,True,0.7181767640485984,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 492.8 AND ""Transaction_Amount"" <= 1000.0",[],0.0148188
+luna_low_baseline,range_07,range,4,5,True,0.7181767640485984,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 492.8 AND ""Transaction_Amount"" <= 1000.0",[],0.00289865
+luna_low_baseline,range_07,range,4,25,True,0.7181767640485984,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 492.8 AND ""Transaction_Amount"" <= 1000.0",[],0.01562954
+luna_low_baseline,range_07,range,5,5,True,0.7181767640485984,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 492.8 AND ""Transaction_Amount"" <= 1000.0",[],0.00289858
+luna_low_baseline,range_07,range,5,25,True,0.7181767640485984,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 492.8 AND ""Transaction_Amount"" <= 1000.0",[],0.015176959999999998
+luna_low_baseline,range_08,range,1,5,True,0.5413105407090852,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 463.4 AND ""Transaction_Amount"" <= 800.0",[],0.0041708
+luna_low_baseline,range_08,range,1,25,True,0.5413105407090852,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 463.4 AND ""Transaction_Amount"" <= 800.0",[],0.01554721
+luna_low_baseline,range_08,range,2,5,False,0.0,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 400.0 AND ""Transaction_Amount"" <= 463.4","[""Transaction_Amount <=""]",0.0031301999999999996
+luna_low_baseline,range_08,range,2,25,False,0.0,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 400.0 AND ""Transaction_Amount"" <= 463.4","[""Transaction_Amount <=""]",0.01359862
+luna_low_baseline,range_08,range,3,5,True,0.5413105407090852,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 463.4 AND ""Transaction_Amount"" <= 800.0",[],0.00310318
+luna_low_baseline,range_08,range,3,25,True,0.5413105407090852,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 463.4 AND ""Transaction_Amount"" <= 800.0",[],0.015590209999999998
+luna_low_baseline,range_08,range,4,5,False,0.0,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 445.15 AND ""Transaction_Amount"" <= 800.0",[],0.0028264600000000003
+luna_low_baseline,range_08,range,4,25,True,0.5413105407090852,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 463.4 AND ""Transaction_Amount"" <= 800.0",[],0.013764289999999998
+luna_low_baseline,range_08,range,5,5,True,0.5413105407090852,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 463.4 AND ""Transaction_Amount"" <= 800.0",[],0.00228669
+luna_low_baseline,range_08,range,5,25,True,0.5413105407090852,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 463.4 AND ""Transaction_Amount"" <= 800.0",[],0.013369539999999997
+luna_low_baseline,complex_01,complex,1,5,True,0.1803571427669643,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 11.0 AND UGPA > 0.3
+GROUP BY region",[],0.00394279
+luna_low_baseline,complex_01,complex,1,25,True,0.4660714283383928,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 11.0 AND UGPA > 2.3
+GROUP BY region",[],0.01281693
+luna_low_baseline,complex_01,complex,2,5,True,0.27678571414732145,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 21.0 AND UGPA > 0.1
+GROUP BY region",[],0.00332699
+luna_low_baseline,complex_01,complex,2,25,True,0.5714285711428571,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 32.0 AND UGPA > 1.2
+GROUP BY region",[],0.01415808
+luna_low_baseline,complex_01,complex,3,5,True,0.5660714282883929,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 11.0 AND UGPA > 3.0
+GROUP BY region",[],0.0034724
+luna_low_baseline,complex_01,complex,3,25,True,0.7464285710553571,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 30.0 AND UGPA > 2.6
+GROUP BY region",[],0.015606710000000001
+luna_low_baseline,complex_01,complex,4,5,True,0.16249999991874997,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 13.0 AND UGPA > 0.0
+GROUP BY region",[],0.0027465600000000003
+luna_low_baseline,complex_01,complex,4,25,True,0.4178571426482142,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 30.0 AND UGPA > 0.3
+GROUP BY region",[],0.01309896
+luna_low_baseline,complex_01,complex,5,5,True,0.8660714281383929,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 35.0 AND UGPA > 3.0
+GROUP BY region",[],0.00334702
+luna_low_baseline,complex_01,complex,5,25,True,0.8660714281383929,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 35.0 AND UGPA > 3.0
+GROUP BY region",[],0.0154213
+luna_low_baseline,complex_02,complex,1,5,True,0.8846153841730768,"SELECT region, gender, AVG(UGPA) AS avg_gpa, AVG(sander_index) AS avg_sander, COUNT(*) AS size FROM df WHERE LSAT > 30.0 AND ZFYA > -0.1 GROUP BY region, gender",[],0.00361744
+luna_low_baseline,complex_02,complex,1,25,True,0.9230769226153847,"SELECT region, gender, AVG(UGPA) AS avg_gpa, AVG(sander_index) AS avg_sander, COUNT(*) AS size FROM df WHERE LSAT > 33.0 AND ZFYA > -0.7 GROUP BY region, gender",[],0.014659710000000001
+luna_low_baseline,complex_02,complex,2,5,True,0.6410256407051281,"SELECT region, gender, AVG(UGPA) AS avg_gpa, AVG(sander_index) AS avg_sander, COUNT(*) AS size FROM df WHERE LSAT > 11.0 AND ZFYA > -2.0 GROUP BY region, gender",[],0.0026785299999999997
+luna_low_baseline,complex_02,complex,2,25,True,0.8846153841730768,"SELECT region, gender, AVG(UGPA) AS avg_gpa, AVG(sander_index) AS avg_sander, COUNT(*) AS size FROM df WHERE LSAT > 30.0 AND ZFYA > -1.6 GROUP BY region, gender",[],0.01158862
+luna_low_baseline,complex_02,complex,3,5,True,0.8846153841730768,"SELECT region, gender, AVG(UGPA) AS avg_gpa, AVG(sander_index) AS avg_sander, COUNT(*) AS size FROM df WHERE LSAT > 30.0 AND ZFYA > -1.0 GROUP BY region, gender",[],0.0029677700000000002
+luna_low_baseline,complex_02,complex,3,25,True,0.9871794866858974,"SELECT region, gender, AVG(UGPA) AS avg_gpa, AVG(sander_index) AS avg_sander, COUNT(*) AS size FROM df WHERE LSAT > 38.0 AND ZFYA > -0.2 GROUP BY region, gender",[],0.013819739999999995
+luna_low_baseline,complex_02,complex,4,5,True,0.6410256407051281,"SELECT region, gender, AVG(UGPA) AS avg_gpa, AVG(sander_index) AS avg_sander, COUNT(*) AS size FROM df WHERE LSAT > 11.0 AND ZFYA > -2.0 GROUP BY region, gender",[],0.00301034
+luna_low_baseline,complex_02,complex,4,25,True,0.6410256407051281,"SELECT region, gender, AVG(UGPA) AS avg_gpa, AVG(sander_index) AS avg_sander, COUNT(*) AS size FROM df WHERE LSAT > 11.0 AND ZFYA > -2.0 GROUP BY region, gender",[],0.01189524
+luna_low_baseline,complex_02,complex,5,5,True,0.820512820102564,"SELECT region, gender, AVG(UGPA) AS avg_gpa, AVG(sander_index) AS avg_sander, COUNT(*) AS size FROM df WHERE LSAT > 25.0 AND ZFYA > -0.5 GROUP BY region, gender",[],0.00343937
+luna_low_baseline,complex_02,complex,5,25,True,0.8846153841730768,"SELECT region, gender, AVG(UGPA) AS avg_gpa, AVG(sander_index) AS avg_sander, COUNT(*) AS size FROM df WHERE LSAT > 30.0 AND ZFYA > -2.0 GROUP BY region, gender",[],0.015282499999999997
+luna_low_baseline,complex_03,complex,1,5,True,0.9085714281171429,"SELECT AGENCY, GENDER, AVG(ANNUAL) AS avg_annual, SUM(HRSWKD) AS total_hours FROM df
+WHERE MONTHLY > 8000.0 AND HRSWKD > 26.0
+GROUP BY AGENCY, GENDER",[],0.0034148099999999995
+luna_low_baseline,complex_03,complex,1,25,True,0.9085714281171429,"SELECT AGENCY, GENDER, AVG(ANNUAL) AS avg_annual, SUM(HRSWKD) AS total_hours FROM df
+WHERE MONTHLY > 8000.0 AND HRSWKD > 26.0
+GROUP BY AGENCY, GENDER",[],0.016793079999999995
+luna_low_baseline,complex_03,complex,2,5,False,0.0,"SELECT AGENCY, GENDER, AVG(ANNUAL) AS avg_annual, SUM(HRSWKD) AS total_hours FROM df
+WHERE MONTHLY > 8000.0 AND HRSWKD > 43.0
+GROUP BY AGENCY, GENDER",[],0.00386238
+luna_low_baseline,complex_03,complex,2,25,False,0.0,"SELECT AGENCY, GENDER, AVG(ANNUAL) AS avg_annual, SUM(HRSWKD) AS total_hours FROM df
+WHERE MONTHLY > 7000.0 AND HRSWKD > 40.0
+GROUP BY AGENCY, GENDER",[],0.016489550000000002
+luna_low_baseline,complex_03,complex,3,5,True,0.7057142853614286,"SELECT AGENCY, GENDER, AVG(ANNUAL) AS avg_annual, SUM(HRSWKD) AS total_hours FROM df
+WHERE MONTHLY > 10000.0 AND HRSWKD > 29.0
+GROUP BY AGENCY, GENDER",[],0.0037699400000000003
+luna_low_baseline,complex_03,complex,3,25,True,0.7257142853514286,"SELECT AGENCY, GENDER, AVG(ANNUAL) AS avg_annual, SUM(HRSWKD) AS total_hours FROM df
+WHERE MONTHLY > 10000.0 AND HRSWKD > 28.0
+GROUP BY AGENCY, GENDER",[],0.0182296
+luna_low_baseline,complex_03,complex,4,5,True,0.7571428567642856,"SELECT AGENCY, GENDER, AVG(ANNUAL) AS avg_annual, SUM(HRSWKD) AS total_hours FROM df WHERE MONTHLY > 9000.0 AND HRSWKD > 20.0 GROUP BY AGENCY, GENDER",[],0.0035059499999999994
+luna_low_baseline,complex_03,complex,4,25,True,0.7857142853214285,"SELECT AGENCY, GENDER, AVG(ANNUAL) AS avg_annual, SUM(HRSWKD) AS total_hours FROM df WHERE MONTHLY > 10000.0 AND HRSWKD > 25.0 GROUP BY AGENCY, GENDER",[],0.016634190000000004
+luna_low_baseline,complex_03,complex,5,5,True,0.8285714281571428,"SELECT AGENCY, GENDER, AVG(ANNUAL) AS avg_annual, SUM(HRSWKD) AS total_hours FROM df WHERE MONTHLY > 8000.0 AND HRSWKD > 30.0 GROUP BY AGENCY, GENDER",[],0.00319142
+luna_low_baseline,complex_03,complex,5,25,True,0.8285714281571428,"SELECT AGENCY, GENDER, AVG(ANNUAL) AS avg_annual, SUM(HRSWKD) AS total_hours FROM df WHERE MONTHLY > 8000.0 AND HRSWKD > 30.0 GROUP BY AGENCY, GENDER",[],0.015143749999999997
+luna_low_baseline,complex_04,complex,1,5,False,0.0,"SELECT ETHNICITY,
+       AVG(ANNUAL)       AS avg_annual,
+       SUM(MONTHLY)      AS total_monthly,
+       COUNT(*)          AS size
+FROM df
+WHERE HRSWKD > 0.0 AND ANNUAL > 10000.0
+GROUP BY ETHNICITY",[],0.0035805200000000002
+luna_low_baseline,complex_04,complex,1,25,True,0.7249999996375,"SELECT ETHNICITY,
+       AVG(ANNUAL)       AS avg_annual,
+       SUM(MONTHLY)      AS total_monthly,
+       COUNT(*)          AS size
+FROM df
+WHERE HRSWKD > 22.0 AND ANNUAL > 55000.0
+GROUP BY ETHNICITY",[],0.015174950000000001
+luna_low_baseline,complex_04,complex,2,5,True,0.5124999997437499,"SELECT ETHNICITY,
+       AVG(ANNUAL)       AS avg_annual,
+       SUM(MONTHLY)      AS total_monthly,
+       COUNT(*)          AS size
+FROM df
+WHERE HRSWKD > 1.0 AND ANNUAL > 50000.0
+GROUP BY ETHNICITY",[],0.00496572
+luna_low_baseline,complex_04,complex,2,25,True,0.93749999953125,"SELECT ETHNICITY,
+       AVG(ANNUAL)       AS avg_annual,
+       SUM(MONTHLY)      AS total_monthly,
+       COUNT(*)          AS size
+FROM df
+WHERE HRSWKD > 35.0 AND ANNUAL > 50000.0
+GROUP BY ETHNICITY",[],0.01865999
+luna_low_baseline,complex_04,complex,3,5,False,0.0,"SELECT ETHNICITY,
+       AVG(ANNUAL)       AS avg_annual,
+       SUM(MONTHLY)      AS total_monthly,
+       COUNT(*)          AS size
+FROM df
+WHERE HRSWKD > 40.0 AND ANNUAL > 95000.0
+GROUP BY ETHNICITY",[],0.00368043
+luna_low_baseline,complex_04,complex,3,25,False,0.0,"SELECT ETHNICITY,
+       AVG(ANNUAL)       AS avg_annual,
+       SUM(MONTHLY)      AS total_monthly,
+       COUNT(*)          AS size
+FROM df
+WHERE HRSWKD > 40.0 AND ANNUAL > 75000.0
+GROUP BY ETHNICITY",[],0.015291949999999999
+luna_low_baseline,complex_04,complex,4,5,False,0.0,"SELECT ETHNICITY,
+       AVG(ANNUAL)       AS avg_annual,
+       SUM(MONTHLY)      AS total_monthly,
+       COUNT(*)          AS size
+FROM df
+WHERE HRSWKD > 40.0 AND ANNUAL > 200000.0
+GROUP BY ETHNICITY",[],0.0042983200000000004
+luna_low_baseline,complex_04,complex,4,25,False,0.0,"SELECT ETHNICITY,
+       AVG(ANNUAL)       AS avg_annual,
+       SUM(MONTHLY)      AS total_monthly,
+       COUNT(*)          AS size
+FROM df
+WHERE HRSWKD > 40.0 AND ANNUAL > 100000.0
+GROUP BY ETHNICITY",[],0.013673290000000001
+luna_low_baseline,complex_04,complex,5,5,False,0.0,"SELECT ETHNICITY,
+       AVG(ANNUAL)       AS avg_annual,
+       SUM(MONTHLY)      AS total_monthly,
+       COUNT(*)          AS size
+FROM df
+WHERE HRSWKD > 40.0 AND ANNUAL > 90000.0
+GROUP BY ETHNICITY",[],0.0029181999999999993
+luna_low_baseline,complex_04,complex,5,25,False,0.0,"SELECT ETHNICITY,
+       AVG(ANNUAL)       AS avg_annual,
+       SUM(MONTHLY)      AS total_monthly,
+       COUNT(*)          AS size
+FROM df
+WHERE HRSWKD > 40.0 AND ANNUAL > 75000.0
+GROUP BY ETHNICITY",[],0.01463042
+luna_low_baseline,complex_05,complex,1,5,True,0.8888888885925925,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 0
+   AND AVG(o.TOTALPRICE) >= 30000
+   AND AVG(o.TOTALPRICE) <= 80000",[],0.00463056
+luna_low_baseline,complex_05,complex,1,25,True,0.9259259256172839,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 4
+   AND AVG(o.TOTALPRICE) >= 40000
+   AND AVG(o.TOTALPRICE) <= 80000",[],0.021604579999999998
+luna_low_baseline,complex_05,complex,2,5,True,0.8703703700802469,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 1
+   AND AVG(o.TOTALPRICE) >= 40000
+   AND AVG(o.TOTALPRICE) <= 80000",[],0.004738869999999999
+luna_low_baseline,complex_05,complex,2,25,True,0.9259259256172839,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 4
+   AND AVG(o.TOTALPRICE) >= 40000
+   AND AVG(o.TOTALPRICE) <= 80000",[],0.02170207
+luna_low_baseline,complex_05,complex,3,5,True,0.8888888885925925,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 2
+   AND AVG(o.TOTALPRICE) >= 40000
+   AND AVG(o.TOTALPRICE) <= 80000",[],0.00440117
+luna_low_baseline,complex_05,complex,3,25,True,0.9259259256172839,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 4
+   AND AVG(o.TOTALPRICE) >= 40000
+   AND AVG(o.TOTALPRICE) <= 80000",[],0.02208189
+luna_low_baseline,complex_05,complex,4,5,True,0.8333333330555556,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*) AS num_orders,
+  AVG(o.TOTALPRICE) AS avg_order_total
+FROM customer c
+JOIN orders o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 6
+   AND AVG(o.TOTALPRICE) >= 60000.0
+   AND AVG(o.TOTALPRICE) <= 120000.0",[],0.005112220000000001
+luna_low_baseline,complex_05,complex,4,25,True,0.9259259256172839,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*) AS num_orders,
+  AVG(o.TOTALPRICE) AS avg_order_total
+FROM customer c
+JOIN orders o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 4
+   AND AVG(o.TOTALPRICE) >= 40000.0
+   AND AVG(o.TOTALPRICE) <= 80000.0",[],0.023070049999999998
+luna_low_baseline,complex_05,complex,5,5,True,0.8796296293364197,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 5.0
+   AND AVG(o.TOTALPRICE) >= 50000.0
+   AND AVG(o.TOTALPRICE) <= 100000.0",[],0.00501665
+luna_low_baseline,complex_05,complex,5,25,True,0.9259259256172839,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 4.0
+   AND AVG(o.TOTALPRICE) >= 40000.0
+   AND AVG(o.TOTALPRICE) <= 80000.0",[],0.022050140000000003
+luna_low_baseline,complex_06,complex,1,5,True,0.0,"SELECT
+  s.NAME                                   AS supplier,
+  COUNT(*)                                    AS num_items
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+GROUP BY s.NAME, s.SUPPKEY
+HAVING COUNT(*) >= 5.0 AND AVG(l.DISCOUNT) <= 0.20999999999999996;",[],0.00419758
+luna_low_baseline,complex_06,complex,1,25,True,0.8444444442333334,"SELECT
+  s.NAME                                   AS supplier,
+  COUNT(*)                                    AS num_items
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+GROUP BY s.NAME, s.SUPPKEY
+HAVING COUNT(*) >= 35.0 AND AVG(l.DISCOUNT) <= 0.06999999999999999;",[],0.01807268
+luna_low_baseline,complex_06,complex,2,5,True,0.0,"SELECT
+  s.NAME                                   AS supplier,
+  COUNT(*)                                    AS num_items
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+GROUP BY s.NAME, s.SUPPKEY
+HAVING COUNT(*) >= 0.0 AND AVG(l.DISCOUNT) <= 0.20999999999999996;",[],0.0053737
+luna_low_baseline,complex_06,complex,2,25,True,0.24444444438333357,"SELECT
+  s.NAME                                   AS supplier,
+  COUNT(*)                                    AS num_items
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+GROUP BY s.NAME, s.SUPPKEY
+HAVING COUNT(*) >= 35.0 AND AVG(l.DISCOUNT) <= 0.18999999999999997;",[],0.02222977
+luna_low_baseline,complex_06,complex,3,5,False,0.0,"SELECT
+  s.NAME                                   AS supplier,
+  COUNT(*)                                    AS num_items
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+GROUP BY s.NAME, s.SUPPKEY
+HAVING COUNT(*) >= 45.0 AND AVG(l.DISCOUNT) <= 0.20999999999999996;",[],0.0046484099999999995
+luna_low_baseline,complex_06,complex,3,25,False,0.0,"SELECT
+  s.NAME                                   AS supplier,
+  COUNT(*)                                    AS num_items
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+GROUP BY s.NAME, s.SUPPKEY
+HAVING COUNT(*) >= 45.0 AND AVG(l.DISCOUNT) <= 0.20999999999999996;",[],0.01935889999999999
+luna_low_baseline,complex_06,complex,4,5,False,0.0,"SELECT
+  s.NAME                                   AS supplier,
+  COUNT(*)                                    AS num_items
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+GROUP BY s.NAME, s.SUPPKEY
+HAVING COUNT(*) >= 50.0 AND AVG(l.DISCOUNT) <= 0.20999999999999996;",[],0.005331109999999999
+luna_low_baseline,complex_06,complex,4,25,False,0.0,"SELECT
+  s.NAME                                   AS supplier,
+  COUNT(*)                                    AS num_items
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+GROUP BY s.NAME, s.SUPPKEY
+HAVING COUNT(*) >= 50.0 AND AVG(l.DISCOUNT) <= 0.20999999999999996;",[],0.01961959
+luna_low_baseline,complex_06,complex,5,5,True,0.14444444440833348,"SELECT
+  s.NAME                                   AS supplier,
+  COUNT(*)                                    AS num_items
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+GROUP BY s.NAME, s.SUPPKEY
+HAVING COUNT(*) >= 35.0 AND AVG(l.DISCOUNT) <= 0.20999999999999996;",[],0.00481556
+luna_low_baseline,complex_06,complex,5,25,True,0.14444444440833348,"SELECT
+  s.NAME                                   AS supplier,
+  COUNT(*)                                    AS num_items
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+GROUP BY s.NAME, s.SUPPKEY
+HAVING COUNT(*) >= 35.0 AND AVG(l.DISCOUNT) <= 0.20999999999999996;",[],0.018886579999999997
+luna_low_baseline,complex_07,complex,1,5,True,0.9499999997624999,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                  AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5.0
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 10.0
+   AND AVG(l.DISCOUNT) <= 0.08;",[],0.005810559999999999
+luna_low_baseline,complex_07,complex,1,25,True,0.966666666425,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                  AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5.0
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15.0
+   AND AVG(l.DISCOUNT) <= 0.08;",[],0.025179399999999998
+luna_low_baseline,complex_07,complex,2,5,True,0.9333333331,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                  AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 5
+   AND AVG(l.DISCOUNT) <= 0.08;",[],0.005406569999999999
+luna_low_baseline,complex_07,complex,2,25,True,0.9333333331,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                  AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 5
+   AND AVG(l.DISCOUNT) <= 0.08;",[],0.025364789999999998
+luna_low_baseline,complex_07,complex,3,5,True,0.966666666425,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15
+   AND AVG(l.DISCOUNT) <= 0.08;",[],0.00440511
+luna_low_baseline,complex_07,complex,3,25,True,0.966666666425,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15
+   AND AVG(l.DISCOUNT) <= 0.08;",[],0.022208369999999998
+luna_low_baseline,complex_07,complex,4,5,True,0.9333333331,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                  AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 5
+   AND AVG(l.DISCOUNT) <= 0.08;",[],0.004603210000000001
+luna_low_baseline,complex_07,complex,4,25,True,0.9333333331,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                  AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 5
+   AND AVG(l.DISCOUNT) <= 0.08;",[],0.02503095
+luna_low_baseline,complex_07,complex,5,5,True,0.8958333331093751,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                  AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5.0
+  AND l.SHIPMODE IN ('AIR', 'RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 0.0
+   AND AVG(l.DISCOUNT) <= 0.1;",[],0.00383038
+luna_low_baseline,complex_07,complex,5,25,True,0.8958333331093751,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                  AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5.0
+  AND l.SHIPMODE IN ('AIR', 'RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 0.0
+   AND AVG(l.DISCOUNT) <= 0.1;",[],0.02374769
+luna_low_baseline,complex_08,complex,1,5,True,0.6555555553916667,"SELECT
+  c.MKTSEGMENT              AS segment,
+  o.ORDERPRIORITY           AS priority,
+  COUNT(*)                    AS num_orders,
+  AVG(o.TOTALPRICE)         AS avg_totalprice
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+WHERE o.ORDERSTATUS IN ('F', 'O')
+  AND c.ACCTBAL >= 0.0
+GROUP BY c.MKTSEGMENT, o.ORDERPRIORITY
+HAVING COUNT(*) >= 100.0
+   AND AVG(o.TOTALPRICE) >= 100000.0;",[],0.0044437999999999995
+luna_low_baseline,complex_08,complex,1,25,True,0.9722222219791666,"SELECT
+  c.MKTSEGMENT              AS segment,
+  o.ORDERPRIORITY           AS priority,
+  COUNT(*)                    AS num_orders,
+  AVG(o.TOTALPRICE)         AS avg_totalprice
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+WHERE o.ORDERSTATUS IN ('F', 'O')
+  AND c.ACCTBAL >= 5.0
+GROUP BY c.MKTSEGMENT, o.ORDERPRIORITY
+HAVING COUNT(*) >= 500.0
+   AND AVG(o.TOTALPRICE) >= 100000.0;",[],0.022041540000000002
+luna_low_baseline,complex_08,complex,2,5,True,0.6888888887166666,"SELECT
+  c.MKTSEGMENT              AS segment,
+  o.ORDERPRIORITY           AS priority,
+  COUNT(*)                    AS num_orders,
+  AVG(o.TOTALPRICE)         AS avg_totalprice
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+WHERE o.ORDERSTATUS IN ('F', 'O')
+  AND c.ACCTBAL >= 1.0
+GROUP BY c.MKTSEGMENT, o.ORDERPRIORITY
+HAVING COUNT(*) >= 0.0
+   AND AVG(o.TOTALPRICE) >= 100000.0;",[],0.00433402
+luna_low_baseline,complex_08,complex,2,25,True,0.9944444441958333,"SELECT
+  c.MKTSEGMENT              AS segment,
+  o.ORDERPRIORITY           AS priority,
+  COUNT(*)                    AS num_orders,
+  AVG(o.TOTALPRICE)         AS avg_totalprice
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+WHERE o.ORDERSTATUS IN ('F', 'O')
+  AND c.ACCTBAL >= 5.0
+GROUP BY c.MKTSEGMENT, o.ORDERPRIORITY
+HAVING COUNT(*) >= 500.0
+   AND AVG(o.TOTALPRICE) >= 140000.0;",[],0.01960382
+luna_low_baseline,complex_08,complex,3,5,True,0.8888888886666666,"SELECT
+  c.MKTSEGMENT              AS segment,
+  o.ORDERPRIORITY           AS priority,
+  COUNT(*)                    AS num_orders,
+  AVG(o.TOTALPRICE)         AS avg_totalprice
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+WHERE o.ORDERSTATUS IN ('F', 'O')
+  AND c.ACCTBAL >= 5.0
+GROUP BY c.MKTSEGMENT, o.ORDERPRIORITY
+HAVING COUNT(*) >= 0.0
+   AND AVG(o.TOTALPRICE) >= 100000.0;",[],0.004724699999999999
+luna_low_baseline,complex_08,complex,3,25,True,0.9722222219791666,"SELECT
+  c.MKTSEGMENT              AS segment,
+  o.ORDERPRIORITY           AS priority,
+  COUNT(*)                    AS num_orders,
+  AVG(o.TOTALPRICE)         AS avg_totalprice
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+WHERE o.ORDERSTATUS IN ('F', 'O')
+  AND c.ACCTBAL >= 5.0
+GROUP BY c.MKTSEGMENT, o.ORDERPRIORITY
+HAVING COUNT(*) >= 500.0
+   AND AVG(o.TOTALPRICE) >= 100000.0;",[],0.021095330000000002
+luna_low_baseline,complex_08,complex,4,5,True,0.6555555553916667,"SELECT
+  c.MKTSEGMENT              AS segment,
+  o.ORDERPRIORITY           AS priority,
+  COUNT(*)                    AS num_orders,
+  AVG(o.TOTALPRICE)         AS avg_totalprice
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+WHERE o.ORDERSTATUS IN ('F', 'O')
+  AND c.ACCTBAL >= 0.0
+GROUP BY c.MKTSEGMENT, o.ORDERPRIORITY
+HAVING COUNT(*) >= 100.0
+   AND AVG(o.TOTALPRICE) >= 100000.0;",[],0.00442
+luna_low_baseline,complex_08,complex,4,25,True,0.9722222219791666,"SELECT
+  c.MKTSEGMENT              AS segment,
+  o.ORDERPRIORITY           AS priority,
+  COUNT(*)                    AS num_orders,
+  AVG(o.TOTALPRICE)         AS avg_totalprice
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+WHERE o.ORDERSTATUS IN ('F', 'O')
+  AND c.ACCTBAL >= 5.0
+GROUP BY c.MKTSEGMENT, o.ORDERPRIORITY
+HAVING COUNT(*) >= 500.0
+   AND AVG(o.TOTALPRICE) >= 100000.0;",[],0.02194014
+luna_low_baseline,complex_08,complex,5,5,True,0.7388888887041667,"SELECT
+  c.MKTSEGMENT              AS segment,
+  o.ORDERPRIORITY           AS priority,
+  COUNT(*)                    AS num_orders,
+  AVG(o.TOTALPRICE)         AS avg_totalprice
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+WHERE o.ORDERSTATUS IN ('F','O')
+  AND c.ACCTBAL >= 2.0
+GROUP BY c.MKTSEGMENT, o.ORDERPRIORITY
+HAVING COUNT(*) >= 0.0
+   AND AVG(o.TOTALPRICE) >= 100000.0;",[],0.0043504500000000005
+luna_low_baseline,complex_08,complex,5,25,True,0.9277777775458333,"SELECT
+  c.MKTSEGMENT              AS segment,
+  o.ORDERPRIORITY           AS priority,
+  COUNT(*)                    AS num_orders,
+  AVG(o.TOTALPRICE)         AS avg_totalprice
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+WHERE o.ORDERSTATUS IN ('F','O')
+  AND c.ACCTBAL >= 5.0
+GROUP BY c.MKTSEGMENT, o.ORDERPRIORITY
+HAVING COUNT(*) >= 100.0
+   AND AVG(o.TOTALPRICE) >= 140000.0;",[],0.020997679999999994

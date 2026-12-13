@@ -1,0 +1,31 @@
+model,baseline,metric,difference,two_sided_task_p
+GPT-5.6 Luna,direct thinking 5,feasible,0.125,0.5
+GPT-5.6 Luna,direct thinking 5,optimum_hit,0.02500000000000001,1.0
+GPT-5.6 Luna,direct thinking 5,net_win_rate,0.325,0.25
+GPT-5.6 Luna,direct thinking 25,feasible,0.125,0.5
+GPT-5.6 Luna,direct thinking 25,optimum_hit,-0.175,0.4375
+GPT-5.6 Luna,direct thinking 25,net_win_rate,1.3877787807814457e-17,1.0
+GPT-5.6 Luna,direct base 5,feasible,0.25,0.125
+GPT-5.6 Luna,direct base 5,optimum_hit,0.15,0.1875
+GPT-5.6 Luna,direct base 5,net_win_rate,0.4,0.1015625
+GPT-5.6 Luna,direct base 25,feasible,0.049999999999999996,1.0
+GPT-5.6 Luna,direct base 25,optimum_hit,-0.07499999999999998,0.71875
+GPT-5.6 Luna,direct base 25,net_win_rate,0.05,0.90625
+Gemini 2.5 Flash-Lite,direct thinking 25,feasible,0.0,1.0
+Gemini 2.5 Flash-Lite,direct thinking 25,optimum_hit,-0.125,1.0
+Gemini 2.5 Flash-Lite,direct thinking 25,net_win_rate,-0.25,0.6875
+Gemini 2.5 Flash-Lite,direct base 25,feasible,0.375,0.25
+Gemini 2.5 Flash-Lite,direct base 25,optimum_hit,0.0,1.0
+Gemini 2.5 Flash-Lite,direct base 25,net_win_rate,0.5,0.125
+Gemini 3 Flash,direct base 5,feasible,0.1,1.0
+Gemini 3 Flash,direct base 5,optimum_hit,0.39999999999999997,0.125
+Gemini 3 Flash,direct base 5,net_win_rate,0.475,0.09375
+Gemini 3 Flash,direct thinking 5,feasible,0.125,0.75
+Gemini 3 Flash,direct thinking 5,optimum_hit,0.44999999999999996,0.0625
+Gemini 3 Flash,direct thinking 5,net_win_rate,0.575,0.0625
+Mistral family,direct base historical,feasible,0.25,0.625
+Mistral family,direct base historical,optimum_hit,0.125,1.0
+Mistral family,direct base historical,net_win_rate,0.25,0.625
+Mistral family,direct thinking historical,feasible,0.375,0.25
+Mistral family,direct thinking historical,optimum_hit,0.125,1.0
+Mistral family,direct thinking historical,net_win_rate,0.375,0.375

@@ -1,0 +1,1351 @@
+task,size,seed,region,assignment,sql,feasible,distance,valid_region,inside
+top_k_01,14,20261201,1,1,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 7.0 AND ""Space Walks"" <= 8.0
+ORDER BY ""Space Flight (hr)"" DESC",True,0.7361111111111112,True,True
+top_k_01,14,20261201,1,2,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering', 'Medicine') AND ""Space Walks"" >= 7.0 AND ""Space Walks"" <= 9.0
+ORDER BY ""Space Flight (hr)"" DESC",True,0.7916666666666667,True,False
+top_k_01,14,20261201,1,3,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering', 'Physics') AND ""Space Walks"" >= 7.0 AND ""Space Walks"" <= 9.0
+ORDER BY ""Space Flight (hr)"" DESC",True,0.7916666666666667,True,False
+top_k_01,14,20261201,2,1,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics') AND ""Space Walks"" >= 8.0 AND ""Space Walks"" <= 9.0
+ORDER BY ""Space Flight (hr)"" DESC",False,0.0,True,True
+top_k_01,14,20261201,2,2,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 8.0 AND ""Space Walks"" <= 8.0
+ORDER BY ""Space Flight (hr)"" DESC",True,0.6111111111111112,True,True
+top_k_01,14,20261201,2,3,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 8.0 AND ""Space Walks"" <= 8.0
+ORDER BY ""Space Flight (hr)"" DESC",True,0.6111111111111112,True,True
+top_k_01,14,20261202,1,1,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering', 'Aeronautical Engineering') AND ""Space Walks"" >= 7.0 AND ""Space Walks"" <= 10.0
+ORDER BY ""Space Flight (hr)"" DESC",True,0.9027777777777779,True,True
+top_k_01,14,20261202,1,2,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 7.0 AND ""Space Walks"" <= 7.0
+ORDER BY ""Space Flight (hr)"" DESC",False,0.8472222222222222,True,True
+top_k_01,14,20261202,1,3,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 7.0 AND ""Space Walks"" <= 9.0
+ORDER BY ""Space Flight (hr)"" DESC",True,0.625,True,True
+top_k_01,14,20261202,2,1,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics') AND ""Space Walks"" >= 8.0 AND ""Space Walks"" <= 9.0
+ORDER BY ""Space Flight (hr)"" DESC",False,0.0,True,True
+top_k_01,14,20261202,2,2,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 7.0 AND ""Space Walks"" <= 9.0
+ORDER BY ""Space Flight (hr)"" DESC",True,0.625,True,True
+top_k_01,14,20261202,2,3,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 8.0 AND ""Space Walks"" <= 8.0
+ORDER BY ""Space Flight (hr)"" DESC",True,0.6111111111111112,True,True
+top_k_01,14,20261203,1,1,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering', 'Aeronautical Engineering') AND ""Space Walks"" >= 7.0 AND ""Space Walks"" <= 10.0
+ORDER BY ""Space Flight (hr)"" DESC",True,0.9027777777777779,True,True
+top_k_01,14,20261203,1,2,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 7.0 AND ""Space Walks"" <= 9.0
+ORDER BY ""Space Flight (hr)"" DESC",True,0.625,True,True
+top_k_01,14,20261203,1,3,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering', 'Aeronautical Engineering') AND ""Space Walks"" >= 7.0 AND ""Space Walks"" <= 9.0
+ORDER BY ""Space Flight (hr)"" DESC",False,0.7916666666666667,True,True
+top_k_01,14,20261203,2,1,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics') AND ""Space Walks"" >= 8.0 AND ""Space Walks"" <= 9.0
+ORDER BY ""Space Flight (hr)"" DESC",False,0.0,True,True
+top_k_01,14,20261203,2,2,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 8.0 AND ""Space Walks"" <= 8.0
+ORDER BY ""Space Flight (hr)"" DESC",True,0.6111111111111112,True,True
+top_k_01,14,20261203,2,3,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 7.0 AND ""Space Walks"" <= 9.0
+ORDER BY ""Space Flight (hr)"" DESC",True,0.625,True,True
+top_k_01,3,20261201,1,1,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 7.0 AND ""Space Walks"" <= 8.0
+ORDER BY ""Space Flight (hr)"" DESC",True,0.7361111111111112,True,True
+top_k_01,3,20261201,1,2,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering') AND ""Space Walks"" >= 8.0 AND ""Space Walks"" <= 9.0
+ORDER BY ""Space Flight (hr)"" DESC",True,1.0,True,False
+top_k_01,3,20261201,1,3,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 7.0 AND ""Space Walks"" <= 9.0
+ORDER BY ""Space Flight (hr)"" DESC",True,0.625,True,True
+top_k_01,3,20261201,2,1,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics') AND ""Space Walks"" >= 8.0 AND ""Space Walks"" <= 9.0
+ORDER BY ""Space Flight (hr)"" DESC",False,0.0,True,True
+top_k_01,3,20261201,2,2,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics') AND ""Space Walks"" >= 8.0 AND ""Space Walks"" <= 9.0
+ORDER BY ""Space Flight (hr)"" DESC",False,0.0,True,True
+top_k_01,3,20261201,2,3,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics') AND ""Space Walks"" >= 8.0 AND ""Space Walks"" <= 9.0
+ORDER BY ""Space Flight (hr)"" DESC",False,0.0,True,True
+top_k_01,3,20261202,1,1,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 7.0 AND ""Space Walks"" <= 8.0
+ORDER BY ""Space Flight (hr)"" DESC",True,0.7361111111111112,True,True
+top_k_01,3,20261202,1,2,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering') AND ""Space Walks"" >= 8.0 AND ""Space Walks"" <= 9.0
+ORDER BY ""Space Flight (hr)"" DESC",True,1.0,True,False
+top_k_01,3,20261202,1,3,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 8.0 AND ""Space Walks"" <= 9.0
+ORDER BY ""Space Flight (hr)"" DESC",True,0.5,True,True
+top_k_01,3,20261202,2,1,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics') AND ""Space Walks"" >= 8.0 AND ""Space Walks"" <= 9.0
+ORDER BY ""Space Flight (hr)"" DESC",False,0.0,True,True
+top_k_01,3,20261202,2,2,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics') AND ""Space Walks"" >= 8.0 AND ""Space Walks"" <= 9.0
+ORDER BY ""Space Flight (hr)"" DESC",False,0.0,True,True
+top_k_01,3,20261202,2,3,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 8.0 AND ""Space Walks"" <= 9.0
+ORDER BY ""Space Flight (hr)"" DESC",True,0.5,True,True
+top_k_01,3,20261203,1,1,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 8.0 AND ""Space Walks"" <= 9.0
+ORDER BY ""Space Flight (hr)"" DESC",True,0.5,True,True
+top_k_01,3,20261203,1,2,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 7.0 AND ""Space Walks"" <= 8.0
+ORDER BY ""Space Flight (hr)"" DESC",True,0.7361111111111112,True,True
+top_k_01,3,20261203,1,3,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 7.0 AND ""Space Walks"" <= 9.0
+ORDER BY ""Space Flight (hr)"" DESC",True,0.625,True,True
+top_k_01,3,20261203,2,1,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 8.0 AND ""Space Walks"" <= 9.0
+ORDER BY ""Space Flight (hr)"" DESC",True,0.5,True,True
+top_k_01,3,20261203,2,2,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics') AND ""Space Walks"" >= 8.0 AND ""Space Walks"" <= 9.0
+ORDER BY ""Space Flight (hr)"" DESC",False,0.0,True,True
+top_k_01,3,20261203,2,3,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 8.0 AND ""Space Walks"" <= 9.0
+ORDER BY ""Space Flight (hr)"" DESC",True,0.5,True,True
+top_k_01,8,20261201,1,1,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 7.0 AND ""Space Walks"" <= 9.0
+ORDER BY ""Space Flight (hr)"" DESC",True,0.625,True,True
+top_k_01,8,20261201,1,2,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 7.0 AND ""Space Walks"" <= 8.0
+ORDER BY ""Space Flight (hr)"" DESC",True,0.7361111111111112,True,True
+top_k_01,8,20261201,1,3,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 7.0 AND ""Space Walks"" <= 8.0
+ORDER BY ""Space Flight (hr)"" DESC",True,0.7361111111111112,True,True
+top_k_01,8,20261201,2,1,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics') AND ""Space Walks"" >= 8.0 AND ""Space Walks"" <= 9.0
+ORDER BY ""Space Flight (hr)"" DESC",False,0.0,True,True
+top_k_01,8,20261201,2,2,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics') AND ""Space Walks"" >= 8.0 AND ""Space Walks"" <= 9.0
+ORDER BY ""Space Flight (hr)"" DESC",False,0.0,True,True
+top_k_01,8,20261201,2,3,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics') AND ""Space Walks"" >= 8.0 AND ""Space Walks"" <= 9.0
+ORDER BY ""Space Flight (hr)"" DESC",False,0.0,True,True
+top_k_01,8,20261202,1,1,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 7.0 AND ""Space Walks"" <= 9.0
+ORDER BY ""Space Flight (hr)"" DESC",True,0.625,True,True
+top_k_01,8,20261202,1,2,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 7.0 AND ""Space Walks"" <= 8.0
+ORDER BY ""Space Flight (hr)"" DESC",True,0.7361111111111112,True,True
+top_k_01,8,20261202,1,3,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 7.0 AND ""Space Walks"" <= 7.0
+ORDER BY ""Space Flight (hr)"" DESC",False,0.8472222222222222,True,True
+top_k_01,8,20261202,2,1,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics') AND ""Space Walks"" >= 8.0 AND ""Space Walks"" <= 9.0
+ORDER BY ""Space Flight (hr)"" DESC",False,0.0,True,True
+top_k_01,8,20261202,2,2,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics') AND ""Space Walks"" >= 8.0 AND ""Space Walks"" <= 9.0
+ORDER BY ""Space Flight (hr)"" DESC",False,0.0,True,True
+top_k_01,8,20261202,2,3,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics') AND ""Space Walks"" >= 8.0 AND ""Space Walks"" <= 9.0
+ORDER BY ""Space Flight (hr)"" DESC",False,0.0,True,True
+top_k_01,8,20261203,1,1,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 7.0 AND ""Space Walks"" <= 9.0
+ORDER BY ""Space Flight (hr)"" DESC",True,0.625,True,True
+top_k_01,8,20261203,1,2,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 7.0 AND ""Space Walks"" <= 8.0
+ORDER BY ""Space Flight (hr)"" DESC",True,0.7361111111111112,True,True
+top_k_01,8,20261203,1,3,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 7.0 AND ""Space Walks"" <= 7.0
+ORDER BY ""Space Flight (hr)"" DESC",False,0.8472222222222222,True,True
+top_k_01,8,20261203,2,1,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics') AND ""Space Walks"" >= 8.0 AND ""Space Walks"" <= 9.0
+ORDER BY ""Space Flight (hr)"" DESC",False,0.0,True,True
+top_k_01,8,20261203,2,2,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics') AND ""Space Walks"" >= 8.0 AND ""Space Walks"" <= 9.0
+ORDER BY ""Space Flight (hr)"" DESC",False,0.0,True,True
+top_k_01,8,20261203,2,3,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics') AND ""Space Walks"" >= 8.0 AND ""Space Walks"" <= 9.0
+ORDER BY ""Space Flight (hr)"" DESC",False,0.0,True,True
+top_k_02,14,20261201,1,1,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Astronautics', 'Aeronautical Engineering', 'Aerospace Engineering') AND ""Space Walks"" >= 1.0 AND ""Space Walks"" <= 4.0
+ORDER BY ""Space Flight (hr)"" DESC",False,1.3666666666666667,True,True
+top_k_02,14,20261201,1,2,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Astronautics', 'Aeronautical Engineering', 'Aerospace Engineering') AND ""Space Walks"" >= 0.0 AND ""Space Walks"" <= 3.0
+ORDER BY ""Space Flight (hr)"" DESC",True,2.066666666666667,True,True
+top_k_02,14,20261201,1,3,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 1.0 AND ""Space Walks"" <= 6.0
+ORDER BY ""Space Flight (hr)"" DESC",True,1.2,True,False
+top_k_02,14,20261201,2,1,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'Astronautics') AND ""Space Walks"" >= 2.0 AND ""Space Walks"" <= 5.0
+ORDER BY ""Space Flight (hr)"" DESC",True,0.5,True,True
+top_k_02,14,20261201,2,2,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'Astronautics') AND ""Space Walks"" >= 2.0 AND ""Space Walks"" <= 5.0
+ORDER BY ""Space Flight (hr)"" DESC",True,0.5,True,True
+top_k_02,14,20261201,2,3,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'Astronautics') AND ""Space Walks"" >= 2.0 AND ""Space Walks"" <= 5.0
+ORDER BY ""Space Flight (hr)"" DESC",True,0.5,True,True
+top_k_02,14,20261202,1,1,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Astronautics', 'Aerospace Engineering', 'Aeronautical Engineering') AND ""Space Walks"" >= 1.0 AND ""Space Walks"" <= 6.0
+ORDER BY ""Space Flight (hr)"" DESC",False,1.3666666666666667,True,True
+top_k_02,14,20261202,1,2,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Astronautics', 'Aerospace Engineering', 'Aeronautical Engineering') AND ""Space Walks"" >= 2.0 AND ""Space Walks"" <= 5.0
+ORDER BY ""Space Flight (hr)"" DESC",False,0.6666666666666667,True,True
+top_k_02,14,20261202,1,3,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 2.0 AND ""Space Walks"" <= 4.0
+ORDER BY ""Space Flight (hr)"" DESC",False,0.7,True,True
+top_k_02,14,20261202,2,1,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 3.0 AND ""Space Walks"" <= 4.0
+ORDER BY ""Space Flight (hr)"" DESC",False,1.2,True,False
+top_k_02,14,20261202,2,2,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 3.0 AND ""Space Walks"" <= 5.0
+ORDER BY ""Space Flight (hr)"" DESC",False,1.0,True,False
+top_k_02,14,20261202,2,3,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 3.0 AND ""Space Walks"" <= 4.0
+ORDER BY ""Space Flight (hr)"" DESC",False,1.2,True,False
+top_k_02,14,20261203,1,1,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 1.0 AND ""Space Walks"" <= 4.0
+ORDER BY ""Space Flight (hr)"" DESC",True,1.2,True,True
+top_k_02,14,20261203,1,2,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Astronautics', 'Aerospace Engineering', 'Aeronautical Engineering') AND ""Space Walks"" >= 1.0 AND ""Space Walks"" <= 5.0
+ORDER BY ""Space Flight (hr)"" DESC",False,1.1666666666666667,True,True
+top_k_02,14,20261203,1,3,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Astronautics', 'Aerospace Engineering', 'Aeronautical Engineering') AND ""Space Walks"" >= 2.0 AND ""Space Walks"" <= 5.0
+ORDER BY ""Space Flight (hr)"" DESC",False,0.6666666666666667,True,True
+top_k_02,14,20261203,2,1,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'Astronautics') AND ""Space Walks"" >= 2.0 AND ""Space Walks"" <= 4.0
+ORDER BY ""Space Flight (hr)"" DESC",False,0.7,True,True
+top_k_02,14,20261203,2,2,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'Astronautics') AND ""Space Walks"" >= 2.0 AND ""Space Walks"" <= 4.0
+ORDER BY ""Space Flight (hr)"" DESC",False,0.7,True,True
+top_k_02,14,20261203,2,3,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'Astronautics') AND ""Space Walks"" >= 2.0 AND ""Space Walks"" <= 4.0
+ORDER BY ""Space Flight (hr)"" DESC",False,0.7,True,True
+top_k_02,3,20261201,1,1,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'Astronautics') AND ""Space Walks"" >= 3.0 AND ""Space Walks"" <= 5.0
+ORDER BY ""Space Flight (hr)"" DESC",False,1.0,True,True
+top_k_02,3,20261201,1,2,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'Astronautics') AND ""Space Walks"" >= 2.0 AND ""Space Walks"" <= 4.0
+ORDER BY ""Space Flight (hr)"" DESC",False,0.7,True,True
+top_k_02,3,20261201,1,3,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'Astronautics') AND ""Space Walks"" >= 2.0 AND ""Space Walks"" <= 6.0
+ORDER BY ""Space Flight (hr)"" DESC",True,0.7,True,True
+top_k_02,3,20261201,2,1,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering') AND ""Space Walks"" >= 2.0 AND ""Space Walks"" <= 5.0
+ORDER BY ""Space Flight (hr)"" DESC",False,0.0,True,True
+top_k_02,3,20261201,2,2,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering') AND ""Space Walks"" >= 3.0 AND ""Space Walks"" <= 5.0
+ORDER BY ""Space Flight (hr)"" DESC",False,0.5,True,True
+top_k_02,3,20261201,2,3,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering') AND ""Space Walks"" >= 2.0 AND ""Space Walks"" <= 5.0
+ORDER BY ""Space Flight (hr)"" DESC",False,0.0,True,True
+top_k_02,3,20261202,1,1,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'Astronautics') AND ""Space Walks"" >= 3.0 AND ""Space Walks"" <= 5.0
+ORDER BY ""Space Flight (hr)"" DESC",False,1.0,True,True
+top_k_02,3,20261202,1,2,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'Astronautics') AND ""Space Walks"" >= 4.0 AND ""Space Walks"" <= 5.0
+ORDER BY ""Space Flight (hr)"" DESC",False,1.5,True,True
+top_k_02,3,20261202,1,3,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering') AND ""Space Walks"" >= 4.0 AND ""Space Walks"" <= 4.0
+ORDER BY ""Space Flight (hr)"" DESC",False,1.2,True,True
+top_k_02,3,20261202,2,1,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'Astronautics') AND ""Space Walks"" >= 3.0 AND ""Space Walks"" <= 4.0
+ORDER BY ""Space Flight (hr)"" DESC",False,1.2,True,True
+top_k_02,3,20261202,2,2,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'Astronautics') AND ""Space Walks"" >= 3.0 AND ""Space Walks"" <= 4.0
+ORDER BY ""Space Flight (hr)"" DESC",False,1.2,True,True
+top_k_02,3,20261202,2,3,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'Astronautics') AND ""Space Walks"" >= 3.0 AND ""Space Walks"" <= 5.0
+ORDER BY ""Space Flight (hr)"" DESC",False,1.0,True,True
+top_k_02,3,20261203,1,1,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'Astronautics') AND ""Space Walks"" >= 3.0 AND ""Space Walks"" <= 5.0
+ORDER BY ""Space Flight (hr)"" DESC",False,1.0,True,True
+top_k_02,3,20261203,1,2,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'Astronautics') AND ""Space Walks"" >= 4.0 AND ""Space Walks"" <= 5.0
+ORDER BY ""Space Flight (hr)"" DESC",False,1.5,True,True
+top_k_02,3,20261203,1,3,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'Astronautics') AND ""Space Walks"" >= 4.0 AND ""Space Walks"" <= 5.0
+ORDER BY ""Space Flight (hr)"" DESC",False,1.5,True,True
+top_k_02,3,20261203,2,1,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'No Major') AND ""Space Walks"" >= 2.0 AND ""Space Walks"" <= 6.0
+ORDER BY ""Space Flight (hr)"" DESC",False,0.7,True,True
+top_k_02,3,20261203,2,2,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'Astronautics', 'No Major') AND ""Space Walks"" >= 3.0 AND ""Space Walks"" <= 6.0
+ORDER BY ""Space Flight (hr)"" DESC",False,1.3666666666666667,True,True
+top_k_02,3,20261203,2,3,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'Astronautics') AND ""Space Walks"" >= 3.0 AND ""Space Walks"" <= 7.0
+ORDER BY ""Space Flight (hr)"" DESC",False,1.4,True,True
+top_k_02,8,20261201,1,1,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'Astronautics') AND ""Space Walks"" >= 3.0 AND ""Space Walks"" <= 5.0
+ORDER BY ""Space Flight (hr)"" DESC",False,1.0,True,True
+top_k_02,8,20261201,1,2,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'Astronautics') AND ""Space Walks"" >= 3.0 AND ""Space Walks"" <= 4.0
+ORDER BY ""Space Flight (hr)"" DESC",False,1.2,True,True
+top_k_02,8,20261201,1,3,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'Astronautics') AND ""Space Walks"" >= 3.0 AND ""Space Walks"" <= 3.0
+ORDER BY ""Space Flight (hr)"" DESC",False,1.4,True,True
+top_k_02,8,20261201,2,1,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'Astronautics', 'Aeronautical Engineering') AND ""Space Walks"" >= 4.0 AND ""Space Walks"" <= 6.0
+ORDER BY ""Space Flight (hr)"" DESC",False,1.8666666666666667,True,True
+top_k_02,8,20261201,2,2,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'Astronautics', 'Aeronautical Engineering') AND ""Space Walks"" >= 4.0 AND ""Space Walks"" <= 6.0
+ORDER BY ""Space Flight (hr)"" DESC",False,1.8666666666666667,True,True
+top_k_02,8,20261201,2,3,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'Astronautics', 'Aeronautical Engineering') AND ""Space Walks"" >= 4.0 AND ""Space Walks"" <= 6.0
+ORDER BY ""Space Flight (hr)"" DESC",False,1.8666666666666667,True,True
+top_k_02,8,20261202,1,1,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'Astronautics') AND ""Space Walks"" >= 3.0 AND ""Space Walks"" <= 5.0
+ORDER BY ""Space Flight (hr)"" DESC",False,1.0,True,True
+top_k_02,8,20261202,1,2,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'Astronautics', 'Aeronautical Engineering') AND ""Space Walks"" >= 3.0 AND ""Space Walks"" <= 4.0
+ORDER BY ""Space Flight (hr)"" DESC",False,1.3666666666666667,True,True
+top_k_02,8,20261202,1,3,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'Astronautics', 'Aeronautical Engineering') AND ""Space Walks"" >= 4.0 AND ""Space Walks"" <= 3.0
+ORDER BY ""Space Flight (hr)"" DESC",False,2.066666666666667,True,True
+top_k_02,8,20261202,2,1,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'Astronautics', 'Aeronautical Engineering') AND ""Space Walks"" >= 4.0 AND ""Space Walks"" <= 6.0
+ORDER BY ""Space Flight (hr)"" DESC",False,1.8666666666666667,True,True
+top_k_02,8,20261202,2,2,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'Astronautics', 'Aeronautical Engineering') AND ""Space Walks"" >= 4.0 AND ""Space Walks"" <= 6.0
+ORDER BY ""Space Flight (hr)"" DESC",False,1.8666666666666667,True,True
+top_k_02,8,20261202,2,3,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'Astronautics', 'Aeronautical Engineering') AND ""Space Walks"" >= 4.0 AND ""Space Walks"" <= 6.0
+ORDER BY ""Space Flight (hr)"" DESC",False,1.8666666666666667,True,True
+top_k_02,8,20261203,1,1,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'Astronautics') AND ""Space Walks"" >= 3.0 AND ""Space Walks"" <= 5.0
+ORDER BY ""Space Flight (hr)"" DESC",False,1.0,True,True
+top_k_02,8,20261203,1,2,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'Astronautics') AND ""Space Walks"" >= 3.0 AND ""Space Walks"" <= 4.0
+ORDER BY ""Space Flight (hr)"" DESC",False,1.2,True,True
+top_k_02,8,20261203,1,3,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'Astronautics') AND ""Space Walks"" >= 4.0 AND ""Space Walks"" <= 3.0
+ORDER BY ""Space Flight (hr)"" DESC",False,1.9,True,True
+top_k_02,8,20261203,2,1,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'Aeronautical Engineering') AND ""Space Walks"" >= 3.0 AND ""Space Walks"" <= 6.0
+ORDER BY ""Space Flight (hr)"" DESC",False,1.2,True,True
+top_k_02,8,20261203,2,2,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'Aeronautical Engineering', 'Astronautics') AND ""Space Walks"" >= 3.0 AND ""Space Walks"" <= 6.0
+ORDER BY ""Space Flight (hr)"" DESC",False,1.3666666666666667,True,True
+top_k_02,8,20261203,2,3,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'Astronautics') AND ""Space Walks"" >= 3.0 AND ""Space Walks"" <= 6.0
+ORDER BY ""Space Flight (hr)"" DESC",False,1.2,True,True
+top_k_03,14,20261201,1,1,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'GL') AND ""UGPA"" >= 2.8 AND ""UGPA"" <= 3.8
+ORDER BY ""LSAT"" DESC",False,0.6523809523809524,True,False
+top_k_03,14,20261201,1,2,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE') AND ""UGPA"" >= 2.9 AND ""UGPA"" <= 3.3
+ORDER BY ""LSAT"" DESC",True,0.5904761904761906,True,True
+top_k_03,14,20261201,1,3,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE', 'GL') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.4
+ORDER BY ""LSAT"" DESC",True,0.6952380952380953,True,True
+top_k_03,14,20261201,2,1,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.3
+ORDER BY ""LSAT"" DESC",True,0.5571428571428572,True,True
+top_k_03,14,20261201,2,2,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.3
+ORDER BY ""LSAT"" DESC",True,0.5571428571428572,True,True
+top_k_03,14,20261201,2,3,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.3
+ORDER BY ""LSAT"" DESC",True,0.5571428571428572,True,True
+top_k_03,14,20261202,1,1,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'FW') AND ""UGPA"" >= 2.8 AND ""UGPA"" <= 3.8
+ORDER BY ""LSAT"" DESC",False,0.6523809523809524,True,False
+top_k_03,14,20261202,1,2,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE') AND ""UGPA"" >= 2.9 AND ""UGPA"" <= 3.3
+ORDER BY ""LSAT"" DESC",True,0.5904761904761906,True,True
+top_k_03,14,20261202,1,3,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'FW', 'NE') AND ""UGPA"" >= 2.9 AND ""UGPA"" <= 3.4
+ORDER BY ""LSAT"" DESC",True,0.7285714285714286,True,True
+top_k_03,14,20261202,2,1,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.3
+ORDER BY ""LSAT"" DESC",True,0.5571428571428572,True,True
+top_k_03,14,20261202,2,2,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.3
+ORDER BY ""LSAT"" DESC",True,0.5571428571428572,True,True
+top_k_03,14,20261202,2,3,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.3
+ORDER BY ""LSAT"" DESC",True,0.5571428571428572,True,True
+top_k_03,14,20261203,1,1,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'GL') AND ""UGPA"" >= 2.8 AND ""UGPA"" <= 3.8
+ORDER BY ""LSAT"" DESC",False,0.6523809523809524,True,False
+top_k_03,14,20261203,1,2,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE') AND ""UGPA"" >= 2.9 AND ""UGPA"" <= 3.3
+ORDER BY ""LSAT"" DESC",True,0.5904761904761906,True,True
+top_k_03,14,20261203,1,3,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE', 'GL') AND ""UGPA"" >= 2.9 AND ""UGPA"" <= 3.4
+ORDER BY ""LSAT"" DESC",True,0.7285714285714286,True,True
+top_k_03,14,20261203,2,1,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.2
+ORDER BY ""LSAT"" DESC",False,0.08571428571428566,True,True
+top_k_03,14,20261203,2,2,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE') AND ""UGPA"" >= 2.9 AND ""UGPA"" <= 3.3
+ORDER BY ""LSAT"" DESC",True,0.5904761904761906,True,True
+top_k_03,14,20261203,2,3,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.2
+ORDER BY ""LSAT"" DESC",True,0.5857142857142856,True,True
+top_k_03,3,20261201,1,1,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE') AND ""UGPA"" >= 3.2 AND ""UGPA"" <= 3.4
+ORDER BY ""LSAT"" DESC",False,0.5952380952380953,True,True
+top_k_03,3,20261201,1,2,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO') AND ""UGPA"" >= 3.1 AND ""UGPA"" <= 3.5
+ORDER BY ""LSAT"" DESC",False,0.03333333333333336,True,True
+top_k_03,3,20261201,1,3,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE') AND ""UGPA"" >= 3.1 AND ""UGPA"" <= 3.3
+ORDER BY ""LSAT"" DESC",True,0.5904761904761906,True,True
+top_k_03,3,20261201,2,1,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.5
+ORDER BY ""LSAT"" DESC",False,0.0,True,True
+top_k_03,3,20261201,2,2,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.5
+ORDER BY ""LSAT"" DESC",False,0.0,True,True
+top_k_03,3,20261201,2,3,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.5
+ORDER BY ""LSAT"" DESC",False,0.0,True,True
+top_k_03,3,20261202,1,1,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE') AND ""UGPA"" >= 3.2 AND ""UGPA"" <= 3.3
+ORDER BY ""LSAT"" DESC",False,0.6238095238095239,True,True
+top_k_03,3,20261202,1,2,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE') AND ""UGPA"" >= 3.1 AND ""UGPA"" <= 3.4
+ORDER BY ""LSAT"" DESC",True,0.5619047619047619,True,True
+top_k_03,3,20261202,1,3,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE') AND ""UGPA"" >= 3.2 AND ""UGPA"" <= 3.4
+ORDER BY ""LSAT"" DESC",False,0.5952380952380953,True,True
+top_k_03,3,20261202,2,1,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.5
+ORDER BY ""LSAT"" DESC",False,0.0,True,True
+top_k_03,3,20261202,2,2,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.5
+ORDER BY ""LSAT"" DESC",False,0.0,True,True
+top_k_03,3,20261202,2,3,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.5
+ORDER BY ""LSAT"" DESC",False,0.0,True,True
+top_k_03,3,20261203,1,1,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE') AND ""UGPA"" >= 3.2 AND ""UGPA"" <= 3.4
+ORDER BY ""LSAT"" DESC",False,0.5952380952380953,True,True
+top_k_03,3,20261203,1,2,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO') AND ""UGPA"" >= 3.1 AND ""UGPA"" <= 3.5
+ORDER BY ""LSAT"" DESC",False,0.03333333333333336,True,True
+top_k_03,3,20261203,1,3,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE') AND ""UGPA"" >= 3.1 AND ""UGPA"" <= 3.3
+ORDER BY ""LSAT"" DESC",True,0.5904761904761906,True,True
+top_k_03,3,20261203,2,1,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.3
+ORDER BY ""LSAT"" DESC",True,0.5571428571428572,True,True
+top_k_03,3,20261203,2,2,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.3
+ORDER BY ""LSAT"" DESC",False,0.0571428571428572,True,True
+top_k_03,3,20261203,2,3,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.3
+ORDER BY ""LSAT"" DESC",True,0.5571428571428572,True,True
+top_k_03,8,20261201,1,1,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE', 'GL') AND ""UGPA"" >= 3.1 AND ""UGPA"" <= 3.8
+ORDER BY ""LSAT"" DESC",True,0.7857142857142858,True,False
+top_k_03,8,20261201,1,2,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE') AND ""UGPA"" >= 3.2 AND ""UGPA"" <= 3.5
+ORDER BY ""LSAT"" DESC",False,0.5666666666666668,True,True
+top_k_03,8,20261201,1,3,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'GL') AND ""UGPA"" >= 3.2 AND ""UGPA"" <= 3.6
+ORDER BY ""LSAT"" DESC",False,0.5952380952380953,True,True
+top_k_03,8,20261201,2,1,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.5
+ORDER BY ""LSAT"" DESC",False,0.0,True,False
+top_k_03,8,20261201,2,2,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE') AND ""UGPA"" >= 3.1 AND ""UGPA"" <= 3.6
+ORDER BY ""LSAT"" DESC",True,0.5619047619047619,True,True
+top_k_03,8,20261201,2,3,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.5
+ORDER BY ""LSAT"" DESC",True,0.5,True,False
+top_k_03,8,20261202,1,1,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE') AND ""UGPA"" >= 3.1 AND ""UGPA"" <= 3.5
+ORDER BY ""LSAT"" DESC",True,0.5333333333333333,True,True
+top_k_03,8,20261202,1,2,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'GL') AND ""UGPA"" >= 3.2 AND ""UGPA"" <= 3.6
+ORDER BY ""LSAT"" DESC",False,0.5952380952380953,True,True
+top_k_03,8,20261202,1,3,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE', 'GL') AND ""UGPA"" >= 3.2 AND ""UGPA"" <= 3.6
+ORDER BY ""LSAT"" DESC",False,0.7619047619047621,True,True
+top_k_03,8,20261202,2,1,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.5
+ORDER BY ""LSAT"" DESC",False,0.0,True,True
+top_k_03,8,20261202,2,2,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.5
+ORDER BY ""LSAT"" DESC",True,0.5,True,True
+top_k_03,8,20261202,2,3,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.5
+ORDER BY ""LSAT"" DESC",True,0.5,True,True
+top_k_03,8,20261203,1,1,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE', 'GL') AND ""UGPA"" >= 3.1 AND ""UGPA"" <= 3.8
+ORDER BY ""LSAT"" DESC",True,0.7857142857142858,True,False
+top_k_03,8,20261203,1,2,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE', 'GL') AND ""UGPA"" >= 3.2 AND ""UGPA"" <= 3.5
+ORDER BY ""LSAT"" DESC",False,0.7333333333333335,True,True
+top_k_03,8,20261203,1,3,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'GL') AND ""UGPA"" >= 3.2 AND ""UGPA"" <= 3.6
+ORDER BY ""LSAT"" DESC",False,0.5952380952380953,True,True
+top_k_03,8,20261203,2,1,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.5
+ORDER BY ""LSAT"" DESC",False,0.0,True,False
+top_k_03,8,20261203,2,2,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.7
+ORDER BY ""LSAT"" DESC",True,0.5571428571428572,True,True
+top_k_03,8,20261203,2,3,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.5
+ORDER BY ""LSAT"" DESC",True,0.5,True,False
+top_k_04,14,20261201,1,1,"SELECT * FROM df
+WHERE ""region_first"" IN ('GL', 'MS', 'NE', 'Mt') AND ""UGPA"" >= 3.2 AND ""UGPA"" <= 3.7
+ORDER BY ""LSAT"" DESC",False,0.8315850815850814,True,True
+top_k_04,14,20261201,1,2,"SELECT * FROM df
+WHERE ""region_first"" IN ('GL', 'MS', 'NE', 'Mt', 'FW') AND ""UGPA"" >= 3.4 AND ""UGPA"" <= 3.8
+ORDER BY ""LSAT"" DESC",True,0.8559440559440561,True,True
+top_k_04,14,20261201,1,3,"SELECT * FROM df
+WHERE ""region_first"" IN ('GL', 'MS', 'NE', 'Mt', 'FW', 'SC') AND ""UGPA"" >= 3.4 AND ""UGPA"" <= 3.7
+ORDER BY ""LSAT"" DESC",False,0.914918414918415,True,False
+top_k_04,14,20261201,2,1,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt', 'FW') AND ""UGPA"" >= 3.4 AND ""UGPA"" <= 3.8
+ORDER BY ""LSAT"" DESC",False,0.555944055944056,True,True
+top_k_04,14,20261201,2,2,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt', 'FW') AND ""UGPA"" >= 3.4 AND ""UGPA"" <= 3.8
+ORDER BY ""LSAT"" DESC",False,0.555944055944056,True,True
+top_k_04,14,20261201,2,3,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt', 'FW') AND ""UGPA"" >= 3.4 AND ""UGPA"" <= 3.8
+ORDER BY ""LSAT"" DESC",False,0.555944055944056,True,True
+top_k_04,14,20261202,1,1,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt') AND ""UGPA"" >= 3.2 AND ""UGPA"" <= 3.8
+ORDER BY ""LSAT"" DESC",False,0.05594405594405586,False,False
+top_k_04,14,20261202,1,2,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt') AND ""UGPA"" >= 3.4 AND ""UGPA"" <= 3.9
+ORDER BY ""LSAT"" DESC",False,0.03030303030303033,False,False
+top_k_04,14,20261202,1,3,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt') AND ""UGPA"" >= 3.3 AND ""UGPA"" <= 3.8
+ORDER BY ""LSAT"" DESC",False,0.025641025641025664,False,False
+top_k_04,14,20261202,2,1,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt') AND ""UGPA"" >= 3.5 AND ""UGPA"" <= 3.6
+ORDER BY ""LSAT"" DESC",False,0.13752913752913754,False,False
+top_k_04,14,20261202,2,2,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt') AND ""UGPA"" >= 3.6 AND ""UGPA"" <= 3.7
+ORDER BY ""LSAT"" DESC",False,0.1421911421911422,False,False
+top_k_04,14,20261202,2,3,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt') AND ""UGPA"" >= 3.7 AND ""UGPA"" <= 3.7
+ORDER BY ""LSAT"" DESC",False,0.17249417249417254,False,False
+top_k_04,14,20261203,1,1,"SELECT * FROM df
+WHERE ""region_first"" IN ('GL', 'MS', 'NE', 'Mt') AND ""UGPA"" >= 3.2 AND ""UGPA"" <= 3.7
+ORDER BY ""LSAT"" DESC",False,0.8315850815850814,True,True
+top_k_04,14,20261203,1,2,"SELECT * FROM df
+WHERE ""region_first"" IN ('GL', 'MS', 'NE', 'Mt') AND ""UGPA"" >= 3.2 AND ""UGPA"" <= 3.8
+ORDER BY ""LSAT"" DESC",True,0.8059440559440558,True,True
+top_k_04,14,20261203,1,3,"SELECT * FROM df
+WHERE ""region_first"" IN ('GL', 'MS', 'NE', 'NG', 'SE', 'Mt') AND ""UGPA"" >= 3.2 AND ""UGPA"" <= 3.7
+ORDER BY ""LSAT"" DESC",False,0.9149184149184147,True,True
+top_k_04,14,20261203,2,1,"SELECT * FROM df
+WHERE ""region_first"" IN ('GL', 'Mt') AND ""UGPA"" >= 3.3 AND ""UGPA"" <= 3.8
+ORDER BY ""LSAT"" DESC",False,0.5256410256410257,True,True
+top_k_04,14,20261203,2,2,"SELECT * FROM df
+WHERE ""region_first"" IN ('GL', 'Mt') AND ""UGPA"" >= 3.3 AND ""UGPA"" <= 3.8
+ORDER BY ""LSAT"" DESC",False,0.5256410256410257,True,True
+top_k_04,14,20261203,2,3,"SELECT * FROM df
+WHERE ""region_first"" IN ('GL', 'Mt') AND ""UGPA"" >= 3.3 AND ""UGPA"" <= 3.8
+ORDER BY ""LSAT"" DESC",False,0.5256410256410257,True,True
+top_k_04,3,20261201,1,1,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt', 'GL') AND ""UGPA"" >= 3.5 AND ""UGPA"" <= 3.8
+ORDER BY ""LSAT"" DESC",False,0.5862470862470863,True,True
+top_k_04,3,20261201,1,2,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt', 'MS') AND ""UGPA"" >= 3.4 AND ""UGPA"" <= 3.8
+ORDER BY ""LSAT"" DESC",True,0.555944055944056,True,True
+top_k_04,3,20261201,1,3,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt', 'GL') AND ""UGPA"" >= 3.5 AND ""UGPA"" <= 3.7
+ORDER BY ""LSAT"" DESC",False,0.6118881118881119,True,True
+top_k_04,3,20261201,2,1,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt') AND ""UGPA"" >= 3.3 AND ""UGPA"" <= 3.9
+ORDER BY ""LSAT"" DESC",False,0.0,True,True
+top_k_04,3,20261201,2,2,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt', 'GL') AND ""UGPA"" >= 3.3 AND ""UGPA"" <= 3.9
+ORDER BY ""LSAT"" DESC",False,0.5,True,True
+top_k_04,3,20261201,2,3,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt', 'GL') AND ""UGPA"" >= 3.3 AND ""UGPA"" <= 3.9
+ORDER BY ""LSAT"" DESC",False,0.5,True,True
+top_k_04,3,20261202,1,1,"SELECT * FROM df
+WHERE ""region_first"" IN ('GL', 'Mt') AND ""UGPA"" >= 3.5 AND ""UGPA"" <= 3.9
+ORDER BY ""LSAT"" DESC",False,0.5606060606060607,True,True
+top_k_04,3,20261202,1,2,"SELECT * FROM df
+WHERE ""region_first"" IN ('GL', 'Mt') AND ""UGPA"" >= 3.5 AND ""UGPA"" <= 3.8
+ORDER BY ""LSAT"" DESC",False,0.5862470862470863,True,True
+top_k_04,3,20261202,1,3,"SELECT * FROM df
+WHERE ""region_first"" IN ('GL', 'MS', 'Mt') AND ""UGPA"" >= 3.4 AND ""UGPA"" <= 3.9
+ORDER BY ""LSAT"" DESC",True,0.696969696969697,True,True
+top_k_04,3,20261202,2,1,"SELECT * FROM df
+WHERE ""region_first"" IN ('GL', 'Mt') AND ""UGPA"" >= 3.3 AND ""UGPA"" <= 3.9
+ORDER BY ""LSAT"" DESC",False,0.5,True,True
+top_k_04,3,20261202,2,2,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt', 'GL') AND ""UGPA"" >= 3.3 AND ""UGPA"" <= 3.8
+ORDER BY ""LSAT"" DESC",False,0.5256410256410257,True,True
+top_k_04,3,20261202,2,3,"SELECT * FROM df
+WHERE ""region_first"" IN ('GL', 'Mt') AND ""UGPA"" >= 3.4 AND ""UGPA"" <= 3.8
+ORDER BY ""LSAT"" DESC",False,0.555944055944056,True,True
+top_k_04,3,20261203,1,1,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt', 'GL') AND ""UGPA"" >= 3.5 AND ""UGPA"" <= 3.9
+ORDER BY ""LSAT"" DESC",False,0.5606060606060607,True,True
+top_k_04,3,20261203,1,2,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt') AND ""UGPA"" >= 3.4 AND ""UGPA"" <= 3.8
+ORDER BY ""LSAT"" DESC",False,0.05594405594405599,True,True
+top_k_04,3,20261203,1,3,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt', 'GL') AND ""UGPA"" >= 3.4 AND ""UGPA"" <= 3.9
+ORDER BY ""LSAT"" DESC",False,0.5303030303030303,True,True
+top_k_04,3,20261203,2,1,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt', 'MS') AND ""UGPA"" >= 3.5 AND ""UGPA"" <= 3.9
+ORDER BY ""LSAT"" DESC",True,0.5606060606060607,True,False
+top_k_04,3,20261203,2,2,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt', 'MS') AND ""UGPA"" >= 3.4 AND ""UGPA"" <= 3.9
+ORDER BY ""LSAT"" DESC",True,0.5303030303030303,True,True
+top_k_04,3,20261203,2,3,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt', 'MS') AND ""UGPA"" >= 3.4 AND ""UGPA"" <= 3.9
+ORDER BY ""LSAT"" DESC",True,0.5303030303030303,True,True
+top_k_04,8,20261201,1,1,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt', 'GL', 'MS') AND ""UGPA"" >= 3.5 AND ""UGPA"" <= 3.8
+ORDER BY ""LSAT"" DESC",True,0.7529137529137531,True,True
+top_k_04,8,20261201,1,2,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt', 'GL', 'MS', 'NE') AND ""UGPA"" >= 3.4 AND ""UGPA"" <= 3.9
+ORDER BY ""LSAT"" DESC",True,0.7803030303030303,True,True
+top_k_04,8,20261201,1,3,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt', 'GL', 'MS', 'NE') AND ""UGPA"" >= 3.5 AND ""UGPA"" <= 3.8
+ORDER BY ""LSAT"" DESC",True,0.8362470862470863,True,True
+top_k_04,8,20261201,2,1,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt', 'GL', 'MS') AND ""UGPA"" >= 3.4 AND ""UGPA"" <= 3.9
+ORDER BY ""LSAT"" DESC",True,0.696969696969697,True,True
+top_k_04,8,20261201,2,2,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt', 'GL', 'MS') AND ""UGPA"" >= 3.4 AND ""UGPA"" <= 3.9
+ORDER BY ""LSAT"" DESC",True,0.696969696969697,True,True
+top_k_04,8,20261201,2,3,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt', 'GL', 'MS') AND ""UGPA"" >= 3.4 AND ""UGPA"" <= 3.9
+ORDER BY ""LSAT"" DESC",True,0.696969696969697,True,True
+top_k_04,8,20261202,1,1,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt', 'GL', 'MS') AND ""UGPA"" >= 3.4 AND ""UGPA"" <= 3.6
+ORDER BY ""LSAT"" DESC",False,0.773892773892774,True,True
+top_k_04,8,20261202,1,2,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt', 'GL', 'MS', 'NE') AND ""UGPA"" >= 3.5 AND ""UGPA"" <= 3.9
+ORDER BY ""LSAT"" DESC",True,0.8106060606060607,True,True
+top_k_04,8,20261202,1,3,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt', 'NE', 'NG') AND ""UGPA"" >= 3.5 AND ""UGPA"" <= 3.7
+ORDER BY ""LSAT"" DESC",True,0.7785547785547786,True,True
+top_k_04,8,20261202,2,1,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt') AND ""UGPA"" >= 3.5 AND ""UGPA"" <= 3.7
+ORDER BY ""LSAT"" DESC",False,0.11188811188811187,True,False
+top_k_04,8,20261202,2,2,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt') AND ""UGPA"" >= 3.5 AND ""UGPA"" <= 3.7
+ORDER BY ""LSAT"" DESC",False,0.11188811188811187,True,False
+top_k_04,8,20261202,2,3,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt') AND ""UGPA"" >= 3.5 AND ""UGPA"" <= 3.7
+ORDER BY ""LSAT"" DESC",False,0.11188811188811187,True,False
+top_k_04,8,20261203,1,1,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt', 'GL', 'MS') AND ""UGPA"" >= 3.5 AND ""UGPA"" <= 3.8
+ORDER BY ""LSAT"" DESC",True,0.7529137529137531,True,True
+top_k_04,8,20261203,1,2,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt', 'GL', 'MS', 'NE') AND ""UGPA"" >= 3.4 AND ""UGPA"" <= 3.9
+ORDER BY ""LSAT"" DESC",True,0.7803030303030303,True,True
+top_k_04,8,20261203,1,3,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt', 'GL', 'MS', 'NE') AND ""UGPA"" >= 3.5 AND ""UGPA"" <= 3.8
+ORDER BY ""LSAT"" DESC",True,0.8362470862470863,True,True
+top_k_04,8,20261203,2,1,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt', 'GL') AND ""UGPA"" >= 3.4 AND ""UGPA"" <= 3.9
+ORDER BY ""LSAT"" DESC",False,0.5303030303030303,True,True
+top_k_04,8,20261203,2,2,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt', 'GL') AND ""UGPA"" >= 3.4 AND ""UGPA"" <= 3.9
+ORDER BY ""LSAT"" DESC",False,0.5303030303030303,True,True
+top_k_04,8,20261203,2,3,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt', 'GL') AND ""UGPA"" >= 3.3 AND ""UGPA"" <= 3.9
+ORDER BY ""LSAT"" DESC",False,0.5,True,True
+top_k_05,14,20261201,1,1,"SELECT * FROM df
+WHERE ""AGE16X"" >= 10.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC",True,0.3666666666666667,True,True
+top_k_05,14,20261201,1,2,"SELECT * FROM df
+WHERE ""AGE16X"" >= 11.0 AND ""FAMS1231"" >= 6.0
+ORDER BY ""OBTOTV16"" DESC",False,0.2833333333333333,True,True
+top_k_05,14,20261201,1,3,"SELECT * FROM df
+WHERE ""AGE16X"" >= 13.0 AND ""FAMS1231"" >= 5.0
+ORDER BY ""OBTOTV16"" DESC",False,0.08333333333333333,True,True
+top_k_05,14,20261201,2,1,"SELECT * FROM df
+WHERE ""AGE16X"" >= 12.0 AND ""FAMS1231"" >= 5.0
+ORDER BY ""OBTOTV16"" DESC",False,0.0,True,True
+top_k_05,14,20261201,2,2,"SELECT * FROM df
+WHERE ""AGE16X"" >= 12.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC",True,0.2,True,True
+top_k_05,14,20261201,2,3,"SELECT * FROM df
+WHERE ""AGE16X"" >= 12.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC",True,0.2,True,True
+top_k_05,14,20261202,1,1,"SELECT * FROM df
+WHERE ""AGE16X"" >= 10.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC",True,0.3666666666666667,True,True
+top_k_05,14,20261202,1,2,"SELECT * FROM df
+WHERE ""AGE16X"" >= 11.0 AND ""FAMS1231"" >= 5.0
+ORDER BY ""OBTOTV16"" DESC",False,0.08333333333333333,True,True
+top_k_05,14,20261202,1,3,"SELECT * FROM df
+WHERE ""AGE16X"" >= 10.0 AND ""FAMS1231"" >= 6.0
+ORDER BY ""OBTOTV16"" DESC",False,0.3666666666666667,True,True
+top_k_05,14,20261202,2,1,"SELECT * FROM df
+WHERE ""AGE16X"" >= 12.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC",True,0.2,True,True
+top_k_05,14,20261202,2,2,"SELECT * FROM df
+WHERE ""AGE16X"" >= 12.0 AND ""FAMS1231"" >= 5.0
+ORDER BY ""OBTOTV16"" DESC",False,0.0,True,True
+top_k_05,14,20261202,2,3,"SELECT * FROM df
+WHERE ""AGE16X"" >= 12.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC",True,0.2,True,True
+top_k_05,14,20261203,1,1,"SELECT * FROM df
+WHERE ""AGE16X"" >= 10.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC",True,0.3666666666666667,True,True
+top_k_05,14,20261203,1,2,"SELECT * FROM df
+WHERE ""AGE16X"" >= 11.0 AND ""FAMS1231"" >= 6.0
+ORDER BY ""OBTOTV16"" DESC",False,0.2833333333333333,True,True
+top_k_05,14,20261203,1,3,"SELECT * FROM df
+WHERE ""AGE16X"" >= 13.0 AND ""FAMS1231"" >= 5.0
+ORDER BY ""OBTOTV16"" DESC",False,0.08333333333333333,True,True
+top_k_05,14,20261203,2,1,"SELECT * FROM df
+WHERE ""AGE16X"" >= 12.0 AND ""FAMS1231"" >= 5.0
+ORDER BY ""OBTOTV16"" DESC",False,0.0,True,True
+top_k_05,14,20261203,2,2,"SELECT * FROM df
+WHERE ""AGE16X"" >= 12.0 AND ""FAMS1231"" >= 5.0
+ORDER BY ""OBTOTV16"" DESC",False,0.0,True,True
+top_k_05,14,20261203,2,3,"SELECT * FROM df
+WHERE ""AGE16X"" >= 12.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC",True,0.2,True,True
+top_k_05,3,20261201,1,1,"SELECT * FROM df
+WHERE ""AGE16X"" >= 20.0 AND ""FAMS1231"" >= 8.0
+ORDER BY ""OBTOTV16"" DESC",True,1.2666666666666666,True,True
+top_k_05,3,20261201,1,2,"SELECT * FROM df
+WHERE ""AGE16X"" >= 15.0 AND ""FAMS1231"" >= 6.0
+ORDER BY ""OBTOTV16"" DESC",True,0.45,True,True
+top_k_05,3,20261201,1,3,"SELECT * FROM df
+WHERE ""AGE16X"" >= 18.0 AND ""FAMS1231"" >= 7.0
+ORDER BY ""OBTOTV16"" DESC",True,0.9,True,True
+top_k_05,3,20261201,2,1,"SELECT * FROM df
+WHERE ""AGE16X"" >= 13.0 AND ""FAMS1231"" >= 5.0
+ORDER BY ""OBTOTV16"" DESC",False,0.08333333333333333,True,True
+top_k_05,3,20261201,2,2,"SELECT * FROM df
+WHERE ""AGE16X"" >= 13.0 AND ""FAMS1231"" >= 5.0
+ORDER BY ""OBTOTV16"" DESC",False,0.08333333333333333,True,True
+top_k_05,3,20261201,2,3,"SELECT * FROM df
+WHERE ""AGE16X"" >= 13.0 AND ""FAMS1231"" >= 5.0
+ORDER BY ""OBTOTV16"" DESC",False,0.08333333333333333,True,True
+top_k_05,3,20261202,1,1,"SELECT * FROM df
+WHERE ""AGE16X"" >= 18.0 AND ""FAMS1231"" >= 8.0
+ORDER BY ""OBTOTV16"" DESC",True,1.1,True,True
+top_k_05,3,20261202,1,2,"SELECT * FROM df
+WHERE ""AGE16X"" >= 15.0 AND ""FAMS1231"" >= 6.0
+ORDER BY ""OBTOTV16"" DESC",True,0.45,True,True
+top_k_05,3,20261202,1,3,"SELECT * FROM df
+WHERE ""AGE16X"" >= 19.0 AND ""FAMS1231"" >= 7.0
+ORDER BY ""OBTOTV16"" DESC",True,0.9833333333333334,True,True
+top_k_05,3,20261202,2,1,"SELECT * FROM df
+WHERE ""AGE16X"" >= 13.0 AND ""FAMS1231"" >= 6.0
+ORDER BY ""OBTOTV16"" DESC",False,0.2833333333333333,True,False
+top_k_05,3,20261202,2,2,"SELECT * FROM df
+WHERE ""AGE16X"" >= 13.0 AND ""FAMS1231"" >= 6.0
+ORDER BY ""OBTOTV16"" DESC",False,0.2833333333333333,True,False
+top_k_05,3,20261202,2,3,"SELECT * FROM df
+WHERE ""AGE16X"" >= 13.0 AND ""FAMS1231"" >= 6.0
+ORDER BY ""OBTOTV16"" DESC",False,0.2833333333333333,True,False
+top_k_05,3,20261203,1,1,"SELECT * FROM df
+WHERE ""AGE16X"" >= 20.0 AND ""FAMS1231"" >= 8.0
+ORDER BY ""OBTOTV16"" DESC",True,1.2666666666666666,True,True
+top_k_05,3,20261203,1,2,"SELECT * FROM df
+WHERE ""AGE16X"" >= 15.0 AND ""FAMS1231"" >= 6.0
+ORDER BY ""OBTOTV16"" DESC",True,0.45,True,True
+top_k_05,3,20261203,1,3,"SELECT * FROM df
+WHERE ""AGE16X"" >= 18.0 AND ""FAMS1231"" >= 7.0
+ORDER BY ""OBTOTV16"" DESC",True,0.9,True,True
+top_k_05,3,20261203,2,1,"SELECT * FROM df
+WHERE ""AGE16X"" >= 13.0 AND ""FAMS1231"" >= 5.0
+ORDER BY ""OBTOTV16"" DESC",False,0.08333333333333333,True,True
+top_k_05,3,20261203,2,2,"SELECT * FROM df
+WHERE ""AGE16X"" >= 13.0 AND ""FAMS1231"" >= 5.0
+ORDER BY ""OBTOTV16"" DESC",False,0.08333333333333333,True,True
+top_k_05,3,20261203,2,3,"SELECT * FROM df
+WHERE ""AGE16X"" >= 13.0 AND ""FAMS1231"" >= 5.0
+ORDER BY ""OBTOTV16"" DESC",False,0.08333333333333333,True,True
+top_k_05,8,20261201,1,1,"SELECT * FROM df
+WHERE ""AGE16X"" >= 15.0 AND ""FAMS1231"" >= 6.0
+ORDER BY ""OBTOTV16"" DESC",True,0.45,True,True
+top_k_05,8,20261201,1,2,"SELECT * FROM df
+WHERE ""AGE16X"" >= 16.0 AND ""FAMS1231"" >= 7.0
+ORDER BY ""OBTOTV16"" DESC",True,0.7333333333333334,True,True
+top_k_05,8,20261201,1,3,"SELECT * FROM df
+WHERE ""AGE16X"" >= 17.0 AND ""FAMS1231"" >= 8.0
+ORDER BY ""OBTOTV16"" DESC",True,1.0166666666666666,True,True
+top_k_05,8,20261201,2,1,"SELECT * FROM df
+WHERE ""AGE16X"" >= 12.0 AND ""FAMS1231"" >= 5.0
+ORDER BY ""OBTOTV16"" DESC",False,0.0,True,True
+top_k_05,8,20261201,2,2,"SELECT * FROM df
+WHERE ""AGE16X"" >= 12.0 AND ""FAMS1231"" >= 5.0
+ORDER BY ""OBTOTV16"" DESC",False,0.0,True,True
+top_k_05,8,20261201,2,3,"SELECT * FROM df
+WHERE ""AGE16X"" >= 12.0 AND ""FAMS1231"" >= 5.0
+ORDER BY ""OBTOTV16"" DESC",False,0.0,True,True
+top_k_05,8,20261202,1,1,"SELECT * FROM df
+WHERE ""AGE16X"" >= 15.0 AND ""FAMS1231"" >= 6.0
+ORDER BY ""OBTOTV16"" DESC",True,0.45,True,True
+top_k_05,8,20261202,1,2,"SELECT * FROM df
+WHERE ""AGE16X"" >= 16.0 AND ""FAMS1231"" >= 7.0
+ORDER BY ""OBTOTV16"" DESC",True,0.7333333333333334,True,True
+top_k_05,8,20261202,1,3,"SELECT * FROM df
+WHERE ""AGE16X"" >= 17.0 AND ""FAMS1231"" >= 8.0
+ORDER BY ""OBTOTV16"" DESC",True,1.0166666666666666,True,True
+top_k_05,8,20261202,2,1,"SELECT * FROM df
+WHERE ""AGE16X"" >= 12.0 AND ""FAMS1231"" >= 5.0
+ORDER BY ""OBTOTV16"" DESC",False,0.0,True,True
+top_k_05,8,20261202,2,2,"SELECT * FROM df
+WHERE ""AGE16X"" >= 12.0 AND ""FAMS1231"" >= 5.0
+ORDER BY ""OBTOTV16"" DESC",False,0.0,True,True
+top_k_05,8,20261202,2,3,"SELECT * FROM df
+WHERE ""AGE16X"" >= 12.0 AND ""FAMS1231"" >= 5.0
+ORDER BY ""OBTOTV16"" DESC",False,0.0,True,True
+top_k_05,8,20261203,1,1,"SELECT * FROM df
+WHERE ""AGE16X"" >= 15.0 AND ""FAMS1231"" >= 6.0
+ORDER BY ""OBTOTV16"" DESC",True,0.45,True,True
+top_k_05,8,20261203,1,2,"SELECT * FROM df
+WHERE ""AGE16X"" >= 13.0 AND ""FAMS1231"" >= 7.0
+ORDER BY ""OBTOTV16"" DESC",True,0.48333333333333334,True,True
+top_k_05,8,20261203,1,3,"SELECT * FROM df
+WHERE ""AGE16X"" >= 14.0 AND ""FAMS1231"" >= 5.0
+ORDER BY ""OBTOTV16"" DESC",False,0.16666666666666666,True,True
+top_k_05,8,20261203,2,1,"SELECT * FROM df
+WHERE ""AGE16X"" >= 12.0 AND ""FAMS1231"" >= 5.0
+ORDER BY ""OBTOTV16"" DESC",False,0.0,True,True
+top_k_05,8,20261203,2,2,"SELECT * FROM df
+WHERE ""AGE16X"" >= 13.0 AND ""FAMS1231"" >= 6.0
+ORDER BY ""OBTOTV16"" DESC",False,0.2833333333333333,True,True
+top_k_05,8,20261203,2,3,"SELECT * FROM df
+WHERE ""AGE16X"" >= 12.0 AND ""FAMS1231"" >= 5.0
+ORDER BY ""OBTOTV16"" DESC",False,0.0,True,True
+top_k_06,14,20261201,1,1,"SELECT * FROM df
+WHERE ""AGE16X"" >= 48.0 AND ""FAMS1231"" >= 3.0
+ORDER BY ""OBTOTV16"" DESC",False,0.3269230769230769,True,True
+top_k_06,14,20261201,1,2,"SELECT * FROM df
+WHERE ""AGE16X"" >= 51.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC",False,0.019230769230769232,True,True
+top_k_06,14,20261201,1,3,"SELECT * FROM df
+WHERE ""AGE16X"" >= 50.0 AND ""FAMS1231"" >= 3.0
+ORDER BY ""OBTOTV16"" DESC",False,0.28846153846153844,True,True
+top_k_06,14,20261201,2,1,"SELECT * FROM df
+WHERE ""AGE16X"" >= 50.0 AND ""FAMS1231"" >= 2.0
+ORDER BY ""OBTOTV16"" DESC",False,0.5384615384615384,True,True
+top_k_06,14,20261201,2,2,"SELECT * FROM df
+WHERE ""AGE16X"" >= 53.0 AND ""FAMS1231"" >= 2.0
+ORDER BY ""OBTOTV16"" DESC",False,0.5192307692307693,True,True
+top_k_06,14,20261201,2,3,"SELECT * FROM df
+WHERE ""AGE16X"" >= 50.0 AND ""FAMS1231"" >= 2.0
+ORDER BY ""OBTOTV16"" DESC",False,0.5384615384615384,True,True
+top_k_06,14,20261202,1,1,"SELECT * FROM df
+WHERE ""AGE16X"" >= 48.0 AND ""FAMS1231"" >= 3.0
+ORDER BY ""OBTOTV16"" DESC",False,0.3269230769230769,True,True
+top_k_06,14,20261202,1,2,"SELECT * FROM df
+WHERE ""AGE16X"" >= 51.0 AND ""FAMS1231"" >= 5.0
+ORDER BY ""OBTOTV16"" DESC",True,0.2692307692307692,True,True
+top_k_06,14,20261202,1,3,"SELECT * FROM df
+WHERE ""AGE16X"" >= 50.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC",False,0.038461538461538464,True,True
+top_k_06,14,20261202,2,1,"SELECT * FROM df
+WHERE ""AGE16X"" >= 51.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC",False,0.019230769230769232,True,True
+top_k_06,14,20261202,2,2,"SELECT * FROM df
+WHERE ""AGE16X"" >= 51.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC",False,0.019230769230769232,True,True
+top_k_06,14,20261202,2,3,"SELECT * FROM df
+WHERE ""AGE16X"" >= 51.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC",False,0.019230769230769232,True,True
+top_k_06,14,20261203,1,1,"SELECT * FROM df
+WHERE ""AGE16X"" >= 48.0 AND ""FAMS1231"" >= 3.0
+ORDER BY ""OBTOTV16"" DESC",False,0.3269230769230769,True,True
+top_k_06,14,20261203,1,2,"SELECT * FROM df
+WHERE ""AGE16X"" >= 51.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC",False,0.019230769230769232,True,True
+top_k_06,14,20261203,1,3,"SELECT * FROM df
+WHERE ""AGE16X"" >= 50.0 AND ""FAMS1231"" >= 3.0
+ORDER BY ""OBTOTV16"" DESC",False,0.28846153846153844,True,True
+top_k_06,14,20261203,2,1,"SELECT * FROM df
+WHERE ""AGE16X"" >= 50.0 AND ""FAMS1231"" >= 2.0
+ORDER BY ""OBTOTV16"" DESC",False,0.5384615384615384,True,True
+top_k_06,14,20261203,2,2,"SELECT * FROM df
+WHERE ""AGE16X"" >= 50.0 AND ""FAMS1231"" >= 5.0
+ORDER BY ""OBTOTV16"" DESC",True,0.28846153846153844,True,True
+top_k_06,14,20261203,2,3,"SELECT * FROM df
+WHERE ""AGE16X"" >= 50.0 AND ""FAMS1231"" >= 3.0
+ORDER BY ""OBTOTV16"" DESC",False,0.28846153846153844,True,True
+top_k_06,3,20261201,1,1,"SELECT * FROM df
+WHERE ""AGE16X"" >= 58.0 AND ""FAMS1231"" >= 8.0
+ORDER BY ""OBTOTV16"" DESC",False,1.1153846153846154,True,True
+top_k_06,3,20261201,1,2,"SELECT * FROM df
+WHERE ""AGE16X"" >= 53.0 AND ""FAMS1231"" >= 6.0
+ORDER BY ""OBTOTV16"" DESC",True,0.5192307692307693,True,True
+top_k_06,3,20261201,1,3,"SELECT * FROM df
+WHERE ""AGE16X"" >= 55.0 AND ""FAMS1231"" >= 7.0
+ORDER BY ""OBTOTV16"" DESC",False,0.8076923076923077,True,True
+top_k_06,3,20261201,2,1,"SELECT * FROM df
+WHERE ""AGE16X"" >= 52.0 AND ""FAMS1231"" >= 5.0
+ORDER BY ""OBTOTV16"" DESC",True,0.25,True,True
+top_k_06,3,20261201,2,2,"SELECT * FROM df
+WHERE ""AGE16X"" >= 52.0 AND ""FAMS1231"" >= 5.0
+ORDER BY ""OBTOTV16"" DESC",True,0.25,True,True
+top_k_06,3,20261201,2,3,"SELECT * FROM df
+WHERE ""AGE16X"" >= 52.0 AND ""FAMS1231"" >= 5.0
+ORDER BY ""OBTOTV16"" DESC",True,0.25,True,True
+top_k_06,3,20261202,1,1,"SELECT * FROM df
+WHERE ""AGE16X"" >= 57.0 AND ""FAMS1231"" >= 5.0
+ORDER BY ""OBTOTV16"" DESC",True,0.34615384615384615,True,True
+top_k_06,3,20261202,1,2,"SELECT * FROM df
+WHERE ""AGE16X"" >= 55.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC",False,0.057692307692307696,True,True
+top_k_06,3,20261202,1,3,"SELECT * FROM df
+WHERE ""AGE16X"" >= 58.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC",False,0.11538461538461539,True,True
+top_k_06,3,20261202,2,1,"SELECT * FROM df
+WHERE ""AGE16X"" >= 54.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC",False,0.038461538461538464,True,True
+top_k_06,3,20261202,2,2,"SELECT * FROM df
+WHERE ""AGE16X"" >= 54.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC",False,0.038461538461538464,True,True
+top_k_06,3,20261202,2,3,"SELECT * FROM df
+WHERE ""AGE16X"" >= 56.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC",False,0.07692307692307693,True,True
+top_k_06,3,20261203,1,1,"SELECT * FROM df
+WHERE ""AGE16X"" >= 58.0 AND ""FAMS1231"" >= 9.0
+ORDER BY ""OBTOTV16"" DESC",False,1.3653846153846154,True,True
+top_k_06,3,20261203,1,2,"SELECT * FROM df
+WHERE ""AGE16X"" >= 55.0 AND ""FAMS1231"" >= 7.0
+ORDER BY ""OBTOTV16"" DESC",False,0.8076923076923077,True,True
+top_k_06,3,20261203,1,3,"SELECT * FROM df
+WHERE ""AGE16X"" >= 57.0 AND ""FAMS1231"" >= 8.0
+ORDER BY ""OBTOTV16"" DESC",False,1.0961538461538463,True,True
+top_k_06,3,20261203,2,1,"SELECT * FROM df
+WHERE ""AGE16X"" >= 53.0 AND ""FAMS1231"" >= 5.0
+ORDER BY ""OBTOTV16"" DESC",True,0.2692307692307692,True,True
+top_k_06,3,20261203,2,2,"SELECT * FROM df
+WHERE ""AGE16X"" >= 54.0 AND ""FAMS1231"" >= 5.0
+ORDER BY ""OBTOTV16"" DESC",True,0.28846153846153844,True,True
+top_k_06,3,20261203,2,3,"SELECT * FROM df
+WHERE ""AGE16X"" >= 54.0 AND ""FAMS1231"" >= 5.0
+ORDER BY ""OBTOTV16"" DESC",True,0.28846153846153844,True,True
+top_k_06,8,20261201,1,1,"SELECT * FROM df
+WHERE ""AGE16X"" >= 52.0 AND ""FAMS1231"" >= 5.0
+ORDER BY ""OBTOTV16"" DESC",True,0.25,True,True
+top_k_06,8,20261201,1,2,"SELECT * FROM df
+WHERE ""AGE16X"" >= 53.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC",False,0.019230769230769232,True,True
+top_k_06,8,20261201,1,3,"SELECT * FROM df
+WHERE ""AGE16X"" >= 54.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC",False,0.038461538461538464,True,True
+top_k_06,8,20261201,2,1,"SELECT * FROM df
+WHERE ""AGE16X"" >= 52.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC",False,0.0,True,True
+top_k_06,8,20261201,2,2,"SELECT * FROM df
+WHERE ""AGE16X"" >= 52.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC",False,0.0,True,True
+top_k_06,8,20261201,2,3,"SELECT * FROM df
+WHERE ""AGE16X"" >= 52.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC",False,0.0,True,True
+top_k_06,8,20261202,1,1,"SELECT * FROM df
+WHERE ""AGE16X"" >= 53.0 AND ""FAMS1231"" >= 5.0
+ORDER BY ""OBTOTV16"" DESC",True,0.2692307692307692,True,True
+top_k_06,8,20261202,1,2,"SELECT * FROM df
+WHERE ""AGE16X"" >= 54.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC",False,0.038461538461538464,True,True
+top_k_06,8,20261202,1,3,"SELECT * FROM df
+WHERE ""AGE16X"" >= 55.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC",False,0.057692307692307696,True,True
+top_k_06,8,20261202,2,1,"SELECT * FROM df
+WHERE ""AGE16X"" >= 52.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC",False,0.0,True,True
+top_k_06,8,20261202,2,2,"SELECT * FROM df
+WHERE ""AGE16X"" >= 52.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC",False,0.0,True,True
+top_k_06,8,20261202,2,3,"SELECT * FROM df
+WHERE ""AGE16X"" >= 52.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC",False,0.0,True,True
+top_k_06,8,20261203,1,1,"SELECT * FROM df
+WHERE ""AGE16X"" >= 55.0 AND ""FAMS1231"" >= 5.0
+ORDER BY ""OBTOTV16"" DESC",True,0.3076923076923077,True,True
+top_k_06,8,20261203,1,2,"SELECT * FROM df
+WHERE ""AGE16X"" >= 53.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC",False,0.019230769230769232,True,True
+top_k_06,8,20261203,1,3,"SELECT * FROM df
+WHERE ""AGE16X"" >= 54.0 AND ""FAMS1231"" >= 5.0
+ORDER BY ""OBTOTV16"" DESC",True,0.28846153846153844,True,True
+top_k_06,8,20261203,2,1,"SELECT * FROM df
+WHERE ""AGE16X"" >= 52.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC",False,0.0,True,True
+top_k_06,8,20261203,2,2,"SELECT * FROM df
+WHERE ""AGE16X"" >= 53.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC",False,0.019230769230769232,True,True
+top_k_06,8,20261203,2,3,"SELECT * FROM df
+WHERE ""AGE16X"" >= 53.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC",False,0.019230769230769232,True,True
+top_k_07,14,20261201,1,1,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST', 'ASIA') AND ""QUANTITY"" >= 8.0 AND ""QUANTITY"" <= 24.0
+ORDER BY ""REVENUE1"" DESC",False,0.74,True,True
+top_k_07,14,20261201,1,2,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST', 'ASIA') AND ""QUANTITY"" >= 11.0 AND ""QUANTITY"" <= 21.0
+ORDER BY ""REVENUE1"" DESC",False,0.76,True,True
+top_k_07,14,20261201,1,3,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST', 'ASIA') AND ""QUANTITY"" >= 10.0 AND ""QUANTITY"" <= 20.0
+ORDER BY ""REVENUE1"" DESC",True,0.7,True,True
+top_k_07,14,20261201,2,1,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST') AND ""QUANTITY"" >= 10.0 AND ""QUANTITY"" <= 20.0
+ORDER BY ""REVENUE1"" DESC",True,0.2,True,True
+top_k_07,14,20261201,2,2,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST') AND ""QUANTITY"" >= 10.0 AND ""QUANTITY"" <= 20.0
+ORDER BY ""REVENUE1"" DESC",True,0.2,True,True
+top_k_07,14,20261201,2,3,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST') AND ""QUANTITY"" >= 10.0 AND ""QUANTITY"" <= 20.0
+ORDER BY ""REVENUE1"" DESC",True,0.2,True,True
+top_k_07,14,20261202,1,1,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST', 'ASIA') AND ""QUANTITY"" >= 11.0 AND ""QUANTITY"" <= 19.0
+ORDER BY ""REVENUE1"" DESC",True,0.84,True,True
+top_k_07,14,20261202,1,2,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST', 'ASIA') AND ""QUANTITY"" >= 12.0 AND ""QUANTITY"" <= 18.0
+ORDER BY ""REVENUE1"" DESC",False,0.98,True,True
+top_k_07,14,20261202,1,3,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST', 'ASIA') AND ""QUANTITY"" >= 10.0 AND ""QUANTITY"" <= 17.0
+ORDER BY ""REVENUE1"" DESC",False,0.8200000000000001,True,True
+top_k_07,14,20261202,2,1,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST', 'ASIA') AND ""QUANTITY"" >= 10.0 AND ""QUANTITY"" <= 20.0
+ORDER BY ""REVENUE1"" DESC",True,0.7,True,True
+top_k_07,14,20261202,2,2,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST', 'ASIA') AND ""QUANTITY"" >= 10.0 AND ""QUANTITY"" <= 20.0
+ORDER BY ""REVENUE1"" DESC",True,0.7,True,True
+top_k_07,14,20261202,2,3,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST', 'ASIA') AND ""QUANTITY"" >= 10.0 AND ""QUANTITY"" <= 20.0
+ORDER BY ""REVENUE1"" DESC",True,0.7,True,True
+top_k_07,14,20261203,1,1,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST', 'ASIA') AND ""QUANTITY"" >= 11.0 AND ""QUANTITY"" <= 19.0
+ORDER BY ""REVENUE1"" DESC",True,0.84,True,True
+top_k_07,14,20261203,1,2,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST', 'ASIA') AND ""QUANTITY"" >= 12.0 AND ""QUANTITY"" <= 17.0
+ORDER BY ""REVENUE1"" DESC",False,1.02,True,True
+top_k_07,14,20261203,1,3,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST', 'ASIA') AND ""QUANTITY"" >= 10.0 AND ""QUANTITY"" <= 15.0
+ORDER BY ""REVENUE1"" DESC",True,0.9,True,True
+top_k_07,14,20261203,2,1,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST', 'ASIA') AND ""QUANTITY"" >= 10.0 AND ""QUANTITY"" <= 19.0
+ORDER BY ""REVENUE1"" DESC",True,0.74,True,True
+top_k_07,14,20261203,2,2,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST', 'ASIA') AND ""QUANTITY"" >= 10.0 AND ""QUANTITY"" <= 19.0
+ORDER BY ""REVENUE1"" DESC",True,0.74,True,True
+top_k_07,14,20261203,2,3,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST', 'ASIA') AND ""QUANTITY"" >= 10.0 AND ""QUANTITY"" <= 19.0
+ORDER BY ""REVENUE1"" DESC",True,0.74,True,True
+top_k_07,3,20261201,1,1,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'MIDDLE EAST') AND ""QUANTITY"" >= 18.0 AND ""QUANTITY"" <= 19.0
+ORDER BY ""REVENUE1"" DESC",True,1.54,True,True
+top_k_07,3,20261201,1,2,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'MIDDLE EAST') AND ""QUANTITY"" >= 17.0 AND ""QUANTITY"" <= 17.0
+ORDER BY ""REVENUE1"" DESC",True,1.52,True,True
+top_k_07,3,20261201,1,3,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'MIDDLE EAST') AND ""QUANTITY"" >= 16.0 AND ""QUANTITY"" <= 18.0
+ORDER BY ""REVENUE1"" DESC",True,1.38,True,True
+top_k_07,3,20261201,2,1,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST') AND ""QUANTITY"" >= 15.0 AND ""QUANTITY"" <= 19.0
+ORDER BY ""REVENUE1"" DESC",False,0.74,True,True
+top_k_07,3,20261201,2,2,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST', 'AFRICA') AND ""QUANTITY"" >= 15.0 AND ""QUANTITY"" <= 18.0
+ORDER BY ""REVENUE1"" DESC",True,1.28,True,True
+top_k_07,3,20261201,2,3,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST', 'AFRICA') AND ""QUANTITY"" >= 15.0 AND ""QUANTITY"" <= 19.0
+ORDER BY ""REVENUE1"" DESC",True,1.24,True,True
+top_k_07,3,20261202,1,1,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'MIDDLE EAST') AND ""QUANTITY"" >= 18.0 AND ""QUANTITY"" <= 17.0
+ORDER BY ""REVENUE1"" DESC",False,1.62,True,True
+top_k_07,3,20261202,1,2,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'MIDDLE EAST') AND ""QUANTITY"" >= 16.0 AND ""QUANTITY"" <= 18.0
+ORDER BY ""REVENUE1"" DESC",True,1.38,True,True
+top_k_07,3,20261202,1,3,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'MIDDLE EAST') AND ""QUANTITY"" >= 17.0 AND ""QUANTITY"" <= 19.0
+ORDER BY ""REVENUE1"" DESC",True,1.44,True,True
+top_k_07,3,20261202,2,1,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST', 'AMERICA') AND ""QUANTITY"" >= 15.0 AND ""QUANTITY"" <= 19.0
+ORDER BY ""REVENUE1"" DESC",False,1.24,True,True
+top_k_07,3,20261202,2,2,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST', 'AFRICA') AND ""QUANTITY"" >= 15.0 AND ""QUANTITY"" <= 18.0
+ORDER BY ""REVENUE1"" DESC",True,1.28,True,True
+top_k_07,3,20261202,2,3,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST', 'AFRICA') AND ""QUANTITY"" >= 15.0 AND ""QUANTITY"" <= 18.0
+ORDER BY ""REVENUE1"" DESC",True,1.28,True,True
+top_k_07,3,20261203,1,1,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'MIDDLE EAST') AND ""QUANTITY"" >= 18.0 AND ""QUANTITY"" <= 18.0
+ORDER BY ""REVENUE1"" DESC",False,1.58,True,True
+top_k_07,3,20261203,1,2,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'MIDDLE EAST') AND ""QUANTITY"" >= 17.0 AND ""QUANTITY"" <= 19.0
+ORDER BY ""REVENUE1"" DESC",True,1.44,True,True
+top_k_07,3,20261203,1,3,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'MIDDLE EAST') AND ""QUANTITY"" >= 16.0 AND ""QUANTITY"" <= 17.0
+ORDER BY ""REVENUE1"" DESC",True,1.42,True,True
+top_k_07,3,20261203,2,1,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST') AND ""QUANTITY"" >= 11.0 AND ""QUANTITY"" <= 20.0
+ORDER BY ""REVENUE1"" DESC",True,0.30000000000000004,True,True
+top_k_07,3,20261203,2,2,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST') AND ""QUANTITY"" >= 11.0 AND ""QUANTITY"" <= 20.0
+ORDER BY ""REVENUE1"" DESC",True,0.30000000000000004,True,True
+top_k_07,3,20261203,2,3,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST') AND ""QUANTITY"" >= 10.0 AND ""QUANTITY"" <= 25.0
+ORDER BY ""REVENUE1"" DESC",False,0.0,True,True
+top_k_07,8,20261201,1,1,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST', 'ASIA') AND ""QUANTITY"" >= 15.0 AND ""QUANTITY"" <= 25.0
+ORDER BY ""REVENUE1"" DESC",False,1.0,True,True
+top_k_07,8,20261201,1,2,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST', 'ASIA') AND ""QUANTITY"" >= 15.0 AND ""QUANTITY"" <= 26.0
+ORDER BY ""REVENUE1"" DESC",False,1.04,True,True
+top_k_07,8,20261201,1,3,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST', 'EUROPE') AND ""QUANTITY"" >= 15.0 AND ""QUANTITY"" <= 25.0
+ORDER BY ""REVENUE1"" DESC",False,1.0,True,True
+top_k_07,8,20261201,2,1,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST', 'ASIA') AND ""QUANTITY"" >= 20.0 AND ""QUANTITY"" <= 35.0
+ORDER BY ""REVENUE1"" DESC",True,1.9,True,True
+top_k_07,8,20261201,2,2,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST', 'ASIA') AND ""QUANTITY"" >= 20.0 AND ""QUANTITY"" <= 30.0
+ORDER BY ""REVENUE1"" DESC",False,1.7,True,True
+top_k_07,8,20261201,2,3,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST', 'ASIA') AND ""QUANTITY"" >= 20.0 AND ""QUANTITY"" <= 30.0
+ORDER BY ""REVENUE1"" DESC",False,1.7,True,True
+top_k_07,8,20261202,1,1,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST', 'ASIA') AND ""QUANTITY"" >= 10.0 AND ""QUANTITY"" <= 25.0
+ORDER BY ""REVENUE1"" DESC",False,0.5,True,True
+top_k_07,8,20261202,1,2,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST', 'EUROPE') AND ""QUANTITY"" >= 10.0 AND ""QUANTITY"" <= 15.0
+ORDER BY ""REVENUE1"" DESC",True,0.9,True,True
+top_k_07,8,20261202,1,3,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST', 'ASIA') AND ""QUANTITY"" >= 10.0 AND ""QUANTITY"" <= 20.0
+ORDER BY ""REVENUE1"" DESC",True,0.7,True,True
+top_k_07,8,20261202,2,1,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST', 'ASIA') AND ""QUANTITY"" >= 10.0 AND ""QUANTITY"" <= 25.0
+ORDER BY ""REVENUE1"" DESC",False,0.5,True,True
+top_k_07,8,20261202,2,2,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST', 'ASIA') AND ""QUANTITY"" >= 10.0 AND ""QUANTITY"" <= 25.0
+ORDER BY ""REVENUE1"" DESC",False,0.5,True,True
+top_k_07,8,20261202,2,3,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST', 'ASIA') AND ""QUANTITY"" >= 10.0 AND ""QUANTITY"" <= 25.0
+ORDER BY ""REVENUE1"" DESC",False,0.5,True,True
+top_k_07,8,20261203,1,1,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST', 'ASIA') AND ""QUANTITY"" >= 10.0 AND ""QUANTITY"" <= 30.0
+ORDER BY ""REVENUE1"" DESC",False,0.7,True,True
+top_k_07,8,20261203,1,2,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST', 'ASIA') AND ""QUANTITY"" >= 10.0 AND ""QUANTITY"" <= 25.0
+ORDER BY ""REVENUE1"" DESC",False,0.5,True,True
+top_k_07,8,20261203,1,3,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST', 'ASIA') AND ""QUANTITY"" >= 10.0 AND ""QUANTITY"" <= 25.0
+ORDER BY ""REVENUE1"" DESC",False,0.5,True,True
+top_k_07,8,20261203,2,1,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST', 'ASIA', 'EUROPE') AND ""QUANTITY"" >= 15.0 AND ""QUANTITY"" <= 30.0
+ORDER BY ""REVENUE1"" DESC",False,1.3666666666666667,True,True
+top_k_07,8,20261203,2,2,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST', 'ASIA', 'EUROPE') AND ""QUANTITY"" >= 18.0 AND ""QUANTITY"" <= 28.0
+ORDER BY ""REVENUE1"" DESC",True,1.586666666666667,True,True
+top_k_07,8,20261203,2,3,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST', 'ASIA') AND ""QUANTITY"" >= 18.0 AND ""QUANTITY"" <= 28.0
+ORDER BY ""REVENUE1"" DESC",False,1.42,True,True
+top_k_08,14,20261201,1,1,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA', 'AMERICA')
+AND ""QUANTITY"" >= 4.0 AND ""QUANTITY"" <= 8.0
+ORDER BY ""REVENUE1"" DESC",True,0.8428571428571429,True,True
+top_k_08,14,20261201,1,2,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA', 'AMERICA')
+AND ""QUANTITY"" >= 5.0 AND ""QUANTITY"" <= 6.0
+ORDER BY ""REVENUE1"" DESC",False,0.6428571428571428,True,True
+top_k_08,14,20261201,1,3,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA', 'EUROPE')
+AND ""QUANTITY"" >= 4.0 AND ""QUANTITY"" <= 7.0
+ORDER BY ""REVENUE1"" DESC",True,0.7,True,True
+top_k_08,14,20261201,2,1,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA')
+AND ""QUANTITY"" >= 5.0 AND ""QUANTITY"" <= 7.0
+ORDER BY ""REVENUE1"" DESC",False,0.0,True,True
+top_k_08,14,20261201,2,2,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA', 'EUROPE')
+AND ""QUANTITY"" >= 4.0 AND ""QUANTITY"" <= 7.0
+ORDER BY ""REVENUE1"" DESC",True,0.7,True,True
+top_k_08,14,20261201,2,3,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA', 'EUROPE')
+AND ""QUANTITY"" >= 5.0 AND ""QUANTITY"" <= 6.0
+ORDER BY ""REVENUE1"" DESC",False,0.6428571428571428,True,True
+top_k_08,14,20261202,1,1,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA', 'EUROPE')
+AND ""QUANTITY"" >= 4.0 AND ""QUANTITY"" <= 8.0
+ORDER BY ""REVENUE1"" DESC",True,0.8428571428571429,True,True
+top_k_08,14,20261202,1,2,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA', 'MIDDLE EAST')
+AND ""QUANTITY"" >= 5.0 AND ""QUANTITY"" <= 6.0
+ORDER BY ""REVENUE1"" DESC",True,0.6428571428571428,True,True
+top_k_08,14,20261202,1,3,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA', 'EUROPE')
+AND ""QUANTITY"" >= 6.0 AND ""QUANTITY"" <= 7.0
+ORDER BY ""REVENUE1"" DESC",True,0.7,True,True
+top_k_08,14,20261202,2,1,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA')
+AND ""QUANTITY"" >= 5.0 AND ""QUANTITY"" <= 7.0
+ORDER BY ""REVENUE1"" DESC",False,0.0,True,True
+top_k_08,14,20261202,2,2,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA', 'MIDDLE EAST')
+AND ""QUANTITY"" >= 5.0 AND ""QUANTITY"" <= 6.0
+ORDER BY ""REVENUE1"" DESC",True,0.6428571428571428,True,True
+top_k_08,14,20261202,2,3,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA', 'MIDDLE EAST')
+AND ""QUANTITY"" >= 5.0 AND ""QUANTITY"" <= 6.0
+ORDER BY ""REVENUE1"" DESC",True,0.6428571428571428,True,True
+top_k_08,14,20261203,1,1,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA', 'EUROPE')
+AND ""QUANTITY"" >= 4.0 AND ""QUANTITY"" <= 8.0
+ORDER BY ""REVENUE1"" DESC",True,0.8428571428571429,True,True
+top_k_08,14,20261203,1,2,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA', 'MIDDLE EAST')
+AND ""QUANTITY"" >= 5.0 AND ""QUANTITY"" <= 6.0
+ORDER BY ""REVENUE1"" DESC",True,0.6428571428571428,True,True
+top_k_08,14,20261203,1,3,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA', 'MIDDLE EAST', 'EUROPE')
+AND ""QUANTITY"" >= 6.0 AND ""QUANTITY"" <= 7.0
+ORDER BY ""REVENUE1"" DESC",True,0.8666666666666667,True,True
+top_k_08,14,20261203,2,1,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA')
+AND ""QUANTITY"" >= 5.0 AND ""QUANTITY"" <= 7.0
+ORDER BY ""REVENUE1"" DESC",False,0.0,True,True
+top_k_08,14,20261203,2,2,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA', 'MIDDLE EAST')
+AND ""QUANTITY"" >= 5.0 AND ""QUANTITY"" <= 6.0
+ORDER BY ""REVENUE1"" DESC",True,0.6428571428571428,True,True
+top_k_08,14,20261203,2,3,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA', 'MIDDLE EAST')
+AND ""QUANTITY"" >= 5.0 AND ""QUANTITY"" <= 6.0
+ORDER BY ""REVENUE1"" DESC",True,0.6428571428571428,True,True
+top_k_08,3,20261201,1,1,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA', 'AFRICA')
+AND ""QUANTITY"" >= 6.0 AND ""QUANTITY"" <= 7.0
+ORDER BY ""REVENUE1"" DESC",True,0.7,True,True
+top_k_08,3,20261201,1,2,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA')
+AND ""QUANTITY"" >= 6.0 AND ""QUANTITY"" <= 7.0
+ORDER BY ""REVENUE1"" DESC",True,0.2,True,True
+top_k_08,3,20261201,1,3,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA')
+AND ""QUANTITY"" >= 6.0 AND ""QUANTITY"" <= 6.0
+ORDER BY ""REVENUE1"" DESC",False,0.34285714285714286,True,True
+top_k_08,3,20261201,2,1,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA')
+AND ""QUANTITY"" >= 5.0 AND ""QUANTITY"" <= 7.0
+ORDER BY ""REVENUE1"" DESC",False,0.0,True,True
+top_k_08,3,20261201,2,2,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA')
+AND ""QUANTITY"" >= 5.0 AND ""QUANTITY"" <= 7.0
+ORDER BY ""REVENUE1"" DESC",False,0.0,True,True
+top_k_08,3,20261201,2,3,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA')
+AND ""QUANTITY"" >= 5.0 AND ""QUANTITY"" <= 6.0
+ORDER BY ""REVENUE1"" DESC",True,0.14285714285714285,True,True
+top_k_08,3,20261202,1,1,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'ASIA')
+AND ""QUANTITY"" >= 6.0 AND ""QUANTITY"" <= 7.0
+ORDER BY ""REVENUE1"" DESC",True,0.7,True,True
+top_k_08,3,20261202,1,2,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'ASIA')
+AND ""QUANTITY"" >= 6.0 AND ""QUANTITY"" <= 7.0
+ORDER BY ""REVENUE1"" DESC",True,0.7,True,True
+top_k_08,3,20261202,1,3,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'ASIA')
+AND ""QUANTITY"" >= 7.0 AND ""QUANTITY"" <= 7.0
+ORDER BY ""REVENUE1"" DESC",False,0.9,True,True
+top_k_08,3,20261202,2,1,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA')
+AND ""QUANTITY"" >= 5.0 AND ""QUANTITY"" <= 7.0
+ORDER BY ""REVENUE1"" DESC",False,0.0,True,True
+top_k_08,3,20261202,2,2,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA')
+AND ""QUANTITY"" >= 5.0 AND ""QUANTITY"" <= 7.0
+ORDER BY ""REVENUE1"" DESC",False,0.0,True,True
+top_k_08,3,20261202,2,3,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA')
+AND ""QUANTITY"" >= 6.0 AND ""QUANTITY"" <= 7.0
+ORDER BY ""REVENUE1"" DESC",True,0.2,True,True
+top_k_08,3,20261203,1,1,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA', 'AFRICA')
+AND ""QUANTITY"" >= 6.0 AND ""QUANTITY"" <= 7.0
+ORDER BY ""REVENUE1"" DESC",True,0.7,True,True
+top_k_08,3,20261203,1,2,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA')
+AND ""QUANTITY"" >= 6.0 AND ""QUANTITY"" <= 7.0
+ORDER BY ""REVENUE1"" DESC",True,0.2,True,True
+top_k_08,3,20261203,1,3,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA', 'AFRICA')
+AND ""QUANTITY"" >= 6.0 AND ""QUANTITY"" <= 7.0
+ORDER BY ""REVENUE1"" DESC",True,0.7,True,True
+top_k_08,3,20261203,2,1,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA')
+AND ""QUANTITY"" >= 5.0 AND ""QUANTITY"" <= 7.0
+ORDER BY ""REVENUE1"" DESC",False,0.0,True,True
+top_k_08,3,20261203,2,2,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA')
+AND ""QUANTITY"" >= 5.0 AND ""QUANTITY"" <= 7.0
+ORDER BY ""REVENUE1"" DESC",False,0.0,True,True
+top_k_08,3,20261203,2,3,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA')
+AND ""QUANTITY"" >= 5.0 AND ""QUANTITY"" <= 6.0
+ORDER BY ""REVENUE1"" DESC",True,0.14285714285714285,True,True
+top_k_08,8,20261201,1,1,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA', 'EUROPE')
+AND ""QUANTITY"" >= 6.0 AND ""QUANTITY"" <= 7.0
+ORDER BY ""REVENUE1"" DESC",True,0.7,True,True
+top_k_08,8,20261201,1,2,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA', 'EUROPE')
+AND ""QUANTITY"" >= 6.0 AND ""QUANTITY"" <= 5.0
+ORDER BY ""REVENUE1"" DESC",False,0.9857142857142858,True,True
+top_k_08,8,20261201,1,3,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA', 'EUROPE')
+AND ""QUANTITY"" >= 7.0 AND ""QUANTITY"" <= 6.0
+ORDER BY ""REVENUE1"" DESC",False,1.042857142857143,True,True
+top_k_08,8,20261201,2,1,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA')
+AND ""QUANTITY"" >= 5.0 AND ""QUANTITY"" <= 7.0
+ORDER BY ""REVENUE1"" DESC",False,0.0,True,True
+top_k_08,8,20261201,2,2,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA')
+AND ""QUANTITY"" >= 5.0 AND ""QUANTITY"" <= 7.0
+ORDER BY ""REVENUE1"" DESC",False,0.0,True,True
+top_k_08,8,20261201,2,3,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA')
+AND ""QUANTITY"" >= 5.0 AND ""QUANTITY"" <= 7.0
+ORDER BY ""REVENUE1"" DESC",False,0.0,True,True
+top_k_08,8,20261202,1,1,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('EUROPE', 'ASIA')
+AND ""QUANTITY"" >= 4.0 AND ""QUANTITY"" <= 8.0
+ORDER BY ""REVENUE1"" DESC",True,0.8428571428571429,True,True
+top_k_08,8,20261202,1,2,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('EUROPE', 'ASIA')
+AND ""QUANTITY"" >= 4.0 AND ""QUANTITY"" <= 7.0
+ORDER BY ""REVENUE1"" DESC",True,0.7,True,True
+top_k_08,8,20261202,1,3,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('EUROPE', 'ASIA')
+AND ""QUANTITY"" >= 4.0 AND ""QUANTITY"" <= 7.0
+ORDER BY ""REVENUE1"" DESC",True,0.7,True,True
+top_k_08,8,20261202,2,1,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA')
+AND ""QUANTITY"" >= 5.0 AND ""QUANTITY"" <= 7.0
+ORDER BY ""REVENUE1"" DESC",False,0.0,True,True
+top_k_08,8,20261202,2,2,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA')
+AND ""QUANTITY"" >= 5.0 AND ""QUANTITY"" <= 7.0
+ORDER BY ""REVENUE1"" DESC",False,0.0,True,True
+top_k_08,8,20261202,2,3,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA')
+AND ""QUANTITY"" >= 5.0 AND ""QUANTITY"" <= 7.0
+ORDER BY ""REVENUE1"" DESC",False,0.0,True,True
+top_k_08,8,20261203,1,1,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA', 'EUROPE')
+AND ""QUANTITY"" >= 6.0 AND ""QUANTITY"" <= 7.0
+ORDER BY ""REVENUE1"" DESC",True,0.7,True,True
+top_k_08,8,20261203,1,2,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA', 'EUROPE')
+AND ""QUANTITY"" >= 4.0 AND ""QUANTITY"" <= 8.0
+ORDER BY ""REVENUE1"" DESC",True,0.8428571428571429,True,True
+top_k_08,8,20261203,1,3,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA', 'EUROPE', 'AMERICA')
+AND ""QUANTITY"" >= 5.0 AND ""QUANTITY"" <= 8.0
+ORDER BY ""REVENUE1"" DESC",True,0.8095238095238095,True,True
+top_k_08,8,20261203,2,1,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA')
+AND ""QUANTITY"" >= 5.0 AND ""QUANTITY"" <= 7.0
+ORDER BY ""REVENUE1"" DESC",False,0.0,True,True
+top_k_08,8,20261203,2,2,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA')
+AND ""QUANTITY"" >= 5.0 AND ""QUANTITY"" <= 7.0
+ORDER BY ""REVENUE1"" DESC",False,0.0,True,True
+top_k_08,8,20261203,2,3,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA')
+AND ""QUANTITY"" >= 5.0 AND ""QUANTITY"" <= 7.0
+ORDER BY ""REVENUE1"" DESC",False,0.0,True,True

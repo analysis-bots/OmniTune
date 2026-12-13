@@ -1,0 +1,42 @@
+arm,task_id,run,constraint_score,distance,domain_issues,error,sql,console_path
+luna_low_baseline,range_05,1,0.0,0.4358974358974359,"[""price <=""]",,"SELECT * FROM df
+WHERE ""price"" >= 5000000.0 AND ""price"" <= 5599999.9",experiments/exports/gpt56_luna_edbt_20261001_full/luna_low_baseline_shard_03/console/range_05/run_1.txt
+luna_low_baseline,range_05,3,0.0,0.4358974358974359,"[""price <=""]",,"SELECT * FROM df
+WHERE ""price"" >= 5000000.0 AND ""price"" <= 5599999.9",experiments/exports/gpt56_luna_edbt_20261001_full/luna_low_baseline_shard_03/console/range_05/run_3.txt
+luna_low_baseline,range_05,4,0.0,0.4358974358974359,"[""price <=""]",,"SELECT * FROM df
+WHERE ""price"" >= 5000000.0 AND ""price"" <= 5599999.9",experiments/exports/gpt56_luna_edbt_20261001_full/luna_low_baseline_shard_03/console/range_05/run_4.txt
+luna_low_baseline,range_06,1,0.04,0.5276073619631902,"[""area <=""]",,"SELECT * FROM df
+WHERE ""area"" >= 6749.9 AND ""area"" <= 9499.9",experiments/exports/gpt56_luna_edbt_20261001_full/luna_low_baseline_shard_03/console/range_06/run_1.txt
+luna_low_baseline,range_06,2,0.04,0.5276073619631902,"[""area <=""]",,"SELECT * FROM df
+WHERE ""area"" >= 6749.9 AND ""area"" <= 9499.9",experiments/exports/gpt56_luna_edbt_20261001_full/luna_low_baseline_shard_03/console/range_06/run_2.txt
+luna_low_baseline,range_06,3,0.04,0.5276073619631902,"[""area <=""]",,"SELECT * FROM df
+WHERE ""area"" >= 6749.9 AND ""area"" <= 9499.9",experiments/exports/gpt56_luna_edbt_20261001_full/luna_low_baseline_shard_03/console/range_06/run_3.txt
+luna_low_baseline,range_06,4,0.04,0.5276073619631902,"[""area <=""]",,"SELECT * FROM df
+WHERE ""area"" >= 6749.9 AND ""area"" <= 9499.9",experiments/exports/gpt56_luna_edbt_20261001_full/luna_low_baseline_shard_03/console/range_06/run_4.txt
+luna_low_baseline,range_06,5,0.04,0.5276073619631902,"[""area <=""]",,"SELECT * FROM df
+WHERE ""area"" >= 6749.9 AND ""area"" <= 9499.9",experiments/exports/gpt56_luna_edbt_20261001_full/luna_low_baseline_shard_03/console/range_06/run_5.txt
+luna_low_baseline,complex_03,2,0.0,0.6,[],,"SELECT AGENCY, GENDER, AVG(ANNUAL) AS avg_annual, SUM(HRSWKD) AS total_hours FROM df
+WHERE MONTHLY > 7000.0 AND HRSWKD > 40.0
+GROUP BY AGENCY, GENDER",experiments/exports/gpt56_luna_edbt_20261001_full/luna_low_baseline_shard_04/console/complex_03/run_2.txt
+luna_high_baseline,range_04,2,0.04666666666666667,0.29105322763306907,"[""RawScore <=""]",,"SELECT * FROM df
+WHERE ""RawScore"" >= 30.9 AND ""RawScore"" <= 37.9;",experiments/exports/gpt56_luna_edbt_20261001_full/luna_high_baseline_shard_06_part_b/console/range_04/run_2.txt
+luna_high_baseline,range_04,5,0.04666666666666667,0.29105322763306907,"[""RawScore <=""]",,"SELECT * FROM df
+WHERE ""RawScore"" >= 30.9 AND ""RawScore"" <= 37.9;",experiments/exports/gpt56_luna_edbt_20261001_full/luna_high_baseline_shard_06_part_b/console/range_04/run_5.txt
+luna_high_baseline,range_01,2,0.0,0.828768463269099,"[""ANNUAL >""]",,"SELECT * FROM df
+WHERE ""ANNUAL"" > 70387.22 AND ""ANNUAL"" < 87045.38;",experiments/exports/gpt56_luna_edbt_20261001_full/luna_high_baseline_shard_05/console/range_01/run_2.txt
+luna_high_baseline,range_01,3,0.0,0.7328279370047931,"[""ANNUAL <""]",,"SELECT * FROM df
+WHERE ""ANNUAL"" > 58837.82 AND ""ANNUAL"" < 71999.9;",experiments/exports/gpt56_luna_edbt_20261001_full/luna_high_baseline_shard_05/console/range_01/run_3.txt
+luna_high_baseline,range_06,2,0.0,0.41104294478527603,"[""area <=""]",,"SELECT * FROM df
+WHERE ""area"" >= 6359.9 AND ""area"" <= 8249.9",experiments/exports/gpt56_luna_edbt_20261001_full/luna_high_baseline_shard_07_part_b/console/range_06/run_2.txt
+luna_high_baseline,range_06,3,0.0,0.41104294478527603,"[""area <=""]",,"SELECT * FROM df
+WHERE ""area"" >= 6359.9 AND ""area"" <= 8249.9",experiments/exports/gpt56_luna_edbt_20261001_full/luna_high_baseline_shard_07_part_b/console/range_06/run_3.txt
+luna_high_baseline,range_06,4,0.0,0.41104294478527603,"[""area <=""]",,"SELECT * FROM df
+WHERE ""area"" >= 6359.9 AND ""area"" <= 8249.9",experiments/exports/gpt56_luna_edbt_20261001_full/luna_high_baseline_shard_07_part_b/console/range_06/run_4.txt
+luna_high_baseline,range_06,5,0.0,0.41104294478527603,"[""area <=""]",,"SELECT * FROM df
+WHERE ""area"" >= 6359.9 AND ""area"" <= 8249.9",experiments/exports/gpt56_luna_edbt_20261001_full/luna_high_baseline_shard_07_part_b/console/range_06/run_5.txt
+luna_high_baseline,range_05,2,0.0,0.4358974358974359,"[""price <=""]",,"SELECT * FROM df
+WHERE ""price"" >= 5000000.0 AND ""price"" <= 5599999.9",experiments/exports/gpt56_luna_edbt_20261001_full/luna_high_baseline_shard_07/console/range_05/run_2.txt
+luna_high_baseline,range_05,4,0.0,0.4358974358974359,"[""price <=""]",,"SELECT * FROM df
+WHERE ""price"" >= 5000000.0 AND ""price"" <= 5599999.9",experiments/exports/gpt56_luna_edbt_20261001_full/luna_high_baseline_shard_07/console/range_05/run_4.txt
+luna_high_baseline,range_05,5,0.0,0.4358974358974359,"[""price <=""]",,"SELECT * FROM df
+WHERE ""price"" >= 5000000.0 AND ""price"" <= 5599999.9",experiments/exports/gpt56_luna_edbt_20261001_full/luna_high_baseline_shard_07/console/range_05/run_5.txt

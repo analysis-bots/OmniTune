@@ -1,0 +1,119 @@
+task_id,benchmark,task,trials,successes,success_rate,mean_optimality,median_optimality,sample_std_optimality,best_optimality,best_distance,best_constraint_score,best_predicate_values,best_constraint_values,best_sql,best_run
+complex_01,complex,LawStudents1,5,5,1.0,0.8928571424107143,0.8928571424107143,0.0,0.8928571424107143,0.21428571428571425,0.1978673591588692,"{""LSAT >"": 36.0, ""UGPA >"": 3.1}","[363.0, 0.527840830990643, 0.024633407638597206]","SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 36 AND UGPA > 3.1
+GROUP BY region",1
+complex_02,complex,LawStudents2,5,5,1.0,0.9615384610576923,0.9615384610576923,0.0,0.9615384610576923,0.07692307692307693,0.18249906515625075,"{""LSAT >"": 36.0, ""ZFYA >"": 0.5}","[101.0, 3.365839877239578]","SELECT region, gender, AVG(UGPA) AS avg_gpa, AVG(sander_index) AS avg_sander, COUNT(*) AS size FROM df 
+WHERE LSAT > 36 AND ZFYA > 0.5
+GROUP BY region, gender
+",1
+complex_03,complex,TexasTribune1,5,5,1.0,0.9285714281071429,0.9285714281071429,0.0,0.9285714281071429,0.14285714285714285,0.14873672363154236,"{""MONTHLY >"": 8000.0, ""HRSWKD >"": 25.0}","[2.2036059226146874, 2.9891762148893526]","SELECT AGENCY, GENDER, AVG(ANNUAL) AS avg_annual, SUM(HRSWKD) AS total_hours FROM df
+WHERE MONTHLY > 8000 AND HRSWKD > 25
+GROUP BY AGENCY, GENDER
+",1
+complex_04,complex,TexasTribune2,5,5,1.0,0.98749999950625,0.98749999950625,0.0,0.98749999950625,0.025,0.1874264811887842,"{""HRSWKD >"": 39.0, ""ANNUAL >"": 50000.0}","[3117516.430000003, 18983.57913566354]","SELECT ETHNICITY,
+       AVG(ANNUAL)       AS avg_annual,
+       SUM(MONTHLY)      AS total_monthly,
+       COUNT(*)          AS size
+FROM df
+WHERE HRSWKD > 39 AND ANNUAL > 50000
+GROUP BY ETHNICITY",1
+complex_05,complex,TPCH1,5,3,0.6,0.5749999998083334,0.9583333330138889,0.5249007841008173,0.9583333330138889,0.125,0.13333333333333333,"{""AVG(o.TOTALPRICE) <="": 110000.0, ""COUNT(*) >="": 6.0, ""AVG(o.TOTALPRICE) >="": 30000.0}","[12.0, 109575.79833333334, 1.3648333835917188]","SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 6 
+   AND AVG(o.TOTALPRICE) >= 30000 AND AVG(o.TOTALPRICE) <= 110000",1
+complex_06,complex,TPCH2,5,5,1.0,0.8388888886791667,0.8444444442333333,0.012422599871893187,0.8444444442333333,0.6222222222222222,0.2,"{""COUNT(*) >="": 35.0, ""AVG(l.DISCOUNT) <="": 0.07}","[1000.0, 60.0]","SELECT
+  s.NAME                                   AS supplier,
+  COUNT(*)                                    AS num_items
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+GROUP BY s.NAME, s.SUPPKEY
+HAVING COUNT(*) >= 35 AND AVG(l.DISCOUNT) <= 0.07;",1
+complex_07,complex,TPCH3,5,5,1.0,0.966666666425,0.966666666425,0.0,0.966666666425,0.13333333333333333,0.0,"{""l.QUANTITY >="": 5.0, ""l.SHIPMODE"": [""AIR"", ""RAIL""], ""COUNT(*) >="": 15.0, ""AVG(l.DISCOUNT) <="": 0.08}","[30.0, 0.066]","SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15
+   AND AVG(l.DISCOUNT) <= 0.08;",1
+complex_08,complex,TPCH4,5,5,1.0,0.9944444441958333,0.9944444441958333,0.0,0.9944444441958333,0.022222222222222223,0.15,"{""o.ORDERSTATUS"": [""F"", ""O""], ""c.ACCTBAL >="": 5.0, ""COUNT(*) >="": 500.0, ""AVG(o.TOTALPRICE) >="": 140000.0}","[21.0, 11261.0]","SELECT
+  c.MKTSEGMENT              AS segment,
+  o.ORDERPRIORITY           AS priority,
+  COUNT(*)                    AS num_orders,
+  AVG(o.TOTALPRICE)         AS avg_totalprice
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+WHERE o.ORDERSTATUS IN ('F','O')
+  AND c.ACCTBAL >= 5
+GROUP BY c.MKTSEGMENT, o.ORDERPRIORITY
+HAVING COUNT(*) >= 500
+   AND AVG(o.TOTALPRICE) >= 140000.0;",1
+diversity_01,diversity,Healthcare1,5,5,1.0,0.9999999989473685,0.9999999989473685,0.0,0.9999999989473685,0.049999999999999996,0.0,"{""county"": [""county2"", ""county3""], ""income >="": 170.0, ""num_children >="": 3.0}","[20.0, 57.0]","SELECT * FROM df
+WHERE ""income"" >= 170 AND ""num_children"" >= 3 AND ""county"" IN ('county2','county3');",1
+diversity_02,diversity,Healthcare2,5,5,1.0,0.9661835738290274,0.9661835738290274,0.0,0.9661835738290274,0.1111111111111111,0.0,"{""num_children >="": 4.0, ""income <="": 250.0, ""complications >="": 4.0}","[30.0, 87.0]","SELECT * FROM df
+WHERE ""income"" <= 250.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",1
+diversity_03,diversity,ACSIncome1,5,5,1.0,0.965513911022189,0.965513911022189,0.0,0.965513911022189,0.06666666666666667,0.0,"{""workclass"": [""Local_gov""], ""hours_per_week >="": 40.0, ""education_num >="": 12.0}","[109.0, 238.0]","SELECT * FROM df
+WHERE ""hours_per_week"" >= 40.0 AND ""education_num"" >= 12.0 
+AND ""workclass"" IN ('Local_gov');",1
+diversity_04,diversity,ACSIncome2,5,5,1.0,1.0,1.0,0.0,1.0,0.05555555555555555,0.0,"{""workclass"": [""Local_gov"", ""State_gov"", ""Federal_gov""], ""hours_per_week >="": 25.0, ""education_num >="": 10.0}","[316.0, 101.0, 843.0]","SELECT * FROM df
+WHERE ""hours_per_week"" >= 25 AND ""education_num"" >= 10
+AND ""workclass"" IN ('Local_gov','State_gov','Federal_gov');",1
+diversity_05,diversity,COMPAS1,5,5,1.0,1.0,1.0,0.0,1.0,0.06666666666666667,0.0,"{""c_charge_degree"": [""O"", ""M""], ""age >="": 32.0, ""decile_score >="": 5.0}","[100.0, 553.0]","SELECT * FROM df
+WHERE ""age"" >= 32 AND ""decile_score"" >= 5 AND ""c_charge_degree"" IN ('O','M');",1
+diversity_06,diversity,COMPAS2,5,5,1.0,0.9787626951839433,0.9787626951839433,0.0,0.9787626951839433,0.07017543859649122,0.0,"{""c_charge_degree"": [""M""], ""age >="": 30.0, ""decile_score >="": 4.0}","[215.0, 747.0]","SELECT * FROM df
+WHERE ""age"" >= 30.0 AND ""decile_score"" >= 4.0 AND ""c_charge_degree"" IN ('M');",1
+diversity_07,diversity,Students1,5,5,1.0,0.9370816588442122,0.9370816588442122,0.0,0.9370816588442122,0.22222222222222224,0.0,"{""parental_level_of_education"": [""some_college"", ""masters_degree"", ""associates_degree""], ""math_score >="": 50.0, ""writing_score >="": 60.0}","[225.0, 380.0]","SELECT * FROM df
+WHERE ""math_score"" >= 50.0 AND ""writing_score"" >= 60.0 
+AND ""parental_level_of_education"" IN ('some_college', 'masters_degree', 'associates_degree');",1
+diversity_08,diversity,Students2,5,5,1.0,0.9999999986666667,0.9999999986666667,0.0,0.9999999986666667,0.25,0.0,"{""math_score >="": 50.0, ""parental_level_of_education"": [""high_school"", ""associates_degree"", ""some_college""]}","[280.0, 104.0, 562.0]","SELECT * FROM df WHERE ""math_score"" >= 50.0 AND ""parental_level_of_education"" IN ('high_school', 'associates_degree', 'some_college');",1
+range_01,range,Texas Tribune1,5,4,0.8,0.5664321461624113,0.7098551327306014,0.31695967254314267,0.7189288480326426,0.28826043972875504,0.0,"{""ANNUAL >"": 35673.62, ""ANNUAL <"": 156612.02}",[1865.0],"SELECT * FROM df
+WHERE ""ANNUAL"" > 35673.62 AND ""ANNUAL"" < 156612.02;",2
+range_02,range,Texas Tribune2,5,5,1.0,0.8246676665083644,0.8957371871497717,0.09731594901594447,0.8957371871497717,0.12217755569748656,0.0,"{""ANNUAL >"": 85000.0, ""ANNUAL <"": 190010.9}",[986.0],"SELECT * FROM df
+WHERE ""ANNUAL"" > 85000 AND ""ANNUAL"" < 190010.9;",1
+range_03,range,COMPASS1,5,4,0.8,0.8,1.0,0.4472135954999579,1.0,0.3767918088737201,0.0,"{""RawScore >="": 29.9, ""RawScore <="": 45.0}",[776.0],"SELECT * FROM df
+WHERE ""RawScore"" >= 29.9 AND ""RawScore"" <= 45;",1
+range_04,range,COMPASS2,5,5,1.0,0.8485112942927476,0.9281674566141076,0.17811659377731834,0.9281674566141076,0.39297848244620615,0.0,"{""RawScore >="": 31.9, ""RawScore <="": 40.0}",[598.0],"SELECT * FROM df
+WHERE ""RawScore"" >= 31.9 AND ""RawScore"" <= 40;",1
+range_05,range,Housing Prices1,5,5,1.0,0.3975799476950269,0.4897723993344534,0.12623971348654506,0.4897723993344534,0.5641025641025641,0.0,"{""price >="": 5599999.9, ""price <="": 6000000.0}",[50.0],"SELECT * FROM df
+WHERE ""price"" >= 5599999.9 AND ""price"" <= 6000000",1
+range_06,range,Housing Prices2,5,1,0.2,0.0562372187553255,0.0,0.12575024400243393,0.2811860937766275,0.7300613496932515,0.0,"{""area >="": 7699.9, ""area <="": 10000.0}",[43.0],"SELECT * FROM df
+WHERE ""area"" >= 7699.9 AND ""area"" <= 10000",5
+range_07,range,Fraud Detection1,5,4,0.8,0.5745414112388787,0.7181767640485984,0.3211784128546986,0.7181767640485984,0.3715953307392996,0.0,"{""Transaction_Amount >="": 492.8, ""Transaction_Amount <="": 1000.0}",[439.0],"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 492.8 AND ""Transaction_Amount"" <= 1000",1
+range_08,range,Fraud Detection2,5,4,0.8,0.4330484325672682,0.5413105407090852,0.24208143319253636,0.5413105407090852,0.5128205128205128,0.0,"{""Transaction_Amount >="": 463.4, ""Transaction_Amount <="": 800.0}",[437.0],"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 463.4 AND ""Transaction_Amount"" <= 800
+",2
+top_k_01,top_k,Astronauts1,5,5,1.0,0.9469696966109963,0.9469696966109963,0.0,0.9469696966109963,0.5,0.2333333333333333,"{""Space Walks <="": 9.0, ""Graduate Major"": [""Aeronautics & Astronautics"", ""Aerospace Engineering""], ""Space Walks >="": 8.0}","[4.0, 4.0, 1.0]","SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 8 AND ""Space Walks"" <= 9
+ORDER BY ""Space Flight (hr)"" DESC;",1
+top_k_02,top_k,Astronauts2,5,5,1.0,0.9999999996,0.9999999996,0.0,0.9999999996,0.5,0.3666666666666667,"{""Space Walks <="": 5.0, ""Graduate Major"": [""Aerospace Engineering""], ""Space Walks >="": 1.0}","[2.0, 3.0]","SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering') AND ""Space Walks"" >= 1 AND ""Space Walks"" <= 5
+ORDER BY ""Space Flight (hr)"" DESC;",1
+top_k_03,top_k,Students1,5,5,1.0,0.9999999996,0.9999999996,0.0,0.9999999996,0.5,0.25,"{""UGPA <="": 3.5, ""region_first"": [""PO"", ""NE""], ""UGPA >="": 3.0}","[8.0, 1.0]","SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.5
+ORDER BY ""LSAT"" DESC;",1
+top_k_04,top_k,Students2,5,5,1.0,0.8726739026831036,0.7954447345708476,0.10974756721048605,0.9928343258333718,0.05128205128205122,0.35,"{""UGPA <="": 3.7, ""region_first"": [""Mt""], ""UGPA >="": 3.3}","[4.0, 1.0]","SELECT * FROM df
+WHERE ""region_first"" = 'Mt' AND ""UGPA"" >= 3.3 AND ""UGPA"" <= 3.7
+ORDER BY ""LSAT"" DESC;",2
+top_k_05,top_k,MEPS1,5,5,1.0,0.9782608690335538,0.9782608690335538,0.0,0.9782608690335538,0.2,0.3666666666666667,"{""AGE16X >="": 12.0, ""FAMS1231 >="": 4.0}","[3.0, 2.0]","SELECT * FROM df
+WHERE ""AGE16X"" >= 12 AND ""FAMS1231"" >= 4
+ORDER BY ""OBTOTV16"" DESC;",1
+top_k_06,top_k,MEPS2,5,5,1.0,0.9218873904843563,0.9218873904843563,0.0,0.9218873904843563,0.21153846153846154,0.25,"{""AGE16X >="": 63.0, ""FAMS1231 >="": 4.0}","[7.0, 1.0]","SELECT * FROM df
+WHERE ""AGE16X"" >= 63 AND ""FAMS1231"" >= 4
+ORDER BY ""OBTOTV16"" DESC;",1
+top_k_07,top_k,TPC-H1,5,5,1.0,0.9863013695252392,0.9863013695252392,0.0,0.9863013695252392,0.12,0.4,"{""QUANTITY <="": 22.0, ""REGION_NAME"": [""MIDDLE EAST""], ""QUANTITY >="": 10.0}","[1.0, 2.0]","SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST') AND ""QUANTITY"" >= 10 AND ""QUANTITY"" <= 22
+ORDER BY ""REVENUE1"" DESC;",1
+top_k_08,top_k,TPC-H2,5,5,1.0,0.999000998651698,0.999000998651698,0.0,0.999000998651698,0.14285714285714285,0.1,"{""QUANTITY <="": 8.0, ""REGION_NAME"": [""ASIA""], ""QUANTITY >="": 5.0}","[4.0, 4.0]","SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA')
+AND ""QUANTITY"" >= 5 AND ""QUANTITY"" <= 8
+ORDER BY ""REVENUE1"" DESC;",1

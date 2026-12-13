@@ -1,0 +1,822 @@
+reasoning,variant,task,seed,step,within_region_index,sql,engine_constraint_score,engine_distance,cumulative_tokens
+high,complete_history_no_skyline,complex_01,20261001,1,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 30 AND UGPA > 3.0 GROUP BY region",0.08,0.39,6718
+high,complete_history_no_skyline,complex_01,20261001,2,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 33 AND UGPA > 3.1 GROUP BY region",0.09,0.29,13160
+high,complete_history_no_skyline,complex_01,20261001,3,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 32 AND UGPA > 3.0 GROUP BY region",0.08,0.34,20121
+high,complete_history_no_skyline,complex_01,20261001,4,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 31 AND UGPA > 3.0 GROUP BY region",0.08,0.37,26439
+high,complete_history_no_skyline,complex_01,20261001,5,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 28 AND UGPA > 3.0 GROUP BY region",0.08,0.44,33749
+high,complete_history_no_skyline,complex_01,20261001,6,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 25 AND UGPA > 2.5 GROUP BY region",0.07,0.66,42588
+high,complete_history_no_skyline,complex_01,20261001,7,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 22 AND UGPA > 2.2 GROUP BY region",0.07,0.82,51874
+high,complete_history_no_skyline,complex_01,20261001,8,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 20 AND UGPA > 2.0 GROUP BY region",0.07,0.93,61884
+high,complete_history_no_skyline,complex_01,20261001,9,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 15 AND UGPA > 1.5 GROUP BY region",0.07,1.20,72949
+high,complete_history_no_skyline,complex_01,20261001,10,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 11 AND UGPA > 1.0 GROUP BY region",0.07,1.44,85236
+minimal,complete_history_no_skyline,complex_01,20261001,1,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 25 AND UGPA > 2.5 GROUP BY region",0.07,0.66,1974
+minimal,complete_history_no_skyline,complex_01,20261001,2,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 20 AND UGPA > 2.0 GROUP BY region",0.07,0.93,5012
+minimal,complete_history_no_skyline,complex_01,20261001,3,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 15 AND UGPA > 1.5 GROUP BY region",0.07,1.20,9089
+minimal,complete_history_no_skyline,complex_01,20261001,4,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 11.0 AND UGPA > 1.0 GROUP BY region",0.07,1.44,14209
+minimal,complete_history_no_skyline,complex_01,20261001,5,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 11.0 AND UGPA > 0.0 GROUP BY region",0.07,1.73,20373
+minimal,complete_history_no_skyline,complex_01,20261001,6,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 30 AND UGPA > 3.0 GROUP BY region",0.08,0.39,27576
+minimal,complete_history_no_skyline,complex_01,20261001,7,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 35 AND UGPA > 3.2 GROUP BY region",0.21,0.21,35817
+minimal,complete_history_no_skyline,complex_01,20261001,8,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 32 AND UGPA > 2.8 GROUP BY region",0.08,0.40,45094
+minimal,complete_history_no_skyline,complex_01,20261001,9,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 28 AND UGPA > 2.6 GROUP BY region",0.07,0.56,55408
+minimal,complete_history_no_skyline,complex_01,20261001,10,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 22 AND UGPA > 2.2 GROUP BY region",0.07,0.82,66759
+minimal,complete_history_no_skyline,complex_01,20261001,11,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 18 AND UGPA > 1.8 GROUP BY region",0.07,1.04,79149
+minimal,complete_history_no_skyline,complex_01,20261001,12,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 12.0 AND UGPA > 0.5 GROUP BY region",0.07,1.56,92582
+minimal,complete_history_no_skyline,complex_01,20261001,13,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 11.0 AND UGPA > 0.1 GROUP BY region",0.07,1.70,107059
+minimal,complete_history_no_skyline,complex_01,20261001,14,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 11.0 AND UGPA > 0.0 GROUP BY region",0.07,1.73,122580
+minimal,complete_history_no_skyline,complex_01,20261001,15,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 11.0 AND UGPA > 0.0 GROUP BY region",0.07,1.73,139145
+minimal_current,complete_history_no_skyline,complex_01,20261001,1,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 11.0 AND UGPA > 2.0 GROUP BY region",0.07,1.15,1961
+minimal_current,complete_history_no_skyline,complex_01,20261001,2,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 25.0 AND UGPA > 2.5 GROUP BY region",0.07,0.66,4967
+minimal_current,complete_history_no_skyline,complex_01,20261001,3,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 30.0 AND UGPA > 2.8 GROUP BY region",0.08,0.45,9017
+minimal_current,complete_history_no_skyline,complex_01,20261001,4,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 35.0 AND UGPA > 3.0 GROUP BY region",0.12,0.27,14110
+minimal_current,complete_history_no_skyline,complex_01,20261001,5,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 32.0 AND UGPA > 2.9 GROUP BY region",0.08,0.37,20245
+minimal_current,complete_history_no_skyline,complex_01,20261001,6,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 28.0 AND UGPA > 2.7 GROUP BY region",0.08,0.53,27422
+minimal_current,complete_history_no_skyline,complex_01,20261001,7,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 20.0 AND UGPA > 2.2 GROUP BY region",0.07,0.87,35641
+minimal_current,complete_history_no_skyline,complex_01,20261001,8,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 15.0 AND UGPA > 1.5 GROUP BY region",0.07,1.20,44902
+minimal_current,complete_history_no_skyline,complex_01,20261001,9,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 11.0 AND UGPA > 0.0 GROUP BY region",0.07,1.73,55207
+minimal_current,complete_history_no_skyline,complex_01,20261001,10,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 11.0 AND UGPA > 1.0 GROUP BY region",0.07,1.44,66554
+high,complete_history_no_skyline,complex_01,20261002,1,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 30 AND UGPA > 3.0 GROUP BY region",0.08,0.39,4146
+high,complete_history_no_skyline,complex_01,20261002,2,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 25 AND UGPA > 2.5 GROUP BY region",0.07,0.66,8691
+high,complete_history_no_skyline,complex_01,20261002,3,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 20 AND UGPA > 2.0 GROUP BY region",0.07,0.93,15978
+high,complete_history_no_skyline,complex_01,20261002,4,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 15 AND UGPA > 1.5 GROUP BY region",0.07,1.20,23687
+high,complete_history_no_skyline,complex_01,20261002,5,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 11 AND UGPA > 0.5 GROUP BY region",0.07,1.58,30916
+high,complete_history_no_skyline,complex_01,20261002,6,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 11 AND UGPA > 0.0 GROUP BY region",0.07,1.73,39490
+high,complete_history_no_skyline,complex_01,20261002,7,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 11 AND UGPA > 0.8 GROUP BY region",0.07,1.50,50753
+high,complete_history_no_skyline,complex_01,20261002,8,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 11 AND UGPA > 1.0 GROUP BY region",0.07,1.44,61239
+high,complete_history_no_skyline,complex_01,20261002,9,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 11 AND UGPA > 1.2 GROUP BY region",0.07,1.38,72914
+high,complete_history_no_skyline,complex_01,20261002,10,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 11 AND UGPA > 1.4 GROUP BY region",0.07,1.32,86098
+minimal,complete_history_no_skyline,complex_01,20261002,1,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 25 AND UGPA > 2.5 GROUP BY region",0.07,0.66,1966
+minimal,complete_history_no_skyline,complex_01,20261002,2,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 20 AND UGPA > 2.0 GROUP BY region",0.07,0.93,4974
+minimal,complete_history_no_skyline,complex_01,20261002,3,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 28 AND UGPA > 3.0 GROUP BY region",0.08,0.44,9016
+minimal,complete_history_no_skyline,complex_01,20261002,4,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 30 AND UGPA > 3.1 GROUP BY region",0.08,0.36,14092
+minimal,complete_history_no_skyline,complex_01,20261002,5,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 32 AND UGPA > 3.2 GROUP BY region",0.12,0.29,20202
+minimal,complete_history_no_skyline,complex_01,20261002,6,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 34 AND UGPA > 3.3 GROUP BY region",0.23,0.21,27346
+minimal,complete_history_no_skyline,complex_01,20261002,7,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 36 AND UGPA > 3.4 GROUP BY region",0.32,0.13,35524
+minimal,complete_history_no_skyline,complex_01,20261002,8,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 38 AND UGPA > 3.4 GROUP BY region",0.37,0.08,44736
+minimal,complete_history_no_skyline,complex_01,20261002,9,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 35 AND UGPA > 3.2 GROUP BY region",0.21,0.21,54982
+minimal,complete_history_no_skyline,complex_01,20261002,10,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 33 AND UGPA > 3.1 GROUP BY region",0.09,0.29,66262
+minimal_current,complete_history_no_skyline,complex_01,20261002,1,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 11.0 AND UGPA > 2.0 GROUP BY region",0.07,1.15,1961
+minimal_current,complete_history_no_skyline,complex_01,20261002,2,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 25.0 AND UGPA > 2.5 GROUP BY region",0.07,0.66,4967
+minimal_current,complete_history_no_skyline,complex_01,20261002,3,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 30.0 AND UGPA > 2.8 GROUP BY region",0.08,0.45,9017
+minimal_current,complete_history_no_skyline,complex_01,20261002,4,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 35.0 AND UGPA > 3.0 GROUP BY region",0.12,0.27,14110
+minimal_current,complete_history_no_skyline,complex_01,20261002,5,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 32.0 AND UGPA > 2.9 GROUP BY region",0.08,0.37,20245
+minimal_current,complete_history_no_skyline,complex_01,20261002,6,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 28.0 AND UGPA > 2.7 GROUP BY region",0.08,0.53,27422
+minimal_current,complete_history_no_skyline,complex_01,20261002,7,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 20.0 AND UGPA > 2.2 GROUP BY region",0.07,0.87,35641
+minimal_current,complete_history_no_skyline,complex_01,20261002,8,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 15.0 AND UGPA > 1.5 GROUP BY region",0.07,1.20,44902
+minimal_current,complete_history_no_skyline,complex_01,20261002,9,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 11.0 AND UGPA > 1.0 GROUP BY region",0.07,1.44,55205
+minimal_current,complete_history_no_skyline,complex_01,20261002,10,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 11.0 AND UGPA > 0.0 GROUP BY region",0.07,1.73,66550
+high,complete_history_no_skyline,diversity_02,20261001,1,0,"SELECT * FROM df WHERE ""income"" <= 180.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.00,0.18,2698
+high,complete_history_no_skyline,diversity_02,20261001,2,1,"SELECT * FROM df WHERE ""income"" <= 220.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.02,0.12,13013
+high,complete_history_no_skyline,diversity_02,20261001,3,2,"SELECT * FROM df WHERE ""income"" <= 220.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.02,0.12,24072
+high,complete_history_no_skyline,diversity_02,20261001,4,3,"SELECT * FROM df WHERE ""income"" <= 220.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.02,0.12,31064
+high,complete_history_no_skyline,diversity_02,20261001,5,4,"SELECT * FROM df WHERE ""income"" <= 210.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.01,0.14,36742
+high,complete_history_no_skyline,diversity_02,20261001,6,0,"SELECT * FROM df WHERE ""income"" <= 200.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.00,0.15,47048
+high,complete_history_no_skyline,diversity_02,20261001,7,1,"SELECT * FROM df WHERE ""income"" <= 220.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.02,0.12,54942
+high,complete_history_no_skyline,diversity_02,20261001,8,2,"SELECT * FROM df WHERE ""income"" <= 210.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.01,0.14,69766
+high,complete_history_no_skyline,diversity_02,20261001,9,3,"SELECT * FROM df WHERE ""income"" <= 220.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.02,0.12,79062
+high,complete_history_no_skyline,diversity_02,20261001,10,4,"SELECT * FROM df WHERE ""income"" <= 220.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.02,0.12,88979
+minimal,complete_history_no_skyline,diversity_02,20261001,1,0,"SELECT * FROM df WHERE ""income"" <= 180.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.00,0.18,1688
+minimal,complete_history_no_skyline,diversity_02,20261001,2,1,"SELECT * FROM df WHERE ""income"" <= 190.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.04,0.08,4126
+minimal,complete_history_no_skyline,diversity_02,20261001,3,2,"SELECT * FROM df WHERE ""income"" <= 170.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.01,0.11,7326
+minimal,complete_history_no_skyline,diversity_02,20261001,4,3,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.10,0.08,11275
+minimal,complete_history_no_skyline,diversity_02,20261001,5,4,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",0.00,0.11,15977
+minimal,complete_history_no_skyline,diversity_02,20261001,6,0,"SELECT * FROM df WHERE ""income"" <= 160.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.00,0.12,21441
+minimal,complete_history_no_skyline,diversity_02,20261001,7,1,"SELECT * FROM df WHERE ""income"" <= 150.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.00,0.13,27667
+minimal,complete_history_no_skyline,diversity_02,20261001,8,2,"SELECT * FROM df WHERE ""income"" <= 140.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.00,0.15,34655
+minimal,complete_history_no_skyline,diversity_02,20261001,9,3,"SELECT * FROM df WHERE ""income"" <= 130.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.00,0.16,42405
+minimal,complete_history_no_skyline,diversity_02,20261001,10,4,"SELECT * FROM df WHERE ""income"" <= 120.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.00,0.17,50917
+minimal_current,complete_history_no_skyline,diversity_02,20261001,1,0,"SELECT * FROM df WHERE ""income"" <= 180.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.00,0.18,1688
+minimal_current,complete_history_no_skyline,diversity_02,20261001,2,1,"SELECT * FROM df WHERE ""income"" <= 170.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.00,0.19,4128
+minimal_current,complete_history_no_skyline,diversity_02,20261001,3,2,"SELECT * FROM df WHERE ""income"" <= 160.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.00,0.20,7320
+minimal_current,complete_history_no_skyline,diversity_02,20261001,4,3,"SELECT * FROM df WHERE ""income"" <= 150.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.00,0.22,11264
+minimal_current,complete_history_no_skyline,diversity_02,20261001,5,4,"SELECT * FROM df WHERE ""income"" <= 140.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.00,0.23,15964
+minimal_current,complete_history_no_skyline,diversity_02,20261001,6,0,"SELECT * FROM df WHERE ""income"" <= 130.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.00,0.24,21420
+minimal_current,complete_history_no_skyline,diversity_02,20261001,7,1,"SELECT * FROM df WHERE ""income"" <= 120.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.00,0.26,27632
+minimal_current,complete_history_no_skyline,diversity_02,20261001,8,2,"SELECT * FROM df WHERE ""income"" <= 110.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.00,0.27,34600
+minimal_current,complete_history_no_skyline,diversity_02,20261001,9,3,"SELECT * FROM df WHERE ""income"" <= 100.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.00,0.28,42324
+minimal_current,complete_history_no_skyline,diversity_02,20261001,10,4,"SELECT * FROM df WHERE ""income"" <= 90.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.15,0.30,50801
+high,complete_history_no_skyline,diversity_02,20261002,1,0,"SELECT * FROM df WHERE ""income"" <= 180.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.00,0.18,2698
+high,complete_history_no_skyline,diversity_02,20261002,2,1,"SELECT * FROM df WHERE ""income"" <= 210.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.01,0.14,6905
+high,complete_history_no_skyline,diversity_02,20261002,3,2,"SELECT * FROM df WHERE ""income"" <= 200.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.00,0.15,13284
+high,complete_history_no_skyline,diversity_02,20261002,4,3,"SELECT * FROM df WHERE ""income"" <= 170.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.00,0.19,18393
+high,complete_history_no_skyline,diversity_02,20261002,5,4,"SELECT * FROM df WHERE ""income"" <= 160.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.00,0.20,31050
+high,complete_history_no_skyline,diversity_02,20261002,6,0,"SELECT * FROM df WHERE ""income"" <= 150.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.00,0.22,44481
+high,complete_history_no_skyline,diversity_02,20261002,7,1,"SELECT * FROM df WHERE ""income"" <= 140.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.00,0.23,51780
+high,complete_history_no_skyline,diversity_02,20261002,8,2,"SELECT * FROM df WHERE ""income"" <= 130.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.00,0.24,59909
+high,complete_history_no_skyline,diversity_02,20261002,9,3,"SELECT * FROM df WHERE ""income"" <= 120.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.00,0.26,68552
+high,complete_history_no_skyline,diversity_02,20261002,10,4,"SELECT * FROM df WHERE ""income"" <= 110.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.00,0.27,78018
+minimal,complete_history_no_skyline,diversity_02,20261002,1,0,"SELECT * FROM df WHERE ""income"" <= 180.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.00,0.18,1688
+minimal,complete_history_no_skyline,diversity_02,20261002,2,1,"SELECT * FROM df WHERE ""income"" <= 190.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.04,0.08,4123
+minimal,complete_history_no_skyline,diversity_02,20261002,3,2,"SELECT * FROM df WHERE ""income"" <= 170.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.00,0.19,7316
+minimal,complete_history_no_skyline,diversity_02,20261002,4,3,"SELECT * FROM df WHERE ""income"" <= 180.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.02,0.09,11262
+minimal,complete_history_no_skyline,diversity_02,20261002,5,4,"SELECT * FROM df WHERE ""income"" <= 160.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.00,0.12,15962
+minimal,complete_history_no_skyline,diversity_02,20261002,6,0,"SELECT * FROM df WHERE ""income"" <= 170.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.01,0.11,21410
+minimal,complete_history_no_skyline,diversity_02,20261002,7,1,"SELECT * FROM df WHERE ""income"" <= 150.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.00,0.13,27607
+minimal,complete_history_no_skyline,diversity_02,20261002,8,2,"SELECT * FROM df WHERE ""income"" <= 140.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.00,0.15,34552
+minimal,complete_history_no_skyline,diversity_02,20261002,9,3,"SELECT * FROM df WHERE ""income"" <= 130.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.00,0.16,42246
+minimal,complete_history_no_skyline,diversity_02,20261002,10,4,"SELECT * FROM df WHERE ""income"" <= 120.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.00,0.17,50688
+minimal_current,complete_history_no_skyline,diversity_02,20261002,1,0,"SELECT * FROM df WHERE ""income"" <= 180.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.00,0.18,1680
+minimal_current,complete_history_no_skyline,diversity_02,20261002,2,1,"SELECT * FROM df WHERE ""income"" <= 170.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.00,0.19,4104
+minimal_current,complete_history_no_skyline,diversity_02,20261002,3,2,"SELECT * FROM df WHERE ""income"" <= 160.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.00,0.20,7265
+minimal_current,complete_history_no_skyline,diversity_02,20261002,4,3,"SELECT * FROM df WHERE ""income"" <= 150.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.00,0.22,11175
+minimal_current,complete_history_no_skyline,diversity_02,20261002,5,4,"SELECT * FROM df WHERE ""income"" <= 140.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.00,0.23,15831
+minimal_current,complete_history_no_skyline,diversity_02,20261002,6,0,"SELECT * FROM df WHERE ""income"" <= 130.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.00,0.24,21236
+minimal_current,complete_history_no_skyline,diversity_02,20261002,7,1,"SELECT * FROM df WHERE ""income"" <= 120.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.00,0.26,27390
+minimal_current,complete_history_no_skyline,diversity_02,20261002,8,2,"SELECT * FROM df WHERE ""income"" <= 110.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.00,0.27,34293
+minimal_current,complete_history_no_skyline,diversity_02,20261002,9,3,"SELECT * FROM df WHERE ""income"" <= 100.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.00,0.28,41945
+minimal_current,complete_history_no_skyline,diversity_02,20261002,10,4,"SELECT * FROM df WHERE ""income"" <= 90.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.15,0.30,50343
+high,no_assignment,complex_01,20261001,1,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 26.0 AND UGPA > 2.7 GROUP BY region",0.07,0.58,0
+high,no_assignment,complex_01,20261001,2,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 27.0 AND UGPA > 3.1 GROUP BY region",0.08,0.44,0
+high,no_assignment,complex_01,20261001,3,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 29.0 AND UGPA > 2.9 GROUP BY region",0.08,0.45,0
+high,no_assignment,complex_01,20261001,4,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 30.0 AND UGPA > 3.0 GROUP BY region",0.08,0.39,0
+high,no_assignment,complex_01,20261001,5,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 28.0 AND UGPA > 3.1 GROUP BY region",0.08,0.41,0
+high,no_assignment,complex_01,20261001,6,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 31.0 AND UGPA > 3.5 GROUP BY region",0.27,0.23,0
+high,no_assignment,complex_01,20261001,7,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 32.0 AND UGPA > 3.2 GROUP BY region",0.12,0.29,0
+high,no_assignment,complex_01,20261001,8,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 31.0 AND UGPA > 3.2 GROUP BY region",0.11,0.31,0
+high,no_assignment,complex_01,20261001,9,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 31.0 AND UGPA > 3.2 GROUP BY region",0.11,0.31,0
+high,no_assignment,complex_01,20261001,10,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 34.0 AND UGPA > 3.4 GROUP BY region",0.28,0.18,0
+high,no_assignment,complex_01,20261001,11,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 31.0 AND UGPA > 3.2 GROUP BY region",0.11,0.31,0
+high,no_assignment,complex_01,20261001,12,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 31.0 AND UGPA > 3.4 GROUP BY region",0.23,0.25,0
+high,no_assignment,complex_01,20261001,13,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 32.0 AND UGPA > 3.2 GROUP BY region",0.12,0.29,0
+high,no_assignment,complex_01,20261001,14,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 33.0 AND UGPA > 3.1 GROUP BY region",0.09,0.29,0
+high,no_assignment,complex_01,20261001,15,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 32.0 AND UGPA > 3.0 GROUP BY region",0.08,0.34,0
+minimal,no_assignment,complex_01,20261001,1,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 28.0 AND UGPA > 3.0 GROUP BY region",0.08,0.44,0
+minimal,no_assignment,complex_01,20261001,2,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 30.0 AND UGPA > 3.3 GROUP BY region",0.15,0.31,0
+minimal,no_assignment,complex_01,20261001,3,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 34.0 AND UGPA > 3.1 GROUP BY region",0.12,0.26,0
+minimal,no_assignment,complex_01,20261001,4,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 26.0 AND UGPA > 2.7 GROUP BY region",0.07,0.58,0
+minimal,no_assignment,complex_01,20261001,5,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 28.0 AND UGPA > 2.6 GROUP BY region",0.07,0.56,0
+minimal,no_assignment,complex_01,20261001,6,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 35.0 AND UGPA > 3.1 GROUP BY region",0.16,0.24,0
+minimal,no_assignment,complex_01,20261001,7,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 35.0 AND UGPA > 3.4 GROUP BY region",0.30,0.15,0
+minimal,no_assignment,complex_01,20261001,8,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 37.0 AND UGPA > 3.2 GROUP BY region",0.28,0.16,0
+minimal,no_assignment,complex_01,20261001,9,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 36.0 AND UGPA > 3.2 GROUP BY region",0.24,0.19,0
+minimal,no_assignment,complex_01,20261001,10,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 38.0 AND UGPA > 3.3 GROUP BY region",0.34,0.11,0
+minimal,no_assignment,complex_01,20261001,11,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 36.0 AND UGPA > 3.4 GROUP BY region",0.32,0.13,0
+minimal,no_assignment,complex_01,20261001,12,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 40.0 AND UGPA > 3.2 GROUP BY region",0.43,0.09,0
+minimal,no_assignment,complex_01,20261001,13,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 36.0 AND UGPA > 3.1 GROUP BY region",0.20,0.21,0
+minimal,no_assignment,complex_01,20261001,14,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 40.0 AND UGPA > 3.2 GROUP BY region",0.43,0.09,0
+minimal,no_assignment,complex_01,20261001,15,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 40.0 AND UGPA > 3.5 GROUP BY region",0.46,0.00,0
+minimal,no_assignment,complex_01,20261001,16,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 35.0 AND UGPA > 3.3 GROUP BY region",0.26,0.18,0
+minimal,no_assignment,complex_01,20261001,17,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 37.0 AND UGPA > 3.4 GROUP BY region",0.35,0.10,0
+minimal,no_assignment,complex_01,20261001,18,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 35.0 AND UGPA > 3.3 GROUP BY region",0.26,0.18,0
+minimal,no_assignment,complex_01,20261001,19,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 37.0 AND UGPA > 3.5 GROUP BY region",0.36,0.07,0
+minimal,no_assignment,complex_01,20261001,20,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 34.0 AND UGPA > 3.4 GROUP BY region",0.28,0.18,0
+minimal_current,no_assignment,complex_01,20261001,1,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 28.0 AND UGPA > 3.0 GROUP BY region",0.08,0.44,0
+minimal_current,no_assignment,complex_01,20261001,2,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 30.0 AND UGPA > 3.3 GROUP BY region",0.15,0.31,0
+minimal_current,no_assignment,complex_01,20261001,3,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 34.0 AND UGPA > 3.1 GROUP BY region",0.12,0.26,0
+minimal_current,no_assignment,complex_01,20261001,4,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 26.0 AND UGPA > 2.7 GROUP BY region",0.07,0.58,0
+minimal_current,no_assignment,complex_01,20261001,5,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 28.0 AND UGPA > 2.6 GROUP BY region",0.07,0.56,0
+minimal_current,no_assignment,complex_01,20261001,6,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 39.0 AND UGPA > 3.2 GROUP BY region",0.38,0.11,0
+minimal_current,no_assignment,complex_01,20261001,7,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 34.0 AND UGPA > 3.2 GROUP BY region",0.18,0.24,0
+minimal_current,no_assignment,complex_01,20261001,8,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 37.0 AND UGPA > 3.4 GROUP BY region",0.35,0.10,0
+minimal_current,no_assignment,complex_01,20261001,9,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 35.0 AND UGPA > 3.3 GROUP BY region",0.26,0.18,0
+minimal_current,no_assignment,complex_01,20261001,10,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 35.0 AND UGPA > 3.5 GROUP BY region",0.32,0.12,0
+minimal_current,no_assignment,complex_01,20261001,11,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 36.0 AND UGPA > 3.3 GROUP BY region",0.28,0.16,0
+minimal_current,no_assignment,complex_01,20261001,12,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 40.0 AND UGPA > 3.4 GROUP BY region",0.47,0.03,0
+minimal_current,no_assignment,complex_01,20261001,13,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 40.0 AND UGPA > 3.2 GROUP BY region",0.43,0.09,0
+minimal_current,no_assignment,complex_01,20261001,14,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 36.0 AND UGPA > 3.1 GROUP BY region",0.20,0.21,0
+minimal_current,no_assignment,complex_01,20261001,15,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 40.0 AND UGPA > 3.2 GROUP BY region",0.43,0.09,0
+minimal_current,no_assignment,complex_01,20261001,16,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 38.0 AND UGPA > 3.2 GROUP BY region",0.32,0.14,0
+minimal_current,no_assignment,complex_01,20261001,17,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 36.0 AND UGPA > 3.4 GROUP BY region",0.32,0.13,0
+minimal_current,no_assignment,complex_01,20261001,18,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 37.0 AND UGPA > 3.2 GROUP BY region",0.28,0.16,0
+minimal_current,no_assignment,complex_01,20261001,19,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 36.0 AND UGPA > 3.4 GROUP BY region",0.32,0.13,0
+minimal_current,no_assignment,complex_01,20261001,20,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 38.0 AND UGPA > 3.1 GROUP BY region",0.30,0.16,0
+high,no_assignment,complex_01,20261002,1,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 27.0 AND UGPA > 2.7 GROUP BY region",0.07,0.55,0
+high,no_assignment,complex_01,20261002,2,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 33.0 AND UGPA > 3.0 GROUP BY region",0.09,0.32,0
+high,no_assignment,complex_01,20261002,3,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 31.0 AND UGPA > 3.0 GROUP BY region",0.08,0.37,0
+high,no_assignment,complex_01,20261002,4,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 26.0 AND UGPA > 3.2 GROUP BY region",0.08,0.44,0
+high,no_assignment,complex_01,20261002,5,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 30.0 AND UGPA > 2.9 GROUP BY region",0.08,0.42,0
+high,no_assignment,complex_01,20261002,6,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 36.0 AND UGPA > 3.4 GROUP BY region",0.32,0.13,0
+high,no_assignment,complex_01,20261002,7,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 37.0 AND UGPA > 3.2 GROUP BY region",0.28,0.16,0
+high,no_assignment,complex_01,20261002,8,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 33.0 AND UGPA > 3.3 GROUP BY region",0.21,0.23,0
+high,no_assignment,complex_01,20261002,9,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 34.0 AND UGPA > 3.2 GROUP BY region",0.18,0.24,0
+high,no_assignment,complex_01,20261002,10,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 36.0 AND UGPA > 3.4 GROUP BY region",0.32,0.13,0
+high,no_assignment,complex_01,20261002,11,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 34.0 AND UGPA > 3.5 GROUP BY region",0.30,0.15,0
+high,no_assignment,complex_01,20261002,12,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 34.0 AND UGPA > 3.1 GROUP BY region",0.12,0.26,0
+high,no_assignment,complex_01,20261002,13,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 35.0 AND UGPA > 3.1 GROUP BY region",0.16,0.24,0
+high,no_assignment,complex_01,20261002,14,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 35.0 AND UGPA > 3.3 GROUP BY region",0.26,0.18,0
+high,no_assignment,complex_01,20261002,15,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 34.0 AND UGPA > 3.1 GROUP BY region",0.12,0.26,0
+minimal,no_assignment,complex_01,20261002,1,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 27.0 AND UGPA > 2.7 GROUP BY region",0.07,0.55,0
+minimal,no_assignment,complex_01,20261002,2,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 33.0 AND UGPA > 3.0 GROUP BY region",0.09,0.32,0
+minimal,no_assignment,complex_01,20261002,3,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 31.0 AND UGPA > 3.0 GROUP BY region",0.08,0.37,0
+minimal,no_assignment,complex_01,20261002,4,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 26.0 AND UGPA > 3.2 GROUP BY region",0.08,0.44,0
+minimal,no_assignment,complex_01,20261002,5,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 30.0 AND UGPA > 2.9 GROUP BY region",0.08,0.42,0
+minimal,no_assignment,complex_01,20261002,6,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 36.0 AND UGPA > 3.4 GROUP BY region",0.32,0.13,0
+minimal,no_assignment,complex_01,20261002,7,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 37.0 AND UGPA > 3.2 GROUP BY region",0.28,0.16,0
+minimal,no_assignment,complex_01,20261002,8,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 33.0 AND UGPA > 3.3 GROUP BY region",0.21,0.23,0
+minimal,no_assignment,complex_01,20261002,9,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 34.0 AND UGPA > 3.2 GROUP BY region",0.18,0.24,0
+minimal,no_assignment,complex_01,20261002,10,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 36.0 AND UGPA > 3.4 GROUP BY region",0.32,0.13,0
+minimal,no_assignment,complex_01,20261002,11,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 33.0 AND UGPA > 3.4 GROUP BY region",0.26,0.20,0
+minimal,no_assignment,complex_01,20261002,12,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 38.0 AND UGPA > 3.0 GROUP BY region",0.27,0.19,0
+minimal,no_assignment,complex_01,20261002,13,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 33.0 AND UGPA > 3.1 GROUP BY region",0.09,0.29,0
+minimal,no_assignment,complex_01,20261002,14,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 38.0 AND UGPA > 3.0 GROUP BY region",0.27,0.19,0
+minimal,no_assignment,complex_01,20261002,15,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 34.0 AND UGPA > 3.2 GROUP BY region",0.18,0.24,0
+minimal_current,no_assignment,complex_01,20261002,1,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 27.0 AND UGPA > 2.7 GROUP BY region",0.07,0.55,0
+minimal_current,no_assignment,complex_01,20261002,2,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 33.0 AND UGPA > 3.0 GROUP BY region",0.09,0.32,0
+minimal_current,no_assignment,complex_01,20261002,3,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 31.0 AND UGPA > 3.0 GROUP BY region",0.08,0.37,0
+minimal_current,no_assignment,complex_01,20261002,4,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 26.0 AND UGPA > 3.2 GROUP BY region",0.08,0.44,0
+minimal_current,no_assignment,complex_01,20261002,5,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 30.0 AND UGPA > 2.9 GROUP BY region",0.08,0.42,0
+minimal_current,no_assignment,complex_01,20261002,6,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 36.0 AND UGPA > 3.4 GROUP BY region",0.32,0.13,0
+minimal_current,no_assignment,complex_01,20261002,7,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 37.0 AND UGPA > 3.2 GROUP BY region",0.28,0.16,0
+minimal_current,no_assignment,complex_01,20261002,8,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 33.0 AND UGPA > 3.3 GROUP BY region",0.21,0.23,0
+minimal_current,no_assignment,complex_01,20261002,9,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 34.0 AND UGPA > 3.2 GROUP BY region",0.18,0.24,0
+minimal_current,no_assignment,complex_01,20261002,10,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 36.0 AND UGPA > 3.4 GROUP BY region",0.32,0.13,0
+minimal_current,no_assignment,complex_01,20261002,11,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 34.0 AND UGPA > 3.5 GROUP BY region",0.30,0.15,0
+minimal_current,no_assignment,complex_01,20261002,12,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 34.0 AND UGPA > 3.1 GROUP BY region",0.12,0.26,0
+minimal_current,no_assignment,complex_01,20261002,13,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 35.0 AND UGPA > 3.1 GROUP BY region",0.16,0.24,0
+minimal_current,no_assignment,complex_01,20261002,14,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 35.0 AND UGPA > 3.3 GROUP BY region",0.26,0.18,0
+minimal_current,no_assignment,complex_01,20261002,15,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 34.0 AND UGPA > 3.1 GROUP BY region",0.12,0.26,0
+high,no_assignment,diversity_02,20261001,1,0,"SELECT * FROM df WHERE ""income"" <= 280.0 AND ""complications"" >= 4.0 AND ""num_children"" >= 3.0",0.23,0.04,0
+high,no_assignment,diversity_02,20261001,2,1,"SELECT * FROM df WHERE ""income"" <= 330.0 AND ""complications"" >= 6.0 AND ""num_children"" >= 4.0",0.00,0.38,0
+high,no_assignment,diversity_02,20261001,3,2,"SELECT * FROM df WHERE ""income"" <= 260.0 AND ""complications"" >= 6.0 AND ""num_children"" >= 2.0",0.15,0.29,0
+high,no_assignment,diversity_02,20261001,4,3,"SELECT * FROM df WHERE ""income"" <= 280.0 AND ""complications"" >= 2.0 AND ""num_children"" >= 2.0",0.50,0.32,0
+high,no_assignment,diversity_02,20261001,5,4,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 3.0 AND ""num_children"" >= 4.0",0.01,0.19,0
+high,no_assignment,diversity_02,20261001,6,0,"SELECT * FROM df WHERE ""income"" <= 310.0 AND ""complications"" >= 5.0 AND ""num_children"" >= 3.0",0.20,0.16,0
+high,no_assignment,diversity_02,20261001,7,1,"SELECT * FROM df WHERE ""income"" <= 280.0 AND ""complications"" >= 8.0 AND ""num_children"" >= 3.0",0.00,0.37,0
+high,no_assignment,diversity_02,20261001,8,2,"SELECT * FROM df WHERE ""income"" <= 290.0 AND ""complications"" >= 7.0 AND ""num_children"" >= 2.0",0.01,0.41,0
+high,no_assignment,diversity_02,20261001,9,3,"SELECT * FROM df WHERE ""income"" <= 300.0 AND ""complications"" >= 4.0 AND ""num_children"" >= 2.0",0.50,0.18,0
+high,no_assignment,diversity_02,20261001,10,4,"SELECT * FROM df WHERE ""income"" <= 330.0 AND ""complications"" >= 5.0 AND ""num_children"" >= 3.0",0.24,0.19,0
+high,no_assignment,diversity_02,20261001,11,0,"SELECT * FROM df WHERE ""income"" <= 280.0 AND ""complications"" >= 7.0 AND ""num_children"" >= 2.0",0.00,0.40,0
+high,no_assignment,diversity_02,20261001,12,1,"SELECT * FROM df WHERE ""income"" <= 270.0 AND ""complications"" >= 7.0 AND ""num_children"" >= 5.0",0.38,0.50,0
+high,no_assignment,diversity_02,20261001,13,2,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 7.0 AND ""num_children"" >= 4.0",0.15,0.36,0
+high,no_assignment,diversity_02,20261001,14,3,"SELECT * FROM df WHERE ""income"" <= 290.0 AND ""complications"" >= 7.0 AND ""num_children"" >= 1.0",0.14,0.53,0
+high,no_assignment,diversity_02,20261001,15,4,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 7.0 AND ""num_children"" >= 4.0",0.15,0.36,0
+minimal,no_assignment,diversity_02,20261001,1,0,"SELECT * FROM df WHERE ""income"" <= 260.0 AND ""complications"" >= 2.0 AND ""num_children"" >= 2.0",0.50,0.29,0
+minimal,no_assignment,diversity_02,20261001,2,1,"SELECT * FROM df WHERE ""income"" <= 290.0 AND ""complications"" >= 4.0 AND ""num_children"" >= 3.0",0.26,0.05,0
+minimal,no_assignment,diversity_02,20261001,3,2,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 4.0 AND ""num_children"" >= 1.0",0.50,0.22,0
+minimal,no_assignment,diversity_02,20261001,4,3,"SELECT * FROM df WHERE ""income"" <= 260.0 AND ""complications"" >= 0.0 AND ""num_children"" >= 1.0",0.50,0.57,0
+minimal,no_assignment,diversity_02,20261001,5,4,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 1.0 AND ""num_children"" >= 3.0",0.50,0.25,0
+minimal,no_assignment,diversity_02,20261001,6,0,"SELECT * FROM df WHERE ""income"" <= 280.0 AND ""complications"" >= 1.0 AND ""num_children"" >= 2.0",0.50,0.40,0
+minimal,no_assignment,diversity_02,20261001,7,1,"SELECT * FROM df WHERE ""income"" <= 260.0 AND ""complications"" >= 4.0 AND ""num_children"" >= 2.0",0.50,0.12,0
+minimal,no_assignment,diversity_02,20261001,8,2,"SELECT * FROM df WHERE ""income"" <= 270.0 AND ""complications"" >= 3.0 AND ""num_children"" >= 1.0",0.50,0.33,0
+minimal,no_assignment,diversity_02,20261001,9,3,"SELECT * FROM df WHERE ""income"" <= 270.0 AND ""complications"" >= 0.0 AND ""num_children"" >= 1.0",0.50,0.58,0
+minimal,no_assignment,diversity_02,20261001,10,4,"SELECT * FROM df WHERE ""income"" <= 290.0 AND ""complications"" >= 1.0 AND ""num_children"" >= 2.0",0.50,0.41,0
+minimal,no_assignment,diversity_02,20261001,11,0,"SELECT * FROM df WHERE ""income"" <= 280.0 AND ""complications"" >= 3.0 AND ""num_children"" >= 1.0",0.50,0.35,0
+minimal,no_assignment,diversity_02,20261001,12,1,"SELECT * FROM df WHERE ""income"" <= 270.0 AND ""complications"" >= 3.0 AND ""num_children"" >= 4.0",0.02,0.22,0
+minimal,no_assignment,diversity_02,20261001,13,2,"SELECT * FROM df WHERE ""income"" <= 300.0 AND ""complications"" >= 0.0 AND ""num_children"" >= 3.0",0.50,0.40,0
+minimal,no_assignment,diversity_02,20261001,14,3,"SELECT * FROM df WHERE ""income"" <= 280.0 AND ""complications"" >= 4.0 AND ""num_children"" >= 3.0",0.23,0.04,0
+minimal,no_assignment,diversity_02,20261001,15,4,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 0.0 AND ""num_children"" >= 3.0",0.50,0.33,0
+minimal,no_assignment,diversity_02,20261001,16,0,"SELECT * FROM df WHERE ""income"" <= 310.0 AND ""complications"" >= 1.0 AND ""num_children"" >= 3.0",0.50,0.33,0
+minimal,no_assignment,diversity_02,20261001,17,1,"SELECT * FROM df WHERE ""income"" <= 270.0 AND ""complications"" >= 4.0 AND ""num_children"" >= 2.0",0.50,0.14,0
+minimal,no_assignment,diversity_02,20261001,18,2,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 3.0 AND ""num_children"" >= 3.0",0.35,0.08,0
+minimal,no_assignment,diversity_02,20261001,19,3,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 4.0 AND ""num_children"" >= 1.0",0.50,0.22,0
+minimal,no_assignment,diversity_02,20261001,20,4,"SELECT * FROM df WHERE ""income"" <= 320.0 AND ""complications"" >= 4.0 AND ""num_children"" >= 4.0",0.01,0.20,0
+minimal,no_assignment,diversity_02,20261001,21,0,"SELECT * FROM df WHERE ""income"" <= 220.0 AND ""complications"" >= 1.0 AND ""num_children"" >= 3.0",0.50,0.29,0
+minimal,no_assignment,diversity_02,20261001,22,1,"SELECT * FROM df WHERE ""income"" <= 190.0 AND ""complications"" >= 4.0 AND ""num_children"" >= 1.0",0.47,0.30,0
+minimal,no_assignment,diversity_02,20261001,23,2,"SELECT * FROM df WHERE ""income"" <= 180.0 AND ""complications"" >= 0.0 AND ""num_children"" >= 1.0",0.50,0.65,0
+minimal,no_assignment,diversity_02,20261001,24,3,"SELECT * FROM df WHERE ""income"" <= 180.0 AND ""complications"" >= 1.0 AND ""num_children"" >= 0.0",0.50,0.68,0
+minimal,no_assignment,diversity_02,20261001,25,4,"SELECT * FROM df WHERE ""income"" <= 240.0 AND ""complications"" >= 2.0 AND ""num_children"" >= 1.0",0.50,0.40,0
+minimal_current,no_assignment,diversity_02,20261001,1,0,"SELECT * FROM df WHERE ""income"" <= 280.0 AND ""complications"" >= 2.0 AND ""num_children"" >= 2.0",0.50,0.32,0
+minimal_current,no_assignment,diversity_02,20261001,2,1,"SELECT * FROM df WHERE ""income"" <= 330.0 AND ""complications"" >= 4.0 AND ""num_children"" >= 3.0",0.34,0.11,0
+minimal_current,no_assignment,diversity_02,20261001,3,2,"SELECT * FROM df WHERE ""income"" <= 260.0 AND ""complications"" >= 4.0 AND ""num_children"" >= 1.0",0.50,0.24,0
+minimal_current,no_assignment,diversity_02,20261001,4,3,"SELECT * FROM df WHERE ""income"" <= 280.0 AND ""complications"" >= 0.0 AND ""num_children"" >= 1.0",0.50,0.60,0
+minimal_current,no_assignment,diversity_02,20261001,5,4,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 1.0 AND ""num_children"" >= 3.0",0.50,0.25,0
+minimal_current,no_assignment,diversity_02,20261001,6,0,"SELECT * FROM df WHERE ""income"" <= 210.0 AND ""complications"" >= 1.0 AND ""num_children"" >= 2.0",0.50,0.41,0
+minimal_current,no_assignment,diversity_02,20261001,7,1,"SELECT * FROM df WHERE ""income"" <= 180.0 AND ""complications"" >= 4.0 AND ""num_children"" >= 2.0",0.23,0.20,0
+minimal_current,no_assignment,diversity_02,20261001,8,2,"SELECT * FROM df WHERE ""income"" <= 190.0 AND ""complications"" >= 3.0 AND ""num_children"" >= 1.0",0.50,0.39,0
+minimal_current,no_assignment,diversity_02,20261001,9,3,"SELECT * FROM df WHERE ""income"" <= 200.0 AND ""complications"" >= 0.0 AND ""num_children"" >= 1.0",0.50,0.62,0
+minimal_current,no_assignment,diversity_02,20261001,10,4,"SELECT * FROM df WHERE ""income"" <= 230.0 AND ""complications"" >= 1.0 AND ""num_children"" >= 2.0",0.50,0.39,0
+minimal_current,no_assignment,diversity_02,20261001,11,0,"SELECT * FROM df WHERE ""income"" <= 270.0 AND ""complications"" >= 3.0 AND ""num_children"" >= 1.0",0.50,0.33,0
+minimal_current,no_assignment,diversity_02,20261001,12,1,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 3.0 AND ""num_children"" >= 4.0",0.01,0.19,0
+minimal_current,no_assignment,diversity_02,20261001,13,2,"SELECT * FROM df WHERE ""income"" <= 200.0 AND ""complications"" >= 3.0 AND ""num_children"" >= 3.0",0.20,0.15,0
+minimal_current,no_assignment,diversity_02,20261001,14,3,"SELECT * FROM df WHERE ""income"" <= 290.0 AND ""complications"" >= 3.0 AND ""num_children"" >= 0.0",0.50,0.47,0
+minimal_current,no_assignment,diversity_02,20261001,15,4,"SELECT * FROM df WHERE ""income"" <= 210.0 AND ""complications"" >= 3.0 AND ""num_children"" >= 3.0",0.24,0.14,0
+minimal_current,no_assignment,diversity_02,20261001,16,0,"SELECT * FROM df WHERE ""income"" <= 190.0 AND ""complications"" >= 3.0 AND ""num_children"" >= 1.0",0.50,0.39,0
+minimal_current,no_assignment,diversity_02,20261001,17,1,"SELECT * FROM df WHERE ""income"" <= 220.0 AND ""complications"" >= 2.0 AND ""num_children"" >= 0.0",0.50,0.54,0
+minimal_current,no_assignment,diversity_02,20261001,18,2,"SELECT * FROM df WHERE ""income"" <= 210.0 AND ""complications"" >= 3.0 AND ""num_children"" >= 0.0",0.50,0.47,0
+minimal_current,no_assignment,diversity_02,20261001,19,3,"SELECT * FROM df WHERE ""income"" <= 220.0 AND ""complications"" >= 1.0 AND ""num_children"" >= 3.0",0.50,0.29,0
+minimal_current,no_assignment,diversity_02,20261001,20,4,"SELECT * FROM df WHERE ""income"" <= 220.0 AND ""complications"" >= 4.0 AND ""num_children"" >= 3.0",0.12,0.04,0
+minimal_current,no_assignment,diversity_02,20261001,21,0,"SELECT * FROM df WHERE ""income"" <= 190.0 AND ""complications"" >= 3.0 AND ""num_children"" >= 2.0",0.42,0.27,0
+minimal_current,no_assignment,diversity_02,20261001,22,1,"SELECT * FROM df WHERE ""income"" <= 220.0 AND ""complications"" >= 1.0 AND ""num_children"" >= 1.0",0.50,0.51,0
+minimal_current,no_assignment,diversity_02,20261001,23,2,"SELECT * FROM df WHERE ""income"" <= 180.0 AND ""complications"" >= 1.0 AND ""num_children"" >= 1.0",0.50,0.57,0
+minimal_current,no_assignment,diversity_02,20261001,24,3,"SELECT * FROM df WHERE ""income"" <= 190.0 AND ""complications"" >= 0.0 AND ""num_children"" >= 4.0",0.15,0.52,0
+minimal_current,no_assignment,diversity_02,20261001,25,4,"SELECT * FROM df WHERE ""income"" <= 200.0 AND ""complications"" >= 1.0 AND ""num_children"" >= 3.0",0.50,0.32,0
+high,no_assignment,diversity_02,20261002,1,0,"SELECT * FROM df WHERE ""income"" <= 270.0 AND ""complications"" >= 3.0 AND ""num_children"" >= 5.0",0.05,0.33,0
+high,no_assignment,diversity_02,20261002,2,1,"SELECT * FROM df WHERE ""income"" <= 300.0 AND ""complications"" >= 5.0 AND ""num_children"" >= 3.0",0.18,0.15,0
+high,no_assignment,diversity_02,20261002,3,2,"SELECT * FROM df WHERE ""income"" <= 260.0 AND ""complications"" >= 5.0 AND ""num_children"" >= 3.0",0.11,0.10,0
+high,no_assignment,diversity_02,20261002,4,3,"SELECT * FROM df WHERE ""income"" <= 290.0 AND ""complications"" >= 5.0 AND ""num_children"" >= 5.0",0.17,0.36,0
+high,no_assignment,diversity_02,20261002,5,4,"SELECT * FROM df WHERE ""income"" <= 290.0 AND ""complications"" >= 2.0 AND ""num_children"" >= 4.0",0.14,0.33,0
+high,no_assignment,diversity_02,20261002,6,0,"SELECT * FROM df WHERE ""income"" <= 290.0 AND ""complications"" >= 7.0 AND ""num_children"" >= 4.0",0.07,0.41,0
+high,no_assignment,diversity_02,20261002,7,1,"SELECT * FROM df WHERE ""income"" <= 320.0 AND ""complications"" >= 5.0 AND ""num_children"" >= 5.0",0.12,0.40,0
+high,no_assignment,diversity_02,20261002,8,2,"SELECT * FROM df WHERE ""income"" <= 280.0 AND ""complications"" >= 5.0 AND ""num_children"" >= 2.0",0.40,0.23,0
+high,no_assignment,diversity_02,20261002,9,3,"SELECT * FROM df WHERE ""income"" <= 280.0 AND ""complications"" >= 6.0 AND ""num_children"" >= 3.0",0.00,0.21,0
+high,no_assignment,diversity_02,20261002,10,4,"SELECT * FROM df WHERE ""income"" <= 280.0 AND ""complications"" >= 5.0 AND ""num_children"" >= 2.0",0.40,0.23,0
+high,no_assignment,diversity_02,20261002,11,0,"SELECT * FROM df WHERE ""income"" <= 290.0 AND ""complications"" >= 7.0 AND ""num_children"" >= 4.0",0.07,0.41,0
+high,no_assignment,diversity_02,20261002,12,1,"SELECT * FROM df WHERE ""income"" <= 270.0 AND ""complications"" >= 6.0 AND ""num_children"" >= 4.0",0.00,0.30,0
+high,no_assignment,diversity_02,20261002,13,2,"SELECT * FROM df WHERE ""income"" <= 290.0 AND ""complications"" >= 5.0 AND ""num_children"" >= 4.0",0.00,0.25,0
+high,no_assignment,diversity_02,20261002,14,3,"SELECT * FROM df WHERE ""income"" <= 280.0 AND ""complications"" >= 7.0 AND ""num_children"" >= 2.0",0.00,0.40,0
+high,no_assignment,diversity_02,20261002,15,4,"SELECT * FROM df WHERE ""income"" <= 280.0 AND ""complications"" >= 5.0 AND ""num_children"" >= 1.0",0.50,0.35,0
+minimal,no_assignment,diversity_02,20261002,1,0,"SELECT * FROM df WHERE ""income"" <= 260.0 AND ""complications"" >= 1.0 AND ""num_children"" >= 4.0",0.19,0.37,0
+minimal,no_assignment,diversity_02,20261002,2,1,"SELECT * FROM df WHERE ""income"" <= 270.0 AND ""complications"" >= 3.0 AND ""num_children"" >= 2.0",0.50,0.22,0
+minimal,no_assignment,diversity_02,20261002,3,2,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 3.0 AND ""num_children"" >= 2.0",0.50,0.19,0
+minimal,no_assignment,diversity_02,20261002,4,3,"SELECT * FROM df WHERE ""income"" <= 270.0 AND ""complications"" >= 3.0 AND ""num_children"" >= 4.0",0.02,0.22,0
+minimal,no_assignment,diversity_02,20261002,5,4,"SELECT * FROM df WHERE ""income"" <= 300.0 AND ""complications"" >= 4.0 AND ""num_children"" >= 2.0",0.50,0.18,0
+minimal,no_assignment,diversity_02,20261002,6,0,"SELECT * FROM df WHERE ""income"" <= 260.0 AND ""complications"" >= 3.0 AND ""num_children"" >= 1.0",0.50,0.32,0
+minimal,no_assignment,diversity_02,20261002,7,1,"SELECT * FROM df WHERE ""income"" <= 280.0 AND ""complications"" >= 3.0 AND ""num_children"" >= 4.0",0.03,0.23,0
+minimal,no_assignment,diversity_02,20261002,8,2,"SELECT * FROM df WHERE ""income"" <= 260.0 AND ""complications"" >= 4.0 AND ""num_children"" >= 0.0",0.50,0.35,0
+minimal,no_assignment,diversity_02,20261002,9,3,"SELECT * FROM df WHERE ""income"" <= 260.0 AND ""complications"" >= 1.0 AND ""num_children"" >= 0.0",0.50,0.60,0
+minimal,no_assignment,diversity_02,20261002,10,4,"SELECT * FROM df WHERE ""income"" <= 270.0 AND ""complications"" >= 2.0 AND ""num_children"" >= 0.0",0.50,0.53,0
+minimal,no_assignment,diversity_02,20261002,11,0,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 1.0 AND ""num_children"" >= 4.0",0.19,0.36,0
+minimal,no_assignment,diversity_02,20261002,12,1,"SELECT * FROM df WHERE ""income"" <= 320.0 AND ""complications"" >= 3.0 AND ""num_children"" >= 2.0",0.50,0.29,0
+minimal,no_assignment,diversity_02,20261002,13,2,"SELECT * FROM df WHERE ""income"" <= 300.0 AND ""complications"" >= 3.0 AND ""num_children"" >= 4.0",0.07,0.26,0
+minimal,no_assignment,diversity_02,20261002,14,3,"SELECT * FROM df WHERE ""income"" <= 280.0 AND ""complications"" >= 3.0 AND ""num_children"" >= 3.0",0.39,0.12,0
+minimal,no_assignment,diversity_02,20261002,15,4,"SELECT * FROM df WHERE ""income"" <= 310.0 AND ""complications"" >= 1.0 AND ""num_children"" >= 3.0",0.50,0.33,0
+minimal,no_assignment,diversity_02,20261002,16,0,"SELECT * FROM df WHERE ""income"" <= 260.0 AND ""complications"" >= 0.0 AND ""num_children"" >= 4.0",0.28,0.46,0
+minimal,no_assignment,diversity_02,20261002,17,1,"SELECT * FROM df WHERE ""income"" <= 260.0 AND ""complications"" >= 3.0 AND ""num_children"" >= 2.0",0.50,0.21,0
+minimal,no_assignment,diversity_02,20261002,18,2,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 2.0 AND ""num_children"" >= 1.0",0.50,0.39,0
+minimal,no_assignment,diversity_02,20261002,19,3,"SELECT * FROM df WHERE ""income"" <= 280.0 AND ""complications"" >= 0.0 AND ""num_children"" >= 2.0",0.50,0.48,0
+minimal,no_assignment,diversity_02,20261002,20,4,"SELECT * FROM df WHERE ""income"" <= 290.0 AND ""complications"" >= 4.0 AND ""num_children"" >= 1.0",0.50,0.28,0
+minimal,no_assignment,diversity_02,20261002,21,0,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 1.0 AND ""num_children"" >= 2.0",0.50,0.36,0
+minimal,no_assignment,diversity_02,20261002,22,1,"SELECT * FROM df WHERE ""income"" <= 270.0 AND ""complications"" >= 4.0 AND ""num_children"" >= 2.0",0.50,0.14,0
+minimal,no_assignment,diversity_02,20261002,23,2,"SELECT * FROM df WHERE ""income"" <= 280.0 AND ""complications"" >= 3.0 AND ""num_children"" >= 1.0",0.50,0.35,0
+minimal,no_assignment,diversity_02,20261002,24,3,"SELECT * FROM df WHERE ""income"" <= 280.0 AND ""complications"" >= 3.0 AND ""num_children"" >= 0.0",0.50,0.46,0
+minimal,no_assignment,diversity_02,20261002,25,4,"SELECT * FROM df WHERE ""income"" <= 260.0 AND ""complications"" >= 0.0 AND ""num_children"" >= 0.0",0.50,0.68,0
+minimal_current,no_assignment,diversity_02,20261002,1,0,"SELECT * FROM df WHERE ""income"" <= 270.0 AND ""complications"" >= 1.0 AND ""num_children"" >= 4.0",0.20,0.39,0
+minimal_current,no_assignment,diversity_02,20261002,2,1,"SELECT * FROM df WHERE ""income"" <= 300.0 AND ""complications"" >= 3.0 AND ""num_children"" >= 2.0",0.50,0.26,0
+minimal_current,no_assignment,diversity_02,20261002,3,2,"SELECT * FROM df WHERE ""income"" <= 260.0 AND ""complications"" >= 3.0 AND ""num_children"" >= 2.0",0.50,0.21,0
+minimal_current,no_assignment,diversity_02,20261002,4,3,"SELECT * FROM df WHERE ""income"" <= 290.0 AND ""complications"" >= 3.0 AND ""num_children"" >= 4.0",0.04,0.25,0
+minimal_current,no_assignment,diversity_02,20261002,5,4,"SELECT * FROM df WHERE ""income"" <= 340.0 AND ""complications"" >= 2.0 AND ""num_children"" >= 0.0",0.50,0.62,0
+minimal_current,no_assignment,diversity_02,20261002,6,0,"SELECT * FROM df WHERE ""income"" <= 290.0 AND ""complications"" >= 1.0 AND ""num_children"" >= 2.0",0.50,0.41,0
+minimal_current,no_assignment,diversity_02,20261002,7,1,"SELECT * FROM df WHERE ""income"" <= 290.0 AND ""complications"" >= 4.0 AND ""num_children"" >= 0.0",0.50,0.39,0
+minimal_current,no_assignment,diversity_02,20261002,8,2,"SELECT * FROM df WHERE ""income"" <= 300.0 AND ""complications"" >= 0.0 AND ""num_children"" >= 0.0",0.50,0.73,0
+minimal_current,no_assignment,diversity_02,20261002,9,3,"SELECT * FROM df WHERE ""income"" <= 270.0 AND ""complications"" >= 0.0 AND ""num_children"" >= 1.0",0.50,0.58,0
+minimal_current,no_assignment,diversity_02,20261002,10,4,"SELECT * FROM df WHERE ""income"" <= 280.0 AND ""complications"" >= 0.0 AND ""num_children"" >= 0.0",0.50,0.71,0
+minimal_current,no_assignment,diversity_02,20261002,11,0,"SELECT * FROM df WHERE ""income"" <= 210.0 AND ""complications"" >= 4.0 AND ""num_children"" >= 3.0",0.10,0.05,0
+minimal_current,no_assignment,diversity_02,20261002,12,1,"SELECT * FROM df WHERE ""income"" <= 230.0 AND ""complications"" >= 2.0 AND ""num_children"" >= 2.0",0.50,0.30,0
+minimal_current,no_assignment,diversity_02,20261002,13,2,"SELECT * FROM df WHERE ""income"" <= 230.0 AND ""complications"" >= 4.0 AND ""num_children"" >= 1.0",0.50,0.25,0
+minimal_current,no_assignment,diversity_02,20261002,14,3,"SELECT * FROM df WHERE ""income"" <= 230.0 AND ""complications"" >= 3.0 AND ""num_children"" >= 3.0",0.30,0.11,0
+minimal_current,no_assignment,diversity_02,20261002,15,4,"SELECT * FROM df WHERE ""income"" <= 210.0 AND ""complications"" >= 3.0 AND ""num_children"" >= 1.0",0.50,0.36,0
+minimal_current,no_assignment,diversity_02,20261002,16,0,"SELECT * FROM df WHERE ""income"" <= 210.0 AND ""complications"" >= 4.0 AND ""num_children"" >= 1.0",0.50,0.28,0
+minimal_current,no_assignment,diversity_02,20261002,17,1,"SELECT * FROM df WHERE ""income"" <= 240.0 AND ""complications"" >= 2.0 AND ""num_children"" >= 0.0",0.50,0.51,0
+minimal_current,no_assignment,diversity_02,20261002,18,2,"SELECT * FROM df WHERE ""income"" <= 230.0 AND ""complications"" >= 1.0 AND ""num_children"" >= 3.0",0.50,0.28,0
+minimal_current,no_assignment,diversity_02,20261002,19,3,"SELECT * FROM df WHERE ""income"" <= 210.0 AND ""complications"" >= 2.0 AND ""num_children"" >= 4.0",0.04,0.33,0
+minimal_current,no_assignment,diversity_02,20261002,20,4,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 1.0 AND ""num_children"" >= 0.0",0.50,0.58,0
+minimal_current,no_assignment,diversity_02,20261002,21,0,"SELECT * FROM df WHERE ""income"" <= 260.0 AND ""complications"" >= 2.0 AND ""num_children"" >= 2.0",0.50,0.29,0
+minimal_current,no_assignment,diversity_02,20261002,22,1,"SELECT * FROM df WHERE ""income"" <= 290.0 AND ""complications"" >= 2.0 AND ""num_children"" >= 3.0",0.50,0.22,0
+minimal_current,no_assignment,diversity_02,20261002,23,2,"SELECT * FROM df WHERE ""income"" <= 280.0 AND ""complications"" >= 1.0 AND ""num_children"" >= 3.0",0.50,0.29,0
+minimal_current,no_assignment,diversity_02,20261002,24,3,"SELECT * FROM df WHERE ""income"" <= 280.0 AND ""complications"" >= 0.0 AND ""num_children"" >= 1.0",0.50,0.60,0
+minimal_current,no_assignment,diversity_02,20261002,25,4,"SELECT * FROM df WHERE ""income"" <= 300.0 AND ""complications"" >= 0.0 AND ""num_children"" >= 0.0",0.50,0.73,0
+high,no_subspace,complex_01,20261001,1,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 25 AND UGPA > 3.0 GROUP BY region",0.08,0.52,11527
+high,no_subspace,complex_01,20261001,2,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 22 AND UGPA > 2.8 GROUP BY region",0.08,0.65,23131
+high,no_subspace,complex_01,20261001,3,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 15.0 AND UGPA > 2.0 GROUP BY region",0.07,1.05,32882
+high,no_subspace,complex_01,20261001,4,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 11.0 AND UGPA > 0.5 GROUP BY region",0.07,1.58,41686
+high,no_subspace,complex_01,20261001,5,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 31 AND UGPA > 3.2 GROUP BY region",0.11,0.31,53543
+high,no_subspace,complex_01,20261001,6,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 32 AND UGPA > 3.3 GROUP BY region",0.18,0.26,65675
+high,no_subspace,complex_01,20261001,7,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 31 AND UGPA > 3.3 GROUP BY region",0.17,0.28,77806
+high,no_subspace,complex_01,20261001,8,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 32 AND UGPA > 3.3 GROUP BY region",0.18,0.26,89937
+high,no_subspace,complex_01,20261001,9,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 32 AND UGPA > 3.2 GROUP BY region",0.12,0.29,102056
+high,no_subspace,complex_01,20261001,10,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 30 AND UGPA > 3.2 GROUP BY region",0.09,0.34,114164
+high,no_subspace,complex_01,20261001,11,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 31 AND UGPA > 3.1 GROUP BY region",0.09,0.34,126329
+high,no_subspace,complex_01,20261001,12,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 31 AND UGPA > 3.2 GROUP BY region",0.11,0.31,138441
+high,no_subspace,complex_01,20261001,13,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 40 AND UGPA > 2.8 GROUP BY region",0.37,0.20,150562
+high,no_subspace,complex_01,20261001,14,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 31 AND UGPA > 3.3 GROUP BY region",0.17,0.28,162666
+high,no_subspace,complex_01,20261001,15,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 30 AND UGPA > 3.3 GROUP BY region",0.15,0.31,174829
+minimal,no_subspace,complex_01,20261001,1,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 25 AND UGPA > 2.5 GROUP BY region",0.07,0.66,3659
+minimal,no_subspace,complex_01,20261001,2,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 30 AND UGPA > 2.8 GROUP BY region",0.08,0.45,7383
+minimal,no_subspace,complex_01,20261001,3,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 20 AND UGPA > 2.0 GROUP BY region",0.07,0.93,11204
+minimal,no_subspace,complex_01,20261001,4,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 28 AND UGPA > 2.4 GROUP BY region",0.07,0.61,15133
+minimal,no_subspace,complex_01,20261001,5,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 32 AND UGPA > 2.2 GROUP BY region",0.08,0.57,19139
+minimal,no_subspace,complex_01,20261001,6,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 35 AND UGPA > 3.0 GROUP BY region",0.12,0.27,23386
+minimal,no_subspace,complex_01,20261001,7,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 38 AND UGPA > 2.6 GROUP BY region",0.21,0.31,27643
+minimal,no_subspace,complex_01,20261001,8,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 34 AND UGPA > 2.5 GROUP BY region",0.08,0.44,31882
+minimal,no_subspace,complex_01,20261001,9,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 32 AND UGPA > 3.0 GROUP BY region",0.08,0.34,36126
+minimal,no_subspace,complex_01,20261001,10,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 31 AND UGPA > 2.9 GROUP BY region",0.08,0.40,40388
+minimal,no_subspace,complex_01,20261001,11,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 33 AND UGPA > 2.4 GROUP BY region",0.08,0.49,44633
+minimal,no_subspace,complex_01,20261001,12,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 35 AND UGPA > 2.7 GROUP BY region",0.09,0.35,48861
+minimal,no_subspace,complex_01,20261001,13,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 31 AND UGPA > 3.1 GROUP BY region",0.09,0.34,53111
+minimal,no_subspace,complex_01,20261001,14,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 31 AND UGPA > 3.0 GROUP BY region",0.08,0.37,57357
+minimal,no_subspace,complex_01,20261001,15,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 28 AND UGPA > 3.2 GROUP BY region",0.08,0.39,61605
+minimal_current,no_subspace,complex_01,20261001,1,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 25 AND UGPA > 2.5 GROUP BY region",0.07,0.66,3658
+minimal_current,no_subspace,complex_01,20261001,2,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 30 AND UGPA > 3.0 GROUP BY region",0.08,0.39,7405
+minimal_current,no_subspace,complex_01,20261001,3,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 15 AND UGPA > 1.5 GROUP BY region",0.07,1.20,11221
+minimal_current,no_subspace,complex_01,20261001,4,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 35 AND UGPA > 2.8 GROUP BY region",0.09,0.33,15127
+minimal_current,no_subspace,complex_01,20261001,5,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 20 AND UGPA > 2.0 GROUP BY region",0.07,0.93,19163
+minimal_current,no_subspace,complex_01,20261001,6,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 38 AND UGPA > 3.2 GROUP BY region",0.32,0.14,23446
+minimal_current,no_subspace,complex_01,20261001,7,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 35 AND UGPA > 2.5 GROUP BY region",0.09,0.41,27707
+minimal_current,no_subspace,complex_01,20261001,8,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 37 AND UGPA > 3.0 GROUP BY region",0.22,0.22,31989
+minimal_current,no_subspace,complex_01,20261001,9,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 36 AND UGPA > 2.7 GROUP BY region",0.10,0.33,36219
+minimal_current,no_subspace,complex_01,20261001,10,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 36 AND UGPA > 2.8 GROUP BY region",0.12,0.30,40457
+minimal_current,no_subspace,complex_01,20261001,11,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 36 AND UGPA > 2.6 GROUP BY region",0.09,0.36,44716
+minimal_current,no_subspace,complex_01,20261001,12,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 34 AND UGPA > 2.9 GROUP BY region",0.09,0.32,48951
+minimal_current,no_subspace,complex_01,20261001,13,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 33 AND UGPA > 2.8 GROUP BY region",0.08,0.38,53215
+minimal_current,no_subspace,complex_01,20261001,14,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 36 AND UGPA > 2.9 GROUP BY region",0.14,0.27,57489
+minimal_current,no_subspace,complex_01,20261001,15,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 36 AND UGPA > 2.7 GROUP BY region",0.10,0.33,61724
+minimal_current,no_subspace,complex_01,20261001,16,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 34 AND UGPA > 2.7 GROUP BY region",0.08,0.38,65981
+minimal_current,no_subspace,complex_01,20261001,17,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 34 AND UGPA > 3.0 GROUP BY region",0.09,0.29,70240
+minimal_current,no_subspace,complex_01,20261001,18,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 35 AND UGPA > 3.1 GROUP BY region",0.16,0.24,74495
+minimal_current,no_subspace,complex_01,20261001,19,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 35 AND UGPA > 2.7 GROUP BY region",0.09,0.35,78752
+minimal_current,no_subspace,complex_01,20261001,20,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 33 AND UGPA > 2.5 GROUP BY region",0.08,0.46,83037
+minimal_current,no_subspace,complex_01,20261001,21,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 36 AND UGPA > 2.9 GROUP BY region",0.14,0.27,87262
+minimal_current,no_subspace,complex_01,20261001,22,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 37 AND UGPA > 3.2 GROUP BY region",0.28,0.16,91526
+minimal_current,no_subspace,complex_01,20261001,23,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 36 AND UGPA > 2.6 GROUP BY region",0.09,0.36,95766
+minimal_current,no_subspace,complex_01,20261001,24,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 36 AND UGPA > 2.7 GROUP BY region",0.10,0.33,100002
+minimal_current,no_subspace,complex_01,20261001,25,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 35 AND UGPA > 2.7 GROUP BY region",0.09,0.35,104251
+high,no_subspace,complex_01,20261002,1,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 25 AND UGPA > 3.0 GROUP BY region",0.08,0.52,11527
+high,no_subspace,complex_01,20261002,2,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 22 AND UGPA > 2.8 GROUP BY region",0.08,0.65,23131
+high,no_subspace,complex_01,20261002,3,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 11 AND UGPA > 0.0 GROUP BY region",0.07,1.73,34823
+high,no_subspace,complex_01,20261002,4,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 11 AND UGPA > 3.5 GROUP BY region",0.24,0.72,46603
+high,no_subspace,complex_01,20261002,5,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 11 AND UGPA > 3.2 GROUP BY region",0.08,0.81,58513
+high,no_subspace,complex_01,20261002,6,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 30 AND UGPA > 3.0 GROUP BY region",0.08,0.39,70346
+high,no_subspace,complex_01,20261002,7,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 25 AND UGPA > 3.1 GROUP BY region",0.08,0.49,82498
+high,no_subspace,complex_01,20261002,8,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 26 AND UGPA > 3.0 GROUP BY region",0.08,0.49,94635
+high,no_subspace,complex_01,20261002,9,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 32 AND UGPA > 3.0 GROUP BY region",0.08,0.34,105028
+high,no_subspace,complex_01,20261002,10,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 31 AND UGPA > 2.7 GROUP BY region",0.08,0.45,117122
+high,no_subspace,complex_01,20261002,11,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 24 AND UGPA > 3.1 GROUP BY region",0.08,0.51,129257
+high,no_subspace,complex_01,20261002,12,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 26 AND UGPA > 2.9 GROUP BY region",0.08,0.52,141373
+high,no_subspace,complex_01,20261002,13,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 25 AND UGPA > 3.1 GROUP BY region",0.08,0.49,153486
+high,no_subspace,complex_01,20261002,14,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 26 AND UGPA > 3.0 GROUP BY region",0.08,0.49,165588
+high,no_subspace,complex_01,20261002,15,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 23 AND UGPA > 3.2 GROUP BY region",0.08,0.51,177785
+minimal,no_subspace,complex_01,20261002,1,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 25 AND UGPA > 2.5 GROUP BY region",0.07,0.66,3659
+minimal,no_subspace,complex_01,20261002,2,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 30 AND UGPA > 2.8 GROUP BY region",0.08,0.45,7383
+minimal,no_subspace,complex_01,20261002,3,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 20 AND UGPA > 2.0 GROUP BY region",0.07,0.93,11204
+minimal,no_subspace,complex_01,20261002,4,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 28 AND UGPA > 2.4 GROUP BY region",0.07,0.61,15133
+minimal,no_subspace,complex_01,20261002,5,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 22 AND UGPA > 2.2 GROUP BY region",0.07,0.82,19155
+minimal,no_subspace,complex_01,20261002,6,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 33 AND UGPA > 3.0 GROUP BY region",0.09,0.32,23390
+minimal,no_subspace,complex_01,20261002,7,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 25 AND UGPA > 3.0 GROUP BY region",0.08,0.52,27648
+minimal,no_subspace,complex_01,20261002,8,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 31 AND UGPA > 2.6 GROUP BY region",0.08,0.48,31944
+minimal,no_subspace,complex_01,20261002,9,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 35 AND UGPA > 2.8 GROUP BY region",0.09,0.33,36210
+minimal,no_subspace,complex_01,20261002,10,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 35 AND UGPA > 3.2 GROUP BY region",0.21,0.21,40490
+minimal,no_subspace,complex_01,20261002,11,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 32 AND UGPA > 2.9 GROUP BY region",0.08,0.37,44749
+minimal,no_subspace,complex_01,20261002,12,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 33 AND UGPA > 2.7 GROUP BY region",0.08,0.40,49021
+minimal,no_subspace,complex_01,20261002,13,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 28 AND UGPA > 2.7 GROUP BY region",0.08,0.53,53279
+minimal,no_subspace,complex_01,20261002,14,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 34 AND UGPA > 2.8 GROUP BY region",0.09,0.35,57513
+minimal,no_subspace,complex_01,20261002,15,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 25 AND UGPA > 2.5 GROUP BY region",0.07,0.66,61757
+minimal_current,no_subspace,complex_01,20261002,1,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 25 AND UGPA > 2.5 GROUP BY region",0.07,0.66,3654
+minimal_current,no_subspace,complex_01,20261002,2,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 30 AND UGPA > 3.0 GROUP BY region",0.08,0.39,7401
+minimal_current,no_subspace,complex_01,20261002,3,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 15 AND UGPA > 1.5 GROUP BY region",0.07,1.20,11217
+minimal_current,no_subspace,complex_01,20261002,4,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 20 AND UGPA > 3.0 GROUP BY region",0.08,0.64,15132
+minimal_current,no_subspace,complex_01,20261002,5,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 28 AND UGPA > 2.0 GROUP BY region",0.07,0.73,19139
+minimal_current,no_subspace,complex_01,20261002,6,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 35 AND UGPA > 3.2 GROUP BY region",0.21,0.21,23418
+minimal_current,no_subspace,complex_01,20261002,7,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 25 AND UGPA > 3.0 GROUP BY region",0.08,0.52,27691
+minimal_current,no_subspace,complex_01,20261002,8,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 33 AND UGPA > 3.1 GROUP BY region",0.09,0.29,31938
+minimal_current,no_subspace,complex_01,20261002,9,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 33 AND UGPA > 2.8 GROUP BY region",0.08,0.38,36181
+minimal_current,no_subspace,complex_01,20261002,10,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 32 AND UGPA > 3.2 GROUP BY region",0.12,0.29,40461
+minimal_current,no_subspace,complex_01,20261002,11,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 30 AND UGPA > 3.1 GROUP BY region",0.08,0.36,44733
+minimal_current,no_subspace,complex_01,20261002,12,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 35 AND UGPA > 3.2 GROUP BY region",0.21,0.21,48992
+minimal_current,no_subspace,complex_01,20261002,13,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 31 AND UGPA > 3.1 GROUP BY region",0.09,0.34,53245
+minimal_current,no_subspace,complex_01,20261002,14,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 31 AND UGPA > 3.0 GROUP BY region",0.08,0.37,57493
+minimal_current,no_subspace,complex_01,20261002,15,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 28 AND UGPA > 2.8 GROUP BY region",0.08,0.50,61724
+high,no_subspace,diversity_02,20261001,1,0,"SELECT * FROM df WHERE ""income"" <= 180.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.02,0.09,11264
+high,no_subspace,diversity_02,20261001,2,1,"SELECT * FROM df WHERE ""income"" <= 170.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.01,0.11,19435
+high,no_subspace,diversity_02,20261001,3,2,"SELECT * FROM df WHERE ""income"" <= 160.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.00,0.12,24114
+high,no_subspace,diversity_02,20261001,4,3,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.10,0.08,34987
+high,no_subspace,diversity_02,20261001,5,4,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",0.00,0.11,46525
+high,no_subspace,diversity_02,20261001,6,0,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",0.00,0.11,58268
+minimal,no_subspace,diversity_02,20261001,1,0,"SELECT * FROM df WHERE ""income"" <= 150.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.00,0.22,3357
+minimal,no_subspace,diversity_02,20261001,2,1,"SELECT * FROM df WHERE ""income"" <= 180.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.02,0.09,6762
+minimal,no_subspace,diversity_02,20261001,3,2,"SELECT * FROM df WHERE ""income"" <= 170.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.01,0.11,10251
+minimal,no_subspace,diversity_02,20261001,4,3,"SELECT * FROM df WHERE ""income"" <= 160.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.00,0.12,13777
+minimal,no_subspace,diversity_02,20261001,5,4,"SELECT * FROM df WHERE ""income"" <= 160.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.00,0.12,17362
+minimal,no_subspace,diversity_02,20261001,6,0,"SELECT * FROM df WHERE ""income"" <= 170.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.00,0.19,21178
+minimal,no_subspace,diversity_02,20261001,7,1,"SELECT * FROM df WHERE ""income"" <= 170.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",0.00,0.22,25000
+minimal,no_subspace,diversity_02,20261001,8,2,"SELECT * FROM df WHERE ""income"" <= 160.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.00,0.12,28828
+minimal,no_subspace,diversity_02,20261001,9,3,"SELECT * FROM df WHERE ""income"" <= 170.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.01,0.11,32649
+minimal,no_subspace,diversity_02,20261001,10,4,"SELECT * FROM df WHERE ""income"" <= 160.0 AND ""complications"" >= 3 AND ""num_children"" >= 3;",0.07,0.20,36457
+minimal_current,no_subspace,diversity_02,20261001,1,0,"SELECT * FROM df WHERE ""income"" <= 180.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.00,0.18,3378
+minimal_current,no_subspace,diversity_02,20261001,2,1,"SELECT * FROM df WHERE ""income"" <= 200.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.07,0.07,6790
+minimal_current,no_subspace,diversity_02,20261001,3,2,"SELECT * FROM df WHERE ""income"" <= 190.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.04,0.08,10283
+minimal_current,no_subspace,diversity_02,20261001,4,3,"SELECT * FROM df WHERE ""income"" <= 180.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.02,0.09,13836
+minimal_current,no_subspace,diversity_02,20261001,5,4,"SELECT * FROM df WHERE ""income"" <= 170.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.01,0.11,17451
+minimal_current,no_subspace,diversity_02,20261001,6,0,"SELECT * FROM df WHERE ""income"" <= 160.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.00,0.12,21303
+minimal_current,no_subspace,diversity_02,20261001,7,1,"SELECT * FROM df WHERE ""income"" <= 170.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.00,0.19,25106
+minimal_current,no_subspace,diversity_02,20261001,8,2,"SELECT * FROM df WHERE ""income"" <= 160.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.00,0.12,28918
+minimal_current,no_subspace,diversity_02,20261001,9,3,"SELECT * FROM df WHERE ""income"" <= 160.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.00,0.12,32714
+minimal_current,no_subspace,diversity_02,20261001,10,4,"SELECT * FROM df WHERE ""income"" <= 160.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.00,0.12,36533
+minimal_current,no_subspace,diversity_02,20261001,11,0,"SELECT * FROM df WHERE ""income"" <= 170.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.01,0.11,40318
+minimal_current,no_subspace,diversity_02,20261001,12,1,"SELECT * FROM df WHERE ""income"" <= 160.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.00,0.12,44151
+minimal_current,no_subspace,diversity_02,20261001,13,2,"SELECT * FROM df WHERE ""income"" <= 160.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.00,0.12,47967
+minimal_current,no_subspace,diversity_02,20261001,14,3,"SELECT * FROM df WHERE ""income"" <= 160.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.00,0.20,51741
+minimal_current,no_subspace,diversity_02,20261001,15,4,"SELECT * FROM df WHERE ""income"" <= 160.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.00,0.12,55540
+high,no_subspace,diversity_02,20261002,1,0,"SELECT * FROM df WHERE ""income"" <= 170.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.01,0.11,9398
+high,no_subspace,diversity_02,20261002,2,1,"SELECT * FROM df WHERE ""income"" <= 160.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.00,0.12,19874
+high,no_subspace,diversity_02,20261002,3,2,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.10,0.08,31254
+high,no_subspace,diversity_02,20261002,4,3,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",0.00,0.11,42710
+high,no_subspace,diversity_02,20261002,5,4,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",0.00,0.11,54233
+high,no_subspace,diversity_02,20261002,6,0,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",0.00,0.11,66022
+high,no_subspace,diversity_02,20261002,7,1,"SELECT * FROM df WHERE ""income"" <= 170.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.01,0.11,77720
+high,no_subspace,diversity_02,20261002,8,2,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",0.00,0.11,89459
+high,no_subspace,diversity_02,20261002,9,3,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.10,0.08,101128
+high,no_subspace,diversity_02,20261002,10,4,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",0.00,0.11,112838
+minimal,no_subspace,diversity_02,20261002,1,0,"SELECT * FROM df WHERE ""income"" <= 150.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.00,0.22,3357
+minimal,no_subspace,diversity_02,20261002,2,1,"SELECT * FROM df WHERE ""income"" <= 180.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.02,0.09,6762
+minimal,no_subspace,diversity_02,20261002,3,2,"SELECT * FROM df WHERE ""income"" <= 170.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.01,0.11,10251
+minimal,no_subspace,diversity_02,20261002,4,3,"SELECT * FROM df WHERE ""income"" <= 160.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.00,0.12,13777
+minimal,no_subspace,diversity_02,20261002,5,4,"SELECT * FROM df WHERE ""income"" <= 160.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.00,0.12,17362
+minimal,no_subspace,diversity_02,20261002,6,0,"SELECT * FROM df WHERE ""income"" <= 170.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.00,0.19,21178
+minimal,no_subspace,diversity_02,20261002,7,1,"SELECT * FROM df WHERE ""income"" <= 170.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",0.00,0.22,25000
+minimal,no_subspace,diversity_02,20261002,8,2,"SELECT * FROM df WHERE ""income"" <= 160.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.00,0.12,28824
+minimal,no_subspace,diversity_02,20261002,9,3,"SELECT * FROM df WHERE ""income"" <= 170.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.01,0.11,32647
+minimal,no_subspace,diversity_02,20261002,10,4,"SELECT * FROM df WHERE ""income"" <= 160.0 AND ""complications"" >= 3 AND ""num_children"" >= 3;",0.07,0.20,36455
+minimal_current,no_subspace,diversity_02,20261002,1,0,"SELECT * FROM df WHERE ""income"" <= 180.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.00,0.18,3378
+minimal_current,no_subspace,diversity_02,20261002,2,1,"SELECT * FROM df WHERE ""income"" <= 200.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.07,0.07,6790
+minimal_current,no_subspace,diversity_02,20261002,3,2,"SELECT * FROM df WHERE ""income"" <= 190.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.04,0.08,10289
+minimal_current,no_subspace,diversity_02,20261002,4,3,"SELECT * FROM df WHERE ""income"" <= 170.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.01,0.11,13835
+minimal_current,no_subspace,diversity_02,20261002,5,4,"SELECT * FROM df WHERE ""income"" <= 160.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.00,0.12,17455
+minimal_current,no_subspace,diversity_02,20261002,6,0,"SELECT * FROM df WHERE ""income"" <= 160.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.00,0.12,21275
+minimal_current,no_subspace,diversity_02,20261002,7,1,"SELECT * FROM df WHERE ""income"" <= 160.0 AND ""complications"" >= 4 AND ""num_children"" >= 2;",0.16,0.23,25098
+minimal_current,no_subspace,diversity_02,20261002,8,2,"SELECT * FROM df WHERE ""income"" <= 160.0 AND ""complications"" >= 3 AND ""num_children"" >= 3;",0.07,0.20,28899
+minimal_current,no_subspace,diversity_02,20261002,9,3,"SELECT * FROM df WHERE ""income"" <= 160.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.00,0.20,32733
+minimal_current,no_subspace,diversity_02,20261002,10,4,"SELECT * FROM df WHERE ""income"" <= 170.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.01,0.11,36526
+high,omnitune,complex_01,20261001,1,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 25.0 AND UGPA > 2.5 GROUP BY region",0.07,0.66,3991
+high,omnitune,complex_01,20261001,2,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 30.0 AND UGPA > 2.8 GROUP BY region",0.08,0.45,15024
+high,omnitune,complex_01,20261001,3,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 35.0 AND UGPA > 3.0 GROUP BY region",0.12,0.27,26154
+high,omnitune,complex_01,20261001,4,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 35.0 AND UGPA > 2.8 GROUP BY region",0.09,0.33,37349
+high,omnitune,complex_01,20261001,5,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 32.0 AND UGPA > 3.2 GROUP BY region",0.12,0.29,48649
+high,omnitune,complex_01,20261001,6,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 36.0 AND UGPA > 3.1 GROUP BY region",0.20,0.21,60128
+high,omnitune,complex_01,20261001,7,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 36.0 AND UGPA > 3.0 GROUP BY region",0.17,0.24,71642
+high,omnitune,complex_01,20261001,8,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 35.0 AND UGPA > 3.1 GROUP BY region",0.16,0.24,83190
+high,omnitune,complex_01,20261001,9,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 35.0 AND UGPA > 3.0 GROUP BY region",0.12,0.27,94726
+high,omnitune,complex_01,20261001,10,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 35.0 AND UGPA > 3.2 GROUP BY region",0.21,0.21,106292
+high,omnitune,complex_01,20261001,11,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 36.0 AND UGPA > 3.0 GROUP BY region",0.17,0.24,117864
+minimal,omnitune,complex_01,20261001,1,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 25 AND UGPA > 2.5 GROUP BY region",0.07,0.66,3085
+minimal,omnitune,complex_01,20261001,2,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 30 AND UGPA > 2.8 GROUP BY region",0.08,0.45,6231
+minimal,omnitune,complex_01,20261001,3,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 25 AND UGPA > 2.7 GROUP BY region",0.08,0.60,9507
+minimal,omnitune,complex_01,20261001,4,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 25 AND UGPA > 3.0 GROUP BY region",0.08,0.52,12860
+minimal,omnitune,complex_01,20261001,5,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 25 AND UGPA > 2.5 GROUP BY region",0.07,0.66,16299
+minimal,omnitune,complex_01,20261001,6,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 36 AND UGPA > 3.3 GROUP BY region",0.28,0.16,19921
+minimal,omnitune,complex_01,20261001,7,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 31 AND UGPA > 2.9 GROUP BY region",0.08,0.40,23534
+minimal,omnitune,complex_01,20261001,8,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 32 AND UGPA > 3.0 GROUP BY region",0.08,0.34,27160
+minimal,omnitune,complex_01,20261001,9,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 33 AND UGPA > 3.1 GROUP BY region",0.09,0.29,30825
+minimal,omnitune,complex_01,20261001,10,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 31 AND UGPA > 2.9 GROUP BY region",0.08,0.40,34487
+minimal,omnitune,complex_01,20261001,11,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 31 AND UGPA > 3.1 GROUP BY region",0.09,0.34,38113
+minimal,omnitune,complex_01,20261001,12,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 34 AND UGPA > 2.9 GROUP BY region",0.09,0.32,41732
+minimal,omnitune,complex_01,20261001,13,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 32 AND UGPA > 3.2 GROUP BY region",0.12,0.29,45354
+minimal,omnitune,complex_01,20261001,14,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 35 AND UGPA > 3.0 GROUP BY region",0.12,0.27,48968
+minimal,omnitune,complex_01,20261001,15,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 33 AND UGPA > 3.0 GROUP BY region",0.09,0.32,52590
+minimal,omnitune,complex_01,20261001,16,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 31 AND UGPA > 3.0 GROUP BY region",0.08,0.37,56280
+minimal,omnitune,complex_01,20261001,17,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 33 AND UGPA > 3.1 GROUP BY region",0.09,0.29,59905
+minimal,omnitune,complex_01,20261001,18,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 34 AND UGPA > 2.9 GROUP BY region",0.09,0.32,63529
+minimal,omnitune,complex_01,20261001,19,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 35 AND UGPA > 2.9 GROUP BY region",0.09,0.30,67141
+minimal,omnitune,complex_01,20261001,20,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 32 AND UGPA > 3.1 GROUP BY region",0.09,0.31,70763
+minimal_current,omnitune,complex_01,20261001,1,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 30 AND UGPA > 3.0 GROUP BY region",0.08,0.39,3093
+minimal_current,omnitune,complex_01,20261001,2,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 30 AND UGPA > 2.8 GROUP BY region",0.08,0.45,6275
+minimal_current,omnitune,complex_01,20261001,3,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 30 AND UGPA > 2.5 GROUP BY region",0.07,0.54,9497
+minimal_current,omnitune,complex_01,20261001,4,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 25 AND UGPA > 2.5 GROUP BY region",0.07,0.66,12832
+minimal_current,omnitune,complex_01,20261001,5,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 25 AND UGPA > 3.3 GROUP BY region",0.13,0.43,16273
+minimal_current,omnitune,complex_01,20261001,6,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 31 AND UGPA > 3.1 GROUP BY region",0.09,0.34,19904
+minimal_current,omnitune,complex_01,20261001,7,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 31 AND UGPA > 3.2 GROUP BY region",0.11,0.31,23531
+minimal_current,omnitune,complex_01,20261001,8,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 32 AND UGPA > 3.1 GROUP BY region",0.09,0.31,27189
+minimal_current,omnitune,complex_01,20261001,9,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 31 AND UGPA > 3.3 GROUP BY region",0.17,0.28,30844
+minimal_current,omnitune,complex_01,20261001,10,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 31 AND UGPA > 3.1 GROUP BY region",0.09,0.34,34484
+minimal_current,omnitune,complex_01,20261001,11,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 30 AND UGPA > 3.1 GROUP BY region",0.08,0.36,38115
+minimal_current,omnitune,complex_01,20261001,12,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 33 AND UGPA > 3.0 GROUP BY region",0.09,0.32,41755
+minimal_current,omnitune,complex_01,20261001,13,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 34 AND UGPA > 3.0 GROUP BY region",0.09,0.29,45381
+minimal_current,omnitune,complex_01,20261001,14,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 32 AND UGPA > 3.2 GROUP BY region",0.12,0.29,49029
+minimal_current,omnitune,complex_01,20261001,15,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 35 AND UGPA > 3.0 GROUP BY region",0.12,0.27,52649
+minimal_current,omnitune,complex_01,20261001,16,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 31 AND UGPA > 3.1 GROUP BY region",0.09,0.34,56266
+minimal_current,omnitune,complex_01,20261001,17,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 31 AND UGPA > 3.1 GROUP BY region",0.09,0.34,59903
+minimal_current,omnitune,complex_01,20261001,18,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 35 AND UGPA > 3.5 GROUP BY region",0.32,0.12,63527
+minimal_current,omnitune,complex_01,20261001,19,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 32 AND UGPA > 3.1 GROUP BY region",0.09,0.31,67153
+minimal_current,omnitune,complex_01,20261001,20,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 33 AND UGPA > 3.2 GROUP BY region",0.15,0.26,70784
+minimal_current,omnitune,complex_01,20261001,21,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 31 AND UGPA > 3.2 GROUP BY region",0.11,0.31,74414
+minimal_current,omnitune,complex_01,20261001,22,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 31 AND UGPA > 3.0 GROUP BY region",0.08,0.37,78025
+minimal_current,omnitune,complex_01,20261001,23,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 31 AND UGPA > 3.1 GROUP BY region",0.09,0.34,81653
+minimal_current,omnitune,complex_01,20261001,24,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 31 AND UGPA > 3.1 GROUP BY region",0.09,0.34,85328
+minimal_current,omnitune,complex_01,20261001,25,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 31 AND UGPA > 3.1 GROUP BY region",0.09,0.34,88971
+high,omnitune,complex_01,20261002,1,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 25.0 AND UGPA > 2.5 GROUP BY region",0.07,0.66,5643
+high,omnitune,complex_01,20261002,2,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 30.0 AND UGPA > 3.1 GROUP BY region",0.08,0.36,16640
+high,omnitune,complex_01,20261002,3,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 26.0 AND UGPA > 2.5 GROUP BY region",0.07,0.64,27723
+high,omnitune,complex_01,20261002,4,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 30.0 AND UGPA > 2.5 GROUP BY region",0.07,0.54,38937
+high,omnitune,complex_01,20261002,5,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 28.0 AND UGPA > 2.5 GROUP BY region",0.07,0.59,50242
+high,omnitune,complex_01,20261002,6,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 35.0 AND UGPA > 3.1 GROUP BY region",0.16,0.24,61774
+high,omnitune,complex_01,20261002,7,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 31.0 AND UGPA > 3.2 GROUP BY region",0.11,0.31,73334
+high,omnitune,complex_01,20261002,8,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 31.0 AND UGPA > 3.1 GROUP BY region",0.09,0.34,84875
+high,omnitune,complex_01,20261002,9,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 30.0 AND UGPA > 3.2 GROUP BY region",0.09,0.34,96395
+high,omnitune,complex_01,20261002,10,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 30.0 AND UGPA > 3.1 GROUP BY region",0.08,0.36,107913
+high,omnitune,complex_01,20261002,11,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 32.0 AND UGPA > 3.1 GROUP BY region",0.09,0.31,119467
+high,omnitune,complex_01,20261002,12,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 33.0 AND UGPA > 3.1 GROUP BY region",0.09,0.29,130999
+high,omnitune,complex_01,20261002,13,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 34.0 AND UGPA > 3.1 GROUP BY region",0.12,0.26,142505
+high,omnitune,complex_01,20261002,14,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 31.0 AND UGPA > 3.1 GROUP BY region",0.09,0.34,154020
+high,omnitune,complex_01,20261002,15,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 30.0 AND UGPA > 3.2 GROUP BY region",0.09,0.34,165558
+minimal,omnitune,complex_01,20261002,1,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 25 AND UGPA > 2.5 GROUP BY region",0.07,0.66,3069
+minimal,omnitune,complex_01,20261002,2,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 30 AND UGPA > 2.8 GROUP BY region",0.08,0.45,6215
+minimal,omnitune,complex_01,20261002,3,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 25 AND UGPA > 3.0 GROUP BY region",0.08,0.52,9453
+minimal,omnitune,complex_01,20261002,4,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 25 AND UGPA > 2.6 GROUP BY region",0.07,0.63,12799
+minimal,omnitune,complex_01,20261002,5,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 28 AND UGPA > 2.5 GROUP BY region",0.07,0.59,16230
+minimal,omnitune,complex_01,20261002,6,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 35 AND UGPA > 3.0 GROUP BY region",0.12,0.27,19882
+minimal,omnitune,complex_01,20261002,7,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 33 AND UGPA > 2.9 GROUP BY region",0.09,0.35,23556
+minimal,omnitune,complex_01,20261002,8,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 31 AND UGPA > 3.1 GROUP BY region",0.09,0.34,27211
+minimal,omnitune,complex_01,20261002,9,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 34 AND UGPA > 3.0 GROUP BY region",0.09,0.29,30868
+minimal,omnitune,complex_01,20261002,10,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 34 AND UGPA > 2.9 GROUP BY region",0.09,0.32,34532
+minimal,omnitune,complex_01,20261002,11,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 34 AND UGPA > 3.1 GROUP BY region",0.12,0.26,38152
+minimal,omnitune,complex_01,20261002,12,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 32 AND UGPA > 3.2 GROUP BY region",0.12,0.29,41770
+minimal,omnitune,complex_01,20261002,13,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 33 AND UGPA > 3.1 GROUP BY region",0.09,0.29,45388
+minimal,omnitune,complex_01,20261002,14,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 35 AND UGPA > 2.9 GROUP BY region",0.09,0.30,48999
+minimal,omnitune,complex_01,20261002,15,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 32 AND UGPA > 3.0 GROUP BY region",0.08,0.34,52613
+minimal,omnitune,complex_01,20261002,16,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 31 AND UGPA > 3.1 GROUP BY region",0.09,0.34,56250
+minimal,omnitune,complex_01,20261002,17,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 30 AND UGPA > 3.3 GROUP BY region",0.15,0.31,59913
+minimal,omnitune,complex_01,20261002,18,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 32 AND UGPA > 3.2 GROUP BY region",0.12,0.29,63548
+minimal,omnitune,complex_01,20261002,19,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 35 AND UGPA > 3.0 GROUP BY region",0.12,0.27,67183
+minimal,omnitune,complex_01,20261002,20,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 33 AND UGPA > 2.9 GROUP BY region",0.09,0.35,70815
+minimal_current,omnitune,complex_01,20261002,1,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 30 AND UGPA > 3.0 GROUP BY region",0.08,0.39,3091
+minimal_current,omnitune,complex_01,20261002,2,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 28 AND UGPA > 2.8 GROUP BY region",0.08,0.50,6272
+minimal_current,omnitune,complex_01,20261002,3,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 25 AND UGPA > 2.5 GROUP BY region",0.07,0.66,9510
+minimal_current,omnitune,complex_01,20261002,4,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 35 AND UGPA > 3.3 GROUP BY region",0.26,0.18,12850
+minimal_current,omnitune,complex_01,20261002,5,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 27 AND UGPA > 2.7 GROUP BY region",0.07,0.55,16283
+minimal_current,omnitune,complex_01,20261002,6,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 31 AND UGPA > 3.1 GROUP BY region",0.09,0.34,19909
+minimal_current,omnitune,complex_01,20261002,7,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 33 AND UGPA > 3.2 GROUP BY region",0.15,0.26,23534
+minimal_current,omnitune,complex_01,20261002,8,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 31 AND UGPA > 3.2 GROUP BY region",0.11,0.31,27160
+minimal_current,omnitune,complex_01,20261002,9,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 31 AND UGPA > 3.0 GROUP BY region",0.08,0.37,30806
+minimal_current,omnitune,complex_01,20261002,10,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 31 AND UGPA > 3.1 GROUP BY region",0.09,0.34,34440
+minimal_current,omnitune,complex_01,20261002,11,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 31 AND UGPA > 3.1 GROUP BY region",0.09,0.34,38096
+minimal_current,omnitune,complex_01,20261002,12,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 31 AND UGPA > 3.1 GROUP BY region",0.09,0.34,41739
+minimal_current,omnitune,complex_01,20261002,13,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 31 AND UGPA > 3.0 GROUP BY region",0.08,0.37,45364
+minimal_current,omnitune,complex_01,20261002,14,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 35 AND UGPA > 3.1 GROUP BY region",0.16,0.24,48974
+minimal_current,omnitune,complex_01,20261002,15,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 33 AND UGPA > 3.2 GROUP BY region",0.15,0.26,52597
+minimal_current,omnitune,complex_01,20261002,16,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 32 AND UGPA > 3.1 GROUP BY region",0.09,0.31,56218
+minimal_current,omnitune,complex_01,20261002,17,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 30 AND UGPA > 3.1 GROUP BY region",0.08,0.36,59873
+minimal_current,omnitune,complex_01,20261002,18,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 31 AND UGPA > 3.1 GROUP BY region",0.09,0.34,63523
+minimal_current,omnitune,complex_01,20261002,19,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 30 AND UGPA > 3.0 GROUP BY region",0.08,0.39,67166
+minimal_current,omnitune,complex_01,20261002,20,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 31 AND UGPA > 3.0 GROUP BY region",0.08,0.37,70821
+high,omnitune,diversity_02,20261001,1,0,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.10,0.08,10937
+high,omnitune,diversity_02,20261001,2,1,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 6 AND ""num_children"" >= 3;",0.00,0.17,21958
+high,omnitune,diversity_02,20261001,3,2,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",0.00,0.11,32521
+high,omnitune,diversity_02,20261001,4,3,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",0.00,0.11,43680
+high,omnitune,diversity_02,20261001,5,4,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",0.00,0.11,54936
+high,omnitune,diversity_02,20261001,6,0,"SELECT * FROM df WHERE ""income"" <= 210.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.10,0.05,66314
+high,omnitune,diversity_02,20261001,7,1,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.10,0.08,77721
+high,omnitune,diversity_02,20261001,8,2,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",0.00,0.11,89144
+high,omnitune,diversity_02,20261001,9,3,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",0.00,0.11,100542
+high,omnitune,diversity_02,20261001,10,4,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",0.00,0.11,111998
+minimal,omnitune,diversity_02,20261001,1,0,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",0.00,0.11,3105
+minimal,omnitune,diversity_02,20261001,2,1,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 3 AND ""num_children"" >= 4;",0.01,0.19,6252
+minimal,omnitune,diversity_02,20261001,3,2,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",0.00,0.11,9499
+minimal,omnitune,diversity_02,20261001,4,3,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.10,0.08,12834
+minimal,omnitune,diversity_02,20261001,5,4,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.10,0.08,16191
+minimal,omnitune,diversity_02,20261001,6,0,"SELECT * FROM df WHERE ""income"" <= 240.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",0.00,0.12,19697
+minimal,omnitune,diversity_02,20261001,7,1,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",0.00,0.11,23188
+minimal,omnitune,diversity_02,20261001,8,2,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",0.00,0.11,26696
+minimal,omnitune,diversity_02,20261001,9,3,"SELECT * FROM df WHERE ""income"" <= 210.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.10,0.05,30191
+minimal,omnitune,diversity_02,20261001,10,4,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.10,0.08,33740
+minimal_current,omnitune,diversity_02,20261001,1,0,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",0.00,0.11,3099
+minimal_current,omnitune,diversity_02,20261001,2,1,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 3 AND ""num_children"" >= 4;",0.01,0.19,6247
+minimal_current,omnitune,diversity_02,20261001,3,2,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.10,0.08,9466
+minimal_current,omnitune,diversity_02,20261001,4,3,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",0.00,0.11,12747
+minimal_current,omnitune,diversity_02,20261001,5,4,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",0.00,0.11,16237
+minimal_current,omnitune,diversity_02,20261001,6,0,"SELECT * FROM df WHERE ""income"" <= 240.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.18,0.01,19752
+minimal_current,omnitune,diversity_02,20261001,7,1,"SELECT * FROM df WHERE ""income"" <= 240.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",0.00,0.12,23246
+minimal_current,omnitune,diversity_02,20261001,8,2,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",0.00,0.11,26743
+minimal_current,omnitune,diversity_02,20261001,9,3,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.10,0.08,30258
+minimal_current,omnitune,diversity_02,20261001,10,4,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",0.00,0.11,33829
+high,omnitune,diversity_02,20261002,1,0,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 5 AND ""num_children"" >= 4;",0.00,0.19,6104
+high,omnitune,diversity_02,20261002,2,1,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 6 AND ""num_children"" >= 3;",0.00,0.17,17167
+high,omnitune,diversity_02,20261002,3,2,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.10,0.08,28284
+high,omnitune,diversity_02,20261002,4,3,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",0.00,0.11,38979
+high,omnitune,diversity_02,20261002,5,4,"SELECT * FROM df WHERE ""income"" <= 260.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",0.00,0.12,50182
+high,omnitune,diversity_02,20261002,6,0,"SELECT * FROM df WHERE ""income"" <= 230.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.15,0.03,61573
+high,omnitune,diversity_02,20261002,7,1,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",0.00,0.11,72985
+high,omnitune,diversity_02,20261002,8,2,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",0.00,0.11,84407
+high,omnitune,diversity_02,20261002,9,3,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.10,0.08,95799
+high,omnitune,diversity_02,20261002,10,4,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",0.00,0.11,107270
+minimal,omnitune,diversity_02,20261002,1,0,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",0.00,0.11,3105
+minimal,omnitune,diversity_02,20261002,2,1,"SELECT * FROM df WHERE ""income"" <= 210.0 AND ""complications"" >= 3 AND ""num_children"" >= 3;",0.24,0.14,6268
+minimal,omnitune,diversity_02,20261002,3,2,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",0.00,0.11,9499
+minimal,omnitune,diversity_02,20261002,4,3,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.10,0.08,12821
+minimal,omnitune,diversity_02,20261002,5,4,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 6 AND ""num_children"" >= 3;",0.00,0.17,16172
+minimal,omnitune,diversity_02,20261002,6,0,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 5 AND ""num_children"" >= 4;",0.00,0.19,19677
+minimal,omnitune,diversity_02,20261002,7,1,"SELECT * FROM df WHERE ""income"" <= 240.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",0.00,0.12,23173
+minimal,omnitune,diversity_02,20261002,8,2,"SELECT * FROM df WHERE ""income"" <= 210.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.10,0.05,26660
+minimal,omnitune,diversity_02,20261002,9,3,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 5 AND ""num_children"" >= 4;",0.00,0.19,30187
+minimal,omnitune,diversity_02,20261002,10,4,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",0.00,0.11,33701
+minimal_current,omnitune,diversity_02,20261002,1,0,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",0.00,0.11,3099
+minimal_current,omnitune,diversity_02,20261002,2,1,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 3 AND ""num_children"" >= 4;",0.01,0.19,6247
+minimal_current,omnitune,diversity_02,20261002,3,2,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.10,0.08,9466
+minimal_current,omnitune,diversity_02,20261002,4,3,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",0.00,0.11,12747
+minimal_current,omnitune,diversity_02,20261002,5,4,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",0.00,0.11,16153
+minimal_current,omnitune,diversity_02,20261002,6,0,"SELECT * FROM df WHERE ""income"" <= 240.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",0.00,0.12,19635
+minimal_current,omnitune,diversity_02,20261002,7,1,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",0.00,0.11,23290
+minimal_current,omnitune,diversity_02,20261002,8,2,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 6 AND ""num_children"" >= 3;",0.00,0.17,26786
+minimal_current,omnitune,diversity_02,20261002,9,3,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.10,0.08,30264
+minimal_current,omnitune,diversity_02,20261002,10,4,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",0.00,0.11,33766
+high,summary_no_skyline,complex_01,20261001,1,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 30 AND UGPA > 3.0 GROUP BY region",0.08,0.39,3817
+high,summary_no_skyline,complex_01,20261001,2,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 20 AND UGPA > 2.0 GROUP BY region",0.07,0.93,13770
+high,summary_no_skyline,complex_01,20261001,3,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 11 AND UGPA > 0.0 GROUP BY region",0.07,1.73,19931
+high,summary_no_skyline,complex_01,20261001,4,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 25 AND UGPA > 2.5 GROUP BY region",0.07,0.66,30080
+high,summary_no_skyline,complex_01,20261001,5,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 27 AND UGPA > 2.7 GROUP BY region",0.07,0.55,40384
+high,summary_no_skyline,complex_01,20261001,6,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 30 AND UGPA > 2.5 GROUP BY region",0.07,0.54,50733
+high,summary_no_skyline,complex_01,20261001,7,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 32 AND UGPA > 2.7 GROUP BY region",0.08,0.43,61171
+high,summary_no_skyline,complex_01,20261001,8,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 33 AND UGPA > 2.8 GROUP BY region",0.08,0.38,71531
+high,summary_no_skyline,complex_01,20261001,9,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 11.0 AND UGPA > 0.0 GROUP BY region",0.07,1.73,81849
+high,summary_no_skyline,complex_01,20261001,10,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 35 AND UGPA > 1.0 GROUP BY region",0.08,0.84,92260
+high,summary_no_skyline,complex_01,20261001,11,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 15 AND UGPA > 0.0 GROUP BY region",0.07,1.62,102632
+high,summary_no_skyline,complex_01,20261001,12,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 30 AND UGPA > 2.0 GROUP BY region",0.07,0.68,113011
+high,summary_no_skyline,complex_01,20261001,13,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 31 AND UGPA > 1.5 GROUP BY region",0.07,0.80,123366
+high,summary_no_skyline,complex_01,20261001,14,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 12 AND UGPA > 0.1 GROUP BY region",0.07,1.67,133740
+high,summary_no_skyline,complex_01,20261001,15,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 11 AND UGPA > 3.0 GROUP BY region",0.08,0.87,144094
+minimal,summary_no_skyline,complex_01,20261001,1,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 25 AND UGPA > 2.5 GROUP BY region",0.07,0.66,2027
+minimal,summary_no_skyline,complex_01,20261001,2,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 30 AND UGPA > 2.8 GROUP BY region",0.08,0.45,4137
+minimal,summary_no_skyline,complex_01,20261001,3,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 20 AND UGPA > 2.0 GROUP BY region",0.07,0.93,6369
+minimal,summary_no_skyline,complex_01,20261001,4,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 15 AND UGPA > 1.5 GROUP BY region",0.07,1.20,8657
+minimal,summary_no_skyline,complex_01,20261001,5,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 11 AND UGPA > 0.0 GROUP BY region",0.07,1.73,11041
+minimal,summary_no_skyline,complex_01,20261001,6,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 35 AND UGPA > 3.2 GROUP BY region",0.21,0.21,13535
+minimal,summary_no_skyline,complex_01,20261001,7,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 25 AND UGPA > 2.5 GROUP BY region",0.07,0.66,16047
+minimal,summary_no_skyline,complex_01,20261001,8,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 30 AND UGPA > 2.8 GROUP BY region",0.08,0.45,18533
+minimal,summary_no_skyline,complex_01,20261001,9,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 20 AND UGPA > 2.0 GROUP BY region",0.07,0.93,21032
+minimal,summary_no_skyline,complex_01,20261001,10,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 15 AND UGPA > 1.5 GROUP BY region",0.07,1.20,23510
+minimal_current,summary_no_skyline,complex_01,20261001,1,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 25 AND UGPA > 2.5 GROUP BY region",0.07,0.66,2026
+minimal_current,summary_no_skyline,complex_01,20261001,2,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 32 AND UGPA > 3.0 GROUP BY region",0.08,0.34,4146
+minimal_current,summary_no_skyline,complex_01,20261001,3,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 20 AND UGPA > 2.0 GROUP BY region",0.07,0.93,6351
+minimal_current,summary_no_skyline,complex_01,20261001,4,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 15 AND UGPA > 1.5 GROUP BY region",0.07,1.20,8634
+minimal_current,summary_no_skyline,complex_01,20261001,5,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 11 AND UGPA > 0.0 GROUP BY region",0.07,1.73,11019
+minimal_current,summary_no_skyline,complex_01,20261001,6,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 11 AND UGPA > 2.8 GROUP BY region",0.08,0.93,13504
+minimal_current,summary_no_skyline,complex_01,20261001,7,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 28 AND UGPA > 2.8 GROUP BY region",0.08,0.50,16014
+minimal_current,summary_no_skyline,complex_01,20261001,8,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 11 AND UGPA > 1.0 GROUP BY region",0.07,1.44,18498
+minimal_current,summary_no_skyline,complex_01,20261001,9,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 25 AND UGPA > 2.5 GROUP BY region",0.07,0.66,20982
+minimal_current,summary_no_skyline,complex_01,20261001,10,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 11 AND UGPA > 2.0 GROUP BY region",0.07,1.15,23446
+high,summary_no_skyline,complex_01,20261002,1,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 30 AND UGPA > 3.0 GROUP BY region",0.08,0.39,3817
+high,summary_no_skyline,complex_01,20261002,2,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 20 AND UGPA > 2.0 GROUP BY region",0.07,0.93,13795
+high,summary_no_skyline,complex_01,20261002,3,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 11 AND UGPA > 0.0 GROUP BY region",0.07,1.73,19956
+high,summary_no_skyline,complex_01,20261002,4,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 25 AND UGPA > 2.5 GROUP BY region",0.07,0.66,30149
+high,summary_no_skyline,complex_01,20261002,5,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 27 AND UGPA > 2.7 GROUP BY region",0.07,0.55,40453
+high,summary_no_skyline,complex_01,20261002,6,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 28 AND UGPA > 2.8 GROUP BY region",0.08,0.50,50826
+high,summary_no_skyline,complex_01,20261002,7,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 38 AND UGPA > 1.0 GROUP BY region",0.19,0.76,61180
+high,summary_no_skyline,complex_01,20261002,8,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 11 AND UGPA > 3.5 GROUP BY region",0.24,0.72,71581
+high,summary_no_skyline,complex_01,20261002,9,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 11 AND UGPA > 1.0 GROUP BY region",0.07,1.44,81928
+high,summary_no_skyline,complex_01,20261002,10,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 11 AND UGPA > 3.0 GROUP BY region",0.08,0.87,92301
+minimal,summary_no_skyline,complex_01,20261002,1,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 25 AND UGPA > 2.0 GROUP BY region",0.07,0.80,2016
+minimal,summary_no_skyline,complex_01,20261002,2,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 30 AND UGPA > 2.5 GROUP BY region",0.07,0.54,4141
+minimal,summary_no_skyline,complex_01,20261002,3,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 20 AND UGPA > 1.5 GROUP BY region",0.07,1.07,6340
+minimal,summary_no_skyline,complex_01,20261002,4,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 15 AND UGPA > 1.0 GROUP BY region",0.07,1.34,8659
+minimal,summary_no_skyline,complex_01,20261002,5,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 11.0 AND UGPA > 0.0 GROUP BY region",0.07,1.73,11073
+minimal,summary_no_skyline,complex_01,20261002,6,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 11.0 AND UGPA > 2.0 GROUP BY region",0.07,1.15,13549
+minimal,summary_no_skyline,complex_01,20261002,7,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 35 AND UGPA > 2.0 GROUP BY region",0.08,0.55,16034
+minimal,summary_no_skyline,complex_01,20261002,8,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 30 AND UGPA > 2.5 GROUP BY region",0.07,0.54,18521
+minimal,summary_no_skyline,complex_01,20261002,9,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 25 AND UGPA > 3.0 GROUP BY region",0.08,0.52,21017
+minimal,summary_no_skyline,complex_01,20261002,10,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 15 AND UGPA > 1.0 GROUP BY region",0.07,1.34,23523
+minimal,summary_no_skyline,complex_01,20261002,11,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 11.0 AND UGPA > 0.0 GROUP BY region",0.07,1.73,26025
+minimal,summary_no_skyline,complex_01,20261002,12,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 20 AND UGPA > 2.0 GROUP BY region",0.07,0.93,28516
+minimal,summary_no_skyline,complex_01,20261002,13,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 35 AND UGPA > 2.8 GROUP BY region",0.09,0.33,31017
+minimal,summary_no_skyline,complex_01,20261002,14,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 30 AND UGPA > 2.5 GROUP BY region",0.07,0.54,33502
+minimal,summary_no_skyline,complex_01,20261002,15,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 25 AND UGPA > 2.2 GROUP BY region",0.07,0.75,35978
+minimal,summary_no_skyline,complex_01,20261002,16,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 15 AND UGPA > 1.5 GROUP BY region",0.07,1.20,38471
+minimal,summary_no_skyline,complex_01,20261002,17,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 11.0 AND UGPA > 0.0 GROUP BY region",0.07,1.73,40971
+minimal,summary_no_skyline,complex_01,20261002,18,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 38 AND UGPA > 2.0 GROUP BY region",0.19,0.48,43443
+minimal,summary_no_skyline,complex_01,20261002,19,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 20 AND UGPA > 2.0 GROUP BY region",0.07,0.93,45931
+minimal,summary_no_skyline,complex_01,20261002,20,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 20 AND UGPA > 1.0 GROUP BY region",0.07,1.21,48446
+minimal_current,summary_no_skyline,complex_01,20261002,1,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 25 AND UGPA > 2.5 GROUP BY region",0.07,0.66,2026
+minimal_current,summary_no_skyline,complex_01,20261002,2,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 32 AND UGPA > 3.0 GROUP BY region",0.08,0.34,4146
+minimal_current,summary_no_skyline,complex_01,20261002,3,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 15 AND UGPA > 2.0 GROUP BY region",0.07,1.05,6335
+minimal_current,summary_no_skyline,complex_01,20261002,4,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 11.0 AND UGPA > 0.0 GROUP BY region",0.07,1.73,8640
+minimal_current,summary_no_skyline,complex_01,20261002,5,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 25 AND UGPA > 1.0 GROUP BY region",0.07,1.09,11019
+minimal_current,summary_no_skyline,complex_01,20261002,6,0,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 35 AND UGPA > 3.2 GROUP BY region",0.21,0.21,13519
+minimal_current,summary_no_skyline,complex_01,20261002,7,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 28 AND UGPA > 2.5 GROUP BY region",0.07,0.59,16020
+minimal_current,summary_no_skyline,complex_01,20261002,8,2,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 20 AND UGPA > 1.5 GROUP BY region",0.07,1.07,18554
+minimal_current,summary_no_skyline,complex_01,20261002,9,3,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 15 AND UGPA > 0.5 GROUP BY region",0.07,1.48,21031
+minimal_current,summary_no_skyline,complex_01,20261002,10,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 30 AND UGPA > 0.0 GROUP BY region",0.07,1.25,23544
+high,summary_no_skyline,diversity_02,20261001,1,0,"SELECT * FROM df WHERE ""income"" <= 180.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.02,0.09,7448
+high,summary_no_skyline,diversity_02,20261001,2,1,"SELECT * FROM df WHERE ""income"" <= 170.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.01,0.11,10788
+high,summary_no_skyline,diversity_02,20261001,3,2,"SELECT * FROM df WHERE ""income"" <= 160.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.00,0.12,16515
+high,summary_no_skyline,diversity_02,20261001,4,3,"SELECT * FROM df WHERE ""income"" <= 160.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.00,0.12,26338
+high,summary_no_skyline,diversity_02,20261001,5,4,"SELECT * FROM df WHERE ""income"" <= 160.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.00,0.12,36237
+high,summary_no_skyline,diversity_02,20261001,6,0,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.10,0.08,46171
+high,summary_no_skyline,diversity_02,20261001,7,1,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",0.00,0.11,56118
+high,summary_no_skyline,diversity_02,20261001,8,2,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",0.00,0.11,66044
+high,summary_no_skyline,diversity_02,20261001,9,3,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",0.00,0.11,75995
+minimal,summary_no_skyline,diversity_02,20261001,1,0,"SELECT * FROM df WHERE ""income"" <= 180 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.02,0.09,1757
+minimal,summary_no_skyline,diversity_02,20261001,2,1,"SELECT * FROM df WHERE ""income"" <= 170 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.01,0.11,3539
+minimal,summary_no_skyline,diversity_02,20261001,3,2,"SELECT * FROM df WHERE ""income"" <= 160 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.00,0.12,5386
+minimal,summary_no_skyline,diversity_02,20261001,4,3,"SELECT * FROM df WHERE ""income"" <= 160 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.00,0.12,7298
+minimal,summary_no_skyline,diversity_02,20261001,5,4,"SELECT * FROM df WHERE ""income"" <= 160 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.00,0.12,9250
+minimal,summary_no_skyline,diversity_02,20261001,6,0,"SELECT * FROM df WHERE ""income"" <= 160 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.00,0.12,11268
+minimal,summary_no_skyline,diversity_02,20261001,7,1,"SELECT * FROM df WHERE ""income"" <= 160 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.00,0.12,13389
+minimal,summary_no_skyline,diversity_02,20261001,8,2,"SELECT * FROM df WHERE ""income"" <= 170 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.01,0.11,15443
+minimal,summary_no_skyline,diversity_02,20261001,9,3,"SELECT * FROM df WHERE ""income"" <= 160 AND ""complications"" >= 4 AND ""num_children"" >= 2;",0.16,0.23,17500
+minimal,summary_no_skyline,diversity_02,20261001,10,4,"SELECT * FROM df WHERE ""income"" <= 160 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.00,0.12,19523
+minimal_current,summary_no_skyline,diversity_02,20261001,1,0,"SELECT * FROM df WHERE ""income"" <= 180.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.00,0.18,1764
+minimal_current,summary_no_skyline,diversity_02,20261001,2,1,"SELECT * FROM df WHERE ""income"" <= 210.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.10,0.05,3538
+minimal_current,summary_no_skyline,diversity_02,20261001,3,2,"SELECT * FROM df WHERE ""income"" <= 190.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.00,0.16,5396
+minimal_current,summary_no_skyline,diversity_02,20261001,4,3,"SELECT * FROM df WHERE ""income"" <= 200.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.00,0.15,7313
+minimal_current,summary_no_skyline,diversity_02,20261001,5,4,"SELECT * FROM df WHERE ""income"" <= 210.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.01,0.14,9294
+minimal_current,summary_no_skyline,diversity_02,20261001,6,0,"SELECT * FROM df WHERE ""income"" <= 200.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.00,0.15,11406
+minimal_current,summary_no_skyline,diversity_02,20261001,7,1,"SELECT * FROM df WHERE ""income"" <= 200.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.00,0.15,13468
+minimal_current,summary_no_skyline,diversity_02,20261001,8,2,"SELECT * FROM df WHERE ""income"" <= 200.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.07,0.07,15516
+minimal_current,summary_no_skyline,diversity_02,20261001,9,3,"SELECT * FROM df WHERE ""income"" <= 200.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.00,0.15,17629
+minimal_current,summary_no_skyline,diversity_02,20261001,10,4,"SELECT * FROM df WHERE ""income"" <= 210.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",0.00,0.16,19689
+high,summary_no_skyline,diversity_02,20261002,1,0,"SELECT * FROM df WHERE ""income"" <= 180.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.02,0.09,9598
+high,summary_no_skyline,diversity_02,20261002,2,1,"SELECT * FROM df WHERE ""income"" <= 170.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.01,0.11,19266
+high,summary_no_skyline,diversity_02,20261002,3,2,"SELECT * FROM df WHERE ""income"" <= 160.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.00,0.12,22360
+high,summary_no_skyline,diversity_02,20261002,4,3,"SELECT * FROM df WHERE ""income"" <= 160.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.00,0.12,32183
+high,summary_no_skyline,diversity_02,20261002,5,4,"SELECT * FROM df WHERE ""income"" <= 160.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.00,0.12,42082
+high,summary_no_skyline,diversity_02,20261002,6,0,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.10,0.08,52016
+high,summary_no_skyline,diversity_02,20261002,7,1,"SELECT * FROM df WHERE ""income"" <= 160.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.00,0.12,61994
+high,summary_no_skyline,diversity_02,20261002,8,2,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 6 AND ""num_children"" >= 3;",0.00,0.17,71883
+high,summary_no_skyline,diversity_02,20261002,9,3,"SELECT * FROM df WHERE ""income"" <= 170.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.01,0.11,81842
+high,summary_no_skyline,diversity_02,20261002,10,4,"SELECT * FROM df WHERE ""income"" <= 160.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.00,0.12,91810
+minimal,summary_no_skyline,diversity_02,20261002,1,0,"SELECT * FROM df WHERE ""income"" <= 180 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.02,0.09,1757
+minimal,summary_no_skyline,diversity_02,20261002,2,1,"SELECT * FROM df WHERE ""income"" <= 170 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.01,0.11,3539
+minimal,summary_no_skyline,diversity_02,20261002,3,2,"SELECT * FROM df WHERE ""income"" <= 160 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.00,0.12,5386
+minimal,summary_no_skyline,diversity_02,20261002,4,3,"SELECT * FROM df WHERE ""income"" <= 160 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.00,0.12,7298
+minimal,summary_no_skyline,diversity_02,20261002,5,4,"SELECT * FROM df WHERE ""income"" <= 160 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.00,0.12,9250
+minimal,summary_no_skyline,diversity_02,20261002,6,0,"SELECT * FROM df WHERE ""income"" <= 160 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.00,0.12,11268
+minimal,summary_no_skyline,diversity_02,20261002,7,1,"SELECT * FROM df WHERE ""income"" <= 160 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.00,0.12,13332
+minimal,summary_no_skyline,diversity_02,20261002,8,2,"SELECT * FROM df WHERE ""income"" <= 170 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.01,0.11,15348
+minimal,summary_no_skyline,diversity_02,20261002,9,3,"SELECT * FROM df WHERE ""income"" <= 160 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.00,0.12,17372
+minimal,summary_no_skyline,diversity_02,20261002,10,4,"SELECT * FROM df WHERE ""income"" <= 160 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.00,0.12,19413
+minimal_current,summary_no_skyline,diversity_02,20261002,1,0,"SELECT * FROM df WHERE ""income"" <= 180.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.00,0.18,1764
+minimal_current,summary_no_skyline,diversity_02,20261002,2,1,"SELECT * FROM df WHERE ""income"" <= 210.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.10,0.05,3546
+minimal_current,summary_no_skyline,diversity_02,20261002,3,2,"SELECT * FROM df WHERE ""income"" <= 190.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.00,0.16,5404
+minimal_current,summary_no_skyline,diversity_02,20261002,4,3,"SELECT * FROM df WHERE ""income"" <= 200.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.00,0.15,7321
+minimal_current,summary_no_skyline,diversity_02,20261002,5,4,"SELECT * FROM df WHERE ""income"" <= 210.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.01,0.14,9302
+minimal_current,summary_no_skyline,diversity_02,20261002,6,0,"SELECT * FROM df WHERE ""income"" <= 200.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.07,0.07,11361
+minimal_current,summary_no_skyline,diversity_02,20261002,7,1,"SELECT * FROM df WHERE ""income"" <= 200.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.00,0.15,13504
+minimal_current,summary_no_skyline,diversity_02,20261002,8,2,"SELECT * FROM df WHERE ""income"" <= 200.0 AND ""complications"" >= 5 AND ""num_children"" >= 3;",0.00,0.15,15593
+minimal_current,summary_no_skyline,diversity_02,20261002,9,3,"SELECT * FROM df WHERE ""income"" <= 200.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",0.00,0.18,17654
+minimal_current,summary_no_skyline,diversity_02,20261002,10,4,"SELECT * FROM df WHERE ""income"" <= 210.0 AND ""complications"" >= 6 AND ""num_children"" >= 3;",0.00,0.22,19768

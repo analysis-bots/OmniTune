@@ -1,0 +1,13 @@
+model,candidate_family,experiment,mapped_setting,benchmark,task_count,completeness,success_rate,average_case_optimality,median_optimality,std_optimality,best_case_task_optimality,worst_case_task_optimality
+openai,GPT-4.1 one-shot candidate,log_dir_oct_11_one_shot_complex,base_candidate,complex,8,complete,0.125,0.0,0.0,0.0,0.0,0.0
+openai,GPT-4.1 one-shot candidate,log_dir_oct_11_one_shot_diversity,base_candidate,diversity,8,complete,0.125,0.1059942104147429,0.0,0.299796899803114,0.8479536833179435,0.0
+openai,GPT-4.1 one-shot candidate,log_dir_oct_11_one_shot_range,base_candidate,range,8,complete,0.125,0.1249818910966159,0.0,0.3535021708797428,0.9998551287729274,0.0
+openai,GPT-4.1 one-shot candidate,log_dir_oct_11_one_shot_top_k,base_candidate,top_k,8,complete,0.125,0.120866792888597,0.0,0.3418629154871878,0.9669343431087762,0.0
+openai,GPT-5 one-shot candidate,log_dir_one_shot_baseline_complex,thinking_candidate,complex,8,complete,0.5,0.2914218332325491,0.0687499999656249,0.3851342729235136,0.8944444997763888,0.0
+openai,GPT-5 one-shot candidate,log_dir_one_shot_baseline_diversity,thinking_candidate,diversity,8,complete,0.0,0.0,0.0,0.0,0.0,0.0
+openai,GPT-5 one-shot candidate,log_dir_one_shot_baseline_range,thinking_candidate,range,8,complete,0.0,0.0,0.0,0.0,0.0,0.0
+openai,GPT-5 one-shot rerun candidate,log_dir_one_shot_baseline_rerun_complex,thinking_candidate,complex,8,complete,0.625,0.4640356873087614,0.5880342498004273,0.4097716481328539,0.908571499545714,0.0
+openai,GPT-5 one-shot rerun candidate,log_dir_one_shot_baseline_rerun_diversity,thinking_candidate,diversity,8,complete,0.0,0.0,0.0,0.0,0.0,0.0
+openai,GPT-5 one-shot rerun candidate,log_dir_one_shot_baseline_rerun_range,thinking_candidate,range,8,complete,0.0,0.0,0.0,0.0,0.0,0.0
+openai,GPT-5 one-shot rerun candidate,log_dir_one_shot_baseline_rerun_top_k,thinking_candidate,top_k,8,complete,0.25,0.2342657341775294,0.0,0.4350784114557636,0.9999999996,0.0
+openai,GPT-5 one-shot candidate,log_dir_one_shot_baseline_top_k,thinking_candidate,top_k,8,complete,0.625,0.5631265261363386,0.8489575702626746,0.4689199149512902,0.9999999996,0.0

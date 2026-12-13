@@ -1,0 +1,7 @@
+dataset,correct,decisions,satisfying,false_accept,false_reject,invalid,exact_programs,programs,judge_correct,judge_uncertain,consistent,unanimously_correct,inputs
+Olist,125,125,40,0,0,0,5,5,1,0,25,25,25
+HomesForSale,125,125,35,0,0,0,5,5,5,0,25,25,25
+Texas payroll,100,125,35,25,0,0,0,5,0,0,25,20,25
+LawStudents1,125,125,20,0,0,0,5,5,2,0,25,25,25
+Selected three,375,375,95,0,0,0,15,15,8,0,75,75,75
+All four,475,500,130,25,0,0,15,20,8,0,100,95,100

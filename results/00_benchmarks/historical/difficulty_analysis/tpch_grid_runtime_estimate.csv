@@ -1,0 +1,5 @@
+task,search_space,row_level_groups,having_per_group,naive_hours,optimized_minutes,driver,median_candidates,omnitune_default_budget
+TPCH1,3528,1,3528,0.01,0.015,HAVING-only grid,3.0,25
+TPCH2,110,1,110,0.00034,0.001,small HAVING grid,4.0,25
+TPCH3,616077,1397,441,8.061,4.406,7-category subsets + WHERE/HAVING,3.5,25
+TPCH4,3993,33,121,0.008,0.015,small row-level grid,4.0,25
