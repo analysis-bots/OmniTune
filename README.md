@@ -264,6 +264,10 @@ Both agents receive structured JSON contexts containing:
 * Current skyline summary
 * History summaries (local and global)
 
+### Auxiliary SQL for aggregate bounds
+
+The [03b generator](experiments/revision_wizard/generate_sql.py) uses `AUXILIARY_SQL_TEMPLATE` in [the prompt library](opro/opro_prompt_templates.py). It removes the full `HAVING` clause, preserves the joins, row filters and grouping keys, then computes the minimum and maximum across the per-group aggregates. The resulting bounds apply to the current `WHERE` settings. [Preview the prompt or replay the saved queries](results/03b_auxiliary_sql/README.md#reproduce-the-comparison).
+
 ### Common Template Variables
 
 | Variable                                | Meaning                                                       |

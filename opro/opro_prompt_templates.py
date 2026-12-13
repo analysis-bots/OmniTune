@@ -4,6 +4,25 @@ Each PROMPT_TEMPLATE below should be used to format
 the respective messages sent to the LLM.
 """
 
+# Auxiliary SQL for the observed range of a grouped predicate before HAVING.
+# The shorter request is retained for the original 03b control.
+AUXILIARY_SQL_BASELINE = (
+    "Write a single read-only DuckDB SQL query to compute the minimum and maximum "
+    "observed values of the following derived predicate attribute, for the original "
+    "query at its current WHERE setting, before constraints on grouped outputs. "
+    "Return just the SQL for the two extrema in that order.\n\n"
+    "Derived attribute: {target}\n\nOriginal query:\n{sql}"
+)
+
+AUXILIARY_SQL_TEMPLATE = (
+    "Remove the entire HAVING clause, including conditions on other aggregates. "
+    "Keep the original FROM, JOIN, WHERE and all GROUP BY keys. "
+    "Materialize the target expression once per group in a subquery, then compute "
+    "MIN and MAX of that subquery column in an outer SELECT.\n\n"
+    + AUXILIARY_SQL_BASELINE
+)
+
+
 PRELIMINARY_DEFINITIONS = """
 **=== PRELIMINARY DEFINITIONS ===**
 
