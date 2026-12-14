@@ -201,3 +201,6 @@ file,level,rows,columns,description,sha256
 05_competitors/shetiya/optimal_outputs.csv,raw,12,10,One distinct optimal output with representative SQL,98b201e803cc1d354dfc1721ffd66ddb096bfa72b0efe30c280f62556afc31cd
 05_competitors/shetiya/summary.csv,summary,36,18,Fairness and overlap by model and task,559a5d637902a4dd797c6cd527d0133d313c1d27c3987ceaf366d8d4fd7a227c
 05_competitors/shetiya/trials.csv,raw,128,31,"Range outcome including fairness, Jaccard and gap",313754ced5e21b8f346236c7527977c3ac7d5c9c957549da99424815a1526f80
+06_baseline_sd/bar_statistics.csv,summary,183,10,"Mean, SD, observation count and whisker endpoints for one plotted bar",bd63192d8982966ea75af4b8ea888808d8dc6e06964d5d2c1c8f0c0147d748f8
+06_baseline_sd/observations.csv,raw,1056,7,Archived trial success and optimality for each baseline query run,dc55d8b9c9e1a35d1631853b1d114db5ae1f9d1e5323b42c53f1d221741afbbe
+06_baseline_sd/sd_inputs.csv,derived,1489,6,Single observation used to compute a particular mean and sample SD,d8a654b926fe52739379c528276fd4fa250603446dba7b1939b806458f635ca4

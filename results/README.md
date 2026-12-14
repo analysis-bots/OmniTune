@@ -11,6 +11,7 @@ Start with the trial files below. Each experiment folder also lists its detailed
 | [03b · Auxiliary SQL](03b_auxiliary_sql/) | [48 generated queries](03b_auxiliary_sql/generations.csv) · [96 bounds checks](03b_auxiliary_sql/bounds_checks.csv) | One generated query, or one execution on the source data or diagnostic fixture. |
 | [04 · Model size and Top-k](04_model_size/) | [72 runs](04_model_size/trials.csv) · [432 SQL candidates](04_model_size/candidates.csv) · [8B and 14B figure data](04_model_size/comparison_8b_14b.csv) | One model, task and seed, or one of six proposals in a run. The raw files retain all three sizes. |
 | [05 · Competitor comparisons](05_competitors/) | [Li skylines](05_competitors/li/trials_grid_ps.csv) · [Shetiya ranges](05_competitors/shetiya/trials.csv) · [MCTS at 100](05_competitors/mcts/mcts_trials.csv) · [Mistral](05_competitors/mcts/mistral_task_pairs.csv) | Skyline sets, SQL intervals, or heuristic search trajectories. See the study notes for repeat counts. |
+| [06 · Baseline plots with SD](06_baseline_sd/) | [Query variation](06_baseline_sd/by_query/) · [Repeat variation](06_baseline_sd/by_repeat/) · [Search](06_baseline_sd/search/) · [Competitors](06_baseline_sd/competitors/) · [Bar statistics](06_baseline_sd/bar_statistics.csv) | Each bar shows a mean with sample SD where estimable. The study guide explains the sampling units. |
 
 ## How to use these files
 
