@@ -1,0 +1,126 @@
+model,task_id,run,seed,step,within_region_index,sql,source
+Mistral Small 3.1 24B,range_01,1,,1,0,"SELECT * FROM df WHERE ""ANNUAL"" > 42211.82 AND ""ANNUAL"" < 129429.86;",experiments/logs/log_dir_oct_12_mistral_range/Texas Tribune1/clean_responses.log
+Mistral Small 3.1 24B,range_01,1,,2,1,"SELECT * FROM df WHERE ""ANNUAL"" > 49040.54 AND ""ANNUAL"" < 125000;",experiments/logs/log_dir_oct_12_mistral_range/Texas Tribune1/clean_responses.log
+Mistral Small 3.1 24B,range_01,1,,3,2,"SELECT * FROM df WHERE ""ANNUAL"" > 42211.82 AND ""ANNUAL"" < 125000;",experiments/logs/log_dir_oct_12_mistral_range/Texas Tribune1/clean_responses.log
+Mistral Small 3.1 24B,range_01,1,,4,3,"SELECT * FROM df WHERE ""ANNUAL"" > 46458.02 AND ""ANNUAL"" < 125000;",experiments/logs/log_dir_oct_12_mistral_range/Texas Tribune1/clean_responses.log
+Mistral Small 3.1 24B,range_01,1,,5,4,"SELECT * FROM df WHERE ""ANNUAL"" > 44566.7 AND ""ANNUAL"" < 129429.86;",experiments/logs/log_dir_oct_12_mistral_range/Texas Tribune1/clean_responses.log
+Mistral Small 3.1 24B,range_01,1,,6,0,"SELECT * FROM df WHERE ""ANNUAL"" > 44566.7 AND ""ANNUAL"" < 129429.86;",experiments/logs/log_dir_oct_12_mistral_range/Texas Tribune1/clean_responses.log
+Mistral Small 3.1 24B,range_01,1,,7,1,"SELECT * FROM df WHERE ""ANNUAL"" > 46458.02 AND ""ANNUAL"" < 125000;",experiments/logs/log_dir_oct_12_mistral_range/Texas Tribune1/clean_responses.log
+Mistral Small 3.1 24B,range_01,1,,8,2,"SELECT * FROM df WHERE ""ANNUAL"" > 39570.86 AND ""ANNUAL"" < 125000;",experiments/logs/log_dir_oct_12_mistral_range/Texas Tribune1/clean_responses.log
+Mistral Small 3.1 24B,range_01,1,,9,3,"SELECT * FROM df WHERE ""ANNUAL"" > 42211.82 AND ""ANNUAL"" < 125000;",experiments/logs/log_dir_oct_12_mistral_range/Texas Tribune1/clean_responses.log
+Mistral Small 3.1 24B,range_01,1,,10,4,"SELECT * FROM df WHERE ""ANNUAL"" > 47829.86 AND ""ANNUAL"" < 125000;",experiments/logs/log_dir_oct_12_mistral_range/Texas Tribune1/clean_responses.log
+Mistral Small 3.1 24B,range_01,1,,11,0,"SELECT * FROM df WHERE ""ANNUAL"" > 42211.82 AND ""ANNUAL"" < 125000;",experiments/logs/log_dir_oct_12_mistral_range/Texas Tribune1/clean_responses.log
+Mistral Small 3.1 24B,range_01,1,,12,1,"SELECT * FROM df WHERE ""ANNUAL"" > 44566.7 AND ""ANNUAL"" < 125000;",experiments/logs/log_dir_oct_12_mistral_range/Texas Tribune1/clean_responses.log
+Mistral Small 3.1 24B,range_01,1,,13,2,"SELECT * FROM df WHERE ""ANNUAL"" > 44566.7 AND ""ANNUAL"" < 125000;",experiments/logs/log_dir_oct_12_mistral_range/Texas Tribune1/clean_responses.log
+Mistral Small 3.1 24B,range_01,1,,14,3,"SELECT * FROM df WHERE ""ANNUAL"" > 42211.82 AND ""ANNUAL"" < 125000;",experiments/logs/log_dir_oct_12_mistral_range/Texas Tribune1/clean_responses.log
+Mistral Small 3.1 24B,range_01,1,,15,4,"SELECT * FROM df WHERE ""ANNUAL"" > 42211.82 AND ""ANNUAL"" < 125000;",experiments/logs/log_dir_oct_12_mistral_range/Texas Tribune1/clean_responses.log
+Mistral Small 3.1 24B,range_02,1,,1,0,"SELECT * FROM df WHERE ""ANNUAL"" > 85000 AND ""ANNUAL"" < 156612.02;",experiments/logs/log_dir_oct_12_mistral_range/Texas Tribune2/clean_responses.log
+Mistral Small 3.1 24B,range_02,1,,2,1,"SELECT * FROM df WHERE ""ANNUAL"" > 125999.9 AND ""ANNUAL"" < 140000;",experiments/logs/log_dir_oct_12_mistral_range/Texas Tribune2/clean_responses.log
+Mistral Small 3.1 24B,range_02,1,,3,2,"SELECT * FROM df WHERE ""ANNUAL"" > 88577.9 AND ""ANNUAL"" < 145374.62;",experiments/logs/log_dir_oct_12_mistral_range/Texas Tribune2/clean_responses.log
+Mistral Small 3.1 24B,range_02,1,,4,3,"SELECT * FROM df WHERE ""ANNUAL"" > 93176.9 AND ""ANNUAL"" < 145374.62;",experiments/logs/log_dir_oct_12_mistral_range/Texas Tribune2/clean_responses.log
+Mistral Small 3.1 24B,range_02,1,,5,4,"SELECT * FROM df WHERE ""ANNUAL"" > 98090.9 AND ""ANNUAL"" < 145374.62;",experiments/logs/log_dir_oct_12_mistral_range/Texas Tribune2/clean_responses.log
+Mistral Small 3.1 24B,range_02,1,,6,0,"SELECT * FROM df WHERE ""ANNUAL"" > 88577.9 AND ""ANNUAL"" < 140000;",experiments/logs/log_dir_oct_12_mistral_range/Texas Tribune2/clean_responses.log
+Mistral Small 3.1 24B,range_02,1,,7,1,"SELECT * FROM df WHERE ""ANNUAL"" > 88577.9 AND ""ANNUAL"" < 140000;",experiments/logs/log_dir_oct_12_mistral_range/Texas Tribune2/clean_responses.log
+Mistral Small 3.1 24B,range_02,1,,8,2,"SELECT * FROM df WHERE ""ANNUAL"" > 88577.9 AND ""ANNUAL"" < 140000;",experiments/logs/log_dir_oct_12_mistral_range/Texas Tribune2/clean_responses.log
+Mistral Small 3.1 24B,range_02,1,,9,3,"SELECT * FROM df WHERE ""ANNUAL"" > 88577.9 AND ""ANNUAL"" < 140000;",experiments/logs/log_dir_oct_12_mistral_range/Texas Tribune2/clean_responses.log
+Mistral Small 3.1 24B,range_02,1,,10,4,"SELECT * FROM df WHERE ""ANNUAL"" > 88577.9 AND ""ANNUAL"" < 140000;",experiments/logs/log_dir_oct_12_mistral_range/Texas Tribune2/clean_responses.log
+Mistral Small 3.1 24B,range_02,1,,11,0,"SELECT * FROM df WHERE ""ANNUAL"" > 85000 AND ""ANNUAL"" < 145374.62;",experiments/logs/log_dir_oct_12_mistral_range/Texas Tribune2/clean_responses.log
+Mistral Small 3.1 24B,range_02,1,,12,1,"SELECT * FROM df WHERE ""ANNUAL"" > 88577.9 AND ""ANNUAL"" < 140000;",experiments/logs/log_dir_oct_12_mistral_range/Texas Tribune2/clean_responses.log
+Mistral Small 3.1 24B,range_02,1,,13,2,"SELECT * FROM df WHERE ""ANNUAL"" > 88577.9 AND ""ANNUAL"" < 140000;",experiments/logs/log_dir_oct_12_mistral_range/Texas Tribune2/clean_responses.log
+Mistral Small 3.1 24B,range_02,1,,14,3,"SELECT * FROM df WHERE ""ANNUAL"" > 88577.9 AND ""ANNUAL"" < 140000;",experiments/logs/log_dir_oct_12_mistral_range/Texas Tribune2/clean_responses.log
+Mistral Small 3.1 24B,range_02,1,,15,4,"SELECT * FROM df WHERE ""ANNUAL"" > 88577.9 AND ""ANNUAL"" < 140000;",experiments/logs/log_dir_oct_12_mistral_range/Texas Tribune2/clean_responses.log
+Mistral Small 3.1 24B,range_03,1,,1,0,"SELECT * FROM df WHERE ""RawScore"" >= -4.89 AND ""RawScore"" <= 50.9;",experiments/logs/log_dir_oct_12_mistral_range/COMPASS1/clean_responses.log
+Mistral Small 3.1 24B,range_03,1,,2,1,"SELECT * FROM df WHERE ""RawScore"" >= 17.9 AND ""RawScore"" <= 45.9;",experiments/logs/log_dir_oct_12_mistral_range/COMPASS1/clean_responses.log
+Mistral Small 3.1 24B,range_03,1,,3,2,"SELECT * FROM df WHERE ""RawScore"" >= 28.9 AND ""RawScore"" <= 45.9;",experiments/logs/log_dir_oct_12_mistral_range/COMPASS1/clean_responses.log
+Mistral Small 3.1 24B,range_03,1,,4,3,"SELECT * FROM df WHERE ""RawScore"" >= 28.0 AND ""RawScore"" <= 45.0;",experiments/logs/log_dir_oct_12_mistral_range/COMPASS1/clean_responses.log
+Mistral Small 3.1 24B,range_03,1,,5,4,"SELECT * FROM df WHERE ""RawScore"" >= 28.9 AND ""RawScore"" <= 45.0;",experiments/logs/log_dir_oct_12_mistral_range/COMPASS1/clean_responses.log
+Mistral Small 3.1 24B,range_03,1,,6,0,"SELECT * FROM df WHERE ""RawScore"" >= 28.0 AND ""RawScore"" <= 45.0;",experiments/logs/log_dir_oct_12_mistral_range/COMPASS1/clean_responses.log
+Mistral Small 3.1 24B,range_03,1,,7,1,"SELECT * FROM df WHERE ""RawScore"" >= 28 AND ""RawScore"" <= 45;",experiments/logs/log_dir_oct_12_mistral_range/COMPASS1/clean_responses.log
+Mistral Small 3.1 24B,range_03,1,,8,2,"SELECT * FROM df WHERE ""RawScore"" >= 28 AND ""RawScore"" <= 45.9;",experiments/logs/log_dir_oct_12_mistral_range/COMPASS1/clean_responses.log
+Mistral Small 3.1 24B,range_03,1,,9,3,"SELECT * FROM df WHERE ""RawScore"" >= 28 AND ""RawScore"" <= 45.9;",experiments/logs/log_dir_oct_12_mistral_range/COMPASS1/clean_responses.log
+Mistral Small 3.1 24B,range_03,1,,10,4,"SELECT * FROM df WHERE ""RawScore"" >= 28 AND ""RawScore"" <= 45.9;",experiments/logs/log_dir_oct_12_mistral_range/COMPASS1/clean_responses.log
+Mistral Small 3.1 24B,range_04,1,,1,0,"SELECT * FROM df WHERE ""RawScore"" >= 18.9 AND ""RawScore"" <= 45.9;",experiments/logs/log_dir_oct_12_mistral_range/COMPASS2/clean_responses.log
+Mistral Small 3.1 24B,range_04,1,,2,1,"SELECT * FROM df WHERE ""RawScore"" >= 13.9 AND ""RawScore"" <= 45.9;",experiments/logs/log_dir_oct_12_mistral_range/COMPASS2/clean_responses.log
+Mistral Small 3.1 24B,range_04,1,,3,2,"SELECT * FROM df WHERE ""RawScore"" >= 30.9 AND ""RawScore"" <= 40.9;",experiments/logs/log_dir_oct_12_mistral_range/COMPASS2/clean_responses.log
+Mistral Small 3.1 24B,range_04,1,,4,3,"SELECT * FROM df WHERE ""RawScore"" >= 31.9 AND ""RawScore"" <= 40.9;",experiments/logs/log_dir_oct_12_mistral_range/COMPASS2/clean_responses.log
+Mistral Small 3.1 24B,range_04,1,,5,4,"SELECT * FROM df WHERE ""RawScore"" >= 32.9 AND ""RawScore"" <= 40.9;",experiments/logs/log_dir_oct_12_mistral_range/COMPASS2/clean_responses.log
+Mistral Small 3.1 24B,range_04,1,,6,0,"SELECT * FROM df WHERE ""RawScore"" >= 30 AND ""RawScore"" <= 40;",experiments/logs/log_dir_oct_12_mistral_range/COMPASS2/clean_responses.log
+Mistral Small 3.1 24B,range_04,1,,7,1,"SELECT * FROM df WHERE ""RawScore"" >= 30 AND ""RawScore"" <= 40.9;",experiments/logs/log_dir_oct_12_mistral_range/COMPASS2/clean_responses.log
+Mistral Small 3.1 24B,range_04,1,,8,2,"SELECT * FROM df WHERE ""RawScore"" >= 30 AND ""RawScore"" <= 40.9;",experiments/logs/log_dir_oct_12_mistral_range/COMPASS2/clean_responses.log
+Mistral Small 3.1 24B,range_04,1,,9,3,"SELECT * FROM df WHERE ""RawScore"" >= 30 AND ""RawScore"" <= 40.9;",experiments/logs/log_dir_oct_12_mistral_range/COMPASS2/clean_responses.log
+Mistral Small 3.1 24B,range_04,1,,10,4,"SELECT * FROM df WHERE ""RawScore"" >= 30 AND ""RawScore"" <= 40.9;",experiments/logs/log_dir_oct_12_mistral_range/COMPASS2/clean_responses.log
+Mistral Small 3.1 24B,range_05,1,,1,0,"SELECT * FROM df WHERE ""price"" >= 3114999.9 AND ""price"" <= 6649999.9",experiments/logs/log_dir_oct_12_mistral_range/Housing Prices1/clean_responses.log
+Mistral Small 3.1 24B,range_05,1,,2,1,"SELECT * FROM df WHERE ""price"" >= 3989999.9 AND ""price"" <= 6649999.9",experiments/logs/log_dir_oct_12_mistral_range/Housing Prices1/clean_responses.log
+Mistral Small 3.1 24B,range_05,1,,3,2,"SELECT * FROM df WHERE ""price"" >= 4234999.9 AND ""price"" <= 6649999.9",experiments/logs/log_dir_oct_12_mistral_range/Housing Prices1/clean_responses.log
+Mistral Small 3.1 24B,range_05,1,,4,3,"SELECT * FROM df WHERE ""price"" >= 4549999.9 AND ""price"" <= 5949999.9",experiments/logs/log_dir_oct_12_mistral_range/Housing Prices1/clean_responses.log
+Mistral Small 3.1 24B,range_05,1,,5,4,"SELECT * FROM df WHERE ""price"" >= 4549999.9 AND ""price"" <= 5949999.9",experiments/logs/log_dir_oct_12_mistral_range/Housing Prices1/clean_responses.log
+Mistral Small 3.1 24B,range_05,1,,6,0,"SELECT * FROM df WHERE ""price"" >= 5249999.9 AND ""price"" <= 5949999.9",experiments/logs/log_dir_oct_12_mistral_range/Housing Prices1/clean_responses.log
+Mistral Small 3.1 24B,range_05,1,,7,1,"SELECT * FROM df WHERE ""price"" >= 5599999.9 AND ""price"" <= 5949999.9",experiments/logs/log_dir_oct_12_mistral_range/Housing Prices1/clean_responses.log
+Mistral Small 3.1 24B,range_05,1,,8,2,"SELECT * FROM df WHERE ""price"" >= 5000000 AND ""price"" <= 5949999.9",experiments/logs/log_dir_oct_12_mistral_range/Housing Prices1/clean_responses.log
+Mistral Small 3.1 24B,range_05,1,,9,3,"SELECT * FROM df WHERE ""price"" >= 5249999.9 AND ""price"" <= 5949999.9",experiments/logs/log_dir_oct_12_mistral_range/Housing Prices1/clean_responses.log
+Mistral Small 3.1 24B,range_05,1,,10,4,"SELECT * FROM df WHERE ""price"" >= 5599999.9 AND ""price"" <= 5949999.9",experiments/logs/log_dir_oct_12_mistral_range/Housing Prices1/clean_responses.log
+Mistral Small 3.1 24B,range_05,1,,11,0,"SELECT * FROM df WHERE ""price"" >= 5249999.9 AND ""price"" <= 5949999.9",experiments/logs/log_dir_oct_12_mistral_range/Housing Prices1/clean_responses.log
+Mistral Small 3.1 24B,range_05,1,,12,1,"SELECT * FROM df WHERE ""price"" >= 5249999.9 AND ""price"" <= 5949999.9",experiments/logs/log_dir_oct_12_mistral_range/Housing Prices1/clean_responses.log
+Mistral Small 3.1 24B,range_05,1,,13,2,"SELECT * FROM df WHERE ""price"" >= 5249999.9 AND ""price"" <= 5949999.9",experiments/logs/log_dir_oct_12_mistral_range/Housing Prices1/clean_responses.log
+Mistral Small 3.1 24B,range_05,1,,14,3,"SELECT * FROM df WHERE ""price"" >= 5000000 AND ""price"" <= 5949999.9",experiments/logs/log_dir_oct_12_mistral_range/Housing Prices1/clean_responses.log
+Mistral Small 3.1 24B,range_05,1,,15,4,"SELECT * FROM df WHERE ""price"" >= 5249999.9 AND ""price"" <= 5949999.9",experiments/logs/log_dir_oct_12_mistral_range/Housing Prices1/clean_responses.log
+Mistral Small 3.1 24B,range_06,1,,1,0,"SELECT * FROM df WHERE ""area"" >= 1649.9 AND ""area"" <= 10000",experiments/logs/log_dir_oct_12_mistral_range/Housing Prices2/clean_responses.log
+Mistral Small 3.1 24B,range_06,1,,2,1,"SELECT * FROM df WHERE ""area"" >= 6000 AND ""area"" <= 6999.9",experiments/logs/log_dir_oct_12_mistral_range/Housing Prices2/clean_responses.log
+Mistral Small 3.1 24B,range_06,1,,3,2,"SELECT * FROM df WHERE ""area"" >= 6000 AND ""area"" <= 6999.9",experiments/logs/log_dir_oct_12_mistral_range/Housing Prices2/clean_responses.log
+Mistral Small 3.1 24B,range_06,1,,4,3,"SELECT * FROM df WHERE ""area"" >= 6000 AND ""area"" <= 10699.9",experiments/logs/log_dir_oct_12_mistral_range/Housing Prices2/clean_responses.log
+Mistral Small 3.1 24B,range_06,1,,5,4,"SELECT * FROM df WHERE ""area"" >= 6000 AND ""area"" <= 10699.9",experiments/logs/log_dir_oct_12_mistral_range/Housing Prices2/clean_responses.log
+Mistral Small 3.1 24B,range_06,1,,6,0,"SELECT * FROM df WHERE ""area"" >= 6000 AND ""area"" <= 6999.9",experiments/logs/log_dir_oct_12_mistral_range/Housing Prices2/clean_responses.log
+Mistral Small 3.1 24B,range_06,1,,7,1,"SELECT * FROM df WHERE ""area"" >= 6000 AND ""area"" <= 10699.9",experiments/logs/log_dir_oct_12_mistral_range/Housing Prices2/clean_responses.log
+Mistral Small 3.1 24B,range_06,1,,8,2,"SELECT * FROM df WHERE ""area"" >= 6000 AND ""area"" <= 10499.9",experiments/logs/log_dir_oct_12_mistral_range/Housing Prices2/clean_responses.log
+Mistral Small 3.1 24B,range_06,1,,9,3,"SELECT * FROM df WHERE ""area"" >= 6000 AND ""area"" <= 6049.9",experiments/logs/log_dir_oct_12_mistral_range/Housing Prices2/clean_responses.log
+Mistral Small 3.1 24B,range_06,1,,10,4,"SELECT * FROM df WHERE ""area"" >= 6000 AND ""area"" <= 10699.9",experiments/logs/log_dir_oct_12_mistral_range/Housing Prices2/clean_responses.log
+Mistral Small 3.1 24B,range_06,1,,11,0,"SELECT * FROM df WHERE ""area"" >= 6000 AND ""area"" <= 6359.9",experiments/logs/log_dir_oct_12_mistral_range/Housing Prices2/clean_responses.log
+Mistral Small 3.1 24B,range_06,1,,12,1,"SELECT * FROM df WHERE ""area"" >= 6000 AND ""area"" <= 6359.9",experiments/logs/log_dir_oct_12_mistral_range/Housing Prices2/clean_responses.log
+Mistral Small 3.1 24B,range_06,1,,13,2,"SELECT * FROM df WHERE ""area"" >= 6000 AND ""area"" <= 6359.9",experiments/logs/log_dir_oct_12_mistral_range/Housing Prices2/clean_responses.log
+Mistral Small 3.1 24B,range_06,1,,14,3,"SELECT * FROM df WHERE ""area"" >= 6000 AND ""area"" <= 6359.9",experiments/logs/log_dir_oct_12_mistral_range/Housing Prices2/clean_responses.log
+Mistral Small 3.1 24B,range_06,1,,15,4,"SELECT * FROM df WHERE ""area"" >= 6000 AND ""area"" <= 6359.9",experiments/logs/log_dir_oct_12_mistral_range/Housing Prices2/clean_responses.log
+Mistral Small 3.1 24B,range_06,1,,16,0,"SELECT * FROM df WHERE ""area"" >= 6000 AND ""area"" <= 6049.9",experiments/logs/log_dir_oct_12_mistral_range/Housing Prices2/clean_responses.log
+Mistral Small 3.1 24B,range_06,1,,17,1,"SELECT * FROM df WHERE ""area"" >= 6000 AND ""area"" <= 6359.9",experiments/logs/log_dir_oct_12_mistral_range/Housing Prices2/clean_responses.log
+Mistral Small 3.1 24B,range_06,1,,18,2,"SELECT * FROM df WHERE ""area"" >= 6000 AND ""area"" <= 6359.9",experiments/logs/log_dir_oct_12_mistral_range/Housing Prices2/clean_responses.log
+Mistral Small 3.1 24B,range_06,1,,19,3,"SELECT * FROM df WHERE ""area"" >= 6000 AND ""area"" <= 6359.9",experiments/logs/log_dir_oct_12_mistral_range/Housing Prices2/clean_responses.log
+Mistral Small 3.1 24B,range_06,1,,20,4,"SELECT * FROM df WHERE ""area"" >= 6000 AND ""area"" <= 6359.9",experiments/logs/log_dir_oct_12_mistral_range/Housing Prices2/clean_responses.log
+Mistral Small 3.1 24B,range_07,1,,1,0,"SELECT * FROM df WHERE ""Transaction_Amount"" >= 135.51 AND ""Transaction_Amount"" <= 1000",experiments/logs/log_dir_oct_12_mistral_range/Fraud Detection1/clean_responses.log
+Mistral Small 3.1 24B,range_07,1,,2,1,"SELECT * FROM df WHERE ""Transaction_Amount"" >= 199.31 AND ""Transaction_Amount"" <= 1000",experiments/logs/log_dir_oct_12_mistral_range/Fraud Detection1/clean_responses.log
+Mistral Small 3.1 24B,range_07,1,,3,2,"SELECT * FROM df WHERE ""Transaction_Amount"" >= 13.12 AND ""Transaction_Amount"" <= 1005.22",experiments/logs/log_dir_oct_12_mistral_range/Fraud Detection1/clean_responses.log
+Mistral Small 3.1 24B,range_07,1,,4,3,"SELECT * FROM df WHERE ""Transaction_Amount"" >= 541.72 AND ""Transaction_Amount"" <= 1000",experiments/logs/log_dir_oct_12_mistral_range/Fraud Detection1/clean_responses.log
+Mistral Small 3.1 24B,range_07,1,,5,4,"SELECT * FROM df WHERE ""Transaction_Amount"" >= 511.36 AND ""Transaction_Amount"" <= 1000",experiments/logs/log_dir_oct_12_mistral_range/Fraud Detection1/clean_responses.log
+Mistral Small 3.1 24B,range_07,1,,6,0,"SELECT * FROM df WHERE ""Transaction_Amount"" >= 492.8 AND ""Transaction_Amount"" <= 1000",experiments/logs/log_dir_oct_12_mistral_range/Fraud Detection1/clean_responses.log
+Mistral Small 3.1 24B,range_07,1,,7,1,"SELECT * FROM df WHERE ""Transaction_Amount"" >= 492.8 AND ""Transaction_Amount"" <= 1000",experiments/logs/log_dir_oct_12_mistral_range/Fraud Detection1/clean_responses.log
+Mistral Small 3.1 24B,range_07,1,,8,2,"SELECT * FROM df WHERE ""Transaction_Amount"" >= 492.8 AND ""Transaction_Amount"" <= 1000",experiments/logs/log_dir_oct_12_mistral_range/Fraud Detection1/clean_responses.log
+Mistral Small 3.1 24B,range_07,1,,9,3,"SELECT * FROM df WHERE ""Transaction_Amount"" >= 492.8 AND ""Transaction_Amount"" <= 1000",experiments/logs/log_dir_oct_12_mistral_range/Fraud Detection1/clean_responses.log
+Mistral Small 3.1 24B,range_07,1,,10,4,"SELECT * FROM df WHERE ""Transaction_Amount"" >= 492.8 AND ""Transaction_Amount"" <= 1000",experiments/logs/log_dir_oct_12_mistral_range/Fraud Detection1/clean_responses.log
+Mistral Small 3.1 24B,range_07,1,,11,0,"SELECT * FROM df WHERE ""Transaction_Amount"" >= 492.8 AND ""Transaction_Amount"" <= 1000",experiments/logs/log_dir_oct_12_mistral_range/Fraud Detection1/clean_responses.log
+Mistral Small 3.1 24B,range_07,1,,12,1,"SELECT * FROM df WHERE ""Transaction_Amount"" >= 492.8 AND ""Transaction_Amount"" <= 1000",experiments/logs/log_dir_oct_12_mistral_range/Fraud Detection1/clean_responses.log
+Mistral Small 3.1 24B,range_07,1,,13,2,"SELECT * FROM df WHERE ""Transaction_Amount"" >= 492.8 AND ""Transaction_Amount"" <= 1000",experiments/logs/log_dir_oct_12_mistral_range/Fraud Detection1/clean_responses.log
+Mistral Small 3.1 24B,range_07,1,,14,3,"SELECT * FROM df WHERE ""Transaction_Amount"" >= 492.8 AND ""Transaction_Amount"" <= 1000",experiments/logs/log_dir_oct_12_mistral_range/Fraud Detection1/clean_responses.log
+Mistral Small 3.1 24B,range_07,1,,15,4,"SELECT * FROM df WHERE ""Transaction_Amount"" >= 492.8 AND ""Transaction_Amount"" <= 1000",experiments/logs/log_dir_oct_12_mistral_range/Fraud Detection1/clean_responses.log
+Mistral Small 3.1 24B,range_08,1,,1,0,"SELECT * FROM df WHERE ""Transaction_Amount"" >= 133.41 AND ""Transaction_Amount"" <= 814.68",experiments/logs/log_dir_oct_12_mistral_range/Fraud Detection2/clean_responses.log
+Mistral Small 3.1 24B,range_08,1,,2,1,"SELECT * FROM df WHERE ""Transaction_Amount"" >= 133.41 AND ""Transaction_Amount"" <= 875.61",experiments/logs/log_dir_oct_12_mistral_range/Fraud Detection2/clean_responses.log
+Mistral Small 3.1 24B,range_08,1,,3,2,"SELECT * FROM df WHERE ""Transaction_Amount"" >= 195.15 AND ""Transaction_Amount"" <= 807.75",experiments/logs/log_dir_oct_12_mistral_range/Fraud Detection2/clean_responses.log
+Mistral Small 3.1 24B,range_08,1,,4,3,"SELECT * FROM df WHERE ""Transaction_Amount"" >= 133.41 AND ""Transaction_Amount"" <= 875.61",experiments/logs/log_dir_oct_12_mistral_range/Fraud Detection2/clean_responses.log
+Mistral Small 3.1 24B,range_08,1,,5,4,"SELECT * FROM df WHERE ""Transaction_Amount"" >= 133.41 AND ""Transaction_Amount"" <= 875.61",experiments/logs/log_dir_oct_12_mistral_range/Fraud Detection2/clean_responses.log
+Mistral Small 3.1 24B,range_08,1,,6,0,"SELECT * FROM df WHERE ""Transaction_Amount"" >= 133.41 AND ""Transaction_Amount"" <= 800",experiments/logs/log_dir_oct_12_mistral_range/Fraud Detection2/clean_responses.log
+Mistral Small 3.1 24B,range_08,1,,7,1,"SELECT * FROM df WHERE ""Transaction_Amount"" >= 13.02 AND ""Transaction_Amount"" <= 875.61",experiments/logs/log_dir_oct_12_mistral_range/Fraud Detection2/clean_responses.log
+Mistral Small 3.1 24B,range_08,1,,8,2,"SELECT * FROM df WHERE ""Transaction_Amount"" >= 13.02 AND ""Transaction_Amount"" <= 875.61",experiments/logs/log_dir_oct_12_mistral_range/Fraud Detection2/clean_responses.log
+Mistral Small 3.1 24B,range_08,1,,9,3,"SELECT * FROM df WHERE ""Transaction_Amount"" >= 13.02 AND ""Transaction_Amount"" <= 875.61",experiments/logs/log_dir_oct_12_mistral_range/Fraud Detection2/clean_responses.log
+Mistral Small 3.1 24B,range_08,1,,10,4,"SELECT * FROM df WHERE ""Transaction_Amount"" >= 195.15 AND ""Transaction_Amount"" <= 800",experiments/logs/log_dir_oct_12_mistral_range/Fraud Detection2/clean_responses.log
+Mistral Small 3.1 24B,range_08,1,,11,0,"SELECT * FROM df WHERE ""Transaction_Amount"" >= 195.15 AND ""Transaction_Amount"" <= 830.2",experiments/logs/log_dir_oct_12_mistral_range/Fraud Detection2/clean_responses.log
+Mistral Small 3.1 24B,range_08,1,,12,1,"SELECT * FROM df WHERE ""Transaction_Amount"" >= 133.41 AND ""Transaction_Amount"" <= 800",experiments/logs/log_dir_oct_12_mistral_range/Fraud Detection2/clean_responses.log
+Mistral Small 3.1 24B,range_08,1,,13,2,"SELECT * FROM df WHERE ""Transaction_Amount"" >= 13.02 AND ""Transaction_Amount"" <= 875.61",experiments/logs/log_dir_oct_12_mistral_range/Fraud Detection2/clean_responses.log
+Mistral Small 3.1 24B,range_08,1,,14,3,"SELECT * FROM df WHERE ""Transaction_Amount"" >= 411.44 AND ""Transaction_Amount"" <= 830.2",experiments/logs/log_dir_oct_12_mistral_range/Fraud Detection2/clean_responses.log
+Mistral Small 3.1 24B,range_08,1,,15,4,"SELECT * FROM df WHERE ""Transaction_Amount"" >= 427.58 AND ""Transaction_Amount"" <= 830.2",experiments/logs/log_dir_oct_12_mistral_range/Fraud Detection2/clean_responses.log
+Mistral Small 3.1 24B,range_08,1,,16,0,"SELECT * FROM df WHERE ""Transaction_Amount"" >= 427.58 AND ""Transaction_Amount"" <= 807.75",experiments/logs/log_dir_oct_12_mistral_range/Fraud Detection2/clean_responses.log
+Mistral Small 3.1 24B,range_08,1,,17,1,"SELECT * FROM df WHERE ""Transaction_Amount"" >= 427.58 AND ""Transaction_Amount"" <= 807.75",experiments/logs/log_dir_oct_12_mistral_range/Fraud Detection2/clean_responses.log
+Mistral Small 3.1 24B,range_08,1,,18,2,"SELECT * FROM df WHERE ""Transaction_Amount"" >= 427.58 AND ""Transaction_Amount"" <= 800",experiments/logs/log_dir_oct_12_mistral_range/Fraud Detection2/clean_responses.log
+Mistral Small 3.1 24B,range_08,1,,19,3,"SELECT * FROM df WHERE ""Transaction_Amount"" >= 427.58 AND ""Transaction_Amount"" <= 814.68",experiments/logs/log_dir_oct_12_mistral_range/Fraud Detection2/clean_responses.log
+Mistral Small 3.1 24B,range_08,1,,20,4,"SELECT * FROM df WHERE ""Transaction_Amount"" >= 427.58 AND ""Transaction_Amount"" <= 800",experiments/logs/log_dir_oct_12_mistral_range/Fraud Detection2/clean_responses.log
+Mistral Small 3.1 24B,range_08,1,,21,0,"SELECT * FROM df WHERE ""Transaction_Amount"" >= 427.58 AND ""Transaction_Amount"" <= 814.68",experiments/logs/log_dir_oct_12_mistral_range/Fraud Detection2/clean_responses.log
+Mistral Small 3.1 24B,range_08,1,,22,1,"SELECT * FROM df WHERE ""Transaction_Amount"" >= 427.58 AND ""Transaction_Amount"" <= 830.2",experiments/logs/log_dir_oct_12_mistral_range/Fraud Detection2/clean_responses.log
+Mistral Small 3.1 24B,range_08,1,,23,2,"SELECT * FROM df WHERE ""Transaction_Amount"" >= 427.58 AND ""Transaction_Amount"" <= 800",experiments/logs/log_dir_oct_12_mistral_range/Fraud Detection2/clean_responses.log
+Mistral Small 3.1 24B,range_08,1,,24,3,"SELECT * FROM df WHERE ""Transaction_Amount"" >= 427.58 AND ""Transaction_Amount"" <= 800",experiments/logs/log_dir_oct_12_mistral_range/Fraud Detection2/clean_responses.log
+Mistral Small 3.1 24B,range_08,1,,25,4,"SELECT * FROM df WHERE ""Transaction_Amount"" >= 427.58 AND ""Transaction_Amount"" <= 800",experiments/logs/log_dir_oct_12_mistral_range/Fraud Detection2/clean_responses.log

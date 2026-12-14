@@ -1,0 +1,13 @@
+task_id,tie_id,sql,min_included,max_included,rows,disparity,intersection,union,j_star
+range_01,1,"SELECT * FROM df WHERE ""ANNUAL"" > 39570.96 AND ""ANNUAL"" < 120929.52",39579.0,120916.08,132100,2000,101504,132826,0.7641877343291223
+range_02,1,"SELECT * FROM df WHERE ""ANNUAL"" > 85000.08 AND ""ANNUAL"" < 188670.6",85001.52,188562.0,26575,1000,23364,26576,0.8791390728476821
+range_03,1,"SELECT * FROM df WHERE ""RawScore"" >= 29.0 AND ""RawScore"" <= 34.0",29.0,34.0,930,762,930,1465,0.6348122866894198
+range_04,1,"SELECT * FROM df WHERE ""RawScore"" >= 31.0 AND ""RawScore"" <= 35.0",31.0,35.0,549,572,549,883,0.6217440543601359
+range_05,1,"SELECT * FROM df WHERE ""price"" >= 5075000.0 AND ""price"" <= 5652500.0",5075000.0,5652500.0,48,48,48,78,0.6153846153846154
+range_06,1,"SELECT * FROM df WHERE ""area"" >= 6040.0 AND ""area"" <= 7950.0",6040.0,7950.0,100,50,100,163,0.6134969325153374
+range_07,1,"SELECT * FROM df WHERE ""Transaction_Amount"" >= 457.74 AND ""Transaction_Amount"" <= 623.88",457.74,623.88,378,499,378,514,0.7354085603112841
+range_07,2,"SELECT * FROM df WHERE ""Transaction_Amount"" >= 457.77 AND ""Transaction_Amount"" <= 624.81",457.77,624.81,378,499,378,514,0.7354085603112841
+range_07,3,"SELECT * FROM df WHERE ""Transaction_Amount"" >= 457.89 AND ""Transaction_Amount"" <= 627.1",457.89,627.1,378,499,378,514,0.7354085603112841
+range_07,4,"SELECT * FROM df WHERE ""Transaction_Amount"" >= 458.4 AND ""Transaction_Amount"" <= 627.45",458.4,627.45,378,499,378,514,0.7354085603112841
+range_07,5,"SELECT * FROM df WHERE ""Transaction_Amount"" >= 458.6 AND ""Transaction_Amount"" <= 627.91",458.6,627.91,378,499,378,514,0.7354085603112841
+range_08,1,"SELECT * FROM df WHERE ""Transaction_Amount"" >= 432.23 AND ""Transaction_Amount"" <= 623.88",432.23,623.88,527,499,527,858,0.6142191142191142

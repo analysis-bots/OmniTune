@@ -1,0 +1,2336 @@
+block,task,family,run,seed,first_feasible_step,mcts5_success,mcts5_distance,mcts5_exact,mcts5_gap,mcts5_step,mcts5_sql,mcts10_success,mcts10_distance,mcts10_exact,mcts10_gap,mcts10_step,mcts10_sql,mcts25_success,mcts25_distance,mcts25_exact,mcts25_gap,mcts25_step,mcts25_sql,mcts50_success,mcts50_distance,mcts50_exact,mcts50_gap,mcts50_step,mcts50_sql,mcts100_success,mcts100_distance,mcts100_exact,mcts100_gap,mcts100_step,mcts100_sql
+primary,complex_01,complex,1,20261001,1,1,0.9107142857142857,0,0.6964285714285714,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 31.0 AND UGPA > 1.1
+GROUP BY region",1,0.5,0,0.28571428571428575,7,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 28.0 AND UGPA > 2.8
+GROUP BY region",1,0.5,0,0.28571428571428575,7,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 28.0 AND UGPA > 2.8
+GROUP BY region",1,0.41428571428571426,0,0.2,26,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 28.0 AND UGPA > 3.1
+GROUP BY region",1,0.3071428571428572,0,0.09285714285714297,64,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 30.0 AND UGPA > 3.3
+GROUP BY region"
+primary,complex_01,complex,2,20261002,1,1,1.0142857142857142,0,0.8,1,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 20.0 AND UGPA > 1.7
+GROUP BY region",1,0.6392857142857142,0,0.425,8,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 19.0 AND UGPA > 3.1
+GROUP BY region",1,0.5214285714285715,0,0.3071428571428572,20,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 26.0 AND UGPA > 2.9
+GROUP BY region",1,0.3035714285714285,0,0.08928571428571425,45,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 37.0 AND UGPA > 2.7
+GROUP BY region",1,0.3035714285714285,0,0.08928571428571425,45,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 37.0 AND UGPA > 2.7
+GROUP BY region"
+primary,complex_01,complex,3,20261003,1,1,0.4071428571428572,0,0.19285714285714295,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 26.0 AND UGPA > 3.3
+GROUP BY region",1,0.4071428571428572,0,0.19285714285714295,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 26.0 AND UGPA > 3.3
+GROUP BY region",1,0.4071428571428572,0,0.19285714285714295,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 26.0 AND UGPA > 3.3
+GROUP BY region",1,0.4035714285714286,0,0.18928571428571433,38,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 25.0 AND UGPA > 3.4
+GROUP BY region",1,0.33214285714285724,0,0.117857142857143,99,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 29.0 AND UGPA > 3.3
+GROUP BY region"
+primary,complex_01,complex,4,20261004,1,1,0.3285714285714285,0,0.11428571428571427,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 36.0 AND UGPA > 2.7
+GROUP BY region",1,0.3285714285714285,0,0.11428571428571427,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 36.0 AND UGPA > 2.7
+GROUP BY region",1,0.3285714285714285,0,0.11428571428571427,4,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 36.0 AND UGPA > 2.7
+GROUP BY region",1,0.2928571428571428,0,0.07857142857142857,39,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 34.0 AND UGPA > 3.0
+GROUP BY region",1,0.26428571428571423,0,0.04999999999999999,98,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 34.0 AND UGPA > 3.1
+GROUP BY region"
+primary,complex_01,complex,5,20261005,2,1,1.0107142857142857,0,0.7964285714285715,5,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 11.0 AND UGPA > 2.5
+GROUP BY region",1,0.7714285714285715,0,0.5571428571428572,9,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 16.0 AND UGPA > 2.9
+GROUP BY region",1,0.6535714285714286,0,0.43928571428571433,16,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 15.0 AND UGPA > 3.4
+GROUP BY region",1,0.3035714285714285,0,0.08928571428571425,33,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 37.0 AND UGPA > 2.7
+GROUP BY region",1,0.24642857142857144,0,0.032142857142857195,79,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 37.0 AND UGPA > 2.9
+GROUP BY region"
+primary,complex_02,complex,1,20261001,1,1,1.4769230769230768,,,5,"SELECT region, gender, AVG(UGPA) AS avg_gpa, AVG(sander_index) AS avg_sander, COUNT(*) AS size FROM df 
+WHERE LSAT > 36.0 AND ZFYA > -0.2
+GROUP BY region, gender",1,0.5333333333333332,,,10,"SELECT region, gender, AVG(UGPA) AS avg_gpa, AVG(sander_index) AS avg_sander, COUNT(*) AS size FROM df 
+WHERE LSAT > 26.0 AND ZFYA > 0.6
+GROUP BY region, gender",1,0.5128205128205128,,,21,"SELECT region, gender, AVG(UGPA) AS avg_gpa, AVG(sander_index) AS avg_sander, COUNT(*) AS size FROM df 
+WHERE LSAT > 19.0 AND ZFYA > 0.5
+GROUP BY region, gender",1,0.5128205128205128,,,21,"SELECT region, gender, AVG(UGPA) AS avg_gpa, AVG(sander_index) AS avg_sander, COUNT(*) AS size FROM df 
+WHERE LSAT > 19.0 AND ZFYA > 0.5
+GROUP BY region, gender",1,0.5128205128205128,,,21,"SELECT region, gender, AVG(UGPA) AS avg_gpa, AVG(sander_index) AS avg_sander, COUNT(*) AS size FROM df 
+WHERE LSAT > 19.0 AND ZFYA > 0.5
+GROUP BY region, gender"
+primary,complex_02,complex,2,20261002,1,1,2.0871794871794873,,,1,"SELECT region, gender, AVG(UGPA) AS avg_gpa, AVG(sander_index) AS avg_sander, COUNT(*) AS size FROM df 
+WHERE LSAT > 20.0 AND ZFYA > -0.3
+GROUP BY region, gender",1,1.4666666666666668,,,7,"SELECT region, gender, AVG(UGPA) AS avg_gpa, AVG(sander_index) AS avg_sander, COUNT(*) AS size FROM df 
+WHERE LSAT > 13.0 AND ZFYA > 0.1
+GROUP BY region, gender",1,0.7897435897435897,,,14,"SELECT region, gender, AVG(UGPA) AS avg_gpa, AVG(sander_index) AS avg_sander, COUNT(*) AS size FROM df 
+WHERE LSAT > 16.0 AND ZFYA > 0.6
+GROUP BY region, gender",1,0.5333333333333332,,,29,"SELECT region, gender, AVG(UGPA) AS avg_gpa, AVG(sander_index) AS avg_sander, COUNT(*) AS size FROM df 
+WHERE LSAT > 26.0 AND ZFYA > 0.6
+GROUP BY region, gender",1,0.1794871794871795,,,69,"SELECT region, gender, AVG(UGPA) AS avg_gpa, AVG(sander_index) AS avg_sander, COUNT(*) AS size FROM df 
+WHERE LSAT > 32.0 AND ZFYA > 0.5
+GROUP BY region, gender"
+primary,complex_02,complex,3,20261003,1,1,3.717948717948718,,,1,"SELECT region, gender, AVG(UGPA) AS avg_gpa, AVG(sander_index) AS avg_sander, COUNT(*) AS size FROM df 
+WHERE LSAT > 11.0 AND ZFYA > -1.0
+GROUP BY region, gender",1,2.8923076923076927,,,7,"SELECT region, gender, AVG(UGPA) AS avg_gpa, AVG(sander_index) AS avg_sander, COUNT(*) AS size FROM df 
+WHERE LSAT > 12.0 AND ZFYA > -0.6
+GROUP BY region, gender",1,1.0871794871794873,,,11,"SELECT region, gender, AVG(UGPA) AS avg_gpa, AVG(sander_index) AS avg_sander, COUNT(*) AS size FROM df 
+WHERE LSAT > 20.0 AND ZFYA > 0.8
+GROUP BY region, gender",1,0.43076923076923074,,,47,"SELECT region, gender, AVG(UGPA) AS avg_gpa, AVG(sander_index) AS avg_sander, COUNT(*) AS size FROM df 
+WHERE LSAT > 30.0 AND ZFYA > 0.6
+GROUP BY region, gender",1,0.1794871794871795,,,67,"SELECT region, gender, AVG(UGPA) AS avg_gpa, AVG(sander_index) AS avg_sander, COUNT(*) AS size FROM df 
+WHERE LSAT > 32.0 AND ZFYA > 0.5
+GROUP BY region, gender"
+primary,complex_02,complex,4,20261004,1,1,3.5025641025641026,,,5,"SELECT region, gender, AVG(UGPA) AS avg_gpa, AVG(sander_index) AS avg_sander, COUNT(*) AS size FROM df 
+WHERE LSAT > 35.0 AND ZFYA > -1.2
+GROUP BY region, gender",1,1.2256410256410255,,,9,"SELECT region, gender, AVG(UGPA) AS avg_gpa, AVG(sander_index) AS avg_sander, COUNT(*) AS size FROM df 
+WHERE LSAT > 38.0 AND ZFYA > -0.1
+GROUP BY region, gender",1,1.2256410256410255,,,9,"SELECT region, gender, AVG(UGPA) AS avg_gpa, AVG(sander_index) AS avg_sander, COUNT(*) AS size FROM df 
+WHERE LSAT > 38.0 AND ZFYA > -0.1
+GROUP BY region, gender",1,1.117948717948718,,,35,"SELECT region, gender, AVG(UGPA) AS avg_gpa, AVG(sander_index) AS avg_sander, COUNT(*) AS size FROM df 
+WHERE LSAT > 11.0 AND ZFYA > 0.7
+GROUP BY region, gender",1,0.6410256410256411,,,80,"SELECT region, gender, AVG(UGPA) AS avg_gpa, AVG(sander_index) AS avg_sander, COUNT(*) AS size FROM df 
+WHERE LSAT > 14.0 AND ZFYA > 0.5
+GROUP BY region, gender"
+primary,complex_02,complex,5,20261005,2,1,3.841025641025641,,,3,"SELECT region, gender, AVG(UGPA) AS avg_gpa, AVG(sander_index) AS avg_sander, COUNT(*) AS size FROM df 
+WHERE LSAT > 14.0 AND ZFYA > -1.1
+GROUP BY region, gender",1,1.18974358974359,,,9,"SELECT region, gender, AVG(UGPA) AS avg_gpa, AVG(sander_index) AS avg_sander, COUNT(*) AS size FROM df 
+WHERE LSAT > 16.0 AND ZFYA > 0.8
+GROUP BY region, gender",1,0.6564102564102564,,,19,"SELECT region, gender, AVG(UGPA) AS avg_gpa, AVG(sander_index) AS avg_sander, COUNT(*) AS size FROM df 
+WHERE LSAT > 29.0 AND ZFYA > 0.3
+GROUP BY region, gender",1,0.3076923076923077,,,38,"SELECT region, gender, AVG(UGPA) AS avg_gpa, AVG(sander_index) AS avg_sander, COUNT(*) AS size FROM df 
+WHERE LSAT > 27.0 AND ZFYA > 0.5
+GROUP BY region, gender",1,0.3076923076923077,,,38,"SELECT region, gender, AVG(UGPA) AS avg_gpa, AVG(sander_index) AS avg_sander, COUNT(*) AS size FROM df 
+WHERE LSAT > 27.0 AND ZFYA > 0.5
+GROUP BY region, gender"
+primary,complex_03,complex,1,20261001,8,0,,,,0,"
+SELECT AGENCY, GENDER, AVG(ANNUAL) AS avg_annual, SUM(HRSWKD) AS total_hours FROM df
+WHERE MONTHLY > 7000 AND HRSWKD > 25
+GROUP BY AGENCY, GENDER
+",1,3.097142857142857,,,10,"SELECT AGENCY, GENDER, AVG(ANNUAL) AS avg_annual, SUM(HRSWKD) AS total_hours FROM df
+WHERE MONTHLY > 27000.0 AND HRSWKD > 31.0
+GROUP BY AGENCY, GENDER",1,0.26285714285714284,,,18,"SELECT AGENCY, GENDER, AVG(ANNUAL) AS avg_annual, SUM(HRSWKD) AS total_hours FROM df
+WHERE MONTHLY > 8000.0 AND HRSWKD > 28.0
+GROUP BY AGENCY, GENDER",1,0.26285714285714284,,,18,"SELECT AGENCY, GENDER, AVG(ANNUAL) AS avg_annual, SUM(HRSWKD) AS total_hours FROM df
+WHERE MONTHLY > 8000.0 AND HRSWKD > 28.0
+GROUP BY AGENCY, GENDER",1,0.26285714285714284,,,18,"SELECT AGENCY, GENDER, AVG(ANNUAL) AS avg_annual, SUM(HRSWKD) AS total_hours FROM df
+WHERE MONTHLY > 8000.0 AND HRSWKD > 28.0
+GROUP BY AGENCY, GENDER"
+primary,complex_03,complex,2,20261002,1,1,2.8914285714285715,,,5,"SELECT AGENCY, GENDER, AVG(ANNUAL) AS avg_annual, SUM(HRSWKD) AS total_hours FROM df
+WHERE MONTHLY > 25000.0 AND HRSWKD > 33.0
+GROUP BY AGENCY, GENDER",1,2.8914285714285715,,,5,"SELECT AGENCY, GENDER, AVG(ANNUAL) AS avg_annual, SUM(HRSWKD) AS total_hours FROM df
+WHERE MONTHLY > 25000.0 AND HRSWKD > 33.0
+GROUP BY AGENCY, GENDER",1,1.48,,,23,"SELECT AGENCY, GENDER, AVG(ANNUAL) AS avg_annual, SUM(HRSWKD) AS total_hours FROM df
+WHERE MONTHLY > 14000.0 AND HRSWKD > 13.0
+GROUP BY AGENCY, GENDER",1,0.9085714285714286,,,45,"SELECT AGENCY, GENDER, AVG(ANNUAL) AS avg_annual, SUM(HRSWKD) AS total_hours FROM df
+WHERE MONTHLY > 10000.0 AND HRSWKD > 37.0
+GROUP BY AGENCY, GENDER",1,0.6114285714285714,,,56,"SELECT AGENCY, GENDER, AVG(ANNUAL) AS avg_annual, SUM(HRSWKD) AS total_hours FROM df
+WHERE MONTHLY > 11000.0 AND HRSWKD > 24.0
+GROUP BY AGENCY, GENDER"
+primary,complex_03,complex,3,20261003,1,1,5.714285714285714,,,1,"SELECT AGENCY, GENDER, AVG(ANNUAL) AS avg_annual, SUM(HRSWKD) AS total_hours FROM df
+WHERE MONTHLY > 40000.0 AND HRSWKD > 0.0
+GROUP BY AGENCY, GENDER",1,1.8114285714285714,,,6,"SELECT AGENCY, GENDER, AVG(ANNUAL) AS avg_annual, SUM(HRSWKD) AS total_hours FROM df
+WHERE MONTHLY > 18000.0 AND HRSWKD > 31.0
+GROUP BY AGENCY, GENDER",1,0.5485714285714285,,,12,"SELECT AGENCY, GENDER, AVG(ANNUAL) AS avg_annual, SUM(HRSWKD) AS total_hours FROM df
+WHERE MONTHLY > 10000.0 AND HRSWKD > 28.0
+GROUP BY AGENCY, GENDER",1,0.5485714285714285,,,12,"SELECT AGENCY, GENDER, AVG(ANNUAL) AS avg_annual, SUM(HRSWKD) AS total_hours FROM df
+WHERE MONTHLY > 10000.0 AND HRSWKD > 28.0
+GROUP BY AGENCY, GENDER",1,0.18285714285714286,,,87,"SELECT AGENCY, GENDER, AVG(ANNUAL) AS avg_annual, SUM(HRSWKD) AS total_hours FROM df
+WHERE MONTHLY > 8000.0 AND HRSWKD > 24.0
+GROUP BY AGENCY, GENDER"
+primary,complex_03,complex,4,20261004,3,1,4.0685714285714285,,,3,"SELECT AGENCY, GENDER, AVG(ANNUAL) AS avg_annual, SUM(HRSWKD) AS total_hours FROM df
+WHERE MONTHLY > 31000.0 AND HRSWKD > 9.0
+GROUP BY AGENCY, GENDER",1,4.0685714285714285,,,3,"SELECT AGENCY, GENDER, AVG(ANNUAL) AS avg_annual, SUM(HRSWKD) AS total_hours FROM df
+WHERE MONTHLY > 31000.0 AND HRSWKD > 9.0
+GROUP BY AGENCY, GENDER",1,1.782857142857143,,,17,"SELECT AGENCY, GENDER, AVG(ANNUAL) AS avg_annual, SUM(HRSWKD) AS total_hours FROM df
+WHERE MONTHLY > 15000.0 AND HRSWKD > 9.0
+GROUP BY AGENCY, GENDER",1,0.5714285714285714,,,48,"SELECT AGENCY, GENDER, AVG(ANNUAL) AS avg_annual, SUM(HRSWKD) AS total_hours FROM df
+WHERE MONTHLY > 11000.0 AND HRSWKD > 25.0
+GROUP BY AGENCY, GENDER",1,0.34285714285714286,,,60,"SELECT AGENCY, GENDER, AVG(ANNUAL) AS avg_annual, SUM(HRSWKD) AS total_hours FROM df
+WHERE MONTHLY > 8000.0 AND HRSWKD > 30.0
+GROUP BY AGENCY, GENDER"
+primary,complex_03,complex,5,20261005,2,1,0.4228571428571429,,,3,"SELECT AGENCY, GENDER, AVG(ANNUAL) AS avg_annual, SUM(HRSWKD) AS total_hours FROM df
+WHERE MONTHLY > 8000.0 AND HRSWKD > 18.0
+GROUP BY AGENCY, GENDER",1,0.4228571428571429,,,3,"SELECT AGENCY, GENDER, AVG(ANNUAL) AS avg_annual, SUM(HRSWKD) AS total_hours FROM df
+WHERE MONTHLY > 8000.0 AND HRSWKD > 18.0
+GROUP BY AGENCY, GENDER",1,0.4228571428571429,,,3,"SELECT AGENCY, GENDER, AVG(ANNUAL) AS avg_annual, SUM(HRSWKD) AS total_hours FROM df
+WHERE MONTHLY > 8000.0 AND HRSWKD > 18.0
+GROUP BY AGENCY, GENDER",1,0.4228571428571429,,,3,"SELECT AGENCY, GENDER, AVG(ANNUAL) AS avg_annual, SUM(HRSWKD) AS total_hours FROM df
+WHERE MONTHLY > 8000.0 AND HRSWKD > 18.0
+GROUP BY AGENCY, GENDER",1,0.4228571428571429,,,3,"SELECT AGENCY, GENDER, AVG(ANNUAL) AS avg_annual, SUM(HRSWKD) AS total_hours FROM df
+WHERE MONTHLY > 8000.0 AND HRSWKD > 18.0
+GROUP BY AGENCY, GENDER"
+primary,complex_04,complex,1,20261001,4,1,0.35,,,4,"SELECT ETHNICITY,
+       AVG(ANNUAL)       AS avg_annual,
+       SUM(MONTHLY)      AS total_monthly,
+       COUNT(*)          AS size
+FROM df
+WHERE HRSWKD > 34.0 AND ANNUAL > 60000.0
+GROUP BY ETHNICITY",1,0.35,,,4,"SELECT ETHNICITY,
+       AVG(ANNUAL)       AS avg_annual,
+       SUM(MONTHLY)      AS total_monthly,
+       COUNT(*)          AS size
+FROM df
+WHERE HRSWKD > 34.0 AND ANNUAL > 60000.0
+GROUP BY ETHNICITY",1,0.35,,,4,"SELECT ETHNICITY,
+       AVG(ANNUAL)       AS avg_annual,
+       SUM(MONTHLY)      AS total_monthly,
+       COUNT(*)          AS size
+FROM df
+WHERE HRSWKD > 34.0 AND ANNUAL > 60000.0
+GROUP BY ETHNICITY",1,0.35,,,4,"SELECT ETHNICITY,
+       AVG(ANNUAL)       AS avg_annual,
+       SUM(MONTHLY)      AS total_monthly,
+       COUNT(*)          AS size
+FROM df
+WHERE HRSWKD > 34.0 AND ANNUAL > 60000.0
+GROUP BY ETHNICITY",1,0.2,,,83,"SELECT ETHNICITY,
+       AVG(ANNUAL)       AS avg_annual,
+       SUM(MONTHLY)      AS total_monthly,
+       COUNT(*)          AS size
+FROM df
+WHERE HRSWKD > 32.0 AND ANNUAL > 50000.0
+GROUP BY ETHNICITY"
+primary,complex_04,complex,2,20261002,8,0,,,,5,"SELECT ETHNICITY,
+       AVG(ANNUAL)       AS avg_annual,
+       SUM(MONTHLY)      AS total_monthly,
+       COUNT(*)          AS size
+FROM df
+WHERE HRSWKD > 32.0 AND ANNUAL > 80000.0
+GROUP BY ETHNICITY",1,0.65,,,8,"SELECT ETHNICITY,
+       AVG(ANNUAL)       AS avg_annual,
+       SUM(MONTHLY)      AS total_monthly,
+       COUNT(*)          AS size
+FROM df
+WHERE HRSWKD > 14.0 AND ANNUAL > 50000.0
+GROUP BY ETHNICITY",1,0.325,,,21,"SELECT ETHNICITY,
+       AVG(ANNUAL)       AS avg_annual,
+       SUM(MONTHLY)      AS total_monthly,
+       COUNT(*)          AS size
+FROM df
+WHERE HRSWKD > 27.0 AND ANNUAL > 50000.0
+GROUP BY ETHNICITY",1,0.325,,,21,"SELECT ETHNICITY,
+       AVG(ANNUAL)       AS avg_annual,
+       SUM(MONTHLY)      AS total_monthly,
+       COUNT(*)          AS size
+FROM df
+WHERE HRSWKD > 27.0 AND ANNUAL > 50000.0
+GROUP BY ETHNICITY",1,0.30000000000000004,,,71,"SELECT ETHNICITY,
+       AVG(ANNUAL)       AS avg_annual,
+       SUM(MONTHLY)      AS total_monthly,
+       COUNT(*)          AS size
+FROM df
+WHERE HRSWKD > 36.0 AND ANNUAL > 60000.0
+GROUP BY ETHNICITY"
+primary,complex_04,complex,3,20261003,3,1,0.7250000000000001,,,3,"SELECT ETHNICITY,
+       AVG(ANNUAL)       AS avg_annual,
+       SUM(MONTHLY)      AS total_monthly,
+       COUNT(*)          AS size
+FROM df
+WHERE HRSWKD > 19.0 AND ANNUAL > 60000.0
+GROUP BY ETHNICITY",1,0.625,,,7,"SELECT ETHNICITY,
+       AVG(ANNUAL)       AS avg_annual,
+       SUM(MONTHLY)      AS total_monthly,
+       COUNT(*)          AS size
+FROM df
+WHERE HRSWKD > 15.0 AND ANNUAL > 50000.0
+GROUP BY ETHNICITY",1,0.625,,,7,"SELECT ETHNICITY,
+       AVG(ANNUAL)       AS avg_annual,
+       SUM(MONTHLY)      AS total_monthly,
+       COUNT(*)          AS size
+FROM df
+WHERE HRSWKD > 15.0 AND ANNUAL > 50000.0
+GROUP BY ETHNICITY",1,0.625,,,7,"SELECT ETHNICITY,
+       AVG(ANNUAL)       AS avg_annual,
+       SUM(MONTHLY)      AS total_monthly,
+       COUNT(*)          AS size
+FROM df
+WHERE HRSWKD > 15.0 AND ANNUAL > 50000.0
+GROUP BY ETHNICITY",1,0.175,,,51,"SELECT ETHNICITY,
+       AVG(ANNUAL)       AS avg_annual,
+       SUM(MONTHLY)      AS total_monthly,
+       COUNT(*)          AS size
+FROM df
+WHERE HRSWKD > 37.0 AND ANNUAL > 55000.0
+GROUP BY ETHNICITY"
+primary,complex_04,complex,4,20261004,12,0,,,,3,"SELECT ETHNICITY,
+       AVG(ANNUAL)       AS avg_annual,
+       SUM(MONTHLY)      AS total_monthly,
+       COUNT(*)          AS size
+FROM df
+WHERE HRSWKD > 15.0 AND ANNUAL > 20000.0
+GROUP BY ETHNICITY",0,,,,7,"SELECT ETHNICITY,
+       AVG(ANNUAL)       AS avg_annual,
+       SUM(MONTHLY)      AS total_monthly,
+       COUNT(*)          AS size
+FROM df
+WHERE HRSWKD > 6.0 AND ANNUAL > 65000.0
+GROUP BY ETHNICITY",1,0.30000000000000004,,,12,"SELECT ETHNICITY,
+       AVG(ANNUAL)       AS avg_annual,
+       SUM(MONTHLY)      AS total_monthly,
+       COUNT(*)          AS size
+FROM df
+WHERE HRSWKD > 32.0 AND ANNUAL > 55000.0
+GROUP BY ETHNICITY",1,0.30000000000000004,,,12,"SELECT ETHNICITY,
+       AVG(ANNUAL)       AS avg_annual,
+       SUM(MONTHLY)      AS total_monthly,
+       COUNT(*)          AS size
+FROM df
+WHERE HRSWKD > 32.0 AND ANNUAL > 55000.0
+GROUP BY ETHNICITY",1,0.275,,,61,"SELECT ETHNICITY,
+       AVG(ANNUAL)       AS avg_annual,
+       SUM(MONTHLY)      AS total_monthly,
+       COUNT(*)          AS size
+FROM df
+WHERE HRSWKD > 29.0 AND ANNUAL > 50000.0
+GROUP BY ETHNICITY"
+primary,complex_04,complex,5,20261005,15,0,,,,3,"SELECT ETHNICITY,
+       AVG(ANNUAL)       AS avg_annual,
+       SUM(MONTHLY)      AS total_monthly,
+       COUNT(*)          AS size
+FROM df
+WHERE HRSWKD > 3.0 AND ANNUAL > 45000.0
+GROUP BY ETHNICITY",0,,,,6,"SELECT ETHNICITY,
+       AVG(ANNUAL)       AS avg_annual,
+       SUM(MONTHLY)      AS total_monthly,
+       COUNT(*)          AS size
+FROM df
+WHERE HRSWKD > 31.0 AND ANNUAL > 45000.0
+GROUP BY ETHNICITY",1,0.7,,,15,"SELECT ETHNICITY,
+       AVG(ANNUAL)       AS avg_annual,
+       SUM(MONTHLY)      AS total_monthly,
+       COUNT(*)          AS size
+FROM df
+WHERE HRSWKD > 12.0 AND ANNUAL > 50000.0
+GROUP BY ETHNICITY",1,0.35,,,30,"SELECT ETHNICITY,
+       AVG(ANNUAL)       AS avg_annual,
+       SUM(MONTHLY)      AS total_monthly,
+       COUNT(*)          AS size
+FROM df
+WHERE HRSWKD > 30.0 AND ANNUAL > 55000.0
+GROUP BY ETHNICITY",1,0.35,,,30,"SELECT ETHNICITY,
+       AVG(ANNUAL)       AS avg_annual,
+       SUM(MONTHLY)      AS total_monthly,
+       COUNT(*)          AS size
+FROM df
+WHERE HRSWKD > 30.0 AND ANNUAL > 55000.0
+GROUP BY ETHNICITY"
+primary,complex_05,complex,1,20261001,1,1,0.875,0,0.5833333333333334,5,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 6.0 
+   AND AVG(o.TOTALPRICE) >= 30000.0 AND AVG(o.TOTALPRICE) <= 150000.0",1,0.875,0,0.5833333333333334,5,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 6.0 
+   AND AVG(o.TOTALPRICE) >= 30000.0 AND AVG(o.TOTALPRICE) <= 150000.0",1,0.875,0,0.5833333333333334,5,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 6.0 
+   AND AVG(o.TOTALPRICE) >= 30000.0 AND AVG(o.TOTALPRICE) <= 150000.0",1,0.875,0,0.5833333333333334,5,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 6.0 
+   AND AVG(o.TOTALPRICE) >= 30000.0 AND AVG(o.TOTALPRICE) <= 150000.0",1,0.7916666666666666,0,0.5,84,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 5.0 
+   AND AVG(o.TOTALPRICE) >= 30000.0 AND AVG(o.TOTALPRICE) <= 130000.0"
+primary,complex_05,complex,2,20261002,1,1,2.7083333333333335,0,2.416666666666667,1,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 2.0 
+   AND AVG(o.TOTALPRICE) >= 80000.0 AND AVG(o.TOTALPRICE) <= 110000.0",1,0.9583333333333333,0,0.6666666666666666,8,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 6.0 
+   AND AVG(o.TOTALPRICE) >= 20000.0 AND AVG(o.TOTALPRICE) <= 130000.0",1,0.8333333333333333,0,0.5416666666666666,22,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 3.0 
+   AND AVG(o.TOTALPRICE) >= 20000.0 AND AVG(o.TOTALPRICE) <= 80000.0",1,0.5416666666666666,0,0.25,39,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 5.0 
+   AND AVG(o.TOTALPRICE) >= 30000.0 AND AVG(o.TOTALPRICE) <= 110000.0",1,0.5416666666666666,0,0.25,39,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 5.0 
+   AND AVG(o.TOTALPRICE) >= 30000.0 AND AVG(o.TOTALPRICE) <= 110000.0"
+primary,complex_05,complex,3,20261003,11,0,,0,,3,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 0.0 
+   AND AVG(o.TOTALPRICE) >= 0.0 AND AVG(o.TOTALPRICE) <= 200000.0",0,,0,,8,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 4.0 
+   AND AVG(o.TOTALPRICE) >= 40000.0 AND AVG(o.TOTALPRICE) <= 180000.0",1,1.5,0,1.2083333333333335,11,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 6.0 
+   AND AVG(o.TOTALPRICE) >= 0.0 AND AVG(o.TOTALPRICE) <= 120000.0",1,1.0416666666666665,0,0.7499999999999999,29,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 6.0 
+   AND AVG(o.TOTALPRICE) >= 50000.0 AND AVG(o.TOTALPRICE) <= 110000.0",1,0.7083333333333333,0,0.41666666666666663,63,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 6.0 
+   AND AVG(o.TOTALPRICE) >= 20000.0 AND AVG(o.TOTALPRICE) <= 110000.0"
+primary,complex_05,complex,4,20261004,1,1,0.8333333333333333,0,0.5416666666666666,5,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 4.0 
+   AND AVG(o.TOTALPRICE) >= 30000.0 AND AVG(o.TOTALPRICE) <= 120000.0",1,0.8333333333333333,0,0.5416666666666666,5,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 4.0 
+   AND AVG(o.TOTALPRICE) >= 30000.0 AND AVG(o.TOTALPRICE) <= 120000.0",1,0.8333333333333333,0,0.5416666666666666,22,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 3.0 
+   AND AVG(o.TOTALPRICE) >= 20000.0 AND AVG(o.TOTALPRICE) <= 80000.0",1,0.5833333333333333,0,0.29166666666666663,43,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 4.0 
+   AND AVG(o.TOTALPRICE) >= 30000.0 AND AVG(o.TOTALPRICE) <= 100000.0",1,0.5833333333333333,0,0.29166666666666663,43,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 4.0 
+   AND AVG(o.TOTALPRICE) >= 30000.0 AND AVG(o.TOTALPRICE) <= 100000.0"
+primary,complex_05,complex,5,20261005,3,1,2.5416666666666665,0,2.25,3,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 7.0 
+   AND AVG(o.TOTALPRICE) >= 60000.0 AND AVG(o.TOTALPRICE) <= 190000.0",1,2.5,0,2.2083333333333335,10,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 6.0 
+   AND AVG(o.TOTALPRICE) >= 0.0 AND AVG(o.TOTALPRICE) <= 200000.0",1,0.875,0,0.5833333333333334,16,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 5.0 
+   AND AVG(o.TOTALPRICE) >= 40000.0 AND AVG(o.TOTALPRICE) <= 110000.0",1,0.4583333333333333,0,0.16666666666666669,44,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 4.0 
+   AND AVG(o.TOTALPRICE) >= 30000.0 AND AVG(o.TOTALPRICE) <= 90000.0",1,0.4583333333333333,0,0.16666666666666669,44,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 4.0 
+   AND AVG(o.TOTALPRICE) >= 30000.0 AND AVG(o.TOTALPRICE) <= 90000.0"
+primary,complex_06,complex,1,20261001,1,1,1.9777777777777779,,,1,"SELECT
+  s.NAME                                   AS supplier,
+  COUNT(*)                                    AS num_items
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+GROUP BY s.NAME, s.SUPPKEY
+HAVING COUNT(*) >= 10.0 AND AVG(l.DISCOUNT) <= 0.11",1,1.822222222222222,,,7,"SELECT
+  s.NAME                                   AS supplier,
+  COUNT(*)                                    AS num_items
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+GROUP BY s.NAME, s.SUPPKEY
+HAVING COUNT(*) >= 35.0 AND AVG(l.DISCOUNT) <= 0.13",1,1.3555555555555554,,,12,"SELECT
+  s.NAME                                   AS supplier,
+  COUNT(*)                                    AS num_items
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+GROUP BY s.NAME, s.SUPPKEY
+HAVING COUNT(*) >= 20.0 AND AVG(l.DISCOUNT) <= 0.09",1,1.0666666666666667,,,46,"SELECT
+  s.NAME                                   AS supplier,
+  COUNT(*)                                    AS num_items
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+GROUP BY s.NAME, s.SUPPKEY
+HAVING COUNT(*) >= 15.0 AND AVG(l.DISCOUNT) <= 0.07",1,0.8444444444444446,,,59,"SELECT
+  s.NAME                                   AS supplier,
+  COUNT(*)                                    AS num_items
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+GROUP BY s.NAME, s.SUPPKEY
+HAVING COUNT(*) >= 25.0 AND AVG(l.DISCOUNT) <= 0.07"
+primary,complex_06,complex,2,20261002,1,1,1.1777777777777778,,,5,"SELECT
+  s.NAME                                   AS supplier,
+  COUNT(*)                                    AS num_items
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+GROUP BY s.NAME, s.SUPPKEY
+HAVING COUNT(*) >= 10.0 AND AVG(l.DISCOUNT) <= 0.07",1,1.1777777777777778,,,5,"SELECT
+  s.NAME                                   AS supplier,
+  COUNT(*)                                    AS num_items
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+GROUP BY s.NAME, s.SUPPKEY
+HAVING COUNT(*) >= 10.0 AND AVG(l.DISCOUNT) <= 0.07",1,0.8444444444444446,,,21,"SELECT
+  s.NAME                                   AS supplier,
+  COUNT(*)                                    AS num_items
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+GROUP BY s.NAME, s.SUPPKEY
+HAVING COUNT(*) >= 25.0 AND AVG(l.DISCOUNT) <= 0.07",1,0.8444444444444446,,,21,"SELECT
+  s.NAME                                   AS supplier,
+  COUNT(*)                                    AS num_items
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+GROUP BY s.NAME, s.SUPPKEY
+HAVING COUNT(*) >= 25.0 AND AVG(l.DISCOUNT) <= 0.07",1,0.6222222222222222,,,96,"SELECT
+  s.NAME                                   AS supplier,
+  COUNT(*)                                    AS num_items
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+GROUP BY s.NAME, s.SUPPKEY
+HAVING COUNT(*) >= 35.0 AND AVG(l.DISCOUNT) <= 0.07"
+primary,complex_06,complex,3,20261003,2,1,2.333333333333333,,,2,"SELECT
+  s.NAME                                   AS supplier,
+  COUNT(*)                                    AS num_items
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+GROUP BY s.NAME, s.SUPPKEY
+HAVING COUNT(*) >= 30.0 AND AVG(l.DISCOUNT) <= 0.15",1,2.333333333333333,,,2,"SELECT
+  s.NAME                                   AS supplier,
+  COUNT(*)                                    AS num_items
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+GROUP BY s.NAME, s.SUPPKEY
+HAVING COUNT(*) >= 30.0 AND AVG(l.DISCOUNT) <= 0.15",1,0.8444444444444446,,,14,"SELECT
+  s.NAME                                   AS supplier,
+  COUNT(*)                                    AS num_items
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+GROUP BY s.NAME, s.SUPPKEY
+HAVING COUNT(*) >= 25.0 AND AVG(l.DISCOUNT) <= 0.07",1,0.7333333333333334,,,47,"SELECT
+  s.NAME                                   AS supplier,
+  COUNT(*)                                    AS num_items
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+GROUP BY s.NAME, s.SUPPKEY
+HAVING COUNT(*) >= 30.0 AND AVG(l.DISCOUNT) <= 0.07",1,0.6222222222222222,,,92,"SELECT
+  s.NAME                                   AS supplier,
+  COUNT(*)                                    AS num_items
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+GROUP BY s.NAME, s.SUPPKEY
+HAVING COUNT(*) >= 35.0 AND AVG(l.DISCOUNT) <= 0.07"
+primary,complex_06,complex,4,20261004,1,1,1.7999999999999998,,,1,"SELECT
+  s.NAME                                   AS supplier,
+  COUNT(*)                                    AS num_items
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+GROUP BY s.NAME, s.SUPPKEY
+HAVING COUNT(*) >= 0.0 AND AVG(l.DISCOUNT) <= 0.09",1,1.7999999999999998,,,1,"SELECT
+  s.NAME                                   AS supplier,
+  COUNT(*)                                    AS num_items
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+GROUP BY s.NAME, s.SUPPKEY
+HAVING COUNT(*) >= 0.0 AND AVG(l.DISCOUNT) <= 0.09",1,0.6222222222222222,,,14,"SELECT
+  s.NAME                                   AS supplier,
+  COUNT(*)                                    AS num_items
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+GROUP BY s.NAME, s.SUPPKEY
+HAVING COUNT(*) >= 35.0 AND AVG(l.DISCOUNT) <= 0.07",1,0.6222222222222222,,,14,"SELECT
+  s.NAME                                   AS supplier,
+  COUNT(*)                                    AS num_items
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+GROUP BY s.NAME, s.SUPPKEY
+HAVING COUNT(*) >= 35.0 AND AVG(l.DISCOUNT) <= 0.07",1,0.6222222222222222,,,14,"SELECT
+  s.NAME                                   AS supplier,
+  COUNT(*)                                    AS num_items
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+GROUP BY s.NAME, s.SUPPKEY
+HAVING COUNT(*) >= 35.0 AND AVG(l.DISCOUNT) <= 0.07"
+primary,complex_06,complex,5,20261005,4,1,2.0444444444444443,,,5,"SELECT
+  s.NAME                                   AS supplier,
+  COUNT(*)                                    AS num_items
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+GROUP BY s.NAME, s.SUPPKEY
+HAVING COUNT(*) >= 25.0 AND AVG(l.DISCOUNT) <= 0.13",1,2.0444444444444443,,,5,"SELECT
+  s.NAME                                   AS supplier,
+  COUNT(*)                                    AS num_items
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+GROUP BY s.NAME, s.SUPPKEY
+HAVING COUNT(*) >= 25.0 AND AVG(l.DISCOUNT) <= 0.13",1,0.9555555555555557,,,20,"SELECT
+  s.NAME                                   AS supplier,
+  COUNT(*)                                    AS num_items
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+GROUP BY s.NAME, s.SUPPKEY
+HAVING COUNT(*) >= 20.0 AND AVG(l.DISCOUNT) <= 0.07",1,0.9555555555555557,,,20,"SELECT
+  s.NAME                                   AS supplier,
+  COUNT(*)                                    AS num_items
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+GROUP BY s.NAME, s.SUPPKEY
+HAVING COUNT(*) >= 20.0 AND AVG(l.DISCOUNT) <= 0.07",1,0.8444444444444446,,,61,"SELECT
+  s.NAME                                   AS supplier,
+  COUNT(*)                                    AS num_items
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+GROUP BY s.NAME, s.SUPPKEY
+HAVING COUNT(*) >= 25.0 AND AVG(l.DISCOUNT) <= 0.07"
+primary,complex_07,complex,1,20261001,11,0,,,,0,"
+SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 25
+   AND AVG(l.DISCOUNT) <= 0.08;
+",0,,,,0,"
+SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 25
+   AND AVG(l.DISCOUNT) <= 0.08;
+",1,3.4499999999999997,,,11,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 3.0
+  AND l.SHIPMODE IN ('MAIL', 'SHIP')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 5.0
+   AND AVG(l.DISCOUNT) <= 0.18",1,2.2,,,43,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 4.0
+  AND l.SHIPMODE IN ('FOB', 'REG AIR', 'SHIP')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 0.0
+   AND AVG(l.DISCOUNT) <= 0.08",1,2.2,,,43,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 4.0
+  AND l.SHIPMODE IN ('FOB', 'REG AIR', 'SHIP')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 0.0
+   AND AVG(l.DISCOUNT) <= 0.08"
+primary,complex_07,complex,2,20261002,3,1,2.9000000000000004,,,3,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 7.0
+  AND l.SHIPMODE IN ('AIR', 'MAIL', 'REG AIR')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 0.0
+   AND AVG(l.DISCOUNT) <= 0.14",1,2.725,,,10,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 9.0
+  AND l.SHIPMODE IN ('MAIL', 'SHIP')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 5.0
+   AND AVG(l.DISCOUNT) <= 0.07",1,1.85,,,25,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 6.0
+  AND l.SHIPMODE IN ('MAIL', 'REG AIR', 'TRUCK')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15.0
+   AND AVG(l.DISCOUNT) <= 0.1",1,1.85,,,25,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 6.0
+  AND l.SHIPMODE IN ('MAIL', 'REG AIR', 'TRUCK')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15.0
+   AND AVG(l.DISCOUNT) <= 0.1",1,1.5166666666666668,,,72,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 4.0
+  AND l.SHIPMODE IN ('AIR', 'FOB', 'RAIL', 'REG AIR', 'SHIP', 'TRUCK')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15.0
+   AND AVG(l.DISCOUNT) <= 0.06"
+primary,complex_07,complex,3,20261003,1,1,2.8000000000000003,,,1,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 9.0
+  AND l.SHIPMODE IN ('MAIL', 'RAIL', 'REG AIR')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 0.0
+   AND AVG(l.DISCOUNT) <= 0.1",1,2.45,,,7,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 0.0
+  AND l.SHIPMODE IN ('AIR', 'FOB', 'RAIL', 'REG AIR', 'SHIP')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 10.0
+   AND AVG(l.DISCOUNT) <= 0.1",1,2.45,,,7,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 0.0
+  AND l.SHIPMODE IN ('AIR', 'FOB', 'RAIL', 'REG AIR', 'SHIP')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 10.0
+   AND AVG(l.DISCOUNT) <= 0.1",1,2.125,,,43,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 2.0
+  AND l.SHIPMODE IN ('AIR', 'FOB', 'SHIP')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15.0
+   AND AVG(l.DISCOUNT) <= 0.11",1,1.2249999999999999,,,87,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 4.0
+  AND l.SHIPMODE IN ('AIR', 'FOB', 'RAIL', 'SHIP')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15.0
+   AND AVG(l.DISCOUNT) <= 0.07"
+primary,complex_07,complex,4,20261004,5,1,2.9,,,5,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 10.0
+  AND l.SHIPMODE IN ('FOB', 'RAIL', 'REG AIR', 'TRUCK')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 10.0
+   AND AVG(l.DISCOUNT) <= 0.04",1,2.075,,,6,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 3.0
+  AND l.SHIPMODE IN ('FOB', 'MAIL', 'RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 5.0
+   AND AVG(l.DISCOUNT) <= 0.07",1,2.075,,,6,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 3.0
+  AND l.SHIPMODE IN ('FOB', 'MAIL', 'RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 5.0
+   AND AVG(l.DISCOUNT) <= 0.07",1,2.075,,,6,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 3.0
+  AND l.SHIPMODE IN ('FOB', 'MAIL', 'RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 5.0
+   AND AVG(l.DISCOUNT) <= 0.07",1,1.6333333333333333,,,59,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 7.0
+  AND l.SHIPMODE IN ('AIR', 'FOB', 'REG AIR', 'SHIP', 'TRUCK')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15.0
+   AND AVG(l.DISCOUNT) <= 0.08"
+primary,complex_07,complex,5,20261005,2,1,3.0166666666666666,,,2,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 8.0
+  AND l.SHIPMODE IN ('AIR', 'MAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 0.0
+   AND AVG(l.DISCOUNT) <= 0.02",1,3.0166666666666666,,,2,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 8.0
+  AND l.SHIPMODE IN ('AIR', 'MAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 0.0
+   AND AVG(l.DISCOUNT) <= 0.02",1,2.4,,,25,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 9.0
+  AND l.SHIPMODE IN ('FOB', 'MAIL', 'REG AIR', 'TRUCK')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 10.0
+   AND AVG(l.DISCOUNT) <= 0.08",1,1.525,,,48,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5.0
+  AND l.SHIPMODE IN ('AIR', 'FOB', 'REG AIR', 'TRUCK')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 10.0
+   AND AVG(l.DISCOUNT) <= 0.09",1,1.25,,,98,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5.0
+  AND l.SHIPMODE IN ('AIR', 'MAIL', 'RAIL', 'REG AIR', 'TRUCK')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15.0
+   AND AVG(l.DISCOUNT) <= 0.1"
+primary,complex_08,complex,1,20261001,2,1,1.5333333333333334,,,2,"SELECT
+  c.MKTSEGMENT              AS segment,
+  o.ORDERPRIORITY           AS priority,
+  COUNT(*)                    AS num_orders,
+  AVG(o.TOTALPRICE)         AS avg_totalprice
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+WHERE o.ORDERSTATUS IN ('F', 'O')
+  AND c.ACCTBAL >= 9.0
+GROUP BY c.MKTSEGMENT, o.ORDERPRIORITY
+HAVING COUNT(*) >= 200.0
+   AND AVG(o.TOTALPRICE) >= 130000.0",1,1.5333333333333334,,,2,"SELECT
+  c.MKTSEGMENT              AS segment,
+  o.ORDERPRIORITY           AS priority,
+  COUNT(*)                    AS num_orders,
+  AVG(o.TOTALPRICE)         AS avg_totalprice
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+WHERE o.ORDERSTATUS IN ('F', 'O')
+  AND c.ACCTBAL >= 9.0
+GROUP BY c.MKTSEGMENT, o.ORDERPRIORITY
+HAVING COUNT(*) >= 200.0
+   AND AVG(o.TOTALPRICE) >= 130000.0",1,0.6666666666666667,,,19,"SELECT
+  c.MKTSEGMENT              AS segment,
+  o.ORDERPRIORITY           AS priority,
+  COUNT(*)                    AS num_orders,
+  AVG(o.TOTALPRICE)         AS avg_totalprice
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+WHERE o.ORDERSTATUS IN ('F', 'O')
+  AND c.ACCTBAL >= 4.0
+GROUP BY c.MKTSEGMENT, o.ORDERPRIORITY
+HAVING COUNT(*) >= 400.0
+   AND AVG(o.TOTALPRICE) >= 110000.0",1,0.6666666666666667,,,19,"SELECT
+  c.MKTSEGMENT              AS segment,
+  o.ORDERPRIORITY           AS priority,
+  COUNT(*)                    AS num_orders,
+  AVG(o.TOTALPRICE)         AS avg_totalprice
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+WHERE o.ORDERSTATUS IN ('F', 'O')
+  AND c.ACCTBAL >= 4.0
+GROUP BY c.MKTSEGMENT, o.ORDERPRIORITY
+HAVING COUNT(*) >= 400.0
+   AND AVG(o.TOTALPRICE) >= 110000.0",1,0.6666666666666667,,,19,"SELECT
+  c.MKTSEGMENT              AS segment,
+  o.ORDERPRIORITY           AS priority,
+  COUNT(*)                    AS num_orders,
+  AVG(o.TOTALPRICE)         AS avg_totalprice
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+WHERE o.ORDERSTATUS IN ('F', 'O')
+  AND c.ACCTBAL >= 4.0
+GROUP BY c.MKTSEGMENT, o.ORDERPRIORITY
+HAVING COUNT(*) >= 400.0
+   AND AVG(o.TOTALPRICE) >= 110000.0"
+primary,complex_08,complex,2,20261002,6,0,,,,4,"SELECT
+  c.MKTSEGMENT              AS segment,
+  o.ORDERPRIORITY           AS priority,
+  COUNT(*)                    AS num_orders,
+  AVG(o.TOTALPRICE)         AS avg_totalprice
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+WHERE o.ORDERSTATUS IN ('O')
+  AND c.ACCTBAL >= 8.0
+GROUP BY c.MKTSEGMENT, o.ORDERPRIORITY
+HAVING COUNT(*) >= 100.0
+   AND AVG(o.TOTALPRICE) >= 140000.0",1,1.9333333333333333,,,6,"SELECT
+  c.MKTSEGMENT              AS segment,
+  o.ORDERPRIORITY           AS priority,
+  COUNT(*)                    AS num_orders,
+  AVG(o.TOTALPRICE)         AS avg_totalprice
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+WHERE o.ORDERSTATUS IN ('F', 'O')
+  AND c.ACCTBAL >= 2.0
+GROUP BY c.MKTSEGMENT, o.ORDERPRIORITY
+HAVING COUNT(*) >= 0.0
+   AND AVG(o.TOTALPRICE) >= 100000.0",1,1.1333333333333333,,,12,"SELECT
+  c.MKTSEGMENT              AS segment,
+  o.ORDERPRIORITY           AS priority,
+  COUNT(*)                    AS num_orders,
+  AVG(o.TOTALPRICE)         AS avg_totalprice
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+WHERE o.ORDERSTATUS IN ('F', 'O')
+  AND c.ACCTBAL >= 2.0
+GROUP BY c.MKTSEGMENT, o.ORDERPRIORITY
+HAVING COUNT(*) >= 400.0
+   AND AVG(o.TOTALPRICE) >= 100000.0",1,0.9333333333333333,,,37,"SELECT
+  c.MKTSEGMENT              AS segment,
+  o.ORDERPRIORITY           AS priority,
+  COUNT(*)                    AS num_orders,
+  AVG(o.TOTALPRICE)         AS avg_totalprice
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+WHERE o.ORDERSTATUS IN ('F', 'O')
+  AND c.ACCTBAL >= 5.0
+GROUP BY c.MKTSEGMENT, o.ORDERPRIORITY
+HAVING COUNT(*) >= 100.0
+   AND AVG(o.TOTALPRICE) >= 130000.0",1,0.5333333333333333,,,65,"SELECT
+  c.MKTSEGMENT              AS segment,
+  o.ORDERPRIORITY           AS priority,
+  COUNT(*)                    AS num_orders,
+  AVG(o.TOTALPRICE)         AS avg_totalprice
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+WHERE o.ORDERSTATUS IN ('F', 'O')
+  AND c.ACCTBAL >= 4.0
+GROUP BY c.MKTSEGMENT, o.ORDERPRIORITY
+HAVING COUNT(*) >= 400.0
+   AND AVG(o.TOTALPRICE) >= 130000.0"
+primary,complex_08,complex,3,20261003,11,0,,,,0,"
+SELECT
+  c.MKTSEGMENT              AS segment,
+  o.ORDERPRIORITY           AS priority,
+  COUNT(*)                    AS num_orders,
+  AVG(o.TOTALPRICE)         AS avg_totalprice
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+WHERE o.ORDERSTATUS IN ('F','O')
+  AND c.ACCTBAL >= 5
+GROUP BY c.MKTSEGMENT, o.ORDERPRIORITY
+HAVING COUNT(*) >= 500
+   AND AVG(o.TOTALPRICE) >= 150000;
+",0,,,,6,"SELECT
+  c.MKTSEGMENT              AS segment,
+  o.ORDERPRIORITY           AS priority,
+  COUNT(*)                    AS num_orders,
+  AVG(o.TOTALPRICE)         AS avg_totalprice
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+WHERE o.ORDERSTATUS IN ('O')
+  AND c.ACCTBAL >= 2.0
+GROUP BY c.MKTSEGMENT, o.ORDERPRIORITY
+HAVING COUNT(*) >= 0.0
+   AND AVG(o.TOTALPRICE) >= 140000.0",1,1.8666666666666667,,,11,"SELECT
+  c.MKTSEGMENT              AS segment,
+  o.ORDERPRIORITY           AS priority,
+  COUNT(*)                    AS num_orders,
+  AVG(o.TOTALPRICE)         AS avg_totalprice
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+WHERE o.ORDERSTATUS IN ('F', 'O')
+  AND c.ACCTBAL >= 2.0
+GROUP BY c.MKTSEGMENT, o.ORDERPRIORITY
+HAVING COUNT(*) >= 0.0
+   AND AVG(o.TOTALPRICE) >= 110000.0",1,0.9333333333333333,,,35,"SELECT
+  c.MKTSEGMENT              AS segment,
+  o.ORDERPRIORITY           AS priority,
+  COUNT(*)                    AS num_orders,
+  AVG(o.TOTALPRICE)         AS avg_totalprice
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+WHERE o.ORDERSTATUS IN ('F', 'O')
+  AND c.ACCTBAL >= 5.0
+GROUP BY c.MKTSEGMENT, o.ORDERPRIORITY
+HAVING COUNT(*) >= 200.0
+   AND AVG(o.TOTALPRICE) >= 100000.0",1,0.7333333333333334,,,86,"SELECT
+  c.MKTSEGMENT              AS segment,
+  o.ORDERPRIORITY           AS priority,
+  COUNT(*)                    AS num_orders,
+  AVG(o.TOTALPRICE)         AS avg_totalprice
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+WHERE o.ORDERSTATUS IN ('F', 'O')
+  AND c.ACCTBAL >= 3.0
+GROUP BY c.MKTSEGMENT, o.ORDERPRIORITY
+HAVING COUNT(*) >= 400.0
+   AND AVG(o.TOTALPRICE) >= 130000.0"
+primary,complex_08,complex,4,20261004,5,1,1.0,,,5,"SELECT
+  c.MKTSEGMENT              AS segment,
+  o.ORDERPRIORITY           AS priority,
+  COUNT(*)                    AS num_orders,
+  AVG(o.TOTALPRICE)         AS avg_totalprice
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+WHERE o.ORDERSTATUS IN ('F', 'O')
+  AND c.ACCTBAL >= 1.0
+GROUP BY c.MKTSEGMENT, o.ORDERPRIORITY
+HAVING COUNT(*) >= 500.0
+   AND AVG(o.TOTALPRICE) >= 120000.0",1,1.0,,,5,"SELECT
+  c.MKTSEGMENT              AS segment,
+  o.ORDERPRIORITY           AS priority,
+  COUNT(*)                    AS num_orders,
+  AVG(o.TOTALPRICE)         AS avg_totalprice
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+WHERE o.ORDERSTATUS IN ('F', 'O')
+  AND c.ACCTBAL >= 1.0
+GROUP BY c.MKTSEGMENT, o.ORDERPRIORITY
+HAVING COUNT(*) >= 500.0
+   AND AVG(o.TOTALPRICE) >= 120000.0",1,1.0,,,5,"SELECT
+  c.MKTSEGMENT              AS segment,
+  o.ORDERPRIORITY           AS priority,
+  COUNT(*)                    AS num_orders,
+  AVG(o.TOTALPRICE)         AS avg_totalprice
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+WHERE o.ORDERSTATUS IN ('F', 'O')
+  AND c.ACCTBAL >= 1.0
+GROUP BY c.MKTSEGMENT, o.ORDERPRIORITY
+HAVING COUNT(*) >= 500.0
+   AND AVG(o.TOTALPRICE) >= 120000.0",1,1.0,,,5,"SELECT
+  c.MKTSEGMENT              AS segment,
+  o.ORDERPRIORITY           AS priority,
+  COUNT(*)                    AS num_orders,
+  AVG(o.TOTALPRICE)         AS avg_totalprice
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+WHERE o.ORDERSTATUS IN ('F', 'O')
+  AND c.ACCTBAL >= 1.0
+GROUP BY c.MKTSEGMENT, o.ORDERPRIORITY
+HAVING COUNT(*) >= 500.0
+   AND AVG(o.TOTALPRICE) >= 120000.0",1,0.9333333333333333,,,89,"SELECT
+  c.MKTSEGMENT              AS segment,
+  o.ORDERPRIORITY           AS priority,
+  COUNT(*)                    AS num_orders,
+  AVG(o.TOTALPRICE)         AS avg_totalprice
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+WHERE o.ORDERSTATUS IN ('F', 'O')
+  AND c.ACCTBAL >= 3.0
+GROUP BY c.MKTSEGMENT, o.ORDERPRIORITY
+HAVING COUNT(*) >= 400.0
+   AND AVG(o.TOTALPRICE) >= 100000.0"
+primary,complex_08,complex,5,20261005,6,0,,,,2,"SELECT
+  c.MKTSEGMENT              AS segment,
+  o.ORDERPRIORITY           AS priority,
+  COUNT(*)                    AS num_orders,
+  AVG(o.TOTALPRICE)         AS avg_totalprice
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+WHERE o.ORDERSTATUS IN ('O')
+  AND c.ACCTBAL >= 4.0
+GROUP BY c.MKTSEGMENT, o.ORDERPRIORITY
+HAVING COUNT(*) >= 0.0
+   AND AVG(o.TOTALPRICE) >= 110000.0",1,1.2666666666666666,,,6,"SELECT
+  c.MKTSEGMENT              AS segment,
+  o.ORDERPRIORITY           AS priority,
+  COUNT(*)                    AS num_orders,
+  AVG(o.TOTALPRICE)         AS avg_totalprice
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+WHERE o.ORDERSTATUS IN ('F', 'O')
+  AND c.ACCTBAL >= 2.0
+GROUP BY c.MKTSEGMENT, o.ORDERPRIORITY
+HAVING COUNT(*) >= 200.0
+   AND AVG(o.TOTALPRICE) >= 140000.0",1,1.1333333333333333,,,20,"SELECT
+  c.MKTSEGMENT              AS segment,
+  o.ORDERPRIORITY           AS priority,
+  COUNT(*)                    AS num_orders,
+  AVG(o.TOTALPRICE)         AS avg_totalprice
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+WHERE o.ORDERSTATUS IN ('F', 'O')
+  AND c.ACCTBAL >= 4.0
+GROUP BY c.MKTSEGMENT, o.ORDERPRIORITY
+HAVING COUNT(*) >= 200.0
+   AND AVG(o.TOTALPRICE) >= 100000.0",1,0.9333333333333333,,,42,"SELECT
+  c.MKTSEGMENT              AS segment,
+  o.ORDERPRIORITY           AS priority,
+  COUNT(*)                    AS num_orders,
+  AVG(o.TOTALPRICE)         AS avg_totalprice
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+WHERE o.ORDERSTATUS IN ('F', 'O')
+  AND c.ACCTBAL >= 6.0
+GROUP BY c.MKTSEGMENT, o.ORDERPRIORITY
+HAVING COUNT(*) >= 200.0
+   AND AVG(o.TOTALPRICE) >= 130000.0",1,0.8,,,56,"SELECT
+  c.MKTSEGMENT              AS segment,
+  o.ORDERPRIORITY           AS priority,
+  COUNT(*)                    AS num_orders,
+  AVG(o.TOTALPRICE)         AS avg_totalprice
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+WHERE o.ORDERSTATUS IN ('F', 'O')
+  AND c.ACCTBAL >= 6.0
+GROUP BY c.MKTSEGMENT, o.ORDERPRIORITY
+HAVING COUNT(*) >= 300.0
+   AND AVG(o.TOTALPRICE) >= 120000.0"
+primary,diversity_01,diversity,1,20261001,10,0,,,,3,"SELECT * FROM df
+WHERE ""income"" >= 110.0 AND ""num_children"" >= 2.0 AND ""county"" IN ('county2', 'county3')",1,0.3111111111111111,,,10,"SELECT * FROM df
+WHERE ""income"" >= 80.0 AND ""num_children"" >= 4.0 AND ""county"" IN ('county2', 'county3')",1,0.2888888888888889,,,20,"SELECT * FROM df
+WHERE ""income"" >= 160.0 AND ""num_children"" >= 3.0 AND ""county"" IN ('county1', 'county2')",1,0.06666666666666667,,,29,"SELECT * FROM df
+WHERE ""income"" >= 160.0 AND ""num_children"" >= 3.0 AND ""county"" IN ('county2', 'county3')",1,0.06666666666666667,,,29,"SELECT * FROM df
+WHERE ""income"" >= 160.0 AND ""num_children"" >= 3.0 AND ""county"" IN ('county2', 'county3')"
+primary,diversity_01,diversity,2,20261002,3,1,0.27222222222222225,,,3,"SELECT * FROM df
+WHERE ""income"" >= 170.0 AND ""num_children"" >= 3.0 AND ""county"" IN ('county1', 'county3')",1,0.27222222222222225,,,3,"SELECT * FROM df
+WHERE ""income"" >= 170.0 AND ""num_children"" >= 3.0 AND ""county"" IN ('county1', 'county3')",1,0.27222222222222225,,,3,"SELECT * FROM df
+WHERE ""income"" >= 170.0 AND ""num_children"" >= 3.0 AND ""county"" IN ('county1', 'county3')",1,0.27222222222222225,,,3,"SELECT * FROM df
+WHERE ""income"" >= 170.0 AND ""num_children"" >= 3.0 AND ""county"" IN ('county1', 'county3')",1,0.09999999999999999,,,52,"SELECT * FROM df
+WHERE ""income"" >= 140.0 AND ""num_children"" >= 3.0 AND ""county"" IN ('county2', 'county3')"
+primary,diversity_01,diversity,3,20261003,3,1,0.46666666666666673,,,3,"SELECT * FROM df
+WHERE ""income"" >= 120.0 AND ""num_children"" >= 4.0 AND ""county"" IN ('county1', 'county2')",1,0.46666666666666673,,,3,"SELECT * FROM df
+WHERE ""income"" >= 120.0 AND ""num_children"" >= 4.0 AND ""county"" IN ('county1', 'county2')",1,0.46666666666666673,,,3,"SELECT * FROM df
+WHERE ""income"" >= 120.0 AND ""num_children"" >= 4.0 AND ""county"" IN ('county1', 'county2')",1,0.46666666666666673,,,3,"SELECT * FROM df
+WHERE ""income"" >= 120.0 AND ""num_children"" >= 4.0 AND ""county"" IN ('county1', 'county2')",1,0.19999999999999998,,,82,"SELECT * FROM df
+WHERE ""income"" >= 220.0 AND ""num_children"" >= 3.0 AND ""county"" IN ('county1', 'county2', 'county3', 'county4')"
+primary,diversity_01,diversity,4,20261004,15,0,,,,4,"SELECT * FROM df
+WHERE ""income"" >= 260.0 AND ""num_children"" >= 1.0 AND ""county"" IN ('county1', 'county2', 'county3', 'county4')",0,,,,7,"SELECT * FROM df
+WHERE ""income"" >= 230.0 AND ""num_children"" >= 2.0 AND ""county"" IN ('county1', 'county3', 'county4')",1,0.39444444444444443,,,15,"SELECT * FROM df
+WHERE ""income"" >= 130.0 AND ""num_children"" >= 2.0 AND ""county"" IN ('county2')",1,0.15,,,41,"SELECT * FROM df
+WHERE ""income"" >= 110.0 AND ""num_children"" >= 3.0 AND ""county"" IN ('county2', 'county3')",1,0.15,,,41,"SELECT * FROM df
+WHERE ""income"" >= 110.0 AND ""num_children"" >= 3.0 AND ""county"" IN ('county2', 'county3')"
+primary,diversity_01,diversity,5,20261005,14,0,,,,5,"SELECT * FROM df
+WHERE ""income"" >= 120.0 AND ""num_children"" >= 2.0 AND ""county"" IN ('county3')",0,,,,10,"SELECT * FROM df
+WHERE ""income"" >= 210.0 AND ""num_children"" >= 1.0 AND ""county"" IN ('county1', 'county3')",1,0.27222222222222225,,,14,"SELECT * FROM df
+WHERE ""income"" >= 170.0 AND ""num_children"" >= 3.0 AND ""county"" IN ('county3', 'county4')",1,0.19444444444444445,,,50,"SELECT * FROM df
+WHERE ""income"" >= 150.0 AND ""num_children"" >= 3.0 AND ""county"" IN ('county2', 'county3', 'county4')",1,0.19444444444444445,,,50,"SELECT * FROM df
+WHERE ""income"" >= 150.0 AND ""num_children"" >= 3.0 AND ""county"" IN ('county2', 'county3', 'county4')"
+primary,diversity_02,diversity,1,20261001,2,1,0.6522222222222221,0,0.5411111111111111,2,"SELECT * FROM df
+WHERE ""income"" <= 260.0 AND ""complications"" >= 9.0 AND ""num_children"" >= 1.0",1,0.6522222222222221,0,0.5411111111111111,2,"SELECT * FROM df
+WHERE ""income"" <= 260.0 AND ""complications"" >= 9.0 AND ""num_children"" >= 1.0",1,0.6222222222222222,0,0.5111111111111111,25,"SELECT * FROM df
+WHERE ""income"" <= 300.0 AND ""complications"" >= 0.0 AND ""num_children"" >= 5.0",1,0.22999999999999998,0,0.11888888888888888,32,"SELECT * FROM df
+WHERE ""income"" <= 140.0 AND ""complications"" >= 3.0 AND ""num_children"" >= 3.0",1,0.22999999999999998,0,0.11888888888888888,32,"SELECT * FROM df
+WHERE ""income"" <= 140.0 AND ""complications"" >= 3.0 AND ""num_children"" >= 3.0"
+primary,diversity_02,diversity,2,20261002,6,0,,0,,1,"SELECT * FROM df
+WHERE ""income"" <= 220.0 AND ""complications"" >= 2.0 AND ""num_children"" >= 4.0",1,0.9933333333333333,0,0.8822222222222222,6,"SELECT * FROM df
+WHERE ""income"" <= 370.0 AND ""complications"" >= 10.0 AND ""num_children"" >= 0.0",1,0.20666666666666667,0,0.09555555555555556,23,"SELECT * FROM df
+WHERE ""income"" <= 220.0 AND ""complications"" >= 6.0 AND ""num_children"" >= 3.0",1,0.1911111111111111,0,0.07999999999999999,30,"SELECT * FROM df
+WHERE ""income"" <= 190.0 AND ""complications"" >= 4.0 AND ""num_children"" >= 4.0",1,0.1911111111111111,0,0.07999999999999999,30,"SELECT * FROM df
+WHERE ""income"" <= 190.0 AND ""complications"" >= 4.0 AND ""num_children"" >= 4.0"
+primary,diversity_02,diversity,3,20261003,28,0,,0,,2,"SELECT * FROM df
+WHERE ""income"" <= 380.0 AND ""complications"" >= 4.0 AND ""num_children"" >= 4.0",0,,0,,2,"SELECT * FROM df
+WHERE ""income"" <= 380.0 AND ""complications"" >= 4.0 AND ""num_children"" >= 4.0",0,,0,,19,"SELECT * FROM df
+WHERE ""income"" <= 220.0 AND ""complications"" >= 1.0 AND ""num_children"" >= 5.0",1,0.23444444444444446,0,0.12333333333333335,41,"SELECT * FROM df
+WHERE ""income"" <= 220.0 AND ""complications"" >= 5.0 AND ""num_children"" >= 4.0",1,0.13333333333333333,0,0.022222222222222227,55,"SELECT * FROM df
+WHERE ""income"" <= 150.0 AND ""complications"" >= 4.0 AND ""num_children"" >= 3.0"
+primary,diversity_02,diversity,4,20261004,2,1,0.42444444444444446,0,0.31333333333333335,3,"SELECT * FROM df
+WHERE ""income"" <= 360.0 AND ""complications"" >= 6.0 AND ""num_children"" >= 4.0",1,0.42444444444444446,0,0.31333333333333335,3,"SELECT * FROM df
+WHERE ""income"" <= 360.0 AND ""complications"" >= 6.0 AND ""num_children"" >= 4.0",1,0.42444444444444446,0,0.31333333333333335,3,"SELECT * FROM df
+WHERE ""income"" <= 360.0 AND ""complications"" >= 6.0 AND ""num_children"" >= 4.0",1,0.42444444444444446,0,0.31333333333333335,3,"SELECT * FROM df
+WHERE ""income"" <= 360.0 AND ""complications"" >= 6.0 AND ""num_children"" >= 4.0",1,0.1911111111111111,0,0.07999999999999999,93,"SELECT * FROM df
+WHERE ""income"" <= 190.0 AND ""complications"" >= 4.0 AND ""num_children"" >= 4.0"
+primary,diversity_02,diversity,5,20261005,3,1,0.12444444444444443,0,0.013333333333333322,3,"SELECT * FROM df
+WHERE ""income"" <= 240.0 AND ""complications"" >= 4.0 AND ""num_children"" >= 4.0",1,0.12444444444444443,0,0.013333333333333322,3,"SELECT * FROM df
+WHERE ""income"" <= 240.0 AND ""complications"" >= 4.0 AND ""num_children"" >= 4.0",1,0.12444444444444443,0,0.013333333333333322,3,"SELECT * FROM df
+WHERE ""income"" <= 240.0 AND ""complications"" >= 4.0 AND ""num_children"" >= 4.0",1,0.12444444444444443,0,0.013333333333333322,3,"SELECT * FROM df
+WHERE ""income"" <= 240.0 AND ""complications"" >= 4.0 AND ""num_children"" >= 4.0",1,0.12444444444444443,0,0.013333333333333322,3,"SELECT * FROM df
+WHERE ""income"" <= 240.0 AND ""complications"" >= 4.0 AND ""num_children"" >= 4.0"
+primary,diversity_03,diversity,1,20261001,,0,,,,4,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 44.0 AND ""education_num"" >= 7.0 
+AND ""workclass"" IN ('Federal_gov', 'Local_gov', 'State_gov', 'Without_pay')",0,,,,4,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 44.0 AND ""education_num"" >= 7.0 
+AND ""workclass"" IN ('Federal_gov', 'Local_gov', 'State_gov', 'Without_pay')",0,,,,4,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 44.0 AND ""education_num"" >= 7.0 
+AND ""workclass"" IN ('Federal_gov', 'Local_gov', 'State_gov', 'Without_pay')",0,,,,4,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 44.0 AND ""education_num"" >= 7.0 
+AND ""workclass"" IN ('Federal_gov', 'Local_gov', 'State_gov', 'Without_pay')",0,,,,53,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 22.0 AND ""education_num"" >= 14.0 
+AND ""workclass"" IN ('?', 'Federal_gov', 'Local_gov')"
+primary,diversity_03,diversity,2,20261002,,0,,,,0,"
+SELECT * FROM df
+WHERE ""hours_per_week"" >= 40.0 AND ""education_num"" >= 10.0 
+AND ""workclass"" IN ('Local_gov');
+",0,,,,0,"
+SELECT * FROM df
+WHERE ""hours_per_week"" >= 40.0 AND ""education_num"" >= 10.0 
+AND ""workclass"" IN ('Local_gov');
+",0,,,,21,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 50.0 AND ""education_num"" >= 14.0 
+AND ""workclass"" IN ('Federal_gov', 'Local_gov', 'Private', 'Self_emp_inc', 'State_gov', 'Without_pay')",0,,,,21,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 50.0 AND ""education_num"" >= 14.0 
+AND ""workclass"" IN ('Federal_gov', 'Local_gov', 'Private', 'Self_emp_inc', 'State_gov', 'Without_pay')",0,,,,96,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 12.0 AND ""education_num"" >= 14.0 
+AND ""workclass"" IN ('Local_gov', 'Self_emp_not_inc')"
+primary,diversity_03,diversity,3,20261003,,0,,,,0,"
+SELECT * FROM df
+WHERE ""hours_per_week"" >= 40.0 AND ""education_num"" >= 10.0 
+AND ""workclass"" IN ('Local_gov');
+",0,,,,0,"
+SELECT * FROM df
+WHERE ""hours_per_week"" >= 40.0 AND ""education_num"" >= 10.0 
+AND ""workclass"" IN ('Local_gov');
+",0,,,,0,"
+SELECT * FROM df
+WHERE ""hours_per_week"" >= 40.0 AND ""education_num"" >= 10.0 
+AND ""workclass"" IN ('Local_gov');
+",0,,,,42,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 46.0 AND ""education_num"" >= 11.0 
+AND ""workclass"" IN ('?', 'Federal_gov', 'Local_gov', 'Never_worked', 'Self_emp_not_inc', 'State_gov')",0,,,,42,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 46.0 AND ""education_num"" >= 11.0 
+AND ""workclass"" IN ('?', 'Federal_gov', 'Local_gov', 'Never_worked', 'Self_emp_not_inc', 'State_gov')"
+primary,diversity_03,diversity,4,20261004,,0,,,,0,"
+SELECT * FROM df
+WHERE ""hours_per_week"" >= 40.0 AND ""education_num"" >= 10.0 
+AND ""workclass"" IN ('Local_gov');
+",0,,,,0,"
+SELECT * FROM df
+WHERE ""hours_per_week"" >= 40.0 AND ""education_num"" >= 10.0 
+AND ""workclass"" IN ('Local_gov');
+",0,,,,0,"
+SELECT * FROM df
+WHERE ""hours_per_week"" >= 40.0 AND ""education_num"" >= 10.0 
+AND ""workclass"" IN ('Local_gov');
+",0,,,,37,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 31.0 AND ""education_num"" >= 4.0 
+AND ""workclass"" IN ('Federal_gov', 'Never_worked', 'Without_pay')",0,,,,37,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 31.0 AND ""education_num"" >= 4.0 
+AND ""workclass"" IN ('Federal_gov', 'Never_worked', 'Without_pay')"
+primary,diversity_03,diversity,5,20261005,,0,,,,0,"
+SELECT * FROM df
+WHERE ""hours_per_week"" >= 40.0 AND ""education_num"" >= 10.0 
+AND ""workclass"" IN ('Local_gov');
+",0,,,,9,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 34.0 AND ""education_num"" >= 3.0 
+AND ""workclass"" IN ('Federal_gov', 'Never_worked')",0,,,,9,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 34.0 AND ""education_num"" >= 3.0 
+AND ""workclass"" IN ('Federal_gov', 'Never_worked')",0,,,,9,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 34.0 AND ""education_num"" >= 3.0 
+AND ""workclass"" IN ('Federal_gov', 'Never_worked')",0,,,,9,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 34.0 AND ""education_num"" >= 3.0 
+AND ""workclass"" IN ('Federal_gov', 'Never_worked')"
+primary,diversity_04,diversity,1,20261001,93,0,,,,2,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 16.0 AND ""education_num"" >= 5.0 
+AND ""workclass"" IN ('?', 'Self_emp_not_inc', 'State_gov', 'Without_pay')",0,,,,2,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 16.0 AND ""education_num"" >= 5.0 
+AND ""workclass"" IN ('?', 'Self_emp_not_inc', 'State_gov', 'Without_pay')",0,,,,15,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 13.0 AND ""education_num"" >= 12.0 
+AND ""workclass"" IN ('?', 'Federal_gov', 'Local_gov', 'Never_worked', 'Self_emp_not_inc', 'State_gov')",0,,,,15,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 13.0 AND ""education_num"" >= 12.0 
+AND ""workclass"" IN ('?', 'Federal_gov', 'Local_gov', 'Never_worked', 'Self_emp_not_inc', 'State_gov')",1,0.5722222222222222,,,93,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 20.0 AND ""education_num"" >= 1.0 
+AND ""workclass"" IN ('Federal_gov', 'Local_gov', 'Never_worked', 'Without_pay')"
+primary,diversity_04,diversity,2,20261002,,0,,,,0,"
+SELECT * FROM df
+WHERE ""hours_per_week"" >= 25.0 AND ""education_num"" >= 12.0 
+AND ""workclass"" IN ('Local_gov','State_gov','Federal_gov');
+",0,,,,0,"
+SELECT * FROM df
+WHERE ""hours_per_week"" >= 25.0 AND ""education_num"" >= 12.0 
+AND ""workclass"" IN ('Local_gov','State_gov','Federal_gov');
+",0,,,,17,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 40.0 AND ""education_num"" >= 6.0 
+AND ""workclass"" IN ('Federal_gov', 'Self_emp_not_inc', 'State_gov', 'Without_pay')",0,,,,17,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 40.0 AND ""education_num"" >= 6.0 
+AND ""workclass"" IN ('Federal_gov', 'Self_emp_not_inc', 'State_gov', 'Without_pay')",0,,,,83,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 40.0 AND ""education_num"" >= 5.0 
+AND ""workclass"" IN ('Federal_gov', 'Local_gov', 'Never_worked', 'Self_emp_inc')"
+primary,diversity_04,diversity,3,20261003,,0,,,,0,"
+SELECT * FROM df
+WHERE ""hours_per_week"" >= 25.0 AND ""education_num"" >= 12.0 
+AND ""workclass"" IN ('Local_gov','State_gov','Federal_gov');
+",0,,,,0,"
+SELECT * FROM df
+WHERE ""hours_per_week"" >= 25.0 AND ""education_num"" >= 12.0 
+AND ""workclass"" IN ('Local_gov','State_gov','Federal_gov');
+",0,,,,14,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 34.0 AND ""education_num"" >= 3.0 
+AND ""workclass"" IN ('?', 'Local_gov', 'Self_emp_inc', 'Without_pay')",0,,,,35,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 36.0 AND ""education_num"" >= 1.0 
+AND ""workclass"" IN ('?', 'Federal_gov', 'Self_emp_inc', 'State_gov', 'Without_pay')",0,,,,71,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 37.0 AND ""education_num"" >= 9.0 
+AND ""workclass"" IN ('Federal_gov', 'Local_gov', 'State_gov', 'Without_pay')"
+primary,diversity_04,diversity,4,20261004,66,0,,,,1,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 7.0 AND ""education_num"" >= 10.0 
+AND ""workclass"" IN ('Federal_gov', 'Local_gov', 'Self_emp_inc', 'Self_emp_not_inc')",0,,,,1,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 7.0 AND ""education_num"" >= 10.0 
+AND ""workclass"" IN ('Federal_gov', 'Local_gov', 'Self_emp_inc', 'Self_emp_not_inc')",0,,,,18,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 24.0 AND ""education_num"" >= 5.0 
+AND ""workclass"" IN ('?', 'Federal_gov', 'Local_gov', 'Never_worked', 'Without_pay')",0,,,,36,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 27.0 AND ""education_num"" >= 8.0 
+AND ""workclass"" IN ('?', 'Local_gov', 'Never_worked', 'State_gov')",1,0.4955555555555555,,,66,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 17.0 AND ""education_num"" >= 4.0 
+AND ""workclass"" IN ('Local_gov', 'Never_worked', 'State_gov')"
+primary,diversity_04,diversity,5,20261005,55,0,,,,2,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 13.0 AND ""education_num"" >= 1.0 
+AND ""workclass"" IN ('Federal_gov', 'Local_gov', 'Self_emp_inc', 'State_gov', 'Without_pay')",0,,,,6,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 20.0 AND ""education_num"" >= 2.0 
+AND ""workclass"" IN ('Local_gov', 'Self_emp_inc', 'Without_pay')",0,,,,6,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 20.0 AND ""education_num"" >= 2.0 
+AND ""workclass"" IN ('Local_gov', 'Self_emp_inc', 'Without_pay')",0,,,,48,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 2.0 AND ""education_num"" >= 6.0 
+AND ""workclass"" IN ('?', 'Never_worked', 'State_gov')",1,0.4911111111111111,,,55,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 24.0 AND ""education_num"" >= 2.0 
+AND ""workclass"" IN ('Local_gov', 'Never_worked', 'State_gov', 'Without_pay')"
+primary,diversity_05,diversity,1,20261001,90,0,,,,0,"
+SELECT * FROM df
+WHERE ""age"" >= 40.0 AND ""decile_score"" >= 5.0 AND ""c_charge_degree"" IN ('O','M');
+",0,,,,9,"SELECT * FROM df
+WHERE ""age"" >= 33.0 AND ""decile_score"" >= 1.0 AND ""c_charge_degree"" IN ('O')",0,,,,11,"SELECT * FROM df
+WHERE ""age"" >= 39.0 AND ""decile_score"" >= 6.0 AND ""c_charge_degree"" IN ('F', 'O')",0,,,,11,"SELECT * FROM df
+WHERE ""age"" >= 39.0 AND ""decile_score"" >= 6.0 AND ""c_charge_degree"" IN ('F', 'O')",1,0.525,,,90,"SELECT * FROM df
+WHERE ""age"" >= 21.0 AND ""decile_score"" >= 2.0 AND ""c_charge_degree"" IN ('O')"
+primary,diversity_05,diversity,2,20261002,46,0,,,,3,"SELECT * FROM df
+WHERE ""age"" >= 45.0 AND ""decile_score"" >= 6.0 AND ""c_charge_degree"" IN ('F', 'M')",0,,,,9,"SELECT * FROM df
+WHERE ""age"" >= 24.0 AND ""decile_score"" >= 1.0 AND ""c_charge_degree"" IN ('O')",0,,,,9,"SELECT * FROM df
+WHERE ""age"" >= 24.0 AND ""decile_score"" >= 1.0 AND ""c_charge_degree"" IN ('O')",1,0.21666666666666667,,,46,"SELECT * FROM df
+WHERE ""age"" >= 42.0 AND ""decile_score"" >= 2.0 AND ""c_charge_degree"" IN ('M', 'O')",1,0.21666666666666667,,,46,"SELECT * FROM df
+WHERE ""age"" >= 42.0 AND ""decile_score"" >= 2.0 AND ""c_charge_degree"" IN ('M', 'O')"
+primary,diversity_05,diversity,3,20261003,,0,,,,0,"
+SELECT * FROM df
+WHERE ""age"" >= 40.0 AND ""decile_score"" >= 5.0 AND ""c_charge_degree"" IN ('O','M');
+",0,,,,6,"SELECT * FROM df
+WHERE ""age"" >= 41.0 AND ""decile_score"" >= 4.0 AND ""c_charge_degree"" IN ('F', 'O')",0,,,,13,"SELECT * FROM df
+WHERE ""age"" >= 37.0 AND ""decile_score"" >= 7.0 AND ""c_charge_degree"" IN ('F')",0,,,,38,"SELECT * FROM df
+WHERE ""age"" >= 32.0 AND ""decile_score"" >= -1.0 AND ""c_charge_degree"" IN ('O')",0,,,,38,"SELECT * FROM df
+WHERE ""age"" >= 32.0 AND ""decile_score"" >= -1.0 AND ""c_charge_degree"" IN ('O')"
+primary,diversity_05,diversity,4,20261004,34,0,,,,1,"SELECT * FROM df
+WHERE ""age"" >= 21.0 AND ""decile_score"" >= 3.0 AND ""c_charge_degree"" IN ('O')",0,,,,1,"SELECT * FROM df
+WHERE ""age"" >= 21.0 AND ""decile_score"" >= 3.0 AND ""c_charge_degree"" IN ('O')",0,,,,22,"SELECT * FROM df
+WHERE ""age"" >= 33.0 AND ""decile_score"" >= 5.0 AND ""c_charge_degree"" IN ('M', 'O')",1,0.6666666666666666,,,34,"SELECT * FROM df
+WHERE ""age"" >= 28.0 AND ""decile_score"" >= -1.0 AND ""c_charge_degree"" IN ('O')",1,0.3416666666666666,,,91,"SELECT * FROM df
+WHERE ""age"" >= 27.0 AND ""decile_score"" >= 6.0 AND ""c_charge_degree"" IN ('M')"
+primary,diversity_05,diversity,5,20261005,92,0,,,,0,"
+SELECT * FROM df
+WHERE ""age"" >= 40.0 AND ""decile_score"" >= 5.0 AND ""c_charge_degree"" IN ('O','M');
+",0,,,,6,"SELECT * FROM df
+WHERE ""age"" >= 33.0 AND ""decile_score"" >= 3.0 AND ""c_charge_degree"" IN ('M')",0,,,,14,"SELECT * FROM df
+WHERE ""age"" >= 51.0 AND ""decile_score"" >= 0.0 AND ""c_charge_degree"" IN ('M')",0,,,,14,"SELECT * FROM df
+WHERE ""age"" >= 51.0 AND ""decile_score"" >= 0.0 AND ""c_charge_degree"" IN ('M')",1,0.5083333333333333,,,92,"SELECT * FROM df
+WHERE ""age"" >= 23.0 AND ""decile_score"" >= 2.0 AND ""c_charge_degree"" IN ('O')"
+primary,diversity_06,diversity,1,20261001,13,0,,,,5,"SELECT * FROM df
+WHERE ""age"" >= 49.0 AND ""decile_score"" >= 2.0 AND ""c_charge_degree"" IN ('M', 'O')",0,,,,7,"SELECT * FROM df
+WHERE ""age"" >= 49.0 AND ""decile_score"" >= 4.0 AND ""c_charge_degree"" IN ('F', 'M', 'O')",1,0.7236842105263158,,,13,"SELECT * FROM df
+WHERE ""age"" >= 54.0 AND ""decile_score"" >= -1.0 AND ""c_charge_degree"" IN ('M', 'O')",1,0.47368421052631576,,,42,"SELECT * FROM df
+WHERE ""age"" >= 54.0 AND ""decile_score"" >= 0.0 AND ""c_charge_degree"" IN ('M')",1,0.40204678362573104,,,59,"SELECT * FROM df
+WHERE ""age"" >= 49.0 AND ""decile_score"" >= 3.0 AND ""c_charge_degree"" IN ('F', 'M', 'O')"
+primary,diversity_06,diversity,2,20261002,63,0,,,,0,"
+SELECT * FROM df
+WHERE ""age"" >= 38.0 AND ""decile_score"" >= 4.0 AND ""c_charge_degree"" IN ('M');
+",0,,,,8,"SELECT * FROM df
+WHERE ""age"" >= 32.0 AND ""decile_score"" >= 6.0 AND ""c_charge_degree"" IN ('F')",0,,,,11,"SELECT * FROM df
+WHERE ""age"" >= 47.0 AND ""decile_score"" >= 4.0 AND ""c_charge_degree"" IN ('F')",0,,,,29,"SELECT * FROM df
+WHERE ""age"" >= 40.0 AND ""decile_score"" >= 6.0 AND ""c_charge_degree"" IN ('F', 'M')",1,0.2923976608187135,,,73,"SELECT * FROM df
+WHERE ""age"" >= 46.0 AND ""decile_score"" >= 4.0 AND ""c_charge_degree"" IN ('F', 'M', 'O')"
+primary,diversity_06,diversity,3,20261003,58,0,,,,0,"
+SELECT * FROM df
+WHERE ""age"" >= 38.0 AND ""decile_score"" >= 4.0 AND ""c_charge_degree"" IN ('M');
+",0,,,,0,"
+SELECT * FROM df
+WHERE ""age"" >= 38.0 AND ""decile_score"" >= 4.0 AND ""c_charge_degree"" IN ('M');
+",0,,,,23,"SELECT * FROM df
+WHERE ""age"" >= 37.0 AND ""decile_score"" >= 5.0 AND ""c_charge_degree"" IN ('F', 'O')",0,,,,26,"SELECT * FROM df
+WHERE ""age"" >= 56.0 AND ""decile_score"" >= -1.0 AND ""c_charge_degree"" IN ('F', 'M', 'O')",1,0.5116959064327485,,,95,"SELECT * FROM df
+WHERE ""age"" >= 52.0 AND ""decile_score"" >= 2.0 AND ""c_charge_degree"" IN ('F', 'M', 'O')"
+primary,diversity_06,diversity,4,20261004,3,1,0.44298245614035087,,,3,"SELECT * FROM df
+WHERE ""age"" >= 41.0 AND ""decile_score"" >= 5.0 AND ""c_charge_degree"" IN ('F')",1,0.44298245614035087,,,3,"SELECT * FROM df
+WHERE ""age"" >= 41.0 AND ""decile_score"" >= 5.0 AND ""c_charge_degree"" IN ('F')",1,0.44298245614035087,,,3,"SELECT * FROM df
+WHERE ""age"" >= 41.0 AND ""decile_score"" >= 5.0 AND ""c_charge_degree"" IN ('F')",1,0.44298245614035087,,,3,"SELECT * FROM df
+WHERE ""age"" >= 41.0 AND ""decile_score"" >= 5.0 AND ""c_charge_degree"" IN ('F')",1,0.44298245614035087,,,3,"SELECT * FROM df
+WHERE ""age"" >= 41.0 AND ""decile_score"" >= 5.0 AND ""c_charge_degree"" IN ('F')"
+primary,diversity_06,diversity,5,20261005,43,0,,,,0,"
+SELECT * FROM df
+WHERE ""age"" >= 38.0 AND ""decile_score"" >= 4.0 AND ""c_charge_degree"" IN ('M');
+",0,,,,6,"SELECT * FROM df
+WHERE ""age"" >= 33.0 AND ""decile_score"" >= 3.0 AND ""c_charge_degree"" IN ('M', 'O')",0,,,,6,"SELECT * FROM df
+WHERE ""age"" >= 33.0 AND ""decile_score"" >= 3.0 AND ""c_charge_degree"" IN ('M', 'O')",1,0.456140350877193,,,43,"SELECT * FROM df
+WHERE ""age"" >= 52.0 AND ""decile_score"" >= 0.0 AND ""c_charge_degree"" IN ('M')",1,0.30994152046783624,,,81,"SELECT * FROM df
+WHERE ""age"" >= 48.0 AND ""decile_score"" >= 4.0 AND ""c_charge_degree"" IN ('F', 'M', 'O')"
+primary,diversity_07,diversity,1,20261001,5,1,0.3555555555555556,,,5,"SELECT * FROM df
+WHERE ""math_score"" >= 30.0 AND ""writing_score"" >= 60.0 
+AND ""parental_level_of_education"" IN ('masters_degree', 'some_college', 'some_high_school')",1,0.3555555555555556,,,5,"SELECT * FROM df
+WHERE ""math_score"" >= 30.0 AND ""writing_score"" >= 60.0 
+AND ""parental_level_of_education"" IN ('masters_degree', 'some_college', 'some_high_school')",1,0.3555555555555556,,,5,"SELECT * FROM df
+WHERE ""math_score"" >= 30.0 AND ""writing_score"" >= 60.0 
+AND ""parental_level_of_education"" IN ('masters_degree', 'some_college', 'some_high_school')",1,0.3555555555555556,,,5,"SELECT * FROM df
+WHERE ""math_score"" >= 30.0 AND ""writing_score"" >= 60.0 
+AND ""parental_level_of_education"" IN ('masters_degree', 'some_college', 'some_high_school')",1,0.3555555555555556,,,5,"SELECT * FROM df
+WHERE ""math_score"" >= 30.0 AND ""writing_score"" >= 60.0 
+AND ""parental_level_of_education"" IN ('masters_degree', 'some_college', 'some_high_school')"
+primary,diversity_07,diversity,2,20261002,56,0,,,,4,"SELECT * FROM df
+WHERE ""math_score"" >= 45.0 AND ""writing_score"" >= 70.0 
+AND ""parental_level_of_education"" IN ('associates_degree', 'masters_degree', 'some_college')",0,,,,10,"SELECT * FROM df
+WHERE ""math_score"" >= 50.0 AND ""writing_score"" >= 65.0 
+AND ""parental_level_of_education"" IN ('associates_degree', 'bachelors_degree', 'high_school', 'some_high_school')",0,,,,13,"SELECT * FROM df
+WHERE ""math_score"" >= 10.0 AND ""writing_score"" >= 15.0 
+AND ""parental_level_of_education"" IN ('bachelors_degree', 'masters_degree', 'some_college')",0,,,,29,"SELECT * FROM df
+WHERE ""math_score"" >= 35.0 AND ""writing_score"" >= 30.0 
+AND ""parental_level_of_education"" IN ('associates_degree', 'some_high_school')",1,0.4222222222222223,,,56,"SELECT * FROM df
+WHERE ""math_score"" >= 45.0 AND ""writing_score"" >= 30.0 
+AND ""parental_level_of_education"" IN ('bachelors_degree', 'masters_degree', 'some_college')"
+primary,diversity_07,diversity,3,20261003,13,0,,,,3,"SELECT * FROM df
+WHERE ""math_score"" >= 5.0 AND ""writing_score"" >= 10.0 
+AND ""parental_level_of_education"" IN ('some_high_school')",0,,,,6,"SELECT * FROM df
+WHERE ""math_score"" >= 50.0 AND ""writing_score"" >= 60.0 
+AND ""parental_level_of_education"" IN ('associates_degree', 'bachelors_degree', 'high_school', 'masters_degree')",1,0.5722222222222223,,,13,"SELECT * FROM df
+WHERE ""math_score"" >= 35.0 AND ""writing_score"" >= 15.0 
+AND ""parental_level_of_education"" IN ('bachelors_degree', 'masters_degree', 'some_college')",1,0.5722222222222223,,,13,"SELECT * FROM df
+WHERE ""math_score"" >= 35.0 AND ""writing_score"" >= 15.0 
+AND ""parental_level_of_education"" IN ('bachelors_degree', 'masters_degree', 'some_college')",1,0.4222222222222222,,,58,"SELECT * FROM df
+WHERE ""math_score"" >= 45.0 AND ""writing_score"" >= 70.0 
+AND ""parental_level_of_education"" IN ('bachelors_degree', 'high_school', 'some_college', 'some_high_school')"
+primary,diversity_07,diversity,4,20261004,10,0,,,,1,"SELECT * FROM df
+WHERE ""math_score"" >= 5.0 AND ""writing_score"" >= 55.0 
+AND ""parental_level_of_education"" IN ('bachelors_degree', 'masters_degree', 'some_high_school')",1,0.6277777777777778,,,10,"SELECT * FROM df
+WHERE ""math_score"" >= 10.0 AND ""writing_score"" >= 65.0 
+AND ""parental_level_of_education"" IN ('associates_degree', 'bachelors_degree', 'some_high_school')",1,0.6277777777777778,,,10,"SELECT * FROM df
+WHERE ""math_score"" >= 10.0 AND ""writing_score"" >= 65.0 
+AND ""parental_level_of_education"" IN ('associates_degree', 'bachelors_degree', 'some_high_school')",1,0.6277777777777778,,,10,"SELECT * FROM df
+WHERE ""math_score"" >= 10.0 AND ""writing_score"" >= 65.0 
+AND ""parental_level_of_education"" IN ('associates_degree', 'bachelors_degree', 'some_high_school')",1,0.6277777777777778,,,10,"SELECT * FROM df
+WHERE ""math_score"" >= 10.0 AND ""writing_score"" >= 65.0 
+AND ""parental_level_of_education"" IN ('associates_degree', 'bachelors_degree', 'some_high_school')"
+primary,diversity_07,diversity,5,20261005,37,0,,,,3,"SELECT * FROM df
+WHERE ""math_score"" >= 15.0 AND ""writing_score"" >= 55.0 
+AND ""parental_level_of_education"" IN ('associates_degree', 'masters_degree', 'some_college')",0,,,,3,"SELECT * FROM df
+WHERE ""math_score"" >= 15.0 AND ""writing_score"" >= 55.0 
+AND ""parental_level_of_education"" IN ('associates_degree', 'masters_degree', 'some_college')",0,,,,3,"SELECT * FROM df
+WHERE ""math_score"" >= 15.0 AND ""writing_score"" >= 55.0 
+AND ""parental_level_of_education"" IN ('associates_degree', 'masters_degree', 'some_college')",1,0.6611111111111111,,,37,"SELECT * FROM df
+WHERE ""math_score"" >= 5.0 AND ""writing_score"" >= 65.0 
+AND ""parental_level_of_education"" IN ('associates_degree', 'high_school', 'some_college')",1,0.5222222222222223,,,86,"SELECT * FROM df
+WHERE ""math_score"" >= 30.0 AND ""writing_score"" >= 70.0 
+AND ""parental_level_of_education"" IN ('associates_degree', 'some_college', 'some_high_school')"
+primary,diversity_08,diversity,1,20261001,15,0,,0,,3,"SELECT * FROM df WHERE ""math_score"" >= 20.0 AND ""parental_level_of_education"" IN ('associates_degree', 'high_school')",0,,0,,3,"SELECT * FROM df WHERE ""math_score"" >= 20.0 AND ""parental_level_of_education"" IN ('associates_degree', 'high_school')",1,0.4416666666666667,0,0.1916666666666667,15,"SELECT * FROM df WHERE ""math_score"" >= 55.0 AND ""parental_level_of_education"" IN ('bachelors_degree', 'high_school', 'some_college', 'some_high_school')",1,0.4416666666666667,0,0.1916666666666667,15,"SELECT * FROM df WHERE ""math_score"" >= 55.0 AND ""parental_level_of_education"" IN ('bachelors_degree', 'high_school', 'some_college', 'some_high_school')",1,0.375,0,0.125,88,"SELECT * FROM df WHERE ""math_score"" >= 45.0 AND ""parental_level_of_education"" IN ('associates_degree', 'high_school', 'masters_degree', 'some_high_school')"
+primary,diversity_08,diversity,2,20261002,39,0,,0,,1,"SELECT * FROM df WHERE ""math_score"" >= 20.0 AND ""parental_level_of_education"" IN ('associates_degree', 'bachelors_degree', 'some_college')",0,,0,,6,"SELECT * FROM df WHERE ""math_score"" >= 0.0 AND ""parental_level_of_education"" IN ('high_school', 'some_college', 'some_high_school')",0,,0,,6,"SELECT * FROM df WHERE ""math_score"" >= 0.0 AND ""parental_level_of_education"" IN ('high_school', 'some_college', 'some_high_school')",1,0.33333333333333337,0,0.08333333333333337,40,"SELECT * FROM df WHERE ""math_score"" >= 40.0 AND ""parental_level_of_education"" IN ('associates_degree', 'bachelors_degree', 'high_school')",1,0.33333333333333337,0,0.08333333333333337,40,"SELECT * FROM df WHERE ""math_score"" >= 40.0 AND ""parental_level_of_education"" IN ('associates_degree', 'bachelors_degree', 'high_school')"
+primary,diversity_08,diversity,3,20261003,8,0,,0,,2,"SELECT * FROM df WHERE ""math_score"" >= 50.0 AND ""parental_level_of_education"" IN ('associates_degree', 'bachelors_degree', 'some_college', 'some_high_school')",1,0.3,0,0.04999999999999999,8,"SELECT * FROM df WHERE ""math_score"" >= 60.0 AND ""parental_level_of_education"" IN ('associates_degree', 'high_school', 'masters_degree', 'some_college', 'some_high_school')",1,0.3,0,0.04999999999999999,8,"SELECT * FROM df WHERE ""math_score"" >= 60.0 AND ""parental_level_of_education"" IN ('associates_degree', 'high_school', 'masters_degree', 'some_college', 'some_high_school')",1,0.3,0,0.04999999999999999,8,"SELECT * FROM df WHERE ""math_score"" >= 60.0 AND ""parental_level_of_education"" IN ('associates_degree', 'high_school', 'masters_degree', 'some_college', 'some_high_school')",1,0.3,0,0.04999999999999999,8,"SELECT * FROM df WHERE ""math_score"" >= 60.0 AND ""parental_level_of_education"" IN ('associates_degree', 'high_school', 'masters_degree', 'some_college', 'some_high_school')"
+primary,diversity_08,diversity,4,20261004,32,0,,0,,1,"SELECT * FROM df WHERE ""math_score"" >= 5.0 AND ""parental_level_of_education"" IN ('high_school', 'some_college')",0,,0,,6,"SELECT * FROM df WHERE ""math_score"" >= 30.0 AND ""parental_level_of_education"" IN ('high_school', 'masters_degree', 'some_college')",0,,0,,6,"SELECT * FROM df WHERE ""math_score"" >= 30.0 AND ""parental_level_of_education"" IN ('high_school', 'masters_degree', 'some_college')",1,0.375,0,0.125,32,"SELECT * FROM df WHERE ""math_score"" >= 45.0 AND ""parental_level_of_education"" IN ('associates_degree', 'high_school', 'masters_degree', 'some_high_school')",1,0.375,0,0.125,32,"SELECT * FROM df WHERE ""math_score"" >= 45.0 AND ""parental_level_of_education"" IN ('associates_degree', 'high_school', 'masters_degree', 'some_high_school')"
+primary,diversity_08,diversity,5,20261005,6,0,,0,,2,"SELECT * FROM df WHERE ""math_score"" >= 20.0 AND ""parental_level_of_education"" IN ('associates_degree', 'high_school', 'some_college')",1,0.4416666666666667,0,0.1916666666666667,6,"SELECT * FROM df WHERE ""math_score"" >= 55.0 AND ""parental_level_of_education"" IN ('associates_degree', 'bachelors_degree', 'some_college', 'some_high_school')",1,0.4416666666666667,0,0.1916666666666667,6,"SELECT * FROM df WHERE ""math_score"" >= 55.0 AND ""parental_level_of_education"" IN ('associates_degree', 'bachelors_degree', 'some_college', 'some_high_school')",1,0.375,0,0.125,31,"SELECT * FROM df WHERE ""math_score"" >= 45.0 AND ""parental_level_of_education"" IN ('associates_degree', 'high_school', 'masters_degree', 'some_high_school')",1,0.375,0,0.125,31,"SELECT * FROM df WHERE ""math_score"" >= 45.0 AND ""parental_level_of_education"" IN ('associates_degree', 'high_school', 'masters_degree', 'some_high_school')"
+primary,range_01,range,1,20261001,48,0,,,,0,"
+SELECT * FROM df
+WHERE ""ANNUAL"" > 50000 AND ""ANNUAL"" < 125000;
+",0,,,,9,"SELECT * FROM df
+WHERE ""ANNUAL"" > 1039.82 AND ""ANNUAL"" < 507785.06",0,,,,12,"SELECT * FROM df
+WHERE ""ANNUAL"" > 58837.82 AND ""ANNUAL"" < 61164.86",1,0.29144227503656106,,,48,"SELECT * FROM df
+WHERE ""ANNUAL"" > 35673.62 AND ""ANNUAL"" < 167999.9",1,0.28826043972875504,,,85,"SELECT * FROM df
+WHERE ""ANNUAL"" > 35673.62 AND ""ANNUAL"" < 156612.02"
+primary,range_01,range,2,20261002,7,0,,,,0,"
+SELECT * FROM df
+WHERE ""ANNUAL"" > 50000 AND ""ANNUAL"" < 125000;
+",1,0.3015311246694862,,,7,"SELECT * FROM df
+WHERE ""ANNUAL"" > 35673.62 AND ""ANNUAL"" < 507785.06",1,0.3015311246694862,,,7,"SELECT * FROM df
+WHERE ""ANNUAL"" > 35673.62 AND ""ANNUAL"" < 507785.06",1,0.28826043972875504,,,45,"SELECT * FROM df
+WHERE ""ANNUAL"" > 35673.62 AND ""ANNUAL"" < 156612.02",1,0.28826043972875504,,,45,"SELECT * FROM df
+WHERE ""ANNUAL"" > 35673.62 AND ""ANNUAL"" < 156612.02"
+primary,range_01,range,3,20261003,6,0,,,,0,"
+SELECT * FROM df
+WHERE ""ANNUAL"" > 50000 AND ""ANNUAL"" < 125000;
+",1,0.4642799247827778,,,6,"SELECT * FROM df
+WHERE ""ANNUAL"" > 44566.7 AND ""ANNUAL"" < 70387.22",1,0.32239657631954355,,,21,"SELECT * FROM df
+WHERE ""ANNUAL"" > 44566.7 AND ""ANNUAL"" < 87045.38",1,0.29144227503656106,,,41,"SELECT * FROM df
+WHERE ""ANNUAL"" > 35673.62 AND ""ANNUAL"" < 167999.9",1,0.29144227503656106,,,41,"SELECT * FROM df
+WHERE ""ANNUAL"" > 35673.62 AND ""ANNUAL"" < 167999.9"
+primary,range_01,range,4,20261004,52,0,,,,2,"SELECT * FROM df
+WHERE ""ANNUAL"" > 64210.34 AND ""ANNUAL"" < 87045.38",0,,,,2,"SELECT * FROM df
+WHERE ""ANNUAL"" > 64210.34 AND ""ANNUAL"" < 87045.38",0,,,,22,"SELECT * FROM df
+WHERE ""ANNUAL"" > 64210.34 AND ""ANNUAL"" < 70387.22",0,,,,22,"SELECT * FROM df
+WHERE ""ANNUAL"" > 64210.34 AND ""ANNUAL"" < 70387.22",1,0.5834490853956764,,,79,"SELECT * FROM df
+WHERE ""ANNUAL"" > 58837.82 AND ""ANNUAL"" < 87045.38"
+primary,range_01,range,5,20261005,44,0,,,,0,"
+SELECT * FROM df
+WHERE ""ANNUAL"" > 50000 AND ""ANNUAL"" < 125000;
+",0,,,,7,"SELECT * FROM df
+WHERE ""ANNUAL"" > 35673.62 AND ""ANNUAL"" < 139999.82",0,,,,15,"SELECT * FROM df
+WHERE ""ANNUAL"" > 35673.62 AND ""ANNUAL"" < 148049.9",1,0.28826043972875504,,,48,"SELECT * FROM df
+WHERE ""ANNUAL"" > 35673.62 AND ""ANNUAL"" < 156612.02",1,0.28826043972875504,,,48,"SELECT * FROM df
+WHERE ""ANNUAL"" > 35673.62 AND ""ANNUAL"" < 156612.02"
+primary,range_02,range,1,20261001,6,0,,,,0,"
+SELECT * FROM df
+WHERE ""ANNUAL"" > 85000 AND ""ANNUAL"" < 140000;
+",1,0.5880590627006206,,,8,"SELECT * FROM df
+WHERE ""ANNUAL"" > 104433.86 AND ""ANNUAL"" < 140000",1,0.21981812480401375,,,23,"SELECT * FROM df
+WHERE ""ANNUAL"" > 88577.9 AND ""ANNUAL"" < 165899.9",1,0.13969586509076182,,,42,"SELECT * FROM df
+WHERE ""ANNUAL"" > 85000 AND ""ANNUAL"" < 225749.9",1,0.12217755569748656,,,59,"SELECT * FROM df
+WHERE ""ANNUAL"" > 85000 AND ""ANNUAL"" < 190010.9"
+primary,range_02,range,2,20261002,6,0,,,,0,"
+SELECT * FROM df
+WHERE ""ANNUAL"" > 85000 AND ""ANNUAL"" < 140000;
+",1,0.20281960909964758,,,6,"SELECT * FROM df
+WHERE ""ANNUAL"" > 88577.9 AND ""ANNUAL"" < 156612.02",1,0.20281960909964758,,,6,"SELECT * FROM df
+WHERE ""ANNUAL"" > 88577.9 AND ""ANNUAL"" < 156612.02",1,0.13969586509076182,,,45,"SELECT * FROM df
+WHERE ""ANNUAL"" > 85000 AND ""ANNUAL"" < 225749.9",1,0.12217755569748656,,,61,"SELECT * FROM df
+WHERE ""ANNUAL"" > 85000 AND ""ANNUAL"" < 190010.9"
+primary,range_02,range,3,20261003,2,1,0.5973982515581211,,,3,"SELECT * FROM df
+WHERE ""ANNUAL"" > 104433.86 AND ""ANNUAL"" < 145374.62",1,0.5973982515581211,,,3,"SELECT * FROM df
+WHERE ""ANNUAL"" > 104433.86 AND ""ANNUAL"" < 145374.62",1,0.23666347075743044,,,17,"SELECT * FROM df
+WHERE ""ANNUAL"" > 88577.9 AND ""ANNUAL"" < 172089.02",1,0.12217755569748656,,,38,"SELECT * FROM df
+WHERE ""ANNUAL"" > 85000 AND ""ANNUAL"" < 190010.9",1,0.12217755569748656,,,38,"SELECT * FROM df
+WHERE ""ANNUAL"" > 85000 AND ""ANNUAL"" < 190010.9"
+primary,range_02,range,4,20261004,7,0,,,,3,"SELECT * FROM df
+WHERE ""ANNUAL"" > 93176.9 AND ""ANNUAL"" < 225749.9",1,0.3122516417785586,,,7,"SELECT * FROM df
+WHERE ""ANNUAL"" > 93176.9 AND ""ANNUAL"" < 145374.62",1,0.28146998303310344,,,23,"SELECT * FROM df
+WHERE ""ANNUAL"" > 88577.9 AND ""ANNUAL"" < 724996.82",1,0.12217755569748656,,,46,"SELECT * FROM df
+WHERE ""ANNUAL"" > 85000 AND ""ANNUAL"" < 190010.9",1,0.12217755569748656,,,46,"SELECT * FROM df
+WHERE ""ANNUAL"" > 85000 AND ""ANNUAL"" < 190010.9"
+primary,range_02,range,5,20261005,7,0,,,,1,"SELECT * FROM df
+WHERE ""ANNUAL"" > 104433.86 AND ""ANNUAL"" < 172089.02",1,0.20281960909964758,,,7,"SELECT * FROM df
+WHERE ""ANNUAL"" > 88577.9 AND ""ANNUAL"" < 156612.02",1,0.20281960909964758,,,7,"SELECT * FROM df
+WHERE ""ANNUAL"" > 88577.9 AND ""ANNUAL"" < 156612.02",1,0.12217755569748656,,,29,"SELECT * FROM df
+WHERE ""ANNUAL"" > 85000 AND ""ANNUAL"" < 190010.9",1,0.12217755569748656,,,29,"SELECT * FROM df
+WHERE ""ANNUAL"" > 85000 AND ""ANNUAL"" < 190010.9"
+primary,range_03,range,1,20261001,5,1,0.6996587030716723,0,0.3228668941979522,5,"SELECT * FROM df
+WHERE ""RawScore"" >= 32.9 AND ""RawScore"" <= 45.9",1,0.6996587030716723,0,0.3228668941979522,5,"SELECT * FROM df
+WHERE ""RawScore"" >= 32.9 AND ""RawScore"" <= 45.9",1,0.37806539509536785,0,0.001273586221647749,12,"SELECT * FROM df
+WHERE ""RawScore"" >= 29.9 AND ""RawScore"" <= 46.9",1,0.3767918088737201,1,0.0,42,"SELECT * FROM df
+WHERE ""RawScore"" >= 29.9 AND ""RawScore"" <= 45",1,0.3767918088737201,1,0.0,42,"SELECT * FROM df
+WHERE ""RawScore"" >= 29.9 AND ""RawScore"" <= 45"
+primary,range_03,range,2,20261002,2,1,0.7715839564921823,0,0.39479214761846215,2,"SELECT * FROM df
+WHERE ""RawScore"" >= 33.9 AND ""RawScore"" <= 48.9",1,0.5050985723997281,0,0.128306763526008,6,"SELECT * FROM df
+WHERE ""RawScore"" >= 30.9 AND ""RawScore"" <= 48.9",1,0.37848876786929886,0,0.0016969589955787567,14,"SELECT * FROM df
+WHERE ""RawScore"" >= 29.9 AND ""RawScore"" <= 47.9",1,0.37848876786929886,0,0.0016969589955787567,14,"SELECT * FROM df
+WHERE ""RawScore"" >= 29.9 AND ""RawScore"" <= 47.9",1,0.3767918088737201,1,0.0,71,"SELECT * FROM df
+WHERE ""RawScore"" >= 29.9 AND ""RawScore"" <= 45"
+primary,range_03,range,3,20261003,10,0,,0,,2,"SELECT * FROM df
+WHERE ""RawScore"" >= 28.9 AND ""RawScore"" <= 50.9",1,0.771117166212534,0,0.3943253573388139,10,"SELECT * FROM df
+WHERE ""RawScore"" >= 33.9 AND ""RawScore"" <= 46.9",1,0.3801765105227427,0,0.0033847016490226034,19,"SELECT * FROM df
+WHERE ""RawScore"" >= 29.9 AND ""RawScore"" <= 50.9",1,0.37975543478260865,0,0.0029636259088885453,40,"SELECT * FROM df
+WHERE ""RawScore"" >= 29.9 AND ""RawScore"" <= 49.9",1,0.3767918088737201,1,0.0,62,"SELECT * FROM df
+WHERE ""RawScore"" >= 29.9 AND ""RawScore"" <= 45"
+primary,range_03,range,4,20261004,7,0,,0,,5,"SELECT * FROM df
+WHERE ""RawScore"" >= 28.9 AND ""RawScore"" <= 46.9",1,0.37848876786929886,0,0.0016969589955787567,7,"SELECT * FROM df
+WHERE ""RawScore"" >= 29.9 AND ""RawScore"" <= 47.9",1,0.37848876786929886,0,0.0016969589955787567,7,"SELECT * FROM df
+WHERE ""RawScore"" >= 29.9 AND ""RawScore"" <= 47.9",1,0.3767918088737201,1,0.0,48,"SELECT * FROM df
+WHERE ""RawScore"" >= 29.9 AND ""RawScore"" <= 45.9",1,0.3767918088737201,1,0.0,48,"SELECT * FROM df
+WHERE ""RawScore"" >= 29.9 AND ""RawScore"" <= 45.9"
+primary,range_03,range,5,20261005,5,1,1.0,0,0.6232081911262799,5,"SELECT * FROM df
+WHERE ""RawScore"" >= -2.96 AND ""RawScore"" <= -2.95",1,0.5030716723549489,0,0.12627986348122877,7,"SELECT * FROM df
+WHERE ""RawScore"" >= 30.9 AND ""RawScore"" <= 45.9",1,0.5030716723549489,0,0.12627986348122877,7,"SELECT * FROM df
+WHERE ""RawScore"" >= 30.9 AND ""RawScore"" <= 45.9",1,0.3767918088737201,1,0.0,36,"SELECT * FROM df
+WHERE ""RawScore"" >= 29.9 AND ""RawScore"" <= 45.9",1,0.3767918088737201,1,0.0,36,"SELECT * FROM df
+WHERE ""RawScore"" >= 29.9 AND ""RawScore"" <= 45.9"
+primary,range_04,range,1,20261001,5,1,0.6534541336353341,,,5,"SELECT * FROM df
+WHERE ""RawScore"" >= 33.9 AND ""RawScore"" <= 40.9",1,0.6534541336353341,,,5,"SELECT * FROM df
+WHERE ""RawScore"" >= 33.9 AND ""RawScore"" <= 40.9",1,0.40044742729306493,,,12,"SELECT * FROM df
+WHERE ""RawScore"" >= 31.9 AND ""RawScore"" <= 41.9",1,0.39297848244620615,,,42,"SELECT * FROM df
+WHERE ""RawScore"" >= 31.9 AND ""RawScore"" <= 40",1,0.39297848244620615,,,42,"SELECT * FROM df
+WHERE ""RawScore"" >= 31.9 AND ""RawScore"" <= 40"
+primary,range_04,range,2,20261002,2,1,0.8355408388520971,,,2,"SELECT * FROM df
+WHERE ""RawScore"" >= 35.9 AND ""RawScore"" <= 43.9",1,0.5474613686534217,,,6,"SELECT * FROM df
+WHERE ""RawScore"" >= 32.9 AND ""RawScore"" <= 43.9",1,0.40642303433001103,,,14,"SELECT * FROM df
+WHERE ""RawScore"" >= 31.9 AND ""RawScore"" <= 42.9",1,0.40642303433001103,,,14,"SELECT * FROM df
+WHERE ""RawScore"" >= 31.9 AND ""RawScore"" <= 42.9",1,0.39297848244620615,,,56,"SELECT * FROM df
+WHERE ""RawScore"" >= 31.9 AND ""RawScore"" <= 40"
+primary,range_04,range,3,20261003,10,0,,,,2,"SELECT * FROM df
+WHERE ""RawScore"" >= 30.9 AND ""RawScore"" <= 45.9",1,0.8333333333333334,,,10,"SELECT * FROM df
+WHERE ""RawScore"" >= 35.9 AND ""RawScore"" <= 41.9",1,0.4129244249726177,,,19,"SELECT * FROM df
+WHERE ""RawScore"" >= 31.9 AND ""RawScore"" <= 45.9",1,0.40642303433001103,,,45,"SELECT * FROM df
+WHERE ""RawScore"" >= 31.9 AND ""RawScore"" <= 42.9",1,0.39297848244620615,,,59,"SELECT * FROM df
+WHERE ""RawScore"" >= 31.9 AND ""RawScore"" <= 40"
+primary,range_04,range,4,20261004,7,0,,,,5,"SELECT * FROM df
+WHERE ""RawScore"" >= 30.9 AND ""RawScore"" <= 41.9",1,0.40642303433001103,,,7,"SELECT * FROM df
+WHERE ""RawScore"" >= 31.9 AND ""RawScore"" <= 42.9",1,0.40642303433001103,,,7,"SELECT * FROM df
+WHERE ""RawScore"" >= 31.9 AND ""RawScore"" <= 42.9",1,0.40642303433001103,,,7,"SELECT * FROM df
+WHERE ""RawScore"" >= 31.9 AND ""RawScore"" <= 42.9",1,0.39297848244620615,,,54,"SELECT * FROM df
+WHERE ""RawScore"" >= 31.9 AND ""RawScore"" <= 40.9"
+primary,range_04,range,5,20261005,5,1,1.0,,,5,"SELECT * FROM df
+WHERE ""RawScore"" >= -2.96 AND ""RawScore"" <= -2.95",1,0.535673839184598,,,7,"SELECT * FROM df
+WHERE ""RawScore"" >= 32.9 AND ""RawScore"" <= 40.9",1,0.535673839184598,,,7,"SELECT * FROM df
+WHERE ""RawScore"" >= 32.9 AND ""RawScore"" <= 40.9",1,0.40044742729306493,,,35,"SELECT * FROM df
+WHERE ""RawScore"" >= 31.9 AND ""RawScore"" <= 41.9",1,0.39297848244620615,,,55,"SELECT * FROM df
+WHERE ""RawScore"" >= 31.9 AND ""RawScore"" <= 40"
+primary,range_05,range,1,20261001,7,0,,0,,0,"
+SELECT * FROM df
+WHERE ""price"" >= 5000000 AND ""price"" <= 6000000
+",1,1.0,0,0.4358974358974359,7,"SELECT * FROM df
+WHERE ""price"" >= 8462999.9 AND ""price"" <= 11409999.9",1,0.9245283018867925,0,0.3604257377842284,17,"SELECT * FROM df
+WHERE ""price"" >= 5949999.9 AND ""price"" <= 6474999.9",1,0.5641025641025641,1,0.0,48,"SELECT * FROM df
+WHERE ""price"" >= 5599999.9 AND ""price"" <= 6000000",1,0.5641025641025641,1,0.0,48,"SELECT * FROM df
+WHERE ""price"" >= 5599999.9 AND ""price"" <= 6000000"
+primary,range_05,range,2,20261002,13,0,,0,,0,"
+SELECT * FROM df
+WHERE ""price"" >= 5000000 AND ""price"" <= 6000000
+",0,,0,,10,"SELECT * FROM df
+WHERE ""price"" >= 6292999.9 AND ""price"" <= 7524999.9",1,0.8974358974358975,0,0.33333333333333337,13,"SELECT * FROM df
+WHERE ""price"" >= 5949999.9 AND ""price"" <= 6000000",1,0.8974358974358975,0,0.33333333333333337,13,"SELECT * FROM df
+WHERE ""price"" >= 5949999.9 AND ""price"" <= 6000000",1,0.8974358974358975,0,0.33333333333333337,13,"SELECT * FROM df
+WHERE ""price"" >= 5949999.9 AND ""price"" <= 6000000"
+primary,range_05,range,3,20261003,5,1,0.8974358974358975,0,0.33333333333333337,5,"SELECT * FROM df
+WHERE ""price"" >= 5949999.9 AND ""price"" <= 6000000",1,0.5641025641025641,1,0.0,9,"SELECT * FROM df
+WHERE ""price"" >= 5599999.9 AND ""price"" <= 6000000",1,0.5641025641025641,1,0.0,9,"SELECT * FROM df
+WHERE ""price"" >= 5599999.9 AND ""price"" <= 6000000",1,0.5641025641025641,1,0.0,9,"SELECT * FROM df
+WHERE ""price"" >= 5599999.9 AND ""price"" <= 6000000",1,0.5641025641025641,1,0.0,9,"SELECT * FROM df
+WHERE ""price"" >= 5599999.9 AND ""price"" <= 6000000"
+primary,range_05,range,4,20261004,20,0,,0,,0,"
+SELECT * FROM df
+WHERE ""price"" >= 5000000 AND ""price"" <= 6000000
+",0,,0,,0,"
+SELECT * FROM df
+WHERE ""price"" >= 5000000 AND ""price"" <= 6000000
+",1,0.9111111111111111,0,0.347008547008547,25,"SELECT * FROM df
+WHERE ""price"" >= 5949999.9 AND ""price"" <= 6194999.9",1,0.9111111111111111,0,0.347008547008547,25,"SELECT * FROM df
+WHERE ""price"" >= 5949999.9 AND ""price"" <= 6194999.9",1,0.7692307692307692,0,0.20512820512820507,89,"SELECT * FROM df
+WHERE ""price"" >= 5000000 AND ""price"" <= 5249999.9"
+primary,range_05,range,5,20261005,2,1,1.0,0,0.4358974358974359,2,"SELECT * FROM df
+WHERE ""price"" >= 2659999.9 AND ""price"" <= 2834999.9",1,1.0,0,0.4358974358974359,2,"SELECT * FROM df
+WHERE ""price"" >= 2659999.9 AND ""price"" <= 2834999.9",1,1.0,0,0.4358974358974359,2,"SELECT * FROM df
+WHERE ""price"" >= 2659999.9 AND ""price"" <= 2834999.9",1,1.0,0,0.4358974358974359,2,"SELECT * FROM df
+WHERE ""price"" >= 2659999.9 AND ""price"" <= 2834999.9",1,1.0,0,0.4358974358974359,2,"SELECT * FROM df
+WHERE ""price"" >= 2659999.9 AND ""price"" <= 2834999.9"
+primary,range_06,range,1,20261001,6,0,,,,0,"
+SELECT * FROM df
+WHERE ""area"" >= 6000 AND ""area"" <= 10000
+",1,0.7333333333333334,,,6,"SELECT * FROM df
+WHERE ""area"" >= 7699.9 AND ""area"" <= 10359.9",1,0.7333333333333334,,,6,"SELECT * FROM df
+WHERE ""area"" >= 7699.9 AND ""area"" <= 10359.9",1,0.7333333333333334,,,6,"SELECT * FROM df
+WHERE ""area"" >= 7699.9 AND ""area"" <= 10359.9",1,0.7333333333333334,,,6,"SELECT * FROM df
+WHERE ""area"" >= 7699.9 AND ""area"" <= 10359.9"
+primary,range_06,range,2,20261002,8,0,,,,5,"SELECT * FROM df
+WHERE ""area"" >= 2909.9 AND ""area"" <= 3519.9",1,0.9649122807017544,,,8,"SELECT * FROM df
+WHERE ""area"" >= 9499.9 AND ""area"" <= 11409.9",1,0.7426900584795322,,,22,"SELECT * FROM df
+WHERE ""area"" >= 7699.9 AND ""area"" <= 11409.9",1,0.7333333333333334,,,27,"SELECT * FROM df
+WHERE ""area"" >= 7699.9 AND ""area"" <= 10359.9",1,0.7333333333333334,,,27,"SELECT * FROM df
+WHERE ""area"" >= 7699.9 AND ""area"" <= 10359.9"
+primary,range_06,range,3,20261003,2,1,0.963855421686747,,,2,"SELECT * FROM df
+WHERE ""area"" >= 9499.9 AND ""area"" <= 10499.9",1,0.8282208588957055,,,9,"SELECT * FROM df
+WHERE ""area"" >= 8249.9 AND ""area"" <= 10000",1,0.8282208588957055,,,9,"SELECT * FROM df
+WHERE ""area"" >= 8249.9 AND ""area"" <= 10000",1,0.6871165644171779,,,33,"SELECT * FROM df
+WHERE ""area"" >= 6359.9 AND ""area"" <= 6999.9",1,0.6871165644171779,,,33,"SELECT * FROM df
+WHERE ""area"" >= 6359.9 AND ""area"" <= 6999.9"
+primary,range_06,range,4,20261004,10,0,,,,3,"SELECT * FROM df
+WHERE ""area"" >= 6549.9 AND ""area"" <= 13199.9",1,0.963855421686747,,,10,"SELECT * FROM df
+WHERE ""area"" >= 9499.9 AND ""area"" <= 10499.9",1,0.7396449704142012,,,15,"SELECT * FROM df
+WHERE ""area"" >= 7699.9 AND ""area"" <= 10699.9",1,0.6134969325153374,,,26,"SELECT * FROM df
+WHERE ""area"" >= 7199.9 AND ""area"" <= 10000",1,0.6134969325153374,,,26,"SELECT * FROM df
+WHERE ""area"" >= 7199.9 AND ""area"" <= 10000"
+primary,range_06,range,5,20261005,2,1,0.8362573099415205,,,4,"SELECT * FROM df
+WHERE ""area"" >= 8249.9 AND ""area"" <= 11409.9",1,0.8362573099415205,,,4,"SELECT * FROM df
+WHERE ""area"" >= 8249.9 AND ""area"" <= 11409.9",1,0.7333333333333334,,,12,"SELECT * FROM df
+WHERE ""area"" >= 7699.9 AND ""area"" <= 10359.9",1,0.7333333333333334,,,12,"SELECT * FROM df
+WHERE ""area"" >= 7699.9 AND ""area"" <= 10359.9",1,0.6134969325153374,,,66,"SELECT * FROM df
+WHERE ""area"" >= 7199.9 AND ""area"" <= 10000"
+primary,range_07,range,1,20261001,10,0,,,,4,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 135.51 AND ""Transaction_Amount"" <= 138.7",1,0.622568093385214,,,10,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 541.72 AND ""Transaction_Amount"" <= 1005.22",1,0.4980544747081712,,,23,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 511.36 AND ""Transaction_Amount"" <= 1005.22",1,0.4980544747081712,,,23,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 511.36 AND ""Transaction_Amount"" <= 1005.22",1,0.3715953307392996,,,82,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 492.8 AND ""Transaction_Amount"" <= 1005.22"
+primary,range_07,range,2,20261002,27,0,,,,0,"
+SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 450 AND ""Transaction_Amount"" <= 1000
+",0,,,,0,"
+SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 450 AND ""Transaction_Amount"" <= 1000
+",0,,,,20,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 461.37 AND ""Transaction_Amount"" <= 1000",1,0.3715953307392996,,,40,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 492.8 AND ""Transaction_Amount"" <= 1000",1,0.3715953307392996,,,40,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 492.8 AND ""Transaction_Amount"" <= 1000"
+primary,range_07,range,3,20261003,16,0,,,,0,"
+SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 450 AND ""Transaction_Amount"" <= 1000
+",0,,,,0,"
+SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 450 AND ""Transaction_Amount"" <= 1000
+",1,0.4980544747081712,,,16,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 511.36 AND ""Transaction_Amount"" <= 1005.22",1,0.4980544747081712,,,16,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 511.36 AND ""Transaction_Amount"" <= 1005.22",1,0.3715953307392996,,,78,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 492.8 AND ""Transaction_Amount"" <= 1005.22"
+primary,range_07,range,4,20261004,2,1,0.4980544747081712,,,2,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 511.36 AND ""Transaction_Amount"" <= 1005.22",1,0.4980544747081712,,,2,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 511.36 AND ""Transaction_Amount"" <= 1005.22",1,0.4980544747081712,,,2,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 511.36 AND ""Transaction_Amount"" <= 1005.22",1,0.4980544747081712,,,2,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 511.36 AND ""Transaction_Amount"" <= 1005.22",1,0.3715953307392996,,,51,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 492.8 AND ""Transaction_Amount"" <= 1005.22"
+primary,range_07,range,5,20261005,8,0,,,,0,"
+SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 450 AND ""Transaction_Amount"" <= 1000
+",1,0.7470817120622568,,,8,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 586.77 AND ""Transaction_Amount"" <= 1005.22",1,0.4980544747081712,,,24,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 511.36 AND ""Transaction_Amount"" <= 1005.22",1,0.4980544747081712,,,24,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 511.36 AND ""Transaction_Amount"" <= 1005.22",1,0.3715953307392996,,,78,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 492.8 AND ""Transaction_Amount"" <= 1000"
+primary,range_08,range,1,20261001,6,0,,,,0,"
+SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 400 AND ""Transaction_Amount"" <= 800
+",1,0.6418604651162791,,,6,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 490.83 AND ""Transaction_Amount"" <= 807.75",1,0.5150812064965198,,,12,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 463.4 AND ""Transaction_Amount"" <= 814.68",1,0.5139534883720931,,,36,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 463.4 AND ""Transaction_Amount"" <= 807.75",1,0.5139534883720931,,,36,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 463.4 AND ""Transaction_Amount"" <= 807.75"
+primary,range_08,range,2,20261002,11,0,,,,0,"
+SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 400 AND ""Transaction_Amount"" <= 800
+",0,,,,6,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 411.44 AND ""Transaction_Amount"" <= 830.2",1,0.642691415313225,,,19,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 490.83 AND ""Transaction_Amount"" <= 814.68",1,0.5139534883720931,,,38,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 463.4 AND ""Transaction_Amount"" <= 807.75",1,0.5128205128205128,,,99,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 463.4 AND ""Transaction_Amount"" <= 800"
+primary,range_08,range,3,20261003,2,1,0.5139534883720931,,,3,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 463.4 AND ""Transaction_Amount"" <= 807.75",1,0.5139534883720931,,,3,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 463.4 AND ""Transaction_Amount"" <= 807.75",1,0.5139534883720931,,,3,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 463.4 AND ""Transaction_Amount"" <= 807.75",1,0.5139534883720931,,,3,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 463.4 AND ""Transaction_Amount"" <= 807.75",1,0.5139534883720931,,,3,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 463.4 AND ""Transaction_Amount"" <= 807.75"
+primary,range_08,range,4,20261004,10,0,,,,3,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 427.58 AND ""Transaction_Amount"" <= 868.65",1,0.8979118329466358,,,10,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 611.99 AND ""Transaction_Amount"" <= 814.68",1,0.5162037037037037,,,21,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 463.4 AND ""Transaction_Amount"" <= 830.2",1,0.5139534883720931,,,39,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 463.4 AND ""Transaction_Amount"" <= 807.75",1,0.5139534883720931,,,39,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 463.4 AND ""Transaction_Amount"" <= 807.75"
+primary,range_08,range,5,20261005,1,1,0.5184331797235022,,,1,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 463.4 AND ""Transaction_Amount"" <= 845.06",1,0.5184331797235022,,,1,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 463.4 AND ""Transaction_Amount"" <= 845.06",1,0.5139534883720931,,,22,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 463.4 AND ""Transaction_Amount"" <= 807.75",1,0.5139534883720931,,,22,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 463.4 AND ""Transaction_Amount"" <= 807.75",1,0.5139534883720931,,,22,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 463.4 AND ""Transaction_Amount"" <= 807.75"
+primary,top_k_01,top_k,1,20261001,1,1,1.5833333333333333,,,5,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautical Engineering', 'Aeronautics & Astronautics', 'No Major', 'Physics') AND ""Space Walks"" >= 4.0 AND ""Space Walks"" <= 6.0
+ORDER BY ""Space Flight (hr)"" DESC",1,1.5833333333333333,,,5,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautical Engineering', 'Aeronautics & Astronautics', 'No Major', 'Physics') AND ""Space Walks"" >= 4.0 AND ""Space Walks"" <= 6.0
+ORDER BY ""Space Flight (hr)"" DESC",1,1.1111111111111112,,,23,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 4.0 AND ""Space Walks"" <= 8.0
+ORDER BY ""Space Flight (hr)"" DESC",1,0.7361111111111112,,,31,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Medicine') AND ""Space Walks"" >= 7.0 AND ""Space Walks"" <= 10.0
+ORDER BY ""Space Flight (hr)"" DESC",1,0.7361111111111112,,,31,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Medicine') AND ""Space Walks"" >= 7.0 AND ""Space Walks"" <= 10.0
+ORDER BY ""Space Flight (hr)"" DESC"
+primary,top_k_01,top_k,2,20261002,4,1,2.1805555555555554,,,4,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Medicine', 'Physics') AND ""Space Walks"" >= 3.0 AND ""Space Walks"" <= 4.0
+ORDER BY ""Space Flight (hr)"" DESC",1,2.1805555555555554,,,4,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Medicine', 'Physics') AND ""Space Walks"" >= 3.0 AND ""Space Walks"" <= 4.0
+ORDER BY ""Space Flight (hr)"" DESC",1,2.1805555555555554,,,4,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Medicine', 'Physics') AND ""Space Walks"" >= 3.0 AND ""Space Walks"" <= 4.0
+ORDER BY ""Space Flight (hr)"" DESC",1,1.6111111111111112,,,43,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'Physics') AND ""Space Walks"" >= 4.0 AND ""Space Walks"" <= 8.0
+ORDER BY ""Space Flight (hr)"" DESC",1,0.9027777777777779,,,55,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautical Engineering', 'Aeronautics & Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 7.0 AND ""Space Walks"" <= 10.0
+ORDER BY ""Space Flight (hr)"" DESC"
+primary,top_k_01,top_k,3,20261003,3,1,2.8,,,3,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering', 'Medicine', 'No Major', 'Physics') AND ""Space Walks"" >= 0.0 AND ""Space Walks"" <= 0.0
+ORDER BY ""Space Flight (hr)"" DESC",1,2.8,,,3,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering', 'Medicine', 'No Major', 'Physics') AND ""Space Walks"" >= 0.0 AND ""Space Walks"" <= 0.0
+ORDER BY ""Space Flight (hr)"" DESC",1,1.8472222222222223,,,25,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Medicine', 'No Major') AND ""Space Walks"" >= 3.0 AND ""Space Walks"" <= 4.0
+ORDER BY ""Space Flight (hr)"" DESC",1,1.8472222222222223,,,25,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Medicine', 'No Major') AND ""Space Walks"" >= 3.0 AND ""Space Walks"" <= 4.0
+ORDER BY ""Space Flight (hr)"" DESC",1,0.9027777777777779,,,68,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautical Engineering', 'Aeronautics & Astronautics', 'Physics') AND ""Space Walks"" >= 9.0 AND ""Space Walks"" <= 10.0
+ORDER BY ""Space Flight (hr)"" DESC"
+primary,top_k_01,top_k,4,20261004,15,0,,,,1,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering', 'Physics') AND ""Space Walks"" >= 0.0 AND ""Space Walks"" <= 4.0
+ORDER BY ""Space Flight (hr)"" DESC",0,,,,8,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautical Engineering', 'Medicine', 'Physics') AND ""Space Walks"" >= 4.0 AND ""Space Walks"" <= 9.0
+ORDER BY ""Space Flight (hr)"" DESC",1,2.6527777777777777,,,15,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautical Engineering', 'Medicine', 'Physics') AND ""Space Walks"" >= 1.0 AND ""Space Walks"" <= 2.0
+ORDER BY ""Space Flight (hr)"" DESC",1,1.8611111111111112,,,29,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering') AND ""Space Walks"" >= 2.0 AND ""Space Walks"" <= 8.0
+ORDER BY ""Space Flight (hr)"" DESC",1,1.0,,,80,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 4.0 AND ""Space Walks"" <= 9.0
+ORDER BY ""Space Flight (hr)"" DESC"
+primary,top_k_01,top_k,5,20261005,7,0,,,,3,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautical Engineering', 'Aeronautics & Astronautics', 'No Major') AND ""Space Walks"" >= 1.0 AND ""Space Walks"" <= 4.0
+ORDER BY ""Space Flight (hr)"" DESC",1,1.8055555555555556,,,7,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 2.0 AND ""Space Walks"" <= 4.0
+ORDER BY ""Space Flight (hr)"" DESC",1,0.8333333333333333,,,22,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics') AND ""Space Walks"" >= 4.0 AND ""Space Walks"" <= 6.0
+ORDER BY ""Space Flight (hr)"" DESC",1,0.8333333333333333,,,22,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics') AND ""Space Walks"" >= 4.0 AND ""Space Walks"" <= 6.0
+ORDER BY ""Space Flight (hr)"" DESC",1,0.8333333333333333,,,22,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics') AND ""Space Walks"" >= 4.0 AND ""Space Walks"" <= 6.0
+ORDER BY ""Space Flight (hr)"" DESC"
+primary,top_k_02,top_k,1,20261001,36,0,,,,0,"
+SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering') AND ""Space Walks"" >= 2 AND ""Space Walks"" <= 5
+ORDER BY ""Space Flight (hr)"" DESC;
+",0,,,,7,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautical Engineering', 'Aerospace Engineering', 'Astronautics') AND ""Space Walks"" >= 2.0 AND ""Space Walks"" <= 3.0
+ORDER BY ""Space Flight (hr)"" DESC",0,,,,7,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautical Engineering', 'Aerospace Engineering', 'Astronautics') AND ""Space Walks"" >= 2.0 AND ""Space Walks"" <= 3.0
+ORDER BY ""Space Flight (hr)"" DESC",1,0.5,,,38,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'Astronautics') AND ""Space Walks"" >= 2.0 AND ""Space Walks"" <= 5.0
+ORDER BY ""Space Flight (hr)"" DESC",1,0.5,,,69,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering') AND ""Space Walks"" >= 1.0 AND ""Space Walks"" <= 5.0
+ORDER BY ""Space Flight (hr)"" DESC"
+primary,top_k_02,top_k,2,20261002,14,0,,,,5,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering') AND ""Space Walks"" >= 4.0 AND ""Space Walks"" <= 10.0
+ORDER BY ""Space Flight (hr)"" DESC",0,,,,5,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering') AND ""Space Walks"" >= 4.0 AND ""Space Walks"" <= 10.0
+ORDER BY ""Space Flight (hr)"" DESC",1,1.0,,,14,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'Astronautics') AND ""Space Walks"" >= 1.0 AND ""Space Walks"" <= 5.0
+ORDER BY ""Space Flight (hr)"" DESC",1,1.0,,,14,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'Astronautics') AND ""Space Walks"" >= 1.0 AND ""Space Walks"" <= 5.0
+ORDER BY ""Space Flight (hr)"" DESC",1,1.0,,,14,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'Astronautics') AND ""Space Walks"" >= 1.0 AND ""Space Walks"" <= 5.0
+ORDER BY ""Space Flight (hr)"" DESC"
+primary,top_k_02,top_k,3,20261003,6,0,,,,0,"
+SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering') AND ""Space Walks"" >= 2 AND ""Space Walks"" <= 5
+ORDER BY ""Space Flight (hr)"" DESC;
+",1,1.5,,,6,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'Astronautics') AND ""Space Walks"" >= 2.0 AND ""Space Walks"" <= 10.0
+ORDER BY ""Space Flight (hr)"" DESC",1,1.5,,,6,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'Astronautics') AND ""Space Walks"" >= 2.0 AND ""Space Walks"" <= 10.0
+ORDER BY ""Space Flight (hr)"" DESC",1,1.2666666666666666,,,34,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautical Engineering', 'Aerospace Engineering', 'Astronautics') AND ""Space Walks"" >= 2.0 AND ""Space Walks"" <= 2.0
+ORDER BY ""Space Flight (hr)"" DESC",1,1.2666666666666666,,,34,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautical Engineering', 'Aerospace Engineering', 'Astronautics') AND ""Space Walks"" >= 2.0 AND ""Space Walks"" <= 2.0
+ORDER BY ""Space Flight (hr)"" DESC"
+primary,top_k_02,top_k,4,20261004,3,1,1.8,,,3,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'Astronautics') AND ""Space Walks"" >= 3.0 AND ""Space Walks"" <= 9.0
+ORDER BY ""Space Flight (hr)"" DESC",1,1.2,,,10,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'Astronautics') AND ""Space Walks"" >= 1.0 AND ""Space Walks"" <= 6.0
+ORDER BY ""Space Flight (hr)"" DESC",1,1.0,,,11,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'Astronautics') AND ""Space Walks"" >= 1.0 AND ""Space Walks"" <= 5.0
+ORDER BY ""Space Flight (hr)"" DESC",1,0.8,,,27,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering') AND ""Space Walks"" >= 2.0 AND ""Space Walks"" <= 9.0
+ORDER BY ""Space Flight (hr)"" DESC",1,0.8,,,27,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering') AND ""Space Walks"" >= 2.0 AND ""Space Walks"" <= 9.0
+ORDER BY ""Space Flight (hr)"" DESC"
+primary,top_k_02,top_k,5,20261005,7,0,,,,3,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautical Engineering', 'Aerospace Engineering', 'Astronautics') AND ""Space Walks"" >= 0.0 AND ""Space Walks"" <= 4.0
+ORDER BY ""Space Flight (hr)"" DESC",1,1.6,,,7,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'Astronautics') AND ""Space Walks"" >= 1.0 AND ""Space Walks"" <= 2.0
+ORDER BY ""Space Flight (hr)"" DESC",1,1.3,,,20,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering') AND ""Space Walks"" >= 1.0 AND ""Space Walks"" <= 1.0
+ORDER BY ""Space Flight (hr)"" DESC",1,1.3,,,20,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering') AND ""Space Walks"" >= 1.0 AND ""Space Walks"" <= 1.0
+ORDER BY ""Space Flight (hr)"" DESC",1,0.5,,,86,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering') AND ""Space Walks"" >= 1.0 AND ""Space Walks"" <= 5.0
+ORDER BY ""Space Flight (hr)"" DESC"
+primary,top_k_03,top_k,1,20261001,11,0,,,,2,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'SE') AND ""UGPA"" >= 2.3 AND ""UGPA"" <= 3.8
+ORDER BY ""LSAT"" DESC",0,,,,2,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'SE') AND ""UGPA"" >= 2.3 AND ""UGPA"" <= 3.8
+ORDER BY ""LSAT"" DESC",1,1.6166666666666667,,,11,"SELECT * FROM df
+WHERE ""region_first"" IN ('FW', 'GL', 'NE', 'PO') AND ""UGPA"" >= 0.4 AND ""UGPA"" <= 3.5
+ORDER BY ""LSAT"" DESC",1,1.276190476190476,,,47,"SELECT * FROM df
+WHERE ""region_first"" IN ('NE', 'PO', 'SE') AND ""UGPA"" >= 1.6 AND ""UGPA"" <= 4.0
+ORDER BY ""LSAT"" DESC",1,0.9571428571428573,,,94,"SELECT * FROM df
+WHERE ""region_first"" IN ('GL', 'NE', 'PO') AND ""UGPA"" >= 2.3 AND ""UGPA"" <= 3.7
+ORDER BY ""LSAT"" DESC"
+primary,top_k_03,top_k,2,20261002,1,1,1.6452380952380954,,,1,"SELECT * FROM df
+WHERE ""region_first"" IN ('FW', 'GL', 'NE', 'PO') AND ""UGPA"" >= 0.4 AND ""UGPA"" <= 3.4
+ORDER BY ""LSAT"" DESC",1,1.6452380952380954,,,1,"SELECT * FROM df
+WHERE ""region_first"" IN ('FW', 'GL', 'NE', 'PO') AND ""UGPA"" >= 0.4 AND ""UGPA"" <= 3.4
+ORDER BY ""LSAT"" DESC",1,0.9476190476190477,,,24,"SELECT * FROM df
+WHERE ""region_first"" IN ('GL', 'PO', 'SE') AND ""UGPA"" >= 2.5 AND ""UGPA"" <= 3.1
+ORDER BY ""LSAT"" DESC",1,0.8142857142857144,,,45,"SELECT * FROM df
+WHERE ""region_first"" IN ('FW', 'NE', 'PO') AND ""UGPA"" >= 2.9 AND ""UGPA"" <= 3.1
+ORDER BY ""LSAT"" DESC",1,0.8142857142857144,,,45,"SELECT * FROM df
+WHERE ""region_first"" IN ('FW', 'NE', 'PO') AND ""UGPA"" >= 2.9 AND ""UGPA"" <= 3.1
+ORDER BY ""LSAT"" DESC"
+primary,top_k_03,top_k,3,20261003,10,0,,,,4,"SELECT * FROM df
+WHERE ""region_first"" IN ('FW', 'GL', 'SE') AND ""UGPA"" >= 1.2 AND ""UGPA"" <= 2.3
+ORDER BY ""LSAT"" DESC",1,1.2285714285714286,,,10,"SELECT * FROM df
+WHERE ""region_first"" IN ('NE', 'PO') AND ""UGPA"" >= 0.9 AND ""UGPA"" <= 3.6
+ORDER BY ""LSAT"" DESC",1,1.2285714285714286,,,10,"SELECT * FROM df
+WHERE ""region_first"" IN ('NE', 'PO') AND ""UGPA"" >= 0.9 AND ""UGPA"" <= 3.6
+ORDER BY ""LSAT"" DESC",1,0.819047619047619,,,37,"SELECT * FROM df
+WHERE ""region_first"" IN ('NE', 'PO') AND ""UGPA"" >= 2.3 AND ""UGPA"" <= 3.8
+ORDER BY ""LSAT"" DESC",1,0.819047619047619,,,37,"SELECT * FROM df
+WHERE ""region_first"" IN ('NE', 'PO') AND ""UGPA"" >= 2.3 AND ""UGPA"" <= 3.8
+ORDER BY ""LSAT"" DESC"
+primary,top_k_03,top_k,4,20261004,3,1,1.9523809523809523,,,3,"SELECT * FROM df
+WHERE ""region_first"" IN ('FW', 'GL', 'NE', 'SE') AND ""UGPA"" >= 0.4 AND ""UGPA"" <= 3.2
+ORDER BY ""LSAT"" DESC",1,1.5904761904761906,,,6,"SELECT * FROM df
+WHERE ""region_first"" IN ('FW', 'NE', 'PO') AND ""UGPA"" >= 0.4 AND ""UGPA"" <= 3.3
+ORDER BY ""LSAT"" DESC",1,1.3333333333333335,,,15,"SELECT * FROM df
+WHERE ""region_first"" IN ('FW', 'NE', 'PO') AND ""UGPA"" >= 1.0 AND ""UGPA"" <= 3.5
+ORDER BY ""LSAT"" DESC",1,1.0904761904761906,,,50,"SELECT * FROM df
+WHERE ""region_first"" IN ('GL', 'NE', 'SE') AND ""UGPA"" >= 3.1 AND ""UGPA"" <= 3.7
+ORDER BY ""LSAT"" DESC",1,0.8952380952380953,,,56,"SELECT * FROM df
+WHERE ""region_first"" IN ('NE', 'PO') AND ""UGPA"" >= 1.9 AND ""UGPA"" <= 3.4
+ORDER BY ""LSAT"" DESC"
+primary,top_k_03,top_k,5,20261005,19,0,,,,2,"SELECT * FROM df
+WHERE ""region_first"" IN ('FW') AND ""UGPA"" >= 0.3 AND ""UGPA"" <= 3.5
+ORDER BY ""LSAT"" DESC",0,,,,10,"SELECT * FROM df
+WHERE ""region_first"" IN ('FW') AND ""UGPA"" >= 1.9 AND ""UGPA"" <= 2.0
+ORDER BY ""LSAT"" DESC",1,1.4285714285714286,,,19,"SELECT * FROM df
+WHERE ""region_first"" IN ('FW', 'NE', 'SE') AND ""UGPA"" >= 1.8 AND ""UGPA"" <= 3.4
+ORDER BY ""LSAT"" DESC",1,0.9571428571428573,,,31,"SELECT * FROM df
+WHERE ""region_first"" IN ('FW', 'NE', 'PO') AND ""UGPA"" >= 2.3 AND ""UGPA"" <= 3.7
+ORDER BY ""LSAT"" DESC",1,0.9571428571428573,,,31,"SELECT * FROM df
+WHERE ""region_first"" IN ('FW', 'NE', 'PO') AND ""UGPA"" >= 2.3 AND ""UGPA"" <= 3.7
+ORDER BY ""LSAT"" DESC"
+primary,top_k_04,top_k,1,20261001,1,1,1.6791958041958042,,,1,"SELECT * FROM df
+WHERE ""region_first"" IN ('FW', 'GL', 'MS', 'MW', 'Mt', 'NG', 'PO', 'SC') AND ""UGPA"" >= 2.0 AND ""UGPA"" <= 2.3
+ORDER BY ""LSAT"" DESC",1,1.6791958041958042,,,1,"SELECT * FROM df
+WHERE ""region_first"" IN ('FW', 'GL', 'MS', 'MW', 'Mt', 'NG', 'PO', 'SC') AND ""UGPA"" >= 2.0 AND ""UGPA"" <= 2.3
+ORDER BY ""LSAT"" DESC",1,1.6791958041958042,,,1,"SELECT * FROM df
+WHERE ""region_first"" IN ('FW', 'GL', 'MS', 'MW', 'Mt', 'NG', 'PO', 'SC') AND ""UGPA"" >= 2.0 AND ""UGPA"" <= 2.3
+ORDER BY ""LSAT"" DESC",1,1.035742035742036,,,42,"SELECT * FROM df
+WHERE ""region_first"" IN ('GL', 'MS', 'MW', 'Mt', 'NE', 'NG', 'NW', 'PO', 'SE') AND ""UGPA"" >= 3.7 AND ""UGPA"" <= 3.8
+ORDER BY ""LSAT"" DESC",1,1.035742035742036,,,42,"SELECT * FROM df
+WHERE ""region_first"" IN ('GL', 'MS', 'MW', 'Mt', 'NE', 'NG', 'NW', 'PO', 'SE') AND ""UGPA"" >= 3.7 AND ""UGPA"" <= 3.8
+ORDER BY ""LSAT"" DESC"
+primary,top_k_04,top_k,2,20261002,15,0,,,,0,"
+SELECT * FROM df
+WHERE ""region_first"" = 'Mt' AND ""UGPA"" >= 3.3 AND ""UGPA"" <= 3.9
+ORDER BY ""LSAT"" DESC;
+",0,,,,0,"
+SELECT * FROM df
+WHERE ""region_first"" = 'Mt' AND ""UGPA"" >= 3.3 AND ""UGPA"" <= 3.9
+ORDER BY ""LSAT"" DESC;
+",1,1.5862470862470863,,,15,"SELECT * FROM df
+WHERE ""region_first"" IN ('FW', 'MW', 'Mt', 'NW', 'PO', 'SE') AND ""UGPA"" >= 2.0 AND ""UGPA"" <= 2.5
+ORDER BY ""LSAT"" DESC",1,1.5862470862470863,,,15,"SELECT * FROM df
+WHERE ""region_first"" IN ('FW', 'MW', 'Mt', 'NW', 'PO', 'SE') AND ""UGPA"" >= 2.0 AND ""UGPA"" <= 2.5
+ORDER BY ""LSAT"" DESC",1,1.5862470862470863,,,15,"SELECT * FROM df
+WHERE ""region_first"" IN ('FW', 'MW', 'Mt', 'NW', 'PO', 'SE') AND ""UGPA"" >= 2.0 AND ""UGPA"" <= 2.5
+ORDER BY ""LSAT"" DESC"
+primary,top_k_04,top_k,3,20261003,21,0,,,,0,"
+SELECT * FROM df
+WHERE ""region_first"" = 'Mt' AND ""UGPA"" >= 3.3 AND ""UGPA"" <= 3.9
+ORDER BY ""LSAT"" DESC;
+",0,,,,0,"
+SELECT * FROM df
+WHERE ""region_first"" = 'Mt' AND ""UGPA"" >= 3.3 AND ""UGPA"" <= 3.9
+ORDER BY ""LSAT"" DESC;
+",1,1.7296037296037297,,,21,"SELECT * FROM df
+WHERE ""region_first"" IN ('MW', 'NG', 'NW') AND ""UGPA"" >= 1.4 AND ""UGPA"" <= 3.3
+ORDER BY ""LSAT"" DESC",1,1.7296037296037297,,,21,"SELECT * FROM df
+WHERE ""region_first"" IN ('MW', 'NG', 'NW') AND ""UGPA"" >= 1.4 AND ""UGPA"" <= 3.3
+ORDER BY ""LSAT"" DESC",1,1.1724941724941726,,,64,"SELECT * FROM df
+WHERE ""region_first"" IN ('GL', 'MW', 'NE', 'NW', 'PO') AND ""UGPA"" >= 3.7 AND ""UGPA"" <= 3.7
+ORDER BY ""LSAT"" DESC"
+primary,top_k_04,top_k,4,20261004,19,0,,,,0,"
+SELECT * FROM df
+WHERE ""region_first"" = 'Mt' AND ""UGPA"" >= 3.3 AND ""UGPA"" <= 3.9
+ORDER BY ""LSAT"" DESC;
+",0,,,,0,"
+SELECT * FROM df
+WHERE ""region_first"" = 'Mt' AND ""UGPA"" >= 3.3 AND ""UGPA"" <= 3.9
+ORDER BY ""LSAT"" DESC;
+",1,2.3193473193473193,,,19,"SELECT * FROM df
+WHERE ""region_first"" IN ('FW', 'MS', 'MW', 'NE', 'PO', 'SE') AND ""UGPA"" >= 0.3 AND ""UGPA"" <= 2.3
+ORDER BY ""LSAT"" DESC",1,0.9038461538461539,,,36,"SELECT * FROM df
+WHERE ""region_first"" IN ('GL', 'MS', 'Mt', 'PO') AND ""UGPA"" >= 3.3 AND ""UGPA"" <= 3.3
+ORDER BY ""LSAT"" DESC",1,0.9038461538461539,,,36,"SELECT * FROM df
+WHERE ""region_first"" IN ('GL', 'MS', 'Mt', 'PO') AND ""UGPA"" >= 3.3 AND ""UGPA"" <= 3.3
+ORDER BY ""LSAT"" DESC"
+primary,top_k_04,top_k,5,20261005,5,1,2.0125291375291376,,,5,"SELECT * FROM df
+WHERE ""region_first"" IN ('FW', 'MW', 'Mt', 'NE', 'NG', 'NW', 'PO', 'SE') AND ""UGPA"" >= 0.9 AND ""UGPA"" <= 2.3
+ORDER BY ""LSAT"" DESC",1,2.0125291375291376,,,5,"SELECT * FROM df
+WHERE ""region_first"" IN ('FW', 'MW', 'Mt', 'NE', 'NG', 'NW', 'PO', 'SE') AND ""UGPA"" >= 0.9 AND ""UGPA"" <= 2.3
+ORDER BY ""LSAT"" DESC",1,2.0125291375291376,,,5,"SELECT * FROM df
+WHERE ""region_first"" IN ('FW', 'MW', 'Mt', 'NE', 'NG', 'NW', 'PO', 'SE') AND ""UGPA"" >= 0.9 AND ""UGPA"" <= 2.3
+ORDER BY ""LSAT"" DESC",1,2.0125291375291376,,,5,"SELECT * FROM df
+WHERE ""region_first"" IN ('FW', 'MW', 'Mt', 'NE', 'NG', 'NW', 'PO', 'SE') AND ""UGPA"" >= 0.9 AND ""UGPA"" <= 2.3
+ORDER BY ""LSAT"" DESC",1,0.9771561771561772,,,58,"SELECT * FROM df
+WHERE ""region_first"" IN ('FW', 'GL', 'MS', 'Mt', 'NG') AND ""UGPA"" >= 2.8 AND ""UGPA"" <= 3.8
+ORDER BY ""LSAT"" DESC"
+primary,top_k_05,top_k,1,20261001,2,1,0.9833333333333334,0,0.7833333333333334,4,"SELECT * FROM df
+WHERE ""AGE16X"" >= 5.0 AND ""FAMS1231"" >= 7.0
+ORDER BY ""OBTOTV16"" DESC",1,0.9833333333333334,0,0.7833333333333334,4,"SELECT * FROM df
+WHERE ""AGE16X"" >= 5.0 AND ""FAMS1231"" >= 7.0
+ORDER BY ""OBTOTV16"" DESC",1,0.85,0,0.6499999999999999,23,"SELECT * FROM df
+WHERE ""AGE16X"" >= 15.0 AND ""FAMS1231"" >= 2.0
+ORDER BY ""OBTOTV16"" DESC",1,0.8,0,0.6000000000000001,34,"SELECT * FROM df
+WHERE ""AGE16X"" >= 12.0 AND ""FAMS1231"" >= 1.0
+ORDER BY ""OBTOTV16"" DESC",1,0.2833333333333333,0,0.08333333333333331,94,"SELECT * FROM df
+WHERE ""AGE16X"" >= 13.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC"
+primary,top_k_05,top_k,2,20261002,1,1,1.8666666666666667,0,1.6666666666666667,3,"SELECT * FROM df
+WHERE ""AGE16X"" >= 32.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC",1,1.0,0,0.8,7,"SELECT * FROM df
+WHERE ""AGE16X"" >= 12.0 AND ""FAMS1231"" >= 0.0
+ORDER BY ""OBTOTV16"" DESC",1,0.4,0,0.2,16,"SELECT * FROM df
+WHERE ""AGE16X"" >= 12.0 AND ""FAMS1231"" >= 3.0
+ORDER BY ""OBTOTV16"" DESC",1,0.2,1,0.0,48,"SELECT * FROM df
+WHERE ""AGE16X"" >= 12.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC",1,0.2,1,0.0,48,"SELECT * FROM df
+WHERE ""AGE16X"" >= 12.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC"
+primary,top_k_05,top_k,3,20261003,1,1,0.7833333333333334,0,0.5833333333333335,3,"SELECT * FROM df
+WHERE ""AGE16X"" >= 19.0 AND ""FAMS1231"" >= 6.0
+ORDER BY ""OBTOTV16"" DESC",1,0.6833333333333333,0,0.48333333333333334,8,"SELECT * FROM df
+WHERE ""AGE16X"" >= 13.0 AND ""FAMS1231"" >= 8.0
+ORDER BY ""OBTOTV16"" DESC",1,0.5666666666666667,0,0.36666666666666664,19,"SELECT * FROM df
+WHERE ""AGE16X"" >= 14.0 AND ""FAMS1231"" >= 7.0
+ORDER BY ""OBTOTV16"" DESC",1,0.2833333333333333,0,0.08333333333333331,37,"SELECT * FROM df
+WHERE ""AGE16X"" >= 11.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC",1,0.2833333333333333,0,0.08333333333333331,37,"SELECT * FROM df
+WHERE ""AGE16X"" >= 11.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC"
+primary,top_k_05,top_k,4,20261004,1,1,0.85,0,0.6499999999999999,3,"SELECT * FROM df
+WHERE ""AGE16X"" >= 15.0 AND ""FAMS1231"" >= 2.0
+ORDER BY ""OBTOTV16"" DESC",1,0.85,0,0.6499999999999999,3,"SELECT * FROM df
+WHERE ""AGE16X"" >= 15.0 AND ""FAMS1231"" >= 2.0
+ORDER BY ""OBTOTV16"" DESC",1,0.48333333333333334,0,0.2833333333333333,13,"SELECT * FROM df
+WHERE ""AGE16X"" >= 11.0 AND ""FAMS1231"" >= 3.0
+ORDER BY ""OBTOTV16"" DESC",1,0.3666666666666667,0,0.16666666666666669,44,"SELECT * FROM df
+WHERE ""AGE16X"" >= 14.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC",1,0.3666666666666667,0,0.16666666666666669,44,"SELECT * FROM df
+WHERE ""AGE16X"" >= 14.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC"
+primary,top_k_05,top_k,5,20261005,1,1,0.95,0,0.75,3,"SELECT * FROM df
+WHERE ""AGE16X"" >= 3.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC",1,0.45,0,0.25,6,"SELECT * FROM df
+WHERE ""AGE16X"" >= 15.0 AND ""FAMS1231"" >= 6.0
+ORDER BY ""OBTOTV16"" DESC",1,0.2,1,0.0,17,"SELECT * FROM df
+WHERE ""AGE16X"" >= 12.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC",1,0.2,1,0.0,17,"SELECT * FROM df
+WHERE ""AGE16X"" >= 12.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC",1,0.2,1,0.0,17,"SELECT * FROM df
+WHERE ""AGE16X"" >= 12.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC"
+primary,top_k_06,top_k,1,20261001,15,0,,0,,5,"SELECT * FROM df
+WHERE ""AGE16X"" >= 78.0 AND ""FAMS1231"" >= 3.0
+ORDER BY ""OBTOTV16"" DESC",0,,0,,6,"SELECT * FROM df
+WHERE ""AGE16X"" >= 34.0 AND ""FAMS1231"" >= 3.0
+ORDER BY ""OBTOTV16"" DESC",1,0.9615384615384616,0,0.75,15,"SELECT * FROM df
+WHERE ""AGE16X"" >= 63.0 AND ""FAMS1231"" >= 7.0
+ORDER BY ""OBTOTV16"" DESC",1,0.9615384615384616,0,0.75,15,"SELECT * FROM df
+WHERE ""AGE16X"" >= 63.0 AND ""FAMS1231"" >= 7.0
+ORDER BY ""OBTOTV16"" DESC",1,0.21153846153846154,1,0.0,56,"SELECT * FROM df
+WHERE ""AGE16X"" >= 63.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC"
+primary,top_k_06,top_k,2,20261002,2,1,0.5,0,0.28846153846153844,3,"SELECT * FROM df
+WHERE ""AGE16X"" >= 78.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC",1,0.5,0,0.28846153846153844,3,"SELECT * FROM df
+WHERE ""AGE16X"" >= 78.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC",1,0.5,0,0.28846153846153844,3,"SELECT * FROM df
+WHERE ""AGE16X"" >= 78.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC",1,0.5,0,0.28846153846153844,3,"SELECT * FROM df
+WHERE ""AGE16X"" >= 78.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC",1,0.3076923076923077,0,0.09615384615384617,69,"SELECT * FROM df
+WHERE ""AGE16X"" >= 49.0 AND ""FAMS1231"" >= 5.0
+ORDER BY ""OBTOTV16"" DESC"
+primary,top_k_06,top_k,3,20261003,21,0,,0,,2,"SELECT * FROM df
+WHERE ""AGE16X"" >= 54.0 AND ""FAMS1231"" >= 7.0
+ORDER BY ""OBTOTV16"" DESC",0,,0,,6,"SELECT * FROM df
+WHERE ""AGE16X"" >= 43.0 AND ""FAMS1231"" >= 3.0
+ORDER BY ""OBTOTV16"" DESC",1,0.28846153846153844,0,0.0769230769230769,25,"SELECT * FROM df
+WHERE ""AGE16X"" >= 54.0 AND ""FAMS1231"" >= 5.0
+ORDER BY ""OBTOTV16"" DESC",1,0.28846153846153844,0,0.0769230769230769,25,"SELECT * FROM df
+WHERE ""AGE16X"" >= 54.0 AND ""FAMS1231"" >= 5.0
+ORDER BY ""OBTOTV16"" DESC",1,0.28846153846153844,0,0.0769230769230769,74,"SELECT * FROM df
+WHERE ""AGE16X"" >= 67.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC"
+primary,top_k_06,top_k,4,20261004,7,0,,0,,5,"SELECT * FROM df
+WHERE ""AGE16X"" >= 73.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC",1,0.9230769230769231,0,0.7115384615384616,7,"SELECT * FROM df
+WHERE ""AGE16X"" >= 74.0 AND ""FAMS1231"" >= 6.0
+ORDER BY ""OBTOTV16"" DESC",1,0.9230769230769231,0,0.7115384615384616,7,"SELECT * FROM df
+WHERE ""AGE16X"" >= 74.0 AND ""FAMS1231"" >= 6.0
+ORDER BY ""OBTOTV16"" DESC",1,0.9230769230769231,0,0.7115384615384616,7,"SELECT * FROM df
+WHERE ""AGE16X"" >= 74.0 AND ""FAMS1231"" >= 6.0
+ORDER BY ""OBTOTV16"" DESC",1,0.23076923076923078,0,0.019230769230769246,63,"SELECT * FROM df
+WHERE ""AGE16X"" >= 64.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC"
+primary,top_k_06,top_k,5,20261005,13,0,,0,,1,"SELECT * FROM df
+WHERE ""AGE16X"" >= 79.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC",0,,0,,1,"SELECT * FROM df
+WHERE ""AGE16X"" >= 79.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC",1,1.0,0,0.7884615384615384,13,"SELECT * FROM df
+WHERE ""AGE16X"" >= 65.0 AND ""FAMS1231"" >= 7.0
+ORDER BY ""OBTOTV16"" DESC",1,0.4230769230769231,0,0.21153846153846154,28,"SELECT * FROM df
+WHERE ""AGE16X"" >= 61.0 AND ""FAMS1231"" >= 5.0
+ORDER BY ""OBTOTV16"" DESC",1,0.4230769230769231,0,0.21153846153846154,28,"SELECT * FROM df
+WHERE ""AGE16X"" >= 61.0 AND ""FAMS1231"" >= 5.0
+ORDER BY ""OBTOTV16"" DESC"
+primary,top_k_07,top_k,1,20261001,2,1,2.96,,,2,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('EUROPE', 'MIDDLE EAST') AND ""QUANTITY"" >= 29.0 AND ""QUANTITY"" <= 39.0
+ORDER BY ""REVENUE1"" DESC",1,2.96,,,2,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('EUROPE', 'MIDDLE EAST') AND ""QUANTITY"" >= 29.0 AND ""QUANTITY"" <= 39.0
+ORDER BY ""REVENUE1"" DESC",1,1.56,,,19,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'AMERICA', 'EUROPE') AND ""QUANTITY"" >= 12.0 AND ""QUANTITY"" <= 34.0
+ORDER BY ""REVENUE1"" DESC",1,1.1066666666666667,,,45,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AMERICA', 'EUROPE', 'MIDDLE EAST') AND ""QUANTITY"" >= 10.0 AND ""QUANTITY"" <= 14.0
+ORDER BY ""REVENUE1"" DESC",1,0.76,,,92,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST') AND ""QUANTITY"" >= 12.0 AND ""QUANTITY"" <= 39.0
+ORDER BY ""REVENUE1"" DESC"
+primary,top_k_07,top_k,2,20261002,7,0,,,,2,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'AMERICA', 'ASIA', 'MIDDLE EAST') AND ""QUANTITY"" >= 38.0 AND ""QUANTITY"" <= 45.0
+ORDER BY ""REVENUE1"" DESC",1,3.72,,,7,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA') AND ""QUANTITY"" >= 28.0 AND ""QUANTITY"" <= 48.0
+ORDER BY ""REVENUE1"" DESC",1,1.36,,,22,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AMERICA') AND ""QUANTITY"" >= 8.0 AND ""QUANTITY"" <= 29.0
+ORDER BY ""REVENUE1"" DESC",1,1.1466666666666667,,,32,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'AMERICA', 'MIDDLE EAST') AND ""QUANTITY"" >= 12.0 AND ""QUANTITY"" <= 18.0
+ORDER BY ""REVENUE1"" DESC",1,1.1466666666666667,,,32,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'AMERICA', 'MIDDLE EAST') AND ""QUANTITY"" >= 12.0 AND ""QUANTITY"" <= 18.0
+ORDER BY ""REVENUE1"" DESC"
+primary,top_k_07,top_k,3,20261003,4,1,1.46,,,4,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'AMERICA', 'EUROPE') AND ""QUANTITY"" >= 13.0 AND ""QUANTITY"" <= 29.0
+ORDER BY ""REVENUE1"" DESC",1,1.1066666666666667,,,6,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA', 'EUROPE', 'MIDDLE EAST') AND ""QUANTITY"" >= 10.0 AND ""QUANTITY"" <= 36.0
+ORDER BY ""REVENUE1"" DESC",1,1.1066666666666667,,,6,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA', 'EUROPE', 'MIDDLE EAST') AND ""QUANTITY"" >= 10.0 AND ""QUANTITY"" <= 36.0
+ORDER BY ""REVENUE1"" DESC",1,0.68,,,33,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST') AND ""QUANTITY"" >= 10.0 AND ""QUANTITY"" <= 42.0
+ORDER BY ""REVENUE1"" DESC",1,0.68,,,33,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST') AND ""QUANTITY"" >= 10.0 AND ""QUANTITY"" <= 42.0
+ORDER BY ""REVENUE1"" DESC"
+primary,top_k_07,top_k,4,20261004,1,1,2.4266666666666667,,,1,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AMERICA', 'EUROPE', 'MIDDLE EAST') AND ""QUANTITY"" >= 2.0 AND ""QUANTITY"" <= 49.0
+ORDER BY ""REVENUE1"" DESC",1,1.3,,,8,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AMERICA', 'ASIA') AND ""QUANTITY"" >= 9.0 AND ""QUANTITY"" <= 20.0
+ORDER BY ""REVENUE1"" DESC",1,1.1600000000000001,,,18,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA', 'MIDDLE EAST') AND ""QUANTITY"" >= 11.0 AND ""QUANTITY"" <= 39.0
+ORDER BY ""REVENUE1"" DESC",1,1.1600000000000001,,,18,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA', 'MIDDLE EAST') AND ""QUANTITY"" >= 11.0 AND ""QUANTITY"" <= 39.0
+ORDER BY ""REVENUE1"" DESC",1,1.1600000000000001,,,18,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA', 'MIDDLE EAST') AND ""QUANTITY"" >= 11.0 AND ""QUANTITY"" <= 39.0
+ORDER BY ""REVENUE1"" DESC"
+primary,top_k_07,top_k,5,20261005,2,1,1.85,,,5,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'AMERICA', 'ASIA', 'MIDDLE EAST') AND ""QUANTITY"" >= 1.0 AND ""QUANTITY"" <= 30.0
+ORDER BY ""REVENUE1"" DESC",1,1.85,,,5,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'AMERICA', 'ASIA', 'MIDDLE EAST') AND ""QUANTITY"" >= 1.0 AND ""QUANTITY"" <= 30.0
+ORDER BY ""REVENUE1"" DESC",1,1.4,,,25,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'AMERICA') AND ""QUANTITY"" >= 6.0 AND ""QUANTITY"" <= 25.0
+ORDER BY ""REVENUE1"" DESC",1,1.24,,,50,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'ASIA', 'EUROPE') AND ""QUANTITY"" >= 12.0 AND ""QUANTITY"" <= 26.0
+ORDER BY ""REVENUE1"" DESC",1,1.1800000000000002,,,77,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'MIDDLE EAST') AND ""QUANTITY"" >= 6.0 AND ""QUANTITY"" <= 32.0
+ORDER BY ""REVENUE1"" DESC"
+primary,top_k_08,top_k,1,20261001,1,1,4.628571428571428,,,1,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AMERICA', 'EUROPE', 'MIDDLE EAST')
+AND ""QUANTITY"" >= 11.0 AND ""QUANTITY"" <= 24.0
+ORDER BY ""REVENUE1"" DESC",1,4.628571428571428,,,1,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AMERICA', 'EUROPE', 'MIDDLE EAST')
+AND ""QUANTITY"" >= 11.0 AND ""QUANTITY"" <= 24.0
+ORDER BY ""REVENUE1"" DESC",1,2.3714285714285714,,,21,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AMERICA', 'MIDDLE EAST')
+AND ""QUANTITY"" >= 9.0 AND ""QUANTITY"" <= 11.0
+ORDER BY ""REVENUE1"" DESC",1,2.3714285714285714,,,21,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AMERICA', 'MIDDLE EAST')
+AND ""QUANTITY"" >= 9.0 AND ""QUANTITY"" <= 11.0
+ORDER BY ""REVENUE1"" DESC",1,1.8095238095238095,,,63,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'AMERICA', 'ASIA')
+AND ""QUANTITY"" >= 5.0 AND ""QUANTITY"" <= 15.0
+ORDER BY ""REVENUE1"" DESC"
+primary,top_k_08,top_k,2,20261002,2,1,12.778571428571428,,,2,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'AMERICA', 'ASIA', 'EUROPE')
+AND ""QUANTITY"" >= 38.0 AND ""QUANTITY"" <= 45.0
+ORDER BY ""REVENUE1"" DESC",1,8.571428571428571,,,6,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'AMERICA', 'MIDDLE EAST')
+AND ""QUANTITY"" >= 25.0 AND ""QUANTITY"" <= 32.0
+ORDER BY ""REVENUE1"" DESC",1,4.114285714285715,,,21,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('EUROPE')
+AND ""QUANTITY"" >= 7.0 AND ""QUANTITY"" <= 26.0
+ORDER BY ""REVENUE1"" DESC",1,3.8666666666666667,,,26,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'ASIA', 'EUROPE')
+AND ""QUANTITY"" >= 6.0 AND ""QUANTITY"" <= 28.0
+ORDER BY ""REVENUE1"" DESC",1,1.7142857142857144,,,78,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'AMERICA', 'EUROPE')
+AND ""QUANTITY"" >= 5.0 AND ""QUANTITY"" <= 12.0
+ORDER BY ""REVENUE1"" DESC"
+primary,top_k_08,top_k,3,20261003,4,1,5.742857142857143,,,4,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'AMERICA', 'MIDDLE EAST')
+AND ""QUANTITY"" >= 13.0 AND ""QUANTITY"" <= 29.0
+ORDER BY ""REVENUE1"" DESC",1,4.671428571428572,,,8,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'ASIA')
+AND ""QUANTITY"" >= 2.0 AND ""QUANTITY"" <= 32.0
+ORDER BY ""REVENUE1"" DESC",1,4.671428571428572,,,8,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'ASIA')
+AND ""QUANTITY"" >= 2.0 AND ""QUANTITY"" <= 32.0
+ORDER BY ""REVENUE1"" DESC",1,3.895238095238095,,,43,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'ASIA', 'EUROPE')
+AND ""QUANTITY"" >= 9.0 AND ""QUANTITY"" <= 24.0
+ORDER BY ""REVENUE1"" DESC",1,3.3523809523809525,,,76,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'ASIA', 'MIDDLE EAST')
+AND ""QUANTITY"" >= 12.0 AND ""QUANTITY"" <= 16.0
+ORDER BY ""REVENUE1"" DESC"
+primary,top_k_08,top_k,4,20261004,1,1,5.428571428571429,,,3,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'AMERICA', 'EUROPE', 'MIDDLE EAST')
+AND ""QUANTITY"" >= 5.0 AND ""QUANTITY"" <= 38.0
+ORDER BY ""REVENUE1"" DESC",1,5.314285714285714,,,7,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'MIDDLE EAST')
+AND ""QUANTITY"" >= 2.0 AND ""QUANTITY"" <= 33.0
+ORDER BY ""REVENUE1"" DESC",1,3.9523809523809526,,,21,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AMERICA', 'ASIA', 'MIDDLE EAST')
+AND ""QUANTITY"" >= 5.0 AND ""QUANTITY"" <= 30.0
+ORDER BY ""REVENUE1"" DESC",1,1.542857142857143,,,36,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'MIDDLE EAST')
+AND ""QUANTITY"" >= 3.0 AND ""QUANTITY"" <= 6.0
+ORDER BY ""REVENUE1"" DESC",1,1.5,,,70,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA', 'EUROPE')
+AND ""QUANTITY"" >= 5.0 AND ""QUANTITY"" <= 14.0
+ORDER BY ""REVENUE1"" DESC"
+primary,top_k_08,top_k,5,20261005,2,1,4.835714285714285,,,5,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA', 'AMERICA', 'ASIA', 'EUROPE')
+AND ""QUANTITY"" >= 1.0 AND ""QUANTITY"" <= 30.0
+ORDER BY ""REVENUE1"" DESC",1,4.714285714285714,,,10,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AFRICA')
+AND ""QUANTITY"" >= 10.0 AND ""QUANTITY"" <= 26.0
+ORDER BY ""REVENUE1"" DESC",1,1.4285714285714286,,,17,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AMERICA', 'EUROPE')
+AND ""QUANTITY"" >= 5.0 AND ""QUANTITY"" <= 10.0
+ORDER BY ""REVENUE1"" DESC",1,1.4285714285714286,,,17,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AMERICA', 'EUROPE')
+AND ""QUANTITY"" >= 5.0 AND ""QUANTITY"" <= 10.0
+ORDER BY ""REVENUE1"" DESC",1,1.4285714285714286,,,17,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('AMERICA', 'EUROPE')
+AND ""QUANTITY"" >= 5.0 AND ""QUANTITY"" <= 10.0
+ORDER BY ""REVENUE1"" DESC"

@@ -1,0 +1,3 @@
+task_id,enumerated,feasible,optimal_outputs,exact_jaccard,matches_all
+range_05,24090,2663,1,8/13,True
+range_06,40470,7689,1,100/163,True

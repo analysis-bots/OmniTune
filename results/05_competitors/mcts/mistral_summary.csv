@@ -1,0 +1,6 @@
+model,family,tasks,omni_trials,heuristic_trials,min_budget,max_budget,omni_best_success,mcts_success,hill_success,omni_rate,mcts_rate,hill_rate
+Mistral Small 3.1 24B,all,32,32,160,7,25,26,117,114,0.8125,0.73125,0.7125
+Mistral Small 3.1 24B,top_k,8,8,40,10,15,8,31,32,1.0,0.775,0.8
+Mistral Small 3.1 24B,range,8,8,40,10,25,4,34,29,0.5,0.85,0.725
+Mistral Small 3.1 24B,diversity,8,8,40,7,25,6,14,23,0.75,0.35,0.575
+Mistral Small 3.1 24B,complex,8,8,40,10,25,8,38,30,1.0,0.95,0.75

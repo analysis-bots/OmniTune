@@ -152,3 +152,52 @@ file,level,rows,columns,description,sha256
 04_model_size/summary.csv,summary,3,12,Full results for all three checkpoint sizes,943899b4d2b0cd68c73747e2dd4846f8593292caafb8d73cdc979cfe9edadb16
 04_model_size/trend.csv,summary,1,5,Three-size exact task-blocked trend test and task pattern counts,76c0cc1b3e1d4ddff59866a2b4f0b84acce4b84011dfa1105b3a1559c4548db7
 04_model_size/trials.csv,raw,72,21,"Ministral 3 run with returned SQL, feasibility, distance and stage counts",ada5df097249c6adc90e55687140c38c842f412a9a47dd65fc3d4f0cdf3c0784
+05_competitors/li/by_task.csv,summary,48,16,Skyline metrics per query and model against original Li solver,d9ebec7e145316dcae46f206cb75a76388796e60acdce5b9b698cd4787cf69bd
+05_competitors/li/by_task_enumerated.csv,summary,48,16,Skyline metrics per query and model against independent integer-domain enumeration,11e71a0de0a04a32e8ceb3bb6908662bb6c25dbcaf631ebd6e2f6c4b9447af45
+05_competitors/li/by_task_grid.csv,summary,48,16,Skyline metrics per query and model against independent grid enumeration,e61554c3688254aab6ed0737d04498f539ba0693d9c8f0de1a4bc7f8c0abd878
+05_competitors/li/by_task_grid_ps.csv,summary,48,16,Skyline metrics per query and model against Li solver with identical grids,0736d619f6ba0389b8d254a026a315ac65c290e84144e31196b6692d978ca85a
+05_competitors/li/candidates.csv,raw,1450,19,Archived Diversity proposal with replayed scores,983d64f1ebbddc9c87d6281364949bae816a9909bea31a3bcd336baf1d5826eb
+05_competitors/li/internal_skyline.csv,raw,826,13,Point retained by the replayed OmniTune skyline,68d566a3646e703c018add872e237527f7284b1ece9e0a46ec6ae7667de15e79
+05_competitors/li/mistral_proposals.csv,raw,97,13,Mistral Diversity proposal in the selected trajectory,236d49d7376cef7a67f80b88f669e00098363aac789b58b4e8903cc8122e75da
+05_competitors/li/mistral_segments.csv,raw,56,9,Selection audit of historical Mistral trajectory segments,184dfc8d2b266e2050df39c80a18e8c0de1945dde149f32f85405f8d7841b1c0
+05_competitors/li/reference_points.csv,raw,84,9,Native reference refinement with predicate values and SQL,ece61db0514ff159bb4a191d7cb8bffff877eda9d1e5b880c134a7beb463e584
+05_competitors/li/reference_points_grid.csv,raw,59,5,Reference point on the benchmark grid,5c6e0d77bae51e7c40f9c0147b070692173bc2d2a22a805a4cd6cd4afda71a7e
+05_competitors/li/reference_points_grid_ps.csv,raw,57,5,Li solver point on the benchmark grid,8bfbb1ae3b263b01e01d2fac37153e521ab995bfe5acbc97729f31ada2b4f137
+05_competitors/li/references.csv,raw,8,15,Native solver versus independent enumeration per task,006ca71bd7cfb6a7973bdd44a19a158e6be73a50fc50a2a67fc41b0732244ebe
+05_competitors/li/references_grid.csv,raw,8,8,Reference coverage on the original benchmark grids,a4a1358f325529279153b263cd313857d017f4cc5bdf4349e72ac9a31c0594d3
+05_competitors/li/references_grid_ps.csv,raw,8,10,Matched-grid Li solver verification by task,dd303ce22a7d0b879c15d31bb0ee0558d91146037f33b2fd1efd4fccc46fa9d9
+05_competitors/li/summary.csv,summary,6,16,Skyline metrics per model against original Li solver,c616c746fcb4a5550c73d5b5f6cde4a19df472d6ca45308f524ab6ce43afd9dd
+05_competitors/li/summary_enumerated.csv,summary,6,16,Skyline metrics per model against independent integer-domain enumeration,5edc66a32ccf8b7188f2cedf69b30669204421ce8e3447634aa71ba477d4a104
+05_competitors/li/summary_grid.csv,summary,6,16,Skyline metrics per model against independent grid enumeration,44532a6c1027ff7cacb1ef773d039af4e0b381abea4ec3045b3395ea170a3730
+05_competitors/li/summary_grid_ps.csv,summary,6,16,Skyline metrics per model against Li solver with identical grids,b19d12bcf07875c1af2cc49bf2ba45f1599c88eb1da711e64f7795d68e1e69c1
+05_competitors/li/trials.csv,raw,176,22,Per-run skyline comparison against original Li solver,ebca3aeaea43ffe154153ec7303cf4bd40dc61c49f072cca6b1ee53b5b071ba0
+05_competitors/li/trials_enumerated.csv,raw,176,22,Per-run skyline comparison against independent integer-domain enumeration,11fc9551df5495d16e4123cfb9b336d8e83e1ff55bb9eb16bd9a7d82ef71e2f6
+05_competitors/li/trials_grid.csv,raw,176,22,Per-run skyline comparison against independent grid enumeration,f8ec2e2a02af3120b77e4f493e9e6c42c65468ce15e4f91644e0850389d03123
+05_competitors/li/trials_grid_ps.csv,raw,176,22,Per-run skyline comparison against Li solver with identical grids,e3f9b5a0cad57032fcf6e8828b6bab4a5d2234cd70ad6951ccb69f4856de5aac
+05_competitors/mcts/fixed_budget_summary.csv,summary,25,9,Fixed-budget UCT outcomes by query family,ae1ee6dabe2b3b95bbdc288c701382fd639ed97456096d308f5711a82f974840
+05_competitors/mcts/hill100_steps.csv,raw,16000,12,One hill-climbing step and best candidate up to that step,b74e863b2456b3be5a3487dc7a7a6c87a45646276ffc2f44742ac4559e0827e9
+05_competitors/mcts/hill100_trials.csv,raw,160,9,Hill climbing at 100 evaluations per task and seed,4a45cf9b7718be8d38d630809ad902efc8e96f5bc6468d63297618dbf8119bc3
+05_competitors/mcts/matched_rates.csv,summary,3,4,Rate of finding a feasible candidate at matched budgets,c91f23656c6018ed15dcd7adc6fe61102c448b1358a32a75520084d41ab6a948
+05_competitors/mcts/matched_trials.csv,raw,320,39,Paired five-repeat comparisons with archived OmniTune returns,212fcdf8fa9bece60afb3cfa992aa15bef90a3e3ace39edea6ac716928a9ac8f
+05_competitors/mcts/mcts_steps.csv,raw,16000,19,"UCT rollout, SQL and incumbent at one evaluation",bb5a34bc2d2f33f5d7ef9c6b257e64e1942ed54c525a5e912464ca3225005f24
+05_competitors/mcts/mcts_trials.csv,raw,160,36,UCT trajectory with five budget checkpoints,eb5cfdf96be0e43294f1db7a1dc82ff23e2155b188a634592b7ed3489ac84b27
+05_competitors/mcts/mistral_budget_heuristics.csv,raw,160,8,Heuristic seed under the corresponding Mistral evaluation cap,ede470895c3fd2851c3226071515e426aa9b7c60a5fbfecd23e33b6302ac23bb
+05_competitors/mcts/mistral_candidates.csv,raw,447,13,Archived Mistral SQL with common scoring and selection flag,db5b04bea438be205621c30e539c59735a38f395002d30836750d852b58ce303
+05_competitors/mcts/mistral_summary.csv,summary,5,13,Mistral matched rates and denominators,56caca37ec166b63c66fd7393cf524be60b56584a399f388c12e37be05454acf
+05_competitors/mcts/mistral_task_pairs.csv,raw,32,15,One Mistral search and counts over five heuristic seeds per task,d6de62f5d9fc59c26b591b14a7f802eb398e4890075cc789ed1b7b5d714ae297
+05_competitors/mcts/paired_100.csv,raw,160,9,Paired UCT and hill returns at 100 evaluations,96f50e3aec95f7889d9dcc11ec2dd777bda9dfd8a64a19fbcb15560a4f89a896
+05_competitors/mcts/success_by_evaluation.csv,summary,100,3,Fraction of successful searches by candidate count,78778a25b9b53aa24eae25588d06c8d600da04b3cf6a871ecd89b2b43c139d13
+05_competitors/mcts/summary.csv,summary,10,27,Paired five-repeat statistics by model and family,59fefc26298616b7a06bd9677352c3e16948d8817d5499b1ad7a7f2bcbb26769
+05_competitors/mcts/summary_100.csv,summary,5,9,Success and paired win counts at 100 evaluations,fc1999b5f7efdb070f9b3e263573b9704d5d7db7bd24406f35adfc85bcecffe6
+05_competitors/shetiya/author_matched.csv,summary,4,7,Direct comparisons where rank intervals are expressible as SQL,7178768d8730026356f8c766ac078c1f3acc986875c139975121d4015272a76c
+05_competitors/shetiya/grid_optimal_outputs.csv,raw,8,8,SQL witness for an optimal Range output on the benchmark grid,d1a76ec75f5ea5bdbcdeb705f3f706d792c23c894f5f94c2462b641b3dcad2c7
+05_competitors/shetiya/housing_checks.csv,raw,2,6,Independent row-set check for a Housing query,b98cd0ac16781e1253bd71c5137ffca4b211c5344acca84bb87a1c0db52f83c5
+05_competitors/shetiya/mistral_proposals.csv,raw,125,8,Archived Mistral Range candidate,a3b04a27c282d62a60841aa64bedf410f4488014408568013c9bdbf3ebe9fc83
+05_competitors/shetiya/mistral_recovered.csv,raw,8,8,Reconstructed historical Mistral selection,0ea940c1f9b2e0903cab007676b2e66a4ab145b06ce070a1bc8f8e8360652d5e
+05_competitors/shetiya/offline_proposals.csv,raw,1995,12,Archived candidate scored under strict fairness,15dbdd9d88c3961cbe401c86e1383dfa2d96efd5528de3b93c962c34fa14bb89
+05_competitors/shetiya/offline_summary.csv,summary,36,15,Strict reselection metrics by model and task,b81f5bc7f1b6289dc080b2a8a69cdccdafa2f63cc3359ef93227f2e7a69f1061
+05_competitors/shetiya/offline_trials.csv,raw,128,22,Best strictly fair proposal per archived trajectory,627e9d9fc1bf073c80489ec21e6e10425485c8bc7424b893c0ffb87e2a31a771
+05_competitors/shetiya/optima.csv,raw,8,38,Author solver and exact SQL optima for a Range task,befdbb3fd5e4f6eec49b79a5f8c49ebbfed4899bd796948ca6a861e03c1cdfa6
+05_competitors/shetiya/optimal_outputs.csv,raw,12,10,One distinct optimal output with representative SQL,98b201e803cc1d354dfc1721ffd66ddb096bfa72b0efe30c280f62556afc31cd
+05_competitors/shetiya/summary.csv,summary,36,18,Fairness and overlap by model and task,559a5d637902a4dd797c6cd527d0133d313c1d27c3987ceaf366d8d4fd7a227c
+05_competitors/shetiya/trials.csv,raw,128,31,"Range outcome including fairness, Jaccard and gap",313754ced5e21b8f346236c7527977c3ac7d5c9c957549da99424815a1526f80

@@ -1,0 +1,9 @@
+model,task_id,run,seed,sql,distance,constraint_score,source
+Mistral Small 3.1 24B,range_01,1,,"SELECT * FROM df WHERE ""ANNUAL"" > 39570.86 AND ""ANNUAL"" < 125000;",0.240276,0.01605,experiments/logs/log_dir_oct_12_mistral_range/Texas Tribune1/refinements.log
+Mistral Small 3.1 24B,range_02,1,,"SELECT * FROM df WHERE ""ANNUAL"" > 88577.9 AND ""ANNUAL"" < 140000;",0.148128,0.0322,experiments/logs/log_dir_oct_12_mistral_range/Texas Tribune2/refinements.log
+Mistral Small 3.1 24B,range_03,1,,"SELECT * FROM df WHERE ""RawScore"" >= 28.9 AND ""RawScore"" <= 45.9;",0.202048,0.022,experiments/logs/log_dir_oct_12_mistral_range/COMPASS1/refinements.log
+Mistral Small 3.1 24B,range_04,1,,"SELECT * FROM df WHERE ""RawScore"" >= 30.9 AND ""RawScore"" <= 40.9;",0.209513,0.023167,experiments/logs/log_dir_oct_12_mistral_range/COMPASS2/refinements.log
+Mistral Small 3.1 24B,range_05,1,,"SELECT * FROM df WHERE ""price"" >= 5249999.9 AND ""price"" <= 5949999.9",0.333333,0.044,experiments/logs/log_dir_oct_12_mistral_range/Housing Prices1/refinements.log
+Mistral Small 3.1 24B,range_06,1,,"SELECT * FROM df WHERE ""area"" >= 6000 AND ""area"" <= 6359.9",0.760736,0.0,experiments/logs/log_dir_oct_12_mistral_range/Housing Prices2/refinements.log
+Mistral Small 3.1 24B,range_07,1,,"SELECT * FROM df WHERE ""Transaction_Amount"" >= 492.8 AND ""Transaction_Amount"" <= 1000",0.371595,0.0,experiments/logs/log_dir_oct_12_mistral_range/Fraud Detection1/refinements.log
+Mistral Small 3.1 24B,range_08,1,,"SELECT * FROM df WHERE ""Transaction_Amount"" >= 427.58 AND ""Transaction_Amount"" <= 800",0.25641,0.0292,experiments/logs/log_dir_oct_12_mistral_range/Fraud Detection2/refinements.log
