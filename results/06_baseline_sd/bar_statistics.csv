@@ -1,204 +1,204 @@
-figure,group,method,unit,n,mean,sample_sd,lower,upper,old_bar
-by_query/success_top_k.pdf,GPT-5.6 Luna,Base,query,8,0.55,0.48697315854455175,0.06302684145544829,1.0369731585445519,0.5500000000011226
-by_query/success_top_k.pdf,GPT-5.6 Luna,Thinking,query,8,0.725,0.41317585325655914,0.31182414674344083,1.1381758532565591,0.7249999999994386
-by_query/success_top_k.pdf,GPT-5.6 Luna,OmniTune,query,8,0.95,0.09258200997725513,0.8574179900227448,1.0425820099772551,0.9500000000011228
-by_query/success_top_k.pdf,Mistral Small 3.1 24B,Base,query,8,0.125,0.3535533905932738,-0.2285533905932738,0.4785533905932738,0.1299999997860396
-by_query/success_top_k.pdf,Mistral Small 3.1 24B,Thinking,query,8,0.5,0.5345224838248488,-0.03452248382484879,1.0345224838248488,0.5000000002132869
-by_query/success_top_k.pdf,Mistral Small 3.1 24B,OmniTune,query,8,1.0,0.0,1.0,1.0,1.000000000426574
-by_query/success_top_k.pdf,Gemini 3 Flash,Base,query,8,0.675,0.46521884251239376,0.20978115748760628,1.1402188425123938,0.6750000000005614
-by_query/success_top_k.pdf,Gemini 3 Flash,Thinking,query,8,0.6,0.46598589800857404,0.13401410199142594,1.0659858980085741,0.6
-by_query/success_top_k.pdf,Gemini 3 Flash,OmniTune,query,8,0.7,0.4535573676110727,0.24644263238892727,1.1535573676110726,0.6999999999977549
-by_query/optimality_top_k.pdf,GPT-5.6 Luna,Base,query,8,0.6552492332319666,0.41594737869088955,0.23930185454107705,1.0711966119228562,0.655249233230319
-by_query/optimality_top_k.pdf,GPT-5.6 Luna,Thinking,query,8,0.6931662517442791,0.3636558816901567,0.3295103700541224,1.0568221334344359,0.6931662517427734
-by_query/optimality_top_k.pdf,GPT-5.6 Luna,OmniTune,query,8,0.926793738064858,0.07800596103156746,0.8487877770332906,1.0047996990964254,0.9267937380628248
-by_query/optimality_top_k.pdf,Mistral Small 3.1 24B,Base,query,8,0.06576756990707427,0.18601877865381014,-0.12025120874673587,0.25178634856088444,0.069999999507263
-by_query/optimality_top_k.pdf,Mistral Small 3.1 24B,Thinking,query,8,0.43490674549704117,0.4664580816668676,-0.031551336169826416,0.9013648271639088,0.4299999982401239
-by_query/optimality_top_k.pdf,Mistral Small 3.1 24B,OmniTune,query,8,0.9105504141964591,0.08137189941692274,0.8291785147795363,0.9919223136133819,0.9099999980286976
-by_query/optimality_top_k.pdf,Gemini 3 Flash,Base,query,8,0.41658443494700537,0.38581545613706475,0.030768978809940617,0.8023998910840702,0.4165844349472227
-by_query/optimality_top_k.pdf,Gemini 3 Flash,Thinking,query,8,0.3705667842298657,0.33510746752531256,0.03545931670455316,0.7056742517551783,0.370566784228403
-by_query/optimality_top_k.pdf,Gemini 3 Flash,OmniTune,query,8,0.5726683518420328,0.44935925417111655,0.12330909767091625,1.0220276060131495,0.5726683518407473
-by_query/success_range.pdf,GPT-5.6 Luna,Base,query,8,0.575,0.3105295017040594,0.26447049829594055,0.8855295017040594,0.5749999999983162
-by_query/success_range.pdf,GPT-5.6 Luna,Thinking,query,8,0.725,0.30118812346154306,0.4238118765384569,1.026188123461543,0.7249999999994386
-by_query/success_range.pdf,GPT-5.6 Luna,OmniTune,query,8,1.0,0.0,1.0,1.0,1.0000000000000002
-by_query/success_range.pdf,Mistral Small 3.1 24B,Base,query,8,0.0,0.0,0.0,0.0,0.0
-by_query/success_range.pdf,Mistral Small 3.1 24B,Thinking,query,8,0.0,0.0,0.0,0.0,0.0
-by_query/success_range.pdf,Mistral Small 3.1 24B,OmniTune,query,8,1.0,0.0,1.0,1.0,1.000000000426574
-by_query/success_range.pdf,Gemini 3 Flash,Base,query,8,0.9,0.282842712474619,0.617157287525381,1.182842712474619,0.899999999997755
-by_query/success_range.pdf,Gemini 3 Flash,Thinking,query,8,0.725,0.3370036032024414,0.3879963967975586,1.0620036032024414,0.7249999999994386
-by_query/success_range.pdf,Gemini 3 Flash,OmniTune,query,8,0.9,0.15118578920369088,0.7488142107963092,1.0511857892036909,0.899999999997755
-by_query/optimality_range.pdf,GPT-5.6 Luna,Base,query,8,0.5997622384745382,0.3185136391340498,0.28124859934048846,0.918275877608588,0.5997622384757602
-by_query/optimality_range.pdf,GPT-5.6 Luna,Thinking,query,8,0.6186232045677489,0.28007250659414323,0.33855069797360565,0.8986957111618921,0.6186232045687362
-by_query/optimality_range.pdf,GPT-5.6 Luna,OmniTune,query,8,0.6972414752382399,0.21154631588656334,0.4856951593516765,0.9087877911248032,0.6972414752370913
-by_query/optimality_range.pdf,Mistral Small 3.1 24B,Base,query,8,0.0,0.0,0.0,0.0,0.0
-by_query/optimality_range.pdf,Mistral Small 3.1 24B,Thinking,query,8,0.0,0.0,0.0,0.0,0.0
-by_query/optimality_range.pdf,Mistral Small 3.1 24B,OmniTune,query,8,0.7724175937997918,0.23697303216506302,0.5354445616347288,1.0093906259648548,0.8700000003720569
-by_query/optimality_range.pdf,Gemini 3 Flash,Base,query,8,0.5893714654703545,0.3157989607778431,0.2735725046925114,0.9051704262481975,0.5893714654721293
-by_query/optimality_range.pdf,Gemini 3 Flash,Thinking,query,8,0.6443926775903265,0.27297599019282426,0.3714166873975022,0.9173686677831507,0.6443926775908455
-by_query/optimality_range.pdf,Gemini 3 Flash,OmniTune,query,8,0.6732028187276472,0.23621279183790597,0.4369900268897412,0.9094156105655532,0.6732028187280337
-by_query/success_diversity.pdf,GPT-5.6 Luna,Base,query,8,0.65,0.3338091841585121,0.31619081584148795,0.9838091841585122,0.6499999999988776
-by_query/success_diversity.pdf,GPT-5.6 Luna,Thinking,query,8,0.875,0.21213203435596426,0.6628679656440357,1.0871320343559643,0.8750000000005614
-by_query/success_diversity.pdf,GPT-5.6 Luna,OmniTune,query,8,0.975,0.07071067811865474,0.9042893218813453,1.0457106781186547,0.9749999999983164
-by_query/success_diversity.pdf,Mistral Small 3.1 24B,Base,query,8,0.375,0.5175491695067657,-0.14254916950676566,0.8925491695067657,0.3800000021378079
-by_query/success_diversity.pdf,Mistral Small 3.1 24B,Thinking,query,8,0.125,0.3535533905932738,-0.2285533905932738,0.4785533905932738,0.1299999997860396
-by_query/success_diversity.pdf,Mistral Small 3.1 24B,OmniTune,query,8,0.75,0.4629100498862757,0.2870899501137243,1.2129100498862757,1.000000000426574
-by_query/success_diversity.pdf,Gemini 3 Flash,Base,query,8,0.25,0.4629100498862757,-0.2129100498862757,0.7129100498862757,0.2499999999988774
-by_query/success_diversity.pdf,Gemini 3 Flash,Thinking,query,8,0.25,0.41057451037714043,-0.16057451037714043,0.6605745103771404,0.2499999999988774
-by_query/success_diversity.pdf,Gemini 3 Flash,OmniTune,query,8,0.975,0.07071067811865474,0.9042893218813453,1.0457106781186547,0.9749999999983164
-by_query/optimality_diversity.pdf,GPT-5.6 Luna,Base,query,8,0.8625997927388631,0.3489781280629528,0.5136216646759103,1.2115779208018158,0.862599792739194
-by_query/optimality_diversity.pdf,GPT-5.6 Luna,Thinking,query,8,0.9809427295616758,0.023412894277461616,0.9575298352842142,1.0043556238391373,0.980942729562566
-by_query/optimality_diversity.pdf,GPT-5.6 Luna,OmniTune,query,8,0.9809427295616758,0.023412894277461616,0.9575298352842142,1.0043556238391373,0.980942729562566
-by_query/optimality_diversity.pdf,Mistral Small 3.1 24B,Base,query,8,0.34403498610805266,0.47559651328963815,-0.13156152718158548,0.8196314993976908,0.3400000007740475
-by_query/optimality_diversity.pdf,Mistral Small 3.1 24B,Thinking,query,8,0.10945054335929288,0.30957288565563296,-0.20012234229634007,0.41902342901492584,0.1099999998591673
-by_query/optimality_diversity.pdf,Mistral Small 3.1 24B,OmniTune,query,8,0.7251744013192121,0.4484290148714037,0.2767453864478084,1.1736034161906157,0.9499999983806016
-by_query/optimality_diversity.pdf,Gemini 3 Flash,Base,query,8,0.2343312990118808,0.4340185643118317,-0.19968726529995093,0.6683498633237125,0.2343312990134876
-by_query/optimality_diversity.pdf,Gemini 3 Flash,Thinking,query,8,0.35502053788965443,0.4901595242562184,-0.13513898636656396,0.8451800621458728,0.355020537890562
-by_query/optimality_diversity.pdf,Gemini 3 Flash,OmniTune,query,8,0.9675558487210443,0.057653438218424044,0.9099024105026202,1.0252092869394682,0.9675558487207644
-by_query/success_complex.pdf,GPT-5.6 Luna,Base,query,8,0.825,0.29154759474226505,0.533452405257735,1.116547594742265,0.8250000000016838
-by_query/success_complex.pdf,GPT-5.6 Luna,Thinking,query,8,0.8,0.3703280399090206,0.42967196009097947,1.1703280399090206,0.8
-by_query/success_complex.pdf,GPT-5.6 Luna,OmniTune,query,8,0.975,0.07071067811865474,0.9042893218813453,1.0457106781186547,0.9749999999983164
-by_query/success_complex.pdf,Mistral Small 3.1 24B,Base,query,8,0.75,0.4629100498862757,0.2870899501137243,1.2129100498862757,0.7499999980748056
-by_query/success_complex.pdf,Mistral Small 3.1 24B,Thinking,query,8,0.25,0.4629100498862757,-0.2129100498862757,0.7129100498862757,0.2499999978615185
-by_query/success_complex.pdf,Mistral Small 3.1 24B,OmniTune,query,8,1.0,0.0,1.0,1.0,1.000000000426574
-by_query/success_complex.pdf,Gemini 3 Flash,Base,query,8,0.875,0.3535533905932738,0.5214466094067263,1.2285533905932737,0.8750000000005614
-by_query/success_complex.pdf,Gemini 3 Flash,Thinking,query,8,0.875,0.3535533905932738,0.5214466094067263,1.2285533905932737,0.8750000000005614
-by_query/success_complex.pdf,Gemini 3 Flash,OmniTune,query,8,0.95,0.1414213562373095,0.8085786437626905,1.0914213562373094,0.9500000000011228
-by_query/optimality_complex.pdf,GPT-5.6 Luna,Base,query,8,0.7575808910331193,0.28407933720035056,0.47350155383276876,1.04166022823347,0.7575808910327569
-by_query/optimality_complex.pdf,GPT-5.6 Luna,Thinking,query,8,0.7956837603742289,0.24714579074229284,0.5485379696319361,1.0428295511165218,0.7956837603734415
-by_query/optimality_complex.pdf,GPT-5.6 Luna,OmniTune,query,8,0.9112211280556413,0.08561842030584291,0.8256027077497984,0.9968395483614841,0.9112211280561312
-by_query/optimality_complex.pdf,Mistral Small 3.1 24B,Base,query,8,0.49758853106924683,0.42484724643466376,0.07274128463458307,0.9224357775039106,0.5000000011121899
-by_query/optimality_complex.pdf,Mistral Small 3.1 24B,Thinking,query,8,0.21565478116769343,0.4000697926406898,-0.18441501147299638,0.6157245738083832,0.2199999996451966
-by_query/optimality_complex.pdf,Mistral Small 3.1 24B,OmniTune,query,8,0.8578047704988561,0.09488508849748338,0.7629196820013727,0.9526898589963394,0.8599999993804659
-by_query/optimality_complex.pdf,Gemini 3 Flash,Base,query,8,0.6649731631625078,0.28470897066368495,0.3802641924988228,0.9496821338261927,0.6649731631621111
-by_query/optimality_complex.pdf,Gemini 3 Flash,Thinking,query,8,0.6175296344788367,0.35117338723292385,0.26635624724591284,0.9687030217117605,0.617529634478404
-by_query/optimality_complex.pdf,Gemini 3 Flash,OmniTune,query,8,0.9340633899541904,0.06227237746974618,0.8717910124844441,0.9963357674239366,0.934063389953516
-by_repeat/success_top_k.pdf,GPT-5.6 Luna,Base,repeat,5,0.55,0.06846531968814576,0.4815346803118543,0.6184653196881458,
-by_repeat/success_top_k.pdf,GPT-5.6 Luna,Thinking,repeat,5,0.725,0.10458250331675945,0.6204174966832405,0.8295825033167594,
-by_repeat/success_top_k.pdf,GPT-5.6 Luna,OmniTune,repeat,5,0.95,0.11180339887498948,0.8381966011250105,1.0618033988749895,
-by_repeat/success_top_k.pdf,Mistral Small 3.1 24B,Base,repeat,1,0.125,,,,
-by_repeat/success_top_k.pdf,Mistral Small 3.1 24B,Thinking,repeat,1,0.5,,,,
-by_repeat/success_top_k.pdf,Mistral Small 3.1 24B,OmniTune,repeat,1,1.0,,,,
-by_repeat/success_top_k.pdf,Gemini 3 Flash,Base,repeat,5,0.675,0.06846531968814576,0.6065346803118543,0.7434653196881458,
-by_repeat/success_top_k.pdf,Gemini 3 Flash,Thinking,repeat,5,0.6,0.10458250331675945,0.49541749668324053,0.7045825033167594,
-by_repeat/success_top_k.pdf,Gemini 3 Flash,OmniTune,repeat,5,0.7,0.06846531968814576,0.6315346803118542,0.7684653196881457,
-by_repeat/optimality_top_k.pdf,GPT-5.6 Luna,Base,repeat,5,0.41197973319978454,0.06073746700268061,0.3512422661971039,0.47271720020246516,
-by_repeat/optimality_top_k.pdf,GPT-5.6 Luna,Thinking,repeat,5,0.4042379927670106,0.13272637842281948,0.27151161434419113,0.5369643711898301,
-by_repeat/optimality_top_k.pdf,GPT-5.6 Luna,OmniTune,repeat,5,0.7761877210071065,0.09877693751705742,0.6774107834900491,0.8749646585241639,
-by_repeat/optimality_top_k.pdf,Mistral Small 3.1 24B,Base,repeat,1,0.06576756990707427,,,,
-by_repeat/optimality_top_k.pdf,Mistral Small 3.1 24B,Thinking,repeat,1,0.43490674549704117,,,,
-by_repeat/optimality_top_k.pdf,Mistral Small 3.1 24B,OmniTune,repeat,1,0.9105504141964591,,,,
-by_repeat/optimality_top_k.pdf,Gemini 3 Flash,Base,repeat,5,0.37388975587475026,0.037784428056516974,0.33610532781823327,0.41167418393126726,
-by_repeat/optimality_top_k.pdf,Gemini 3 Flash,Thinking,repeat,5,0.2862177728393398,0.025802048276420297,0.2604157245629195,0.3120198211157601,
-by_repeat/optimality_top_k.pdf,Gemini 3 Flash,OmniTune,repeat,5,0.507120078150073,0.03411992819922631,0.47300014995084666,0.5412400063492993,
-by_repeat/success_range.pdf,GPT-5.6 Luna,Base,repeat,5,0.575,0.18957188610128875,0.38542811389871123,0.7645718861012887,
-by_repeat/success_range.pdf,GPT-5.6 Luna,Thinking,repeat,5,0.725,0.10458250331675945,0.6204174966832405,0.8295825033167594,
-by_repeat/success_range.pdf,GPT-5.6 Luna,OmniTune,repeat,5,1.0,0.0,1.0,1.0,
-by_repeat/success_range.pdf,Mistral Small 3.1 24B,Base,repeat,1,0.0,,,,
-by_repeat/success_range.pdf,Mistral Small 3.1 24B,Thinking,repeat,1,0.0,,,,
-by_repeat/success_range.pdf,Mistral Small 3.1 24B,OmniTune,repeat,1,1.0,,,,
-by_repeat/success_range.pdf,Gemini 3 Flash,Base,repeat,5,0.9,0.05590169943749474,0.8440983005625052,0.9559016994374948,
-by_repeat/success_range.pdf,Gemini 3 Flash,Thinking,repeat,5,0.725,0.05590169943749474,0.6690983005625052,0.7809016994374948,
-by_repeat/success_range.pdf,Gemini 3 Flash,OmniTune,repeat,5,0.9,0.10458250331675945,0.7954174966832406,1.0045825033167595,
-by_repeat/optimality_range.pdf,GPT-5.6 Luna,Base,repeat,5,0.40490710475752384,0.11194983722711412,0.29295726753040974,0.5168569419846379,
-by_repeat/optimality_range.pdf,GPT-5.6 Luna,Thinking,repeat,5,0.4803487778182881,0.10803567773564887,0.37231310008263924,0.588384455553937,
-by_repeat/optimality_range.pdf,GPT-5.6 Luna,OmniTune,repeat,5,0.6064371397398088,0.047190277157258056,0.5592468625825507,0.6536274168970669,
-by_repeat/optimality_range.pdf,Mistral Small 3.1 24B,Base,repeat,1,0.0,,,,
-by_repeat/optimality_range.pdf,Mistral Small 3.1 24B,Thinking,repeat,1,0.0,,,,
-by_repeat/optimality_range.pdf,Mistral Small 3.1 24B,OmniTune,repeat,1,0.7724175937997918,,,,
-by_repeat/optimality_range.pdf,Gemini 3 Flash,Base,repeat,5,0.5465409467763016,0.021330490225598377,0.5252104565507032,0.5678714370019,
-by_repeat/optimality_range.pdf,Gemini 3 Flash,Thinking,repeat,5,0.4838062811030298,0.027338383829855064,0.45646789727317477,0.5111446649328849,
-by_repeat/optimality_range.pdf,Gemini 3 Flash,OmniTune,repeat,5,0.5781558435587529,0.06295836120069985,0.5151974823580531,0.6411142047594528,
-by_repeat/success_diversity.pdf,GPT-5.6 Luna,Base,repeat,5,0.65,0.05590169943749474,0.5940983005625052,0.7059016994374948,
-by_repeat/success_diversity.pdf,GPT-5.6 Luna,Thinking,repeat,5,0.875,0.15309310892394862,0.7219068910760513,1.0280931089239487,
-by_repeat/success_diversity.pdf,GPT-5.6 Luna,OmniTune,repeat,5,0.975,0.05590169943749474,0.9190983005625052,1.0309016994374947,
-by_repeat/success_diversity.pdf,Mistral Small 3.1 24B,Base,repeat,1,0.375,,,,
-by_repeat/success_diversity.pdf,Mistral Small 3.1 24B,Thinking,repeat,1,0.125,,,,
-by_repeat/success_diversity.pdf,Mistral Small 3.1 24B,OmniTune,repeat,1,0.75,,,,
-by_repeat/success_diversity.pdf,Gemini 3 Flash,Base,repeat,5,0.25,0.0,0.25,0.25,
-by_repeat/success_diversity.pdf,Gemini 3 Flash,Thinking,repeat,5,0.25,0.08838834764831845,0.16161165235168157,0.33838834764831843,
-by_repeat/success_diversity.pdf,Gemini 3 Flash,OmniTune,repeat,5,0.975,0.05590169943749474,0.9190983005625052,1.0309016994374947,
-by_repeat/optimality_diversity.pdf,GPT-5.6 Luna,Base,repeat,5,0.6310634951175068,0.05264998893193874,0.5784135061855681,0.6837134840494455,
-by_repeat/optimality_diversity.pdf,GPT-5.6 Luna,Thinking,repeat,5,0.855680937335063,0.14568210791242361,0.7099988294226394,1.0013630452474866,
-by_repeat/optimality_diversity.pdf,GPT-5.6 Luna,OmniTune,repeat,5,0.9161215624736266,0.04625242970532717,0.8698691327682995,0.9623739921789538,
-by_repeat/optimality_diversity.pdf,Mistral Small 3.1 24B,Base,repeat,1,0.34403498610805266,,,,
-by_repeat/optimality_diversity.pdf,Mistral Small 3.1 24B,Thinking,repeat,1,0.10945054335929288,,,,
-by_repeat/optimality_diversity.pdf,Mistral Small 3.1 24B,OmniTune,repeat,1,0.7251744013192121,,,,
-by_repeat/optimality_diversity.pdf,Gemini 3 Flash,Base,repeat,5,0.2338927025211144,0.0009807315680465088,0.2329119709530679,0.23487343408916092,
-by_repeat/optimality_diversity.pdf,Gemini 3 Flash,Thinking,repeat,5,0.2345561033351671,0.08494333533999211,0.14961276799517498,0.31949943867515923,
-by_repeat/optimality_diversity.pdf,Gemini 3 Flash,OmniTune,repeat,5,0.9363146799887054,0.06545502938944286,0.8708596505992625,1.0017697093781484,
-by_repeat/success_complex.pdf,GPT-5.6 Luna,Base,repeat,5,0.825,0.06846531968814576,0.7565346803118542,0.8934653196881457,
-by_repeat/success_complex.pdf,GPT-5.6 Luna,Thinking,repeat,5,0.8,0.11180339887498948,0.6881966011250106,0.9118033988749895,
-by_repeat/success_complex.pdf,GPT-5.6 Luna,OmniTune,repeat,5,0.975,0.05590169943749474,0.9190983005625052,1.0309016994374947,
-by_repeat/success_complex.pdf,Mistral Small 3.1 24B,Base,repeat,1,0.75,,,,
-by_repeat/success_complex.pdf,Mistral Small 3.1 24B,Thinking,repeat,1,0.25,,,,
-by_repeat/success_complex.pdf,Mistral Small 3.1 24B,OmniTune,repeat,1,1.0,,,,
-by_repeat/success_complex.pdf,Gemini 3 Flash,Base,repeat,5,0.875,0.0,0.875,0.875,
-by_repeat/success_complex.pdf,Gemini 3 Flash,Thinking,repeat,5,0.875,0.0,0.875,0.875,
-by_repeat/success_complex.pdf,Gemini 3 Flash,OmniTune,repeat,5,0.95,0.06846531968814576,0.8815346803118542,1.0184653196881457,
-by_repeat/optimality_complex.pdf,GPT-5.6 Luna,Base,repeat,5,0.5612145144423999,0.06891531894401003,0.49229919549838985,0.6301298333864099,
-by_repeat/optimality_complex.pdf,GPT-5.6 Luna,Thinking,repeat,5,0.6102069340385862,0.03478328244889996,0.5754236515896862,0.6449902164874861,
-by_repeat/optimality_complex.pdf,GPT-5.6 Luna,OmniTune,repeat,5,0.8191300617527578,0.06988907857933724,0.7492409831734206,0.8890191403320951,
-by_repeat/optimality_complex.pdf,Mistral Small 3.1 24B,Base,repeat,1,0.49758853106924683,,,,
-by_repeat/optimality_complex.pdf,Mistral Small 3.1 24B,Thinking,repeat,1,0.21565478116769343,,,,
-by_repeat/optimality_complex.pdf,Mistral Small 3.1 24B,OmniTune,repeat,1,0.8578047704988561,,,,
-by_repeat/optimality_complex.pdf,Gemini 3 Flash,Base,repeat,5,0.6009453854007369,0.03583427538778801,0.5651111100129489,0.636779660788525,
-by_repeat/optimality_complex.pdf,Gemini 3 Flash,Thinking,repeat,5,0.6016541384510595,0.009216686637702209,0.5924374518133573,0.6108708250887618,
-by_repeat/optimality_complex.pdf,Gemini 3 Flash,OmniTune,repeat,5,0.8341763198888718,0.05095639833340106,0.7832199215554707,0.8851327182222728,
-search/matched_budgets.pdf,GPT-5.6 Luna,OmniTune,repeat,5,0.975,0.02614562582918986,0.9488543741708101,1.0011456258291898,
-search/matched_budgets.pdf,GPT-5.6 Luna,MCTS,repeat,5,0.75,0.03125,0.71875,0.78125,
-search/matched_budgets.pdf,GPT-5.6 Luna,Hill climbing,repeat,5,0.73125,0.06480137922914912,0.6664486207708509,0.796051379229149,
-search/matched_budgets.pdf,Gemini 3 Flash,OmniTune,repeat,5,0.8875,0.02795084971874737,0.8595491502812526,0.9154508497187474,
-search/matched_budgets.pdf,Gemini 3 Flash,MCTS,repeat,5,0.8125,0.02209708691207961,0.7904029130879204,0.8345970869120796,
-search/matched_budgets.pdf,Gemini 3 Flash,Hill climbing,repeat,5,0.76875,0.09003037681804958,0.6787196231819504,0.8587803768180496,
-search/matched_budgets.pdf,Mistral Small 3.1 24B,OmniTune,repeat,1,0.8125,,,,
-search/matched_budgets.pdf,Mistral Small 3.1 24B,MCTS,repeat,5,0.73125,0.01711632992203644,0.7141336700779635,0.7483663299220364,
-search/matched_budgets.pdf,Mistral Small 3.1 24B,Hill climbing,repeat,5,0.7125,0.09478594305064438,0.6177140569493557,0.8072859430506444,
-search/fixed_budgets.pdf,5,MCTS,repeat,5,0.46875,0.02209708691207961,0.4466529130879204,0.4908470869120796,
-search/fixed_budgets.pdf,10,MCTS,repeat,5,0.675,0.01711632992203644,0.6578836700779636,0.6921163299220365,
-search/fixed_budgets.pdf,25,MCTS,repeat,5,0.825,0.02795084971874737,0.7970491502812526,0.8529508497187474,
-search/fixed_budgets.pdf,50,MCTS,repeat,5,0.89375,0.01711632992203644,0.8766336700779636,0.9108663299220365,
-search/fixed_budgets.pdf,100,MCTS,repeat,5,0.95,0.02795084971874737,0.9220491502812526,0.9779508497187474,
-search/fixed_budgets.pdf,5,Hill climbing,repeat,5,0.4125,0.08385254915624211,0.32864745084375785,0.4963525491562421,
-search/fixed_budgets.pdf,10,Hill climbing,repeat,5,0.68125,0.08385254915624211,0.597397450843758,0.7651025491562421,
-search/fixed_budgets.pdf,25,Hill climbing,repeat,5,0.81875,0.0808886194096549,0.7378613805903451,0.8996386194096548,
-search/fixed_budgets.pdf,50,Hill climbing,repeat,5,0.89375,0.05229125165837972,0.8414587483416203,0.9460412516583798,
-search/fixed_budgets.pdf,100,Hill climbing,repeat,5,0.94375,0.040745015032516554,0.9030049849674834,0.9844950150325166,
+figure,group,method,unit,n,mean,sample_sd,lower,upper
+by_query/success_top_k.pdf,GPT-5.6 Luna,Base,query,8,0.55,0.48697315854455175,0.06302684145544829,1.0369731585445519
+by_query/success_top_k.pdf,GPT-5.6 Luna,Thinking,query,8,0.725,0.41317585325655914,0.31182414674344083,1.1381758532565591
+by_query/success_top_k.pdf,GPT-5.6 Luna,OmniTune,query,8,0.95,0.09258200997725513,0.8574179900227448,1.0425820099772551
+by_query/success_top_k.pdf,Mistral Small 3.1 24B,Base,query,8,0.125,0.3535533905932738,-0.2285533905932738,0.4785533905932738
+by_query/success_top_k.pdf,Mistral Small 3.1 24B,Thinking,query,8,0.5,0.5345224838248488,-0.03452248382484879,1.0345224838248488
+by_query/success_top_k.pdf,Mistral Small 3.1 24B,OmniTune,query,8,1.0,0.0,1.0,1.0
+by_query/success_top_k.pdf,Gemini 3 Flash,Base,query,8,0.675,0.46521884251239376,0.20978115748760628,1.1402188425123938
+by_query/success_top_k.pdf,Gemini 3 Flash,Thinking,query,8,0.6,0.46598589800857404,0.13401410199142594,1.0659858980085741
+by_query/success_top_k.pdf,Gemini 3 Flash,OmniTune,query,8,0.7,0.4535573676110727,0.24644263238892727,1.1535573676110726
+by_query/optimality_top_k.pdf,GPT-5.6 Luna,Base,query,8,0.6552492332319666,0.41594737869088955,0.23930185454107705,1.0711966119228562
+by_query/optimality_top_k.pdf,GPT-5.6 Luna,Thinking,query,8,0.6931662517442791,0.3636558816901567,0.3295103700541224,1.0568221334344359
+by_query/optimality_top_k.pdf,GPT-5.6 Luna,OmniTune,query,8,0.926793738064858,0.07800596103156746,0.8487877770332906,1.0047996990964254
+by_query/optimality_top_k.pdf,Mistral Small 3.1 24B,Base,query,8,0.06576756990707427,0.18601877865381014,-0.12025120874673587,0.25178634856088444
+by_query/optimality_top_k.pdf,Mistral Small 3.1 24B,Thinking,query,8,0.43490674549704117,0.4664580816668676,-0.031551336169826416,0.9013648271639088
+by_query/optimality_top_k.pdf,Mistral Small 3.1 24B,OmniTune,query,8,0.9105504141964591,0.08137189941692274,0.8291785147795363,0.9919223136133819
+by_query/optimality_top_k.pdf,Gemini 3 Flash,Base,query,8,0.41658443494700537,0.38581545613706475,0.030768978809940617,0.8023998910840702
+by_query/optimality_top_k.pdf,Gemini 3 Flash,Thinking,query,8,0.3705667842298657,0.33510746752531256,0.03545931670455316,0.7056742517551783
+by_query/optimality_top_k.pdf,Gemini 3 Flash,OmniTune,query,8,0.5726683518420328,0.44935925417111655,0.12330909767091625,1.0220276060131495
+by_query/success_range.pdf,GPT-5.6 Luna,Base,query,8,0.575,0.3105295017040594,0.26447049829594055,0.8855295017040594
+by_query/success_range.pdf,GPT-5.6 Luna,Thinking,query,8,0.725,0.30118812346154306,0.4238118765384569,1.026188123461543
+by_query/success_range.pdf,GPT-5.6 Luna,OmniTune,query,8,1.0,0.0,1.0,1.0
+by_query/success_range.pdf,Mistral Small 3.1 24B,Base,query,8,0.0,0.0,0.0,0.0
+by_query/success_range.pdf,Mistral Small 3.1 24B,Thinking,query,8,0.0,0.0,0.0,0.0
+by_query/success_range.pdf,Mistral Small 3.1 24B,OmniTune,query,8,1.0,0.0,1.0,1.0
+by_query/success_range.pdf,Gemini 3 Flash,Base,query,8,0.9,0.282842712474619,0.617157287525381,1.182842712474619
+by_query/success_range.pdf,Gemini 3 Flash,Thinking,query,8,0.725,0.3370036032024414,0.3879963967975586,1.0620036032024414
+by_query/success_range.pdf,Gemini 3 Flash,OmniTune,query,8,0.9,0.15118578920369088,0.7488142107963092,1.0511857892036909
+by_query/optimality_range.pdf,GPT-5.6 Luna,Base,query,8,0.5997622384745382,0.3185136391340498,0.28124859934048846,0.918275877608588
+by_query/optimality_range.pdf,GPT-5.6 Luna,Thinking,query,8,0.6186232045677489,0.28007250659414323,0.33855069797360565,0.8986957111618921
+by_query/optimality_range.pdf,GPT-5.6 Luna,OmniTune,query,8,0.6972414752382399,0.21154631588656334,0.4856951593516765,0.9087877911248032
+by_query/optimality_range.pdf,Mistral Small 3.1 24B,Base,query,8,0.0,0.0,0.0,0.0
+by_query/optimality_range.pdf,Mistral Small 3.1 24B,Thinking,query,8,0.0,0.0,0.0,0.0
+by_query/optimality_range.pdf,Mistral Small 3.1 24B,OmniTune,query,8,0.7724175937997918,0.23697303216506302,0.5354445616347288,1.0093906259648548
+by_query/optimality_range.pdf,Gemini 3 Flash,Base,query,8,0.5893714654703545,0.3157989607778431,0.2735725046925114,0.9051704262481975
+by_query/optimality_range.pdf,Gemini 3 Flash,Thinking,query,8,0.6443926775903265,0.27297599019282426,0.3714166873975022,0.9173686677831507
+by_query/optimality_range.pdf,Gemini 3 Flash,OmniTune,query,8,0.6732028187276472,0.23621279183790597,0.4369900268897412,0.9094156105655532
+by_query/success_diversity.pdf,GPT-5.6 Luna,Base,query,8,0.65,0.3338091841585121,0.31619081584148795,0.9838091841585122
+by_query/success_diversity.pdf,GPT-5.6 Luna,Thinking,query,8,0.875,0.21213203435596426,0.6628679656440357,1.0871320343559643
+by_query/success_diversity.pdf,GPT-5.6 Luna,OmniTune,query,8,0.975,0.07071067811865474,0.9042893218813453,1.0457106781186547
+by_query/success_diversity.pdf,Mistral Small 3.1 24B,Base,query,8,0.375,0.5175491695067657,-0.14254916950676566,0.8925491695067657
+by_query/success_diversity.pdf,Mistral Small 3.1 24B,Thinking,query,8,0.125,0.3535533905932738,-0.2285533905932738,0.4785533905932738
+by_query/success_diversity.pdf,Mistral Small 3.1 24B,OmniTune,query,8,0.75,0.4629100498862757,0.2870899501137243,1.2129100498862757
+by_query/success_diversity.pdf,Gemini 3 Flash,Base,query,8,0.25,0.4629100498862757,-0.2129100498862757,0.7129100498862757
+by_query/success_diversity.pdf,Gemini 3 Flash,Thinking,query,8,0.25,0.41057451037714043,-0.16057451037714043,0.6605745103771404
+by_query/success_diversity.pdf,Gemini 3 Flash,OmniTune,query,8,0.975,0.07071067811865474,0.9042893218813453,1.0457106781186547
+by_query/optimality_diversity.pdf,GPT-5.6 Luna,Base,query,8,0.8625997927388631,0.3489781280629528,0.5136216646759103,1.2115779208018158
+by_query/optimality_diversity.pdf,GPT-5.6 Luna,Thinking,query,8,0.9809427295616758,0.023412894277461616,0.9575298352842142,1.0043556238391373
+by_query/optimality_diversity.pdf,GPT-5.6 Luna,OmniTune,query,8,0.9809427295616758,0.023412894277461616,0.9575298352842142,1.0043556238391373
+by_query/optimality_diversity.pdf,Mistral Small 3.1 24B,Base,query,8,0.34403498610805266,0.47559651328963815,-0.13156152718158548,0.8196314993976908
+by_query/optimality_diversity.pdf,Mistral Small 3.1 24B,Thinking,query,8,0.10945054335929288,0.30957288565563296,-0.20012234229634007,0.41902342901492584
+by_query/optimality_diversity.pdf,Mistral Small 3.1 24B,OmniTune,query,8,0.7251744013192121,0.4484290148714037,0.2767453864478084,1.1736034161906157
+by_query/optimality_diversity.pdf,Gemini 3 Flash,Base,query,8,0.2343312990118808,0.4340185643118317,-0.19968726529995093,0.6683498633237125
+by_query/optimality_diversity.pdf,Gemini 3 Flash,Thinking,query,8,0.35502053788965443,0.4901595242562184,-0.13513898636656396,0.8451800621458728
+by_query/optimality_diversity.pdf,Gemini 3 Flash,OmniTune,query,8,0.9675558487210443,0.057653438218424044,0.9099024105026202,1.0252092869394682
+by_query/success_complex.pdf,GPT-5.6 Luna,Base,query,8,0.825,0.29154759474226505,0.533452405257735,1.116547594742265
+by_query/success_complex.pdf,GPT-5.6 Luna,Thinking,query,8,0.8,0.3703280399090206,0.42967196009097947,1.1703280399090206
+by_query/success_complex.pdf,GPT-5.6 Luna,OmniTune,query,8,0.975,0.07071067811865474,0.9042893218813453,1.0457106781186547
+by_query/success_complex.pdf,Mistral Small 3.1 24B,Base,query,8,0.75,0.4629100498862757,0.2870899501137243,1.2129100498862757
+by_query/success_complex.pdf,Mistral Small 3.1 24B,Thinking,query,8,0.25,0.4629100498862757,-0.2129100498862757,0.7129100498862757
+by_query/success_complex.pdf,Mistral Small 3.1 24B,OmniTune,query,8,1.0,0.0,1.0,1.0
+by_query/success_complex.pdf,Gemini 3 Flash,Base,query,8,0.875,0.3535533905932738,0.5214466094067263,1.2285533905932737
+by_query/success_complex.pdf,Gemini 3 Flash,Thinking,query,8,0.875,0.3535533905932738,0.5214466094067263,1.2285533905932737
+by_query/success_complex.pdf,Gemini 3 Flash,OmniTune,query,8,0.95,0.1414213562373095,0.8085786437626905,1.0914213562373094
+by_query/optimality_complex.pdf,GPT-5.6 Luna,Base,query,8,0.7575808910331193,0.28407933720035056,0.47350155383276876,1.04166022823347
+by_query/optimality_complex.pdf,GPT-5.6 Luna,Thinking,query,8,0.7956837603742289,0.24714579074229284,0.5485379696319361,1.0428295511165218
+by_query/optimality_complex.pdf,GPT-5.6 Luna,OmniTune,query,8,0.9112211280556413,0.08561842030584291,0.8256027077497984,0.9968395483614841
+by_query/optimality_complex.pdf,Mistral Small 3.1 24B,Base,query,8,0.49758853106924683,0.42484724643466376,0.07274128463458307,0.9224357775039106
+by_query/optimality_complex.pdf,Mistral Small 3.1 24B,Thinking,query,8,0.21565478116769343,0.4000697926406898,-0.18441501147299638,0.6157245738083832
+by_query/optimality_complex.pdf,Mistral Small 3.1 24B,OmniTune,query,8,0.8578047704988561,0.09488508849748338,0.7629196820013727,0.9526898589963394
+by_query/optimality_complex.pdf,Gemini 3 Flash,Base,query,8,0.6649731631625078,0.28470897066368495,0.3802641924988228,0.9496821338261927
+by_query/optimality_complex.pdf,Gemini 3 Flash,Thinking,query,8,0.6175296344788367,0.35117338723292385,0.26635624724591284,0.9687030217117605
+by_query/optimality_complex.pdf,Gemini 3 Flash,OmniTune,query,8,0.9340633899541904,0.06227237746974618,0.8717910124844441,0.9963357674239366
+by_repeat/success_top_k.pdf,GPT-5.6 Luna,Base,repeat,5,0.55,0.06846531968814576,0.4815346803118543,0.6184653196881458
+by_repeat/success_top_k.pdf,GPT-5.6 Luna,Thinking,repeat,5,0.725,0.10458250331675945,0.6204174966832405,0.8295825033167594
+by_repeat/success_top_k.pdf,GPT-5.6 Luna,OmniTune,repeat,5,0.95,0.11180339887498948,0.8381966011250105,1.0618033988749895
+by_repeat/success_top_k.pdf,Mistral Small 3.1 24B,Base,repeat,1,0.125,,,
+by_repeat/success_top_k.pdf,Mistral Small 3.1 24B,Thinking,repeat,1,0.5,,,
+by_repeat/success_top_k.pdf,Mistral Small 3.1 24B,OmniTune,repeat,1,1.0,,,
+by_repeat/success_top_k.pdf,Gemini 3 Flash,Base,repeat,5,0.675,0.06846531968814576,0.6065346803118543,0.7434653196881458
+by_repeat/success_top_k.pdf,Gemini 3 Flash,Thinking,repeat,5,0.6,0.10458250331675945,0.49541749668324053,0.7045825033167594
+by_repeat/success_top_k.pdf,Gemini 3 Flash,OmniTune,repeat,5,0.7,0.06846531968814576,0.6315346803118542,0.7684653196881457
+by_repeat/optimality_top_k.pdf,GPT-5.6 Luna,Base,repeat,5,0.41197973319978454,0.06073746700268061,0.3512422661971039,0.47271720020246516
+by_repeat/optimality_top_k.pdf,GPT-5.6 Luna,Thinking,repeat,5,0.4042379927670106,0.13272637842281948,0.27151161434419113,0.5369643711898301
+by_repeat/optimality_top_k.pdf,GPT-5.6 Luna,OmniTune,repeat,5,0.7761877210071065,0.09877693751705742,0.6774107834900491,0.8749646585241639
+by_repeat/optimality_top_k.pdf,Mistral Small 3.1 24B,Base,repeat,1,0.06576756990707427,,,
+by_repeat/optimality_top_k.pdf,Mistral Small 3.1 24B,Thinking,repeat,1,0.43490674549704117,,,
+by_repeat/optimality_top_k.pdf,Mistral Small 3.1 24B,OmniTune,repeat,1,0.9105504141964591,,,
+by_repeat/optimality_top_k.pdf,Gemini 3 Flash,Base,repeat,5,0.37388975587475026,0.037784428056516974,0.33610532781823327,0.41167418393126726
+by_repeat/optimality_top_k.pdf,Gemini 3 Flash,Thinking,repeat,5,0.2862177728393398,0.025802048276420297,0.2604157245629195,0.3120198211157601
+by_repeat/optimality_top_k.pdf,Gemini 3 Flash,OmniTune,repeat,5,0.507120078150073,0.03411992819922631,0.47300014995084666,0.5412400063492993
+by_repeat/success_range.pdf,GPT-5.6 Luna,Base,repeat,5,0.575,0.18957188610128875,0.38542811389871123,0.7645718861012887
+by_repeat/success_range.pdf,GPT-5.6 Luna,Thinking,repeat,5,0.725,0.10458250331675945,0.6204174966832405,0.8295825033167594
+by_repeat/success_range.pdf,GPT-5.6 Luna,OmniTune,repeat,5,1.0,0.0,1.0,1.0
+by_repeat/success_range.pdf,Mistral Small 3.1 24B,Base,repeat,1,0.0,,,
+by_repeat/success_range.pdf,Mistral Small 3.1 24B,Thinking,repeat,1,0.0,,,
+by_repeat/success_range.pdf,Mistral Small 3.1 24B,OmniTune,repeat,1,1.0,,,
+by_repeat/success_range.pdf,Gemini 3 Flash,Base,repeat,5,0.9,0.05590169943749474,0.8440983005625052,0.9559016994374948
+by_repeat/success_range.pdf,Gemini 3 Flash,Thinking,repeat,5,0.725,0.05590169943749474,0.6690983005625052,0.7809016994374948
+by_repeat/success_range.pdf,Gemini 3 Flash,OmniTune,repeat,5,0.9,0.10458250331675945,0.7954174966832406,1.0045825033167595
+by_repeat/optimality_range.pdf,GPT-5.6 Luna,Base,repeat,5,0.40490710475752384,0.11194983722711412,0.29295726753040974,0.5168569419846379
+by_repeat/optimality_range.pdf,GPT-5.6 Luna,Thinking,repeat,5,0.4803487778182881,0.10803567773564887,0.37231310008263924,0.588384455553937
+by_repeat/optimality_range.pdf,GPT-5.6 Luna,OmniTune,repeat,5,0.6064371397398088,0.047190277157258056,0.5592468625825507,0.6536274168970669
+by_repeat/optimality_range.pdf,Mistral Small 3.1 24B,Base,repeat,1,0.0,,,
+by_repeat/optimality_range.pdf,Mistral Small 3.1 24B,Thinking,repeat,1,0.0,,,
+by_repeat/optimality_range.pdf,Mistral Small 3.1 24B,OmniTune,repeat,1,0.7724175937997918,,,
+by_repeat/optimality_range.pdf,Gemini 3 Flash,Base,repeat,5,0.5465409467763016,0.021330490225598377,0.5252104565507032,0.5678714370019
+by_repeat/optimality_range.pdf,Gemini 3 Flash,Thinking,repeat,5,0.4838062811030298,0.027338383829855064,0.45646789727317477,0.5111446649328849
+by_repeat/optimality_range.pdf,Gemini 3 Flash,OmniTune,repeat,5,0.5781558435587529,0.06295836120069985,0.5151974823580531,0.6411142047594528
+by_repeat/success_diversity.pdf,GPT-5.6 Luna,Base,repeat,5,0.65,0.05590169943749474,0.5940983005625052,0.7059016994374948
+by_repeat/success_diversity.pdf,GPT-5.6 Luna,Thinking,repeat,5,0.875,0.15309310892394862,0.7219068910760513,1.0280931089239487
+by_repeat/success_diversity.pdf,GPT-5.6 Luna,OmniTune,repeat,5,0.975,0.05590169943749474,0.9190983005625052,1.0309016994374947
+by_repeat/success_diversity.pdf,Mistral Small 3.1 24B,Base,repeat,1,0.375,,,
+by_repeat/success_diversity.pdf,Mistral Small 3.1 24B,Thinking,repeat,1,0.125,,,
+by_repeat/success_diversity.pdf,Mistral Small 3.1 24B,OmniTune,repeat,1,0.75,,,
+by_repeat/success_diversity.pdf,Gemini 3 Flash,Base,repeat,5,0.25,0.0,0.25,0.25
+by_repeat/success_diversity.pdf,Gemini 3 Flash,Thinking,repeat,5,0.25,0.08838834764831845,0.16161165235168157,0.33838834764831843
+by_repeat/success_diversity.pdf,Gemini 3 Flash,OmniTune,repeat,5,0.975,0.05590169943749474,0.9190983005625052,1.0309016994374947
+by_repeat/optimality_diversity.pdf,GPT-5.6 Luna,Base,repeat,5,0.6310634951175068,0.05264998893193874,0.5784135061855681,0.6837134840494455
+by_repeat/optimality_diversity.pdf,GPT-5.6 Luna,Thinking,repeat,5,0.855680937335063,0.14568210791242361,0.7099988294226394,1.0013630452474866
+by_repeat/optimality_diversity.pdf,GPT-5.6 Luna,OmniTune,repeat,5,0.9161215624736266,0.04625242970532717,0.8698691327682995,0.9623739921789538
+by_repeat/optimality_diversity.pdf,Mistral Small 3.1 24B,Base,repeat,1,0.34403498610805266,,,
+by_repeat/optimality_diversity.pdf,Mistral Small 3.1 24B,Thinking,repeat,1,0.10945054335929288,,,
+by_repeat/optimality_diversity.pdf,Mistral Small 3.1 24B,OmniTune,repeat,1,0.7251744013192121,,,
+by_repeat/optimality_diversity.pdf,Gemini 3 Flash,Base,repeat,5,0.2338927025211144,0.0009807315680465088,0.2329119709530679,0.23487343408916092
+by_repeat/optimality_diversity.pdf,Gemini 3 Flash,Thinking,repeat,5,0.2345561033351671,0.08494333533999211,0.14961276799517498,0.31949943867515923
+by_repeat/optimality_diversity.pdf,Gemini 3 Flash,OmniTune,repeat,5,0.9363146799887054,0.06545502938944286,0.8708596505992625,1.0017697093781484
+by_repeat/success_complex.pdf,GPT-5.6 Luna,Base,repeat,5,0.825,0.06846531968814576,0.7565346803118542,0.8934653196881457
+by_repeat/success_complex.pdf,GPT-5.6 Luna,Thinking,repeat,5,0.8,0.11180339887498948,0.6881966011250106,0.9118033988749895
+by_repeat/success_complex.pdf,GPT-5.6 Luna,OmniTune,repeat,5,0.975,0.05590169943749474,0.9190983005625052,1.0309016994374947
+by_repeat/success_complex.pdf,Mistral Small 3.1 24B,Base,repeat,1,0.75,,,
+by_repeat/success_complex.pdf,Mistral Small 3.1 24B,Thinking,repeat,1,0.25,,,
+by_repeat/success_complex.pdf,Mistral Small 3.1 24B,OmniTune,repeat,1,1.0,,,
+by_repeat/success_complex.pdf,Gemini 3 Flash,Base,repeat,5,0.875,0.0,0.875,0.875
+by_repeat/success_complex.pdf,Gemini 3 Flash,Thinking,repeat,5,0.875,0.0,0.875,0.875
+by_repeat/success_complex.pdf,Gemini 3 Flash,OmniTune,repeat,5,0.95,0.06846531968814576,0.8815346803118542,1.0184653196881457
+by_repeat/optimality_complex.pdf,GPT-5.6 Luna,Base,repeat,5,0.5612145144423999,0.06891531894401003,0.49229919549838985,0.6301298333864099
+by_repeat/optimality_complex.pdf,GPT-5.6 Luna,Thinking,repeat,5,0.6102069340385862,0.03478328244889996,0.5754236515896862,0.6449902164874861
+by_repeat/optimality_complex.pdf,GPT-5.6 Luna,OmniTune,repeat,5,0.8191300617527578,0.06988907857933724,0.7492409831734206,0.8890191403320951
+by_repeat/optimality_complex.pdf,Mistral Small 3.1 24B,Base,repeat,1,0.49758853106924683,,,
+by_repeat/optimality_complex.pdf,Mistral Small 3.1 24B,Thinking,repeat,1,0.21565478116769343,,,
+by_repeat/optimality_complex.pdf,Mistral Small 3.1 24B,OmniTune,repeat,1,0.8578047704988561,,,
+by_repeat/optimality_complex.pdf,Gemini 3 Flash,Base,repeat,5,0.6009453854007369,0.03583427538778801,0.5651111100129489,0.636779660788525
+by_repeat/optimality_complex.pdf,Gemini 3 Flash,Thinking,repeat,5,0.6016541384510595,0.009216686637702209,0.5924374518133573,0.6108708250887618
+by_repeat/optimality_complex.pdf,Gemini 3 Flash,OmniTune,repeat,5,0.8341763198888718,0.05095639833340106,0.7832199215554707,0.8851327182222728
+search/matched_budgets.pdf,GPT-5.6 Luna,OmniTune,repeat,5,0.975,0.02614562582918986,0.9488543741708101,1.0011456258291898
+search/matched_budgets.pdf,GPT-5.6 Luna,MCTS,repeat,5,0.75,0.03125,0.71875,0.78125
+search/matched_budgets.pdf,GPT-5.6 Luna,Hill climbing,repeat,5,0.73125,0.06480137922914912,0.6664486207708509,0.796051379229149
+search/matched_budgets.pdf,Gemini 3 Flash,OmniTune,repeat,5,0.8875,0.02795084971874737,0.8595491502812526,0.9154508497187474
+search/matched_budgets.pdf,Gemini 3 Flash,MCTS,repeat,5,0.8125,0.02209708691207961,0.7904029130879204,0.8345970869120796
+search/matched_budgets.pdf,Gemini 3 Flash,Hill climbing,repeat,5,0.76875,0.09003037681804958,0.6787196231819504,0.8587803768180496
+search/matched_budgets.pdf,Mistral Small 3.1 24B,OmniTune,repeat,1,0.8125,,,
+search/matched_budgets.pdf,Mistral Small 3.1 24B,MCTS,repeat,5,0.73125,0.01711632992203644,0.7141336700779635,0.7483663299220364
+search/matched_budgets.pdf,Mistral Small 3.1 24B,Hill climbing,repeat,5,0.7125,0.09478594305064438,0.6177140569493557,0.8072859430506444
+search/fixed_budgets.pdf,5,MCTS,repeat,5,0.46875,0.02209708691207961,0.4466529130879204,0.4908470869120796
+search/fixed_budgets.pdf,10,MCTS,repeat,5,0.675,0.01711632992203644,0.6578836700779636,0.6921163299220365
+search/fixed_budgets.pdf,25,MCTS,repeat,5,0.825,0.02795084971874737,0.7970491502812526,0.8529508497187474
+search/fixed_budgets.pdf,50,MCTS,repeat,5,0.89375,0.01711632992203644,0.8766336700779636,0.9108663299220365
+search/fixed_budgets.pdf,100,MCTS,repeat,5,0.95,0.02795084971874737,0.9220491502812526,0.9779508497187474
+search/fixed_budgets.pdf,5,Hill climbing,repeat,5,0.4125,0.08385254915624211,0.32864745084375785,0.4963525491562421
+search/fixed_budgets.pdf,10,Hill climbing,repeat,5,0.68125,0.08385254915624211,0.597397450843758,0.7651025491562421
+search/fixed_budgets.pdf,25,Hill climbing,repeat,5,0.81875,0.0808886194096549,0.7378613805903451,0.8996386194096548
+search/fixed_budgets.pdf,50,Hill climbing,repeat,5,0.89375,0.05229125165837972,0.8414587483416203,0.9460412516583798
+search/fixed_budgets.pdf,100,Hill climbing,repeat,5,0.94375,0.040745015032516554,0.9030049849674834,0.9844950150325166
 competitors/li_skyline_grid_ps.pdf,"GPT-5.6 Luna
-(39/40 nonempty)",Precision,query run,39,0.8974358974358975,0.30735474060472817,0.5900811568311692,1.2047906380406257,
+(39/40 nonempty)",Precision,query run,39,0.8974358974358975,0.30735474060472817,0.5900811568311692,1.2047906380406257
 competitors/li_skyline_grid_ps.pdf,"GPT-5.6 Luna
-(39/40 nonempty)",Recall,query run,40,0.2564799783549783,0.29664957003053866,-0.040169591675560334,0.553129548385517,
+(39/40 nonempty)",Recall,query run,40,0.2564799783549783,0.29664957003053866,-0.040169591675560334,0.553129548385517
 competitors/li_skyline_grid_ps.pdf,"Gemini 3 Flash
-(39/40 nonempty)",Precision,query run,39,0.9102564102564102,0.22570925848471968,0.6845471517716906,1.13596566874113,
+(39/40 nonempty)",Precision,query run,39,0.9102564102564102,0.22570925848471968,0.6845471517716906,1.13596566874113
 competitors/li_skyline_grid_ps.pdf,"Gemini 3 Flash
-(39/40 nonempty)",Recall,query run,40,0.2747591991341991,0.2920526226876243,-0.01729342355342517,0.5668118218218234,
+(39/40 nonempty)",Recall,query run,40,0.2747591991341991,0.2920526226876243,-0.01729342355342517,0.5668118218218234
 competitors/li_skyline_grid_ps.pdf,"Mistral Small 3.1 24B
-(6/8 nonempty)",Precision,query run,6,0.6666666666666666,0.5163977794943223,0.15026888717234432,1.183064446160989,
+(6/8 nonempty)",Precision,query run,6,0.6666666666666666,0.5163977794943223,0.15026888717234432,1.183064446160989
 competitors/li_skyline_grid_ps.pdf,"Mistral Small 3.1 24B
-(6/8 nonempty)",Recall,query run,8,0.07755681818181817,0.10146824649724416,-0.02391142831542599,0.17902506467906232,
+(6/8 nonempty)",Recall,query run,8,0.07755681818181817,0.10146824649724416,-0.02391142831542599,0.17902506467906232
 competitors/li_skyline.pdf,"GPT-5.6 Luna
-(39/40 nonempty)",Precision,query run,39,0.6410256410256411,0.48597051498058946,0.15505512604505162,1.1269961560062305,
+(39/40 nonempty)",Precision,query run,39,0.6410256410256411,0.48597051498058946,0.15505512604505162,1.1269961560062305
 competitors/li_skyline.pdf,"GPT-5.6 Luna
-(39/40 nonempty)",Recall,query run,40,0.20059523809523808,0.3182621132327003,-0.11766687513746224,0.5188573513279384,
+(39/40 nonempty)",Recall,query run,40,0.20059523809523808,0.3182621132327003,-0.11766687513746224,0.5188573513279384
 competitors/li_skyline.pdf,"Gemini 3 Flash
-(39/40 nonempty)",Precision,query run,39,0.7051282051282052,0.44006501789282165,0.2650631872353835,1.1451932230210269,
+(39/40 nonempty)",Precision,query run,39,0.7051282051282052,0.44006501789282165,0.2650631872353835,1.1451932230210269
 competitors/li_skyline.pdf,"Gemini 3 Flash
-(39/40 nonempty)",Recall,query run,40,0.21080357142857142,0.31414015336172046,-0.10333658193314904,0.5249437247902919,
+(39/40 nonempty)",Recall,query run,40,0.21080357142857142,0.31414015336172046,-0.10333658193314904,0.5249437247902919
 competitors/li_skyline.pdf,"Mistral Small 3.1 24B
-(6/8 nonempty)",Precision,query run,6,0.5,0.5477225575051661,-0.047722557505166074,1.047722557505166,
+(6/8 nonempty)",Precision,query run,6,0.5,0.5477225575051661,-0.047722557505166074,1.047722557505166
 competitors/li_skyline.pdf,"Mistral Small 3.1 24B
-(6/8 nonempty)",Recall,query run,8,0.03422619047619047,0.05662588568583467,-0.022399695209644195,0.09085207616202515,
+(6/8 nonempty)",Recall,query run,8,0.03422619047619047,0.05662588568583467,-0.022399695209644195,0.09085207616202515
 competitors/shetiya_jaccard.pdf,"GPT-5.6 Luna
-(36/40 fair)",OmniTune return,strictly fair query run,36,0.50363870729035,0.20156114564860886,0.30207756164174115,0.7051998529389588,
+(36/40 fair)",OmniTune return,strictly fair query run,36,0.50363870729035,0.20156114564860886,0.30207756164174115,0.7051998529389588
 competitors/shetiya_jaccard.pdf,"GPT-5.6 Luna
-(36/40 fair)",Exact SQL optimum,strictly fair query run,36,0.6927215034228391,0.0952225353905005,0.5974989680323386,0.7879440388133396,
+(36/40 fair)",Exact SQL optimum,strictly fair query run,36,0.6927215034228391,0.0952225353905005,0.5974989680323386,0.7879440388133396
 competitors/shetiya_jaccard.pdf,"Gemini 3 Flash
-(34/40 fair)",OmniTune return,strictly fair query run,34,0.5448180792768098,0.1676463216103582,0.3771717576664516,0.712464400887168,
+(34/40 fair)",OmniTune return,strictly fair query run,34,0.5448180792768098,0.1676463216103582,0.3771717576664516,0.712464400887168
 competitors/shetiya_jaccard.pdf,"Gemini 3 Flash
-(34/40 fair)",Exact SQL optimum,strictly fair query run,34,0.6929496898934632,0.09629041748371032,0.5966592724097528,0.7892401073771735,
+(34/40 fair)",Exact SQL optimum,strictly fair query run,34,0.6929496898934632,0.09629041748371032,0.5966592724097528,0.7892401073771735
 competitors/shetiya_jaccard.pdf,"Mistral Small 24B
-(2/8 fair)",OmniTune return,strictly fair query run,2,0.43383423647084096,0.2751641448882219,0.15867009158261908,0.7089983813590628,
+(2/8 fair)",OmniTune return,strictly fair query run,2,0.43383423647084096,0.2751641448882219,0.15867009158261908,0.7089983813590628
 competitors/shetiya_jaccard.pdf,"Mistral Small 24B
-(2/8 fair)",Exact SQL optimum,strictly fair query run,2,0.6744527464133108,0.08620453872000429,0.5882482076933064,0.7606572851333151,
+(2/8 fair)",Exact SQL optimum,strictly fair query run,2,0.6744527464133108,0.08620453872000429,0.5882482076933064,0.7606572851333151
 competitors/shetiya_jaccard.pdf,"Gemini 2.5 Lite
-(35/40 fair)",OmniTune return,strictly fair query run,35,0.48027764631161735,0.17332658458796046,0.3069510617236569,0.6536042308995778,
+(35/40 fair)",OmniTune return,strictly fair query run,35,0.48027764631161735,0.17332658458796046,0.3069510617236569,0.6536042308995778
 competitors/shetiya_jaccard.pdf,"Gemini 2.5 Lite
-(35/40 fair)",Exact SQL optimum,strictly fair query run,35,0.6734578051896556,0.09454806759500985,0.5789097375946457,0.7680058727846655,
+(35/40 fair)",Exact SQL optimum,strictly fair query run,35,0.6734578051896556,0.09454806759500985,0.5789097375946457,0.7680058727846655

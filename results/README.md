@@ -1,5 +1,9 @@
 # OmniTune experiment results
 
+Use the **[current baseline values](00_benchmarks/figure_values/current_baselines.csv)** for the eight [success and optimality plots](06_baseline_sd/by_query/). The 72 bars cover four workloads, three models and three methods. Each bar averages eight queries. Success uses each query’s fraction of successful runs. Optimality uses its best available score. The sample SD measures variation across queries.
+
+GPT-5.6 Luna and Gemini 3 Flash have five runs per query. Mistral Small 3.1 24B has one recovered run per query, so its variation across repeats is unknown. The [repeat plots](06_baseline_sd/by_repeat/) summarize outcomes across runs separately. The archived campaigns and alternate scoring analyses below retain their original data.
+
 Start with the trial files below. Each experiment folder also lists its detailed records, earlier versions and summaries. The [CSV index](index.csv) gives the path, unit of observation, row count, column count and SHA-256 checksum for every data file.
 
 | Experiment | Start here | What one row represents |

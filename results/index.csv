@@ -9,8 +9,7 @@ file,level,rows,columns,description,sha256
 00_benchmarks/exact_panel/totals.csv,summary,15,5,Feasibility and exact-hit totals by model and arm,936ba6862ee000ed47da2ad7ff6cfd37b907636a4ea460829c980d7b507af39a
 00_benchmarks/exact_panel/tpch3_trials.csv,raw,58,10,TPC-H3 supplemental query,41a8e95718fd0ea8216b4bbbc34a77cdded3491112c0baa849746e17084a536d
 00_benchmarks/exact_panel/trials.csv,raw,474,12,Rescored SQL for the eight-task exact panel,5504cb03444c60f3c12be39d4e1f0892a07364ded8b2403e92baa8c69fcdf47d
-00_benchmarks/figure_values/gpt56_paper_figures.csv,summary,72,8,Archived chart values with source and prior value,6f4906d96af9055f80a568400cefd4594355d04223b8b18e3d7f2aebe97f05eb
-00_benchmarks/figure_values/gpt56_paper_figures_five_calls.csv,summary,72,8,Archived chart values with source and prior value,afbca52b37e7cb3451f0049b79fbda86380345e4c99f5d1f6279b3f28274fde9
+00_benchmarks/figure_values/current_baselines.csv,summary,72,9,"Current baseline bars across eight queries per workload, with repeats per query and sample SD across queries",db9b47a49c9de3eb4bab1014184fb50407aca26ef4a186cc8e7067fb9f270837
 00_benchmarks/gemini25/ablation_table4.csv,summary,12,9,Archived gemini25 ablation table4,516f067a446f7035e84e0d3af7cd0ca13ea85058211cc3725be523f77a2d1f2a
 00_benchmarks/gemini25/primary_comparison.csv,summary,5,26,Archived gemini25 primary comparison,5c4dfe10ec4e5cd934c935f0357d75578ad6707e0215076875951581d7c10dcd
 00_benchmarks/gemini25/proposals/complex.csv,raw,4877,13,Logged SQL evaluation in gemini25 on complex with original engine scores,df400fef40952aeaf3b8b220a47c81845dfddc850cee50fc159b1506386f03ef
@@ -201,6 +200,6 @@ file,level,rows,columns,description,sha256
 05_competitors/shetiya/optimal_outputs.csv,raw,12,10,One distinct optimal output with representative SQL,98b201e803cc1d354dfc1721ffd66ddb096bfa72b0efe30c280f62556afc31cd
 05_competitors/shetiya/summary.csv,summary,36,18,Fairness and overlap by model and task,559a5d637902a4dd797c6cd527d0133d313c1d27c3987ceaf366d8d4fd7a227c
 05_competitors/shetiya/trials.csv,raw,128,31,"Range outcome including fairness, Jaccard and gap",313754ced5e21b8f346236c7527977c3ac7d5c9c957549da99424815a1526f80
-06_baseline_sd/bar_statistics.csv,summary,183,10,"Mean, SD, observation count and whisker endpoints for one plotted bar",bd63192d8982966ea75af4b8ea888808d8dc6e06964d5d2c1c8f0c0147d748f8
+06_baseline_sd/bar_statistics.csv,summary,183,9,"Mean, SD, observation count and whisker endpoints for one plotted bar",475fe1308bbfb1b9abc47dbc9c9c6c12aa389069a1e85714f6a4d43d23c6eca0
 06_baseline_sd/observations.csv,raw,1056,7,Archived trial success and optimality for each baseline query run,dc55d8b9c9e1a35d1631853b1d114db5ae1f9d1e5323b42c53f1d221741afbbe
 06_baseline_sd/sd_inputs.csv,derived,1489,6,Single observation used to compute a particular mean and sample SD,d8a654b926fe52739379c528276fd4fa250603446dba7b1939b806458f635ca4

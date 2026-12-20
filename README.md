@@ -2,7 +2,7 @@
 
 ![OmniTune](assets/omni.png)
 
-**[Experiment results and raw CSVs](results/README.md)** · [File index with row counts and checksums](results/index.csv)
+[Current baseline values](results/00_benchmarks/figure_values/current_baselines.csv) · [Baseline plots and SDs](results/06_baseline_sd/) · **[Experiment results and raw CSVs](results/README.md)** · [File index with row counts and checksums](results/index.csv)
 
 [Original benchmarks](results/00_benchmarks/) · [Reasoning](results/01_reasoning/) · [Hill climbing](results/02_hill_climbing/) · [Wizard](results/03a_wizard/) · [Auxiliary SQL](results/03b_auxiliary_sql/) · [Model size](results/04_model_size/) · [Li, Shetiya and MCTS](results/05_competitors/)
 

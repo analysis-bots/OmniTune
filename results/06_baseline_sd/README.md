@@ -1,6 +1,6 @@
 # Baseline comparisons with standard deviation whiskers
 
-The **eight [by-query plots](by_query/)** follow the original baseline figures. Use the **[by-repeat plots](by_repeat/)** to describe variability across repeated runs. The original figures remain unchanged.
+The [current baseline table](../00_benchmarks/figure_values/current_baselines.csv) contains all 72 bars in the eight [by-query plots](by_query/). Use the [by-repeat plots](by_repeat/) for variability across repeated runs.
 
 | Workload | Success across queries | Optimality across queries | Success across repeats | Optimality across repeats |
 |---|---|---|---|---|
@@ -15,15 +15,9 @@ Every vertical whisker extends one sample standard deviation above and below its
 - **Across repeats** each repeat contributes its average over eight queries. Each GPT and Gemini bar shows the mean and sample SD of those five averages. Failed runs contribute zero. Mistral has a single observation per query, so these bars have no repeat SD. The optimality bars here summarize average performance, which can differ from the best available scores above.
 - **Data** come from the archived mean-optimality trial table. The GPT direct arms use the five-call baseline replay. Gemini uses the primary Range rerun. The historical Mistral outcomes retain their original scoring rules. Direct comparisons that recheck constraints use their own documented scores.
 
-## Differences from the original figures
+## Reading the Mistral results
 
-All 48 GPT and Gemini bars in the by-query plots reproduce their previous values to within 0.000001. Apart from rounding, the recovered Mistral trials differ from three historical OmniTune bars. We used the observed values so every whisker refers to the same observations as its bar.
-
-| Mistral OmniTune measure | Previous bar | Recovered mean |
-|---|---:|---:|
-| Diversity success | 100% | 75% |
-| Diversity optimality | 0.950 | 0.725 |
-| Range optimality | 0.870 | 0.772 |
+The recovered Mistral runs yielded six successful Diversity queries out of eight (75%). Mean optimality was 72.52% on Diversity and 77.24% on Range. These estimates use one archived run per query. The query-level SD describes variation between tasks. A repeat-level SD cannot be estimated for Mistral.
 
 ## Search and dedicated baselines
 

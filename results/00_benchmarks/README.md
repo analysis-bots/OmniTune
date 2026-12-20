@@ -44,12 +44,9 @@ The historical `derived_alignment` folder contains legacy post-processing with r
 | [exact_panel/tpch3_trials.csv](exact_panel/tpch3_trials.csv) | 58 | raw | TPC-H3 supplemental query |
 | [exact_panel/trials.csv](exact_panel/trials.csv) | 474 | raw | Rescored SQL for the eight-task exact panel |
 
-## Figure values
+## Current baseline figures
 
-| File | Rows | Level | Contents |
-|---|---:|---|---|
-| [figure_values/gpt56_paper_figures.csv](figure_values/gpt56_paper_figures.csv) | 72 | summary | Archived chart values with source and prior value |
-| [figure_values/gpt56_paper_figures_five_calls.csv](figure_values/gpt56_paper_figures_five_calls.csv) | 72 | summary | Archived chart values with source and prior value |
+The [current baseline table](figure_values/current_baselines.csv) lists all 72 bars in the [eight by-query plots](../06_baseline_sd/by_query/). Each figure path is relative to the results directory. The mean and sample SD use eight query scores per bar. Each query contributes its success rate or best available optimality over the recorded runs. Mistral has one recovered run per query. See the [scoring and repeat definitions](../06_baseline_sd/README.md) for details.
 
 ## Gemini 2.5 Flash-Lite
 
