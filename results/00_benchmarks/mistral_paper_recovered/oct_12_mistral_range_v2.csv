@@ -1,0 +1,18 @@
+﻿task_name,original_query,refined_query,refinement_distance,num_successful_refinements,token_use,,gt_dist,max_dist,
+Texas Tribune1,"SELECT * FROM df
+WHERE ""ANNUAL"" > 50000 AND ""ANNUAL"" < 125000;","SELECT * FROM df WHERE ""ANNUAL"" > 39570.86 AND ""ANNUAL"" < 125000;",0.240275858,1,84259,,0.01,1,0.767398123
+Texas Tribune2,"SELECT * FROM df
+WHERE ""ANNUAL"" > 85000 AND ""ANNUAL"" < 140000;","SELECT * FROM df WHERE ""ANNUAL"" > 88577.9 AND ""ANNUAL"" < 140000;",0.148127541,1,85172,,0.02,1,0.869257611
+COMPASS1,"SELECT * FROM df
+WHERE ""RawScore"" >= 28 AND ""RawScore"" <= 45;","SELECT * FROM df WHERE ""RawScore"" >= 28.9 AND ""RawScore"" <= 45.9;",0.202047782,1,53005,,0.50307167,1,1.605769222
+COMPASS2,"SELECT * FROM df
+WHERE ""RawScore"" >= 30 AND ""RawScore"" <= 40;","SELECT * FROM df WHERE ""RawScore"" >= 30.9 AND ""RawScore"" <= 40.9;",0.209513024,1,52547,,0.34654587,1,1.209705379
+Housing Prices1,"SELECT * FROM df
+WHERE ""price"" >= 5000000 AND ""price"" <= 6000000","SELECT * FROM df WHERE ""price"" >= 5249999.9 AND ""price"" <= 5949999.9",0.333333333,1,86626,,0.11,1,0.749063671
+Housing Prices2,"SELECT * FROM df
+WHERE ""area"" >= 6000 AND ""area"" <= 10000","SELECT * FROM df WHERE ""area"" >= 6000 AND ""area"" <= 6359.9",0.760736196,1,111837,,0.04,1,0.249233129
+Fraud Detection1,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 450 AND ""Transaction_Amount"" <= 1000","SELECT * FROM df WHERE ""Transaction_Amount"" >= 492.8 AND ""Transaction_Amount"" <= 1000",0.371595331,1,81959,,0.12451362,1,0.717777779
+Fraud Detection2,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 400 AND ""Transaction_Amount"" <= 800","SELECT * FROM df WHERE ""Transaction_Amount"" >= 427.58 AND ""Transaction_Amount"" <= 800",0.256410256,1,136688,,0.1,1,0.826210827
+,,,,100%,86511.625,,,,87.43%

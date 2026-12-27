@@ -18,6 +18,14 @@ In the campaign archives, use the source file, arm, task ID and run to distingui
 
 The historical `derived_alignment` folder contains legacy post-processing with rescaling to paper values. These tables are for audit only. Use the original run tables for measured results. Budget analyses, comparisons and plot values reuse earlier observations.
 
+## Recovered Mistral paper values
+
+[Original exports and per-query returns](mistral_paper_recovered/) reproduce
+87.43% Range and 95.27% Diversity. Their campaign selection, unclipped
+normalization, historical scoring caveats and unverified repetition counts are
+documented there. Current baseline tables use these for the affected OmniTune cells.
+Historical extraction tables retain their original observations.
+
 ## Files
 
 | File | Rows | Level | Contents |
@@ -46,7 +54,7 @@ The historical `derived_alignment` folder contains legacy post-processing with r
 
 ## Current baseline figures
 
-The [current baseline table](figure_values/current_baselines.csv) lists all 72 bars in the [eight by-query plots](../06_baseline_sd/by_query/). Each figure path is relative to the results directory. The mean and sample SD use eight query scores per bar. Each query contributes its success rate or best available optimality over the recorded runs. Mistral has one recovered run per query. See the [scoring and repeat definitions](../06_baseline_sd/README.md) for details.
+The [current baseline table](figure_values/current_baselines.csv) reports 72 means and sample SDs across eight queries. Figure paths identify the corresponding archived plots. The Mistral OmniTune Range and Diversity entries use the recovered exports described above. See the [differences from the archived PDFs](../06_baseline_sd/README.md).
 
 ## Gemini 2.5 Flash-Lite
 

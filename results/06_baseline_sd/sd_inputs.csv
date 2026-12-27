@@ -183,14 +183,6 @@ by_query/success_range.pdf,Mistral Small 3.1 24B,Thinking,query,Housing Prices1,
 by_query/success_range.pdf,Mistral Small 3.1 24B,Thinking,query,Housing Prices2,0.0
 by_query/success_range.pdf,Mistral Small 3.1 24B,Thinking,query,Texas Tribune1,0.0
 by_query/success_range.pdf,Mistral Small 3.1 24B,Thinking,query,Texas Tribune2,0.0
-by_query/success_range.pdf,Mistral Small 3.1 24B,OmniTune,query,COMPASS1,1.0
-by_query/success_range.pdf,Mistral Small 3.1 24B,OmniTune,query,COMPASS2,1.0
-by_query/success_range.pdf,Mistral Small 3.1 24B,OmniTune,query,Fraud Detection1,1.0
-by_query/success_range.pdf,Mistral Small 3.1 24B,OmniTune,query,Fraud Detection2,1.0
-by_query/success_range.pdf,Mistral Small 3.1 24B,OmniTune,query,Housing Prices1,1.0
-by_query/success_range.pdf,Mistral Small 3.1 24B,OmniTune,query,Housing Prices2,1.0
-by_query/success_range.pdf,Mistral Small 3.1 24B,OmniTune,query,Texas Tribune1,1.0
-by_query/success_range.pdf,Mistral Small 3.1 24B,OmniTune,query,Texas Tribune2,1.0
 by_query/success_range.pdf,Gemini 3 Flash,Base,query,range_01,1.0
 by_query/success_range.pdf,Gemini 3 Flash,Base,query,range_02,1.0
 by_query/success_range.pdf,Gemini 3 Flash,Base,query,range_03,1.0
@@ -255,14 +247,6 @@ by_query/optimality_range.pdf,Mistral Small 3.1 24B,Thinking,query,Housing Price
 by_query/optimality_range.pdf,Mistral Small 3.1 24B,Thinking,query,Housing Prices2,0.0
 by_query/optimality_range.pdf,Mistral Small 3.1 24B,Thinking,query,Texas Tribune1,0.0
 by_query/optimality_range.pdf,Mistral Small 3.1 24B,Thinking,query,Texas Tribune2,0.0
-by_query/optimality_range.pdf,Mistral Small 3.1 24B,OmniTune,query,COMPASS1,1.0
-by_query/optimality_range.pdf,Mistral Small 3.1 24B,OmniTune,query,COMPASS2,1.0
-by_query/optimality_range.pdf,Mistral Small 3.1 24B,OmniTune,query,Fraud Detection1,0.718177142036369
-by_query/optimality_range.pdf,Mistral Small 3.1 24B,OmniTune,query,Fraud Detection2,0.8262111101930988
-by_query/optimality_range.pdf,Mistral Small 3.1 24B,OmniTune,query,Housing Prices1,0.7490640441021753
-by_query/optimality_range.pdf,Mistral Small 3.1 24B,OmniTune,query,Housing Prices2,0.2492333330737153
-by_query/optimality_range.pdf,Mistral Small 3.1 24B,OmniTune,query,Texas Tribune1,0.7673979790228305
-by_query/optimality_range.pdf,Mistral Small 3.1 24B,OmniTune,query,Texas Tribune2,0.8692571419701458
 by_query/optimality_range.pdf,Gemini 3 Flash,Base,query,range_01,0.1508877287456858
 by_query/optimality_range.pdf,Gemini 3 Flash,Base,query,range_02,0.7180633855462535
 by_query/optimality_range.pdf,Gemini 3 Flash,Base,query,range_03,1.0
@@ -327,14 +311,6 @@ by_query/success_diversity.pdf,Mistral Small 3.1 24B,Thinking,query,Healthcare1,
 by_query/success_diversity.pdf,Mistral Small 3.1 24B,Thinking,query,Healthcare2,1.0
 by_query/success_diversity.pdf,Mistral Small 3.1 24B,Thinking,query,Students1,0.0
 by_query/success_diversity.pdf,Mistral Small 3.1 24B,Thinking,query,Students2,0.0
-by_query/success_diversity.pdf,Mistral Small 3.1 24B,OmniTune,query,ACSIncome1,0.0
-by_query/success_diversity.pdf,Mistral Small 3.1 24B,OmniTune,query,ACSIncome2,1.0
-by_query/success_diversity.pdf,Mistral Small 3.1 24B,OmniTune,query,COMPAS1,0.0
-by_query/success_diversity.pdf,Mistral Small 3.1 24B,OmniTune,query,COMPAS2,1.0
-by_query/success_diversity.pdf,Mistral Small 3.1 24B,OmniTune,query,Healthcare1,1.0
-by_query/success_diversity.pdf,Mistral Small 3.1 24B,OmniTune,query,Healthcare2,1.0
-by_query/success_diversity.pdf,Mistral Small 3.1 24B,OmniTune,query,Students1,1.0
-by_query/success_diversity.pdf,Mistral Small 3.1 24B,OmniTune,query,Students2,1.0
 by_query/success_diversity.pdf,Gemini 3 Flash,Base,query,diversity_01,1.0
 by_query/success_diversity.pdf,Gemini 3 Flash,Base,query,diversity_02,1.0
 by_query/success_diversity.pdf,Gemini 3 Flash,Base,query,diversity_03,0.0
@@ -399,14 +375,6 @@ by_query/optimality_diversity.pdf,Mistral Small 3.1 24B,Thinking,query,Healthcar
 by_query/optimality_diversity.pdf,Mistral Small 3.1 24B,Thinking,query,Healthcare2,0.8756043468743431
 by_query/optimality_diversity.pdf,Mistral Small 3.1 24B,Thinking,query,Students1,0.0
 by_query/optimality_diversity.pdf,Mistral Small 3.1 24B,Thinking,query,Students2,0.0
-by_query/optimality_diversity.pdf,Mistral Small 3.1 24B,OmniTune,query,ACSIncome1,0.0
-by_query/optimality_diversity.pdf,Mistral Small 3.1 24B,OmniTune,query,ACSIncome2,0.9338063819853124
-by_query/optimality_diversity.pdf,Mistral Small 3.1 24B,OmniTune,query,COMPAS1,0.0
-by_query/optimality_diversity.pdf,Mistral Small 3.1 24B,OmniTune,query,COMPAS2,0.97876315686446
-by_query/optimality_diversity.pdf,Mistral Small 3.1 24B,OmniTune,query,Healthcare1,0.96491263056325
-by_query/optimality_diversity.pdf,Mistral Small 3.1 24B,OmniTune,query,Healthcare2,0.9239130424740076
-by_query/optimality_diversity.pdf,Mistral Small 3.1 24B,OmniTune,query,Students1,1.0
-by_query/optimality_diversity.pdf,Mistral Small 3.1 24B,OmniTune,query,Students2,0.9999999986666668
 by_query/optimality_diversity.pdf,Gemini 3 Flash,Base,query,diversity_01,0.9181286540043092
 by_query/optimality_diversity.pdf,Gemini 3 Flash,Base,query,diversity_02,0.9565217380907372
 by_query/optimality_diversity.pdf,Gemini 3 Flash,Base,query,diversity_03,0.0
@@ -658,7 +626,6 @@ by_repeat/success_range.pdf,GPT-5.6 Luna,OmniTune,repeat,4,1.0
 by_repeat/success_range.pdf,GPT-5.6 Luna,OmniTune,repeat,5,1.0
 by_repeat/success_range.pdf,Mistral Small 3.1 24B,Base,repeat,1,0.0
 by_repeat/success_range.pdf,Mistral Small 3.1 24B,Thinking,repeat,1,0.0
-by_repeat/success_range.pdf,Mistral Small 3.1 24B,OmniTune,repeat,1,1.0
 by_repeat/success_range.pdf,Gemini 3 Flash,Base,repeat,1,1.0
 by_repeat/success_range.pdf,Gemini 3 Flash,Base,repeat,2,0.875
 by_repeat/success_range.pdf,Gemini 3 Flash,Base,repeat,3,0.875
@@ -691,7 +658,6 @@ by_repeat/optimality_range.pdf,GPT-5.6 Luna,OmniTune,repeat,4,0.5360221137127711
 by_repeat/optimality_range.pdf,GPT-5.6 Luna,OmniTune,repeat,5,0.6029274961335511
 by_repeat/optimality_range.pdf,Mistral Small 3.1 24B,Base,repeat,1,0.0
 by_repeat/optimality_range.pdf,Mistral Small 3.1 24B,Thinking,repeat,1,0.0
-by_repeat/optimality_range.pdf,Mistral Small 3.1 24B,OmniTune,repeat,1,0.7724175937997918
 by_repeat/optimality_range.pdf,Gemini 3 Flash,Base,repeat,1,0.5844136566041331
 by_repeat/optimality_range.pdf,Gemini 3 Flash,Base,repeat,2,0.538059592619058
 by_repeat/optimality_range.pdf,Gemini 3 Flash,Base,repeat,3,0.5326847488018068
@@ -724,7 +690,6 @@ by_repeat/success_diversity.pdf,GPT-5.6 Luna,OmniTune,repeat,4,1.0
 by_repeat/success_diversity.pdf,GPT-5.6 Luna,OmniTune,repeat,5,1.0
 by_repeat/success_diversity.pdf,Mistral Small 3.1 24B,Base,repeat,1,0.375
 by_repeat/success_diversity.pdf,Mistral Small 3.1 24B,Thinking,repeat,1,0.125
-by_repeat/success_diversity.pdf,Mistral Small 3.1 24B,OmniTune,repeat,1,0.75
 by_repeat/success_diversity.pdf,Gemini 3 Flash,Base,repeat,1,0.25
 by_repeat/success_diversity.pdf,Gemini 3 Flash,Base,repeat,2,0.25
 by_repeat/success_diversity.pdf,Gemini 3 Flash,Base,repeat,3,0.25
@@ -757,7 +722,6 @@ by_repeat/optimality_diversity.pdf,GPT-5.6 Luna,OmniTune,repeat,4,0.949151929903
 by_repeat/optimality_diversity.pdf,GPT-5.6 Luna,OmniTune,repeat,5,0.9163896156921975
 by_repeat/optimality_diversity.pdf,Mistral Small 3.1 24B,Base,repeat,1,0.34403498610805266
 by_repeat/optimality_diversity.pdf,Mistral Small 3.1 24B,Thinking,repeat,1,0.10945054335929288
-by_repeat/optimality_diversity.pdf,Mistral Small 3.1 24B,OmniTune,repeat,1,0.7251744013192121
 by_repeat/optimality_diversity.pdf,Gemini 3 Flash,Base,repeat,1,0.2343312990118808
 by_repeat/optimality_diversity.pdf,Gemini 3 Flash,Base,repeat,2,0.23213831655804884
 by_repeat/optimality_diversity.pdf,Gemini 3 Flash,Base,repeat,3,0.2343312990118808
@@ -2046,3 +2010,35 @@ competitors/shetiya_jaccard.pdf,"Gemini 2.5 Lite
 (35/40 fair)",Exact SQL optimum,strictly fair query run,range_08 / 4,0.6142191142191142
 competitors/shetiya_jaccard.pdf,"Gemini 2.5 Lite
 (35/40 fair)",Exact SQL optimum,strictly fair query run,range_08 / 5,0.6142191142191142
+by_query/success_range.pdf,Mistral Small 3.1 24B,OmniTune,historical_export_query,range_01,1.0
+by_query/success_range.pdf,Mistral Small 3.1 24B,OmniTune,historical_export_query,range_02,1.0
+by_query/success_range.pdf,Mistral Small 3.1 24B,OmniTune,historical_export_query,range_03,1.0
+by_query/success_range.pdf,Mistral Small 3.1 24B,OmniTune,historical_export_query,range_04,1.0
+by_query/success_range.pdf,Mistral Small 3.1 24B,OmniTune,historical_export_query,range_05,1.0
+by_query/success_range.pdf,Mistral Small 3.1 24B,OmniTune,historical_export_query,range_06,1.0
+by_query/success_range.pdf,Mistral Small 3.1 24B,OmniTune,historical_export_query,range_07,1.0
+by_query/success_range.pdf,Mistral Small 3.1 24B,OmniTune,historical_export_query,range_08,1.0
+by_query/optimality_range.pdf,Mistral Small 3.1 24B,OmniTune,historical_export_query,range_01,0.767398123
+by_query/optimality_range.pdf,Mistral Small 3.1 24B,OmniTune,historical_export_query,range_02,0.869257611
+by_query/optimality_range.pdf,Mistral Small 3.1 24B,OmniTune,historical_export_query,range_03,1.605769222
+by_query/optimality_range.pdf,Mistral Small 3.1 24B,OmniTune,historical_export_query,range_04,1.209705379
+by_query/optimality_range.pdf,Mistral Small 3.1 24B,OmniTune,historical_export_query,range_05,0.749063671
+by_query/optimality_range.pdf,Mistral Small 3.1 24B,OmniTune,historical_export_query,range_06,0.249233129
+by_query/optimality_range.pdf,Mistral Small 3.1 24B,OmniTune,historical_export_query,range_07,0.717777779
+by_query/optimality_range.pdf,Mistral Small 3.1 24B,OmniTune,historical_export_query,range_08,0.826210827
+by_query/success_diversity.pdf,Mistral Small 3.1 24B,OmniTune,historical_export_query,diversity_01,1.0
+by_query/success_diversity.pdf,Mistral Small 3.1 24B,OmniTune,historical_export_query,diversity_02,1.0
+by_query/success_diversity.pdf,Mistral Small 3.1 24B,OmniTune,historical_export_query,diversity_03,1.0
+by_query/success_diversity.pdf,Mistral Small 3.1 24B,OmniTune,historical_export_query,diversity_04,1.0
+by_query/success_diversity.pdf,Mistral Small 3.1 24B,OmniTune,historical_export_query,diversity_05,1.0
+by_query/success_diversity.pdf,Mistral Small 3.1 24B,OmniTune,historical_export_query,diversity_06,1.0
+by_query/success_diversity.pdf,Mistral Small 3.1 24B,OmniTune,historical_export_query,diversity_07,1.0
+by_query/success_diversity.pdf,Mistral Small 3.1 24B,OmniTune,historical_export_query,diversity_08,1.0
+by_query/optimality_diversity.pdf,Mistral Small 3.1 24B,OmniTune,historical_export_query,diversity_01,1.0
+by_query/optimality_diversity.pdf,Mistral Small 3.1 24B,OmniTune,historical_export_query,diversity_02,0.963768116
+by_query/optimality_diversity.pdf,Mistral Small 3.1 24B,OmniTune,historical_export_query,diversity_03,0.965517238
+by_query/optimality_diversity.pdf,Mistral Small 3.1 24B,OmniTune,historical_export_query,diversity_04,0.990543735
+by_query/optimality_diversity.pdf,Mistral Small 3.1 24B,OmniTune,historical_export_query,diversity_05,0.910714289
+by_query/optimality_diversity.pdf,Mistral Small 3.1 24B,OmniTune,historical_export_query,diversity_06,0.927977839
+by_query/optimality_diversity.pdf,Mistral Small 3.1 24B,OmniTune,historical_export_query,diversity_07,0.863453816
+by_query/optimality_diversity.pdf,Mistral Small 3.1 24B,OmniTune,historical_export_query,diversity_08,1.0
