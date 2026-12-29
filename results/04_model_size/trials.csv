@@ -1,0 +1,210 @@
+model,size,task,name,seed,calls,seconds,sql,feasible,distance,valid_regions,feasible_candidates,inside,inside_feasible,tokens_in,tokens_out,capped,returned_inside,strict_feasible,distinct_queries,visited
+ministral-3b-2512,3,top_k_01,Astronauts1,20261201,8,137.9130060421303,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 7.0 AND ""Space Walks"" <= 9.0
+ORDER BY ""Space Flight (hr)"" DESC",True,0.625,2,3,5,2,27033,460,0,True,True,4,True
+ministral-3b-2512,3,top_k_01,Astronauts1,20261202,8,135.5574617907405,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 8.0 AND ""Space Walks"" <= 9.0
+ORDER BY ""Space Flight (hr)"" DESC",True,0.5,2,4,5,3,26731,460,0,True,True,4,True
+ministral-3b-2512,3,top_k_01,Astronauts1,20261203,8,145.94101479183882,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 8.0 AND ""Space Walks"" <= 9.0
+ORDER BY ""Space Flight (hr)"" DESC",True,0.5,2,5,6,5,26791,476,0,True,True,4,True
+ministral-3b-2512,3,top_k_02,Astronauts2,20261201,8,124.23478629253805,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'Astronautics') AND ""Space Walks"" >= 2.0 AND ""Space Walks"" <= 6.0
+ORDER BY ""Space Flight (hr)"" DESC",True,0.7,2,1,6,1,25550,416,0,True,True,5,True
+ministral-3b-2512,3,top_k_02,Astronauts2,20261202,8,129.40736375004053,,False,,2,0,6,0,24881,430,0,False,False,4,False
+ministral-3b-2512,3,top_k_02,Astronauts2,20261203,8,132.33996049966663,,False,,2,0,6,0,24946,440,0,False,False,5,False
+ministral-3b-2512,3,top_k_03,Students1,20261201,8,94.5733959171921,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE') AND ""UGPA"" >= 3.1 AND ""UGPA"" <= 3.3
+ORDER BY ""LSAT"" DESC",True,0.5904761904761906,2,1,6,1,24292,355,0,True,True,4,True
+ministral-3b-2512,3,top_k_03,Students1,20261202,8,92.99549787584692,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE') AND ""UGPA"" >= 3.1 AND ""UGPA"" <= 3.4
+ORDER BY ""LSAT"" DESC",True,0.5619047619047619,2,1,6,1,24200,352,0,True,True,4,True
+ministral-3b-2512,3,top_k_03,Students1,20261203,8,96.61190154124051,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.3
+ORDER BY ""LSAT"" DESC",True,0.5571428571428572,2,3,6,3,24558,364,0,True,True,5,True
+ministral-3b-2512,3,top_k_04,Students2,20261201,8,98.41635849978775,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt', 'MS') AND ""UGPA"" >= 3.4 AND ""UGPA"" <= 3.8
+ORDER BY ""LSAT"" DESC",True,0.555944055944056,2,1,6,1,24469,366,0,True,True,5,True
+ministral-3b-2512,3,top_k_04,Students2,20261202,8,85.5405941652134,"SELECT * FROM df
+WHERE ""region_first"" IN ('GL', 'MS', 'Mt') AND ""UGPA"" >= 3.4 AND ""UGPA"" <= 3.9
+ORDER BY ""LSAT"" DESC",True,0.696969696969697,2,1,6,1,82110,402,0,True,True,6,True
+ministral-3b-2512,3,top_k_04,Students2,20261203,8,94.61150200013071,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt', 'MS') AND ""UGPA"" >= 3.4 AND ""UGPA"" <= 3.9
+ORDER BY ""LSAT"" DESC",True,0.5303030303030303,2,3,5,2,23806,366,0,True,True,5,True
+ministral-3b-2512,3,top_k_05,MEPS1,20261201,8,83.33935812488198,"SELECT * FROM df
+WHERE ""AGE16X"" >= 15.0 AND ""FAMS1231"" >= 6.0
+ORDER BY ""OBTOTV16"" DESC",True,0.45,2,3,6,3,23504,319,0,True,True,4,True
+ministral-3b-2512,3,top_k_05,MEPS1,20261202,8,82.72607558313757,"SELECT * FROM df
+WHERE ""AGE16X"" >= 15.0 AND ""FAMS1231"" >= 6.0
+ORDER BY ""OBTOTV16"" DESC",True,0.45,2,3,3,3,23377,315,0,True,True,4,True
+ministral-3b-2512,3,top_k_05,MEPS1,20261203,8,84.81420691590756,"SELECT * FROM df
+WHERE ""AGE16X"" >= 15.0 AND ""FAMS1231"" >= 6.0
+ORDER BY ""OBTOTV16"" DESC",True,0.45,2,3,6,3,23504,317,0,True,True,4,True
+ministral-3b-2512,3,top_k_06,MEPS2,20261201,8,84.86549333296716,"SELECT * FROM df
+WHERE ""AGE16X"" >= 52.0 AND ""FAMS1231"" >= 5.0
+ORDER BY ""OBTOTV16"" DESC",True,0.25,2,4,6,4,23437,319,0,True,True,4,True
+ministral-3b-2512,3,top_k_06,MEPS2,20261202,8,89.33520995825529,"SELECT * FROM df
+WHERE ""AGE16X"" >= 57.0 AND ""FAMS1231"" >= 5.0
+ORDER BY ""OBTOTV16"" DESC",True,0.34615384615384615,2,1,6,1,23381,320,0,True,True,5,True
+ministral-3b-2512,3,top_k_06,MEPS2,20261203,8,91.00625191722065,"SELECT * FROM df
+WHERE ""AGE16X"" >= 53.0 AND ""FAMS1231"" >= 5.0
+ORDER BY ""OBTOTV16"" DESC",True,0.2692307692307692,2,3,6,3,22896,317,0,True,True,5,True
+ministral-3b-2512,3,top_k_07,TPC-H1,20261201,8,146.5469655841589,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST', 'AFRICA') AND ""QUANTITY"" >= 15.0 AND ""QUANTITY"" <= 19.0
+ORDER BY ""REVENUE1"" DESC",True,1.24,2,5,6,5,29031,491,0,True,True,6,True
+ministral-3b-2512,3,top_k_07,TPC-H1,20261202,8,143.46214287448674,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST', 'AFRICA') AND ""QUANTITY"" >= 15.0 AND ""QUANTITY"" <= 18.0
+ORDER BY ""REVENUE1"" DESC",True,1.28,2,4,6,4,29043,499,0,True,True,5,True
+ministral-3b-2512,3,top_k_07,TPC-H1,20261203,8,137.99943829141557,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST') AND ""QUANTITY"" >= 11.0 AND ""QUANTITY"" <= 20.0
+ORDER BY ""REVENUE1"" DESC",True,0.30000000000000004,2,4,6,4,29223,481,0,True,True,5,True
+ministral-3b-2512,3,top_k_08,TPC-H2,20261201,8,125.08500895742327,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA')
+AND ""QUANTITY"" >= 5.0 AND ""QUANTITY"" <= 6.0
+ORDER BY ""REVENUE1"" DESC",True,0.14285714285714285,2,3,6,3,27720,402,0,True,True,5,True
+ministral-3b-2512,3,top_k_08,TPC-H2,20261202,8,121.18385812453926,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA')
+AND ""QUANTITY"" >= 6.0 AND ""QUANTITY"" <= 7.0
+ORDER BY ""REVENUE1"" DESC",True,0.2,2,3,6,3,28462,423,0,True,True,4,True
+ministral-3b-2512,3,top_k_08,TPC-H2,20261203,8,113.05955670867115,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA')
+AND ""QUANTITY"" >= 5.0 AND ""QUANTITY"" <= 6.0
+ORDER BY ""REVENUE1"" DESC",True,0.14285714285714285,2,4,6,4,27732,406,0,True,True,4,True
+ministral-8b-2512,8,top_k_01,Astronauts1,20261201,8,372.2987715844065,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 7.0 AND ""Space Walks"" <= 9.0
+ORDER BY ""Space Flight (hr)"" DESC",True,0.625,2,3,6,3,26709,466,0,True,True,3,True
+ministral-8b-2512,8,top_k_01,Astronauts1,20261202,8,366.86679487489164,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 7.0 AND ""Space Walks"" <= 9.0
+ORDER BY ""Space Flight (hr)"" DESC",True,0.625,2,2,6,2,26709,466,0,True,True,4,True
+ministral-8b-2512,8,top_k_01,Astronauts1,20261203,8,360.40868899971247,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 7.0 AND ""Space Walks"" <= 9.0
+ORDER BY ""Space Flight (hr)"" DESC",True,0.625,2,2,6,2,26679,466,0,True,True,4,True
+ministral-8b-2512,8,top_k_02,Astronauts2,20261201,8,371.93914154171944,,False,,2,0,6,0,25078,472,0,False,False,4,False
+ministral-8b-2512,8,top_k_02,Astronauts2,20261202,8,398.72803950030357,,False,,2,0,6,0,25187,499,0,False,False,4,False
+ministral-8b-2512,8,top_k_02,Astronauts2,20261203,8,354.66301345825195,,False,,2,0,6,0,25022,459,0,False,False,6,False
+ministral-8b-2512,8,top_k_03,Students1,20261201,8,273.85959829203784,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.5
+ORDER BY ""LSAT"" DESC",True,0.5,2,3,3,1,24282,372,0,False,False,6,True
+ministral-8b-2512,8,top_k_03,Students1,20261202,8,267.96853795740753,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.5
+ORDER BY ""LSAT"" DESC",True,0.5,2,3,6,3,24202,369,0,True,True,5,True
+ministral-8b-2512,8,top_k_03,Students1,20261203,8,272.5371508747339,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.5
+ORDER BY ""LSAT"" DESC",True,0.5,2,3,3,1,24264,375,0,False,False,6,True
+ministral-8b-2512,8,top_k_04,Students2,20261201,8,56.4630640828982,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt', 'GL', 'MS') AND ""UGPA"" >= 3.4 AND ""UGPA"" <= 3.9
+ORDER BY ""LSAT"" DESC",True,0.696969696969697,2,6,6,6,41056,430,0,True,True,4,True
+ministral-8b-2512,8,top_k_04,Students2,20261202,8,281.98250520788133,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt', 'NE', 'NG') AND ""UGPA"" >= 3.5 AND ""UGPA"" <= 3.7
+ORDER BY ""LSAT"" DESC",True,0.7785547785547786,2,2,3,2,25020,390,0,True,True,4,True
+ministral-8b-2512,8,top_k_04,Students2,20261203,8,84.88759987428784,"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt', 'GL', 'MS') AND ""UGPA"" >= 3.5 AND ""UGPA"" <= 3.8
+ORDER BY ""LSAT"" DESC",True,0.7529137529137531,2,3,6,3,55234,418,0,True,True,5,True
+ministral-8b-2512,8,top_k_05,MEPS1,20261201,8,212.41692316532135,"SELECT * FROM df
+WHERE ""AGE16X"" >= 15.0 AND ""FAMS1231"" >= 6.0
+ORDER BY ""OBTOTV16"" DESC",True,0.45,2,3,6,3,23472,325,0,True,True,4,True
+ministral-8b-2512,8,top_k_05,MEPS1,20261202,8,214.6386965001002,"SELECT * FROM df
+WHERE ""AGE16X"" >= 15.0 AND ""FAMS1231"" >= 6.0
+ORDER BY ""OBTOTV16"" DESC",True,0.45,2,3,6,3,23472,325,0,True,True,4,True
+ministral-8b-2512,8,top_k_05,MEPS1,20261203,8,228.25448687560856,"SELECT * FROM df
+WHERE ""AGE16X"" >= 15.0 AND ""FAMS1231"" >= 6.0
+ORDER BY ""OBTOTV16"" DESC",True,0.45,2,2,6,2,23596,326,0,True,True,5,True
+ministral-8b-2512,8,top_k_06,MEPS2,20261201,8,214.47850962541997,"SELECT * FROM df
+WHERE ""AGE16X"" >= 52.0 AND ""FAMS1231"" >= 5.0
+ORDER BY ""OBTOTV16"" DESC",True,0.25,2,1,6,1,23379,324,0,True,True,4,True
+ministral-8b-2512,8,top_k_06,MEPS2,20261202,8,231.5376304583624,"SELECT * FROM df
+WHERE ""AGE16X"" >= 53.0 AND ""FAMS1231"" >= 5.0
+ORDER BY ""OBTOTV16"" DESC",True,0.2692307692307692,2,1,6,1,23362,324,0,True,True,4,True
+ministral-8b-2512,8,top_k_06,MEPS2,20261203,8,242.9819413749501,"SELECT * FROM df
+WHERE ""AGE16X"" >= 54.0 AND ""FAMS1231"" >= 5.0
+ORDER BY ""OBTOTV16"" DESC",True,0.28846153846153844,2,2,6,2,23524,326,0,True,True,4,True
+ministral-8b-2512,8,top_k_07,TPC-H1,20261201,8,358.249809875153,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST', 'ASIA') AND ""QUANTITY"" >= 20.0 AND ""QUANTITY"" <= 35.0
+ORDER BY ""REVENUE1"" DESC",True,1.9,2,1,6,1,28630,474,0,True,True,5,True
+ministral-8b-2512,8,top_k_07,TPC-H1,20261202,8,350.0491658328101,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST', 'ASIA') AND ""QUANTITY"" >= 10.0 AND ""QUANTITY"" <= 20.0
+ORDER BY ""REVENUE1"" DESC",True,0.7,2,2,6,2,28826,474,0,True,True,3,True
+ministral-8b-2512,8,top_k_07,TPC-H1,20261203,8,334.9502507923171,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST', 'ASIA', 'EUROPE') AND ""QUANTITY"" >= 18.0 AND ""QUANTITY"" <= 28.0
+ORDER BY ""REVENUE1"" DESC",True,1.586666666666667,2,1,6,1,28100,483,0,True,True,5,True
+ministral-8b-2512,8,top_k_08,TPC-H2,20261201,8,309.65317670814693,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA', 'EUROPE')
+AND ""QUANTITY"" >= 6.0 AND ""QUANTITY"" <= 7.0
+ORDER BY ""REVENUE1"" DESC",True,0.7,2,1,6,1,27871,408,0,True,True,4,True
+ministral-8b-2512,8,top_k_08,TPC-H2,20261202,8,302.2564427079633,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('EUROPE', 'ASIA')
+AND ""QUANTITY"" >= 4.0 AND ""QUANTITY"" <= 7.0
+ORDER BY ""REVENUE1"" DESC",True,0.7,2,3,6,3,28510,421,0,True,True,3,True
+ministral-8b-2512,8,top_k_08,TPC-H2,20261203,8,277.8538796668872,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA', 'EUROPE')
+AND ""QUANTITY"" >= 6.0 AND ""QUANTITY"" <= 7.0
+ORDER BY ""REVENUE1"" DESC",True,0.7,2,3,6,3,27912,413,0,True,True,4,True
+ministral-14b-2512,14,top_k_01,Astronauts1,20261201,8,754.7500257920474,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 8.0 AND ""Space Walks"" <= 8.0
+ORDER BY ""Space Flight (hr)"" DESC",True,0.6111111111111112,2,5,4,3,26717,485,0,True,True,5,True
+ministral-14b-2512,14,top_k_01,Astronauts1,20261202,8,777.8692987496033,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 8.0 AND ""Space Walks"" <= 8.0
+ORDER BY ""Space Flight (hr)"" DESC",True,0.6111111111111112,2,4,6,4,26820,500,0,True,True,5,True
+ministral-14b-2512,14,top_k_01,Astronauts1,20261203,8,797.1346373753622,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 8.0 AND ""Space Walks"" <= 8.0
+ORDER BY ""Space Flight (hr)"" DESC",True,0.6111111111111112,2,4,6,4,26794,507,0,True,True,5,True
+ministral-14b-2512,14,top_k_02,Astronauts2,20261201,8,714.6006172504276,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering', 'Astronautics') AND ""Space Walks"" >= 2.0 AND ""Space Walks"" <= 5.0
+ORDER BY ""Space Flight (hr)"" DESC",True,0.5,2,5,5,4,25827,480,0,True,True,4,True
+ministral-14b-2512,14,top_k_02,Astronauts2,20261202,8,734.2968063335866,,False,,2,0,3,0,25130,479,0,False,False,5,False
+ministral-14b-2512,14,top_k_02,Astronauts2,20261203,8,704.222479541786,"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 1.0 AND ""Space Walks"" <= 4.0
+ORDER BY ""Space Flight (hr)"" DESC",True,1.2,2,1,6,1,25737,472,0,True,True,4,True
+ministral-14b-2512,14,top_k_03,Students1,20261201,8,468.45461208280176,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.3
+ORDER BY ""LSAT"" DESC",True,0.5571428571428572,2,5,5,5,24289,372,0,True,True,4,True
+ministral-14b-2512,14,top_k_03,Students1,20261202,8,467.2507059164345,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.3
+ORDER BY ""LSAT"" DESC",True,0.5571428571428572,2,5,5,5,24289,372,0,True,True,4,True
+ministral-14b-2512,14,top_k_03,Students1,20261203,8,455.25056487414986,"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.2
+ORDER BY ""LSAT"" DESC",True,0.5857142857142856,2,4,5,4,24265,369,0,True,True,5,True
+ministral-14b-2512,14,top_k_04,Students2,20261201,8,502.1446407502517,"SELECT * FROM df
+WHERE ""region_first"" IN ('GL', 'MS', 'NE', 'Mt', 'FW') AND ""UGPA"" >= 3.4 AND ""UGPA"" <= 3.8
+ORDER BY ""LSAT"" DESC",True,0.8559440559440561,2,1,5,1,27102,417,0,True,True,4,True
+ministral-14b-2512,14,top_k_04,Students2,20261202,8,455.695461708121,,False,,0,0,0,0,23637,395,0,False,False,6,False
+ministral-14b-2512,14,top_k_04,Students2,20261203,8,468.8743426250294,"SELECT * FROM df
+WHERE ""region_first"" IN ('GL', 'MS', 'NE', 'Mt') AND ""UGPA"" >= 3.2 AND ""UGPA"" <= 3.8
+ORDER BY ""LSAT"" DESC",True,0.8059440559440558,2,1,6,1,25512,408,0,True,True,4,True
+ministral-14b-2512,14,top_k_05,MEPS1,20261201,8,351.6268765833229,"SELECT * FROM df
+WHERE ""AGE16X"" >= 12.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC",True,0.2,2,3,6,3,23429,326,0,True,True,5,True
+ministral-14b-2512,14,top_k_05,MEPS1,20261202,8,354.31787195801735,"SELECT * FROM df
+WHERE ""AGE16X"" >= 12.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC",True,0.2,2,3,6,3,23429,326,0,True,True,5,True
+ministral-14b-2512,14,top_k_05,MEPS1,20261203,8,357.7008242495358,"SELECT * FROM df
+WHERE ""AGE16X"" >= 12.0 AND ""FAMS1231"" >= 4.0
+ORDER BY ""OBTOTV16"" DESC",True,0.2,2,2,6,2,23429,326,0,True,True,5,True
+ministral-14b-2512,14,top_k_06,MEPS2,20261201,8,352.18301808368415,,False,,2,0,6,0,22966,326,0,False,False,5,False
+ministral-14b-2512,14,top_k_06,MEPS2,20261202,8,350.3213423322886,"SELECT * FROM df
+WHERE ""AGE16X"" >= 51.0 AND ""FAMS1231"" >= 5.0
+ORDER BY ""OBTOTV16"" DESC",True,0.2692307692307692,2,1,6,1,23437,326,0,True,True,4,True
+ministral-14b-2512,14,top_k_06,MEPS2,20261203,8,363.35296924971044,"SELECT * FROM df
+WHERE ""AGE16X"" >= 50.0 AND ""FAMS1231"" >= 5.0
+ORDER BY ""OBTOTV16"" DESC",True,0.28846153846153844,2,1,6,1,22966,326,0,True,True,5,True
+ministral-14b-2512,14,top_k_07,TPC-H1,20261201,8,589.7251662500203,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST') AND ""QUANTITY"" >= 10.0 AND ""QUANTITY"" <= 20.0
+ORDER BY ""REVENUE1"" DESC",True,0.2,2,4,6,4,28230,454,0,True,True,4,True
+ministral-14b-2512,14,top_k_07,TPC-H1,20261202,8,587.6035096673295,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST', 'ASIA') AND ""QUANTITY"" >= 10.0 AND ""QUANTITY"" <= 20.0
+ORDER BY ""REVENUE1"" DESC",True,0.7,2,4,6,4,28271,467,0,True,True,4,True
+ministral-14b-2512,14,top_k_07,TPC-H1,20261203,8,578.1980778751895,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST', 'ASIA') AND ""QUANTITY"" >= 10.0 AND ""QUANTITY"" <= 19.0
+ORDER BY ""REVENUE1"" DESC",True,0.74,2,5,6,5,28272,467,0,True,True,4,True
+ministral-14b-2512,14,top_k_08,TPC-H2,20261201,8,539.333085667342,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA', 'EUROPE')
+AND ""QUANTITY"" >= 4.0 AND ""QUANTITY"" <= 7.0
+ORDER BY ""REVENUE1"" DESC",True,0.7,2,3,6,3,27813,419,0,True,True,5,True
+ministral-14b-2512,14,top_k_08,TPC-H2,20261202,8,523.1831437088549,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA', 'MIDDLE EAST')
+AND ""QUANTITY"" >= 5.0 AND ""QUANTITY"" <= 6.0
+ORDER BY ""REVENUE1"" DESC",True,0.6428571428571428,2,5,6,5,27975,436,0,True,True,4,True
+ministral-14b-2512,14,top_k_08,TPC-H2,20261203,8,501.9505266677588,"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA', 'MIDDLE EAST')
+AND ""QUANTITY"" >= 5.0 AND ""QUANTITY"" <= 6.0
+ORDER BY ""REVENUE1"" DESC",True,0.6428571428571428,2,5,6,5,27927,439,0,True,True,4,True

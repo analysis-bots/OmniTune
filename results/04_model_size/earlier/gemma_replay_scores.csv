@@ -1,0 +1,17 @@
+checkpoint,task,stage,valid,status
+google/gemma-3-270m-it,top_k_01,subspace_lm,False,invalid JSON
+google/gemma-3-270m-it,top_k_01,assignment_lm,False,invalid JSON
+google/gemma-3-270m-it,top_k_03,subspace_lm,False,invalid JSON
+google/gemma-3-270m-it,top_k_03,assignment_lm,False,invalid JSON
+google/gemma-3-270m-it,top_k_05,subspace_lm,False,invalid JSON
+google/gemma-3-270m-it,top_k_05,assignment_lm,False,invalid JSON
+google/gemma-3-270m-it,top_k_07,subspace_lm,False,invalid JSON
+google/gemma-3-270m-it,top_k_07,assignment_lm,False,invalid JSON
+google/gemma-3-1b-it,top_k_01,subspace_lm,False,invalid JSON
+google/gemma-3-1b-it,top_k_01,assignment_lm,False,invalid SQL/shape
+google/gemma-3-1b-it,top_k_03,subspace_lm,False,wrong predicate identifiers
+google/gemma-3-1b-it,top_k_03,assignment_lm,False,outside frozen subspace
+google/gemma-3-1b-it,top_k_05,subspace_lm,False,wrong predicate identifiers
+google/gemma-3-1b-it,top_k_05,assignment_lm,False,invalid JSON
+google/gemma-3-1b-it,top_k_07,subspace_lm,False,invalid subspace schema
+google/gemma-3-1b-it,top_k_07,assignment_lm,False,invalid SQL/shape

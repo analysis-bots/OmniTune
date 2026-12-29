@@ -1,0 +1,9 @@
+task_id,tie_id,sql,rows,disparity,intersection,union,grid_j_star
+range_01,1,"SELECT * FROM df WHERE ""ANNUAL"" > 35673.62 AND ""ANNUAL"" < 156612.02",143634,1865,102230,143634,0.711739560271245
+range_02,1,"SELECT * FROM df WHERE ""ANNUAL"" > 85000 AND ""ANNUAL"" < 190010.9",26617,986,23365,26617,0.8778224443025134
+range_03,1,"SELECT * FROM df WHERE ""RawScore"" >= 29.9 AND ""RawScore"" <= 45",913,776,913,1465,0.6232081911262799
+range_04,1,"SELECT * FROM df WHERE ""RawScore"" >= 31.9 AND ""RawScore"" <= 40",536,598,536,883,0.6070215175537939
+range_05,1,"SELECT * FROM df WHERE ""price"" >= 5599999.9 AND ""price"" <= 6000000",34,50,34,78,0.4358974358974359
+range_06,1,"SELECT * FROM df WHERE ""area"" >= 6359.9 AND ""area"" <= 6999.9",51,27,51,163,0.3128834355828221
+range_07,1,"SELECT * FROM df WHERE ""Transaction_Amount"" >= 492.8 AND ""Transaction_Amount"" <= 1000",323,439,323,514,0.6284046692607004
+range_08,1,"SELECT * FROM df WHERE ""Transaction_Amount"" >= 463.4 AND ""Transaction_Amount"" <= 800",418,437,418,858,0.48717948717948717

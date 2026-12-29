@@ -1,0 +1,17 @@
+model,arm,benchmark,trials,expected,successes,success_rate,full_category_complete,selection_complete,mean_trial_optimality,full_category_best_of_five_optimality,complete_tasks_with_five_repeats,output_cap_failures,api_calls,input_tokens,output_tokens,reasoning_tokens,cached_tokens,ledger_cost_usd
+gemini-3-flash-preview,flash_minimal_no_subspace,top_k,40,40,30,0.75,True,True,0.5069391753407515,0.5554927346834965,8,0,760,4696690,156401,0,1788889,2.01254795
+gemini-3-flash-preview,flash_minimal_no_subspace,range,40,40,36,0.9,True,True,0.6173855222392483,0.6892265975967256,8,0,587,2014754,108883,0,0,1.334026
+gemini-3-flash-preview,flash_minimal_no_subspace,diversity,40,40,38,0.95,True,True,0.9026600452793616,0.9713681995689949,8,0,583,2837684,134616,0,741674,1.488936699999998
+gemini-3-flash-preview,flash_minimal_no_subspace,complex,40,40,35,0.875,True,True,0.7133000480597144,0.8945174498016343,8,0,742,3092759,188872,0,266783,1.9929431499999992
+gemini-3-flash-preview,flash_minimal_no_assignment,top_k,0,40,0,,False,False,,,0,0,0,0,0,0,0,0
+gemini-3-flash-preview,flash_minimal_no_assignment,range,0,40,0,,False,False,,,0,0,0,0,0,0,0,0
+gemini-3-flash-preview,flash_minimal_no_assignment,diversity,0,40,0,,False,False,,,0,0,0,0,0,0,0,0
+gemini-3-flash-preview,flash_minimal_no_assignment,complex,0,40,0,,False,False,,,0,0,0,0,0,0,0,0
+gemini-3-flash-preview,flash_minimal_complete_history_no_skyline,top_k,15,40,5,0.3333333333333333,False,False,0.28190476179199997,,3,0,432,17097826,93501,0,12915362,3.0175031
+gemini-3-flash-preview,flash_minimal_complete_history_no_skyline,range,40,40,37,0.925,True,True,0.44938758422972414,0.5721338259083655,8,0,678,3658481,124468,0,1417033,1.5649796499999993
+gemini-3-flash-preview,flash_minimal_complete_history_no_skyline,diversity,40,40,11,0.275,True,True,0.26265783775813445,0.3664621854748231,8,0,933,14842841,200593,0,11037073,3.0565166499999954
+gemini-3-flash-preview,flash_minimal_complete_history_no_skyline,complex,40,40,35,0.875,True,True,0.53677632761878,0.540115613331396,8,0,576,4482698,130173,0,2378944,1.5613432000000003
+gemini-3-flash-preview,flash_minimal_summary_no_skyline,top_k,40,40,34,0.85,True,True,0.531464100496053,0.6294343145967419,8,0,858,2955827,186259,0,880510,1.640461
+gemini-3-flash-preview,flash_minimal_summary_no_skyline,range,40,40,35,0.875,True,True,0.5523099849146118,0.5911355009546463,8,0,570,1022285,107218,0,0,0.8327964999999999
+gemini-3-flash-preview,flash_minimal_summary_no_skyline,diversity,21,40,21,1,False,False,0.9697411526415379,,4,0,347,1393234,73745,0,365991,0.75315605
+gemini-3-flash-preview,flash_minimal_summary_no_skyline,complex,15,40,15,1,False,False,0.8331776552610668,,3,0,265,639310,57572,0,0,0.49237100000000045

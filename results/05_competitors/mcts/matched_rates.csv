@@ -1,0 +1,4 @@
+model,omni_best_success,mcts_success,hill_success
+GPT-5.6 Luna,0.975,0.75,0.73125
+Gemini 3 Flash,0.8875,0.8125,0.76875
+Mistral Small 3.1 24B,0.8125,0.73125,0.7125

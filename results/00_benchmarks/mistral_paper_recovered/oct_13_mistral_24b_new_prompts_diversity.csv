@@ -1,0 +1,20 @@
+task_name,original_query,refined_query,refinement_distance,num_successful_refinements,token_use,,gt_dist,
+Healthcare1,"SELECT * FROM df
+WHERE ""income"" >= 200.0 AND ""num_children"" >= 3 AND ""county"" IN ('county2','county3');","SELECT * FROM df WHERE ""income"" >= 170.0 AND ""num_children"" >= 3 AND ""county"" IN ('county2','county3');",0.05,1,68344,,0.05,1
+Healthcare2,"SELECT * FROM df
+WHERE ""income"" <= 250.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;","SELECT * FROM df WHERE ""income"" <= 165.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.113333333,1,43249,,0.08,0.963768116
+ACSIncome1,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 40.0 AND ""education_num"" >= 10.0 
+AND ""workclass"" IN ('Local_gov');","SELECT * FROM df WHERE ""hours_per_week"" >= 40.0 AND ""education_num"" >= 12.0 AND ""workclass"" IN ('Local_gov');",0.066666667,1,104548,,0.03333333,0.965517238
+ACSIncome2,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 25.0 AND ""education_num"" >= 12.0 
+AND ""workclass"" IN ('Local_gov','State_gov','Federal_gov');","SELECT * FROM df WHERE ""hours_per_week"" >= 24.0 AND ""education_num"" >= 10.0 AND ""workclass"" IN ('Local_gov','State_gov','Federal_gov');",0.068888889,1,117043,,0.06,0.990543735
+COMPAS1,"SELECT * FROM df
+WHERE ""age"" >= 40.0 AND ""decile_score"" >= 5.0 AND ""c_charge_degree"" IN ('O','M');","SELECT * FROM df WHERE ""age"" >= 38.0 AND ""decile_score"" >= 3.0 AND ""c_charge_degree"" IN ('O','M');",0.15,1,77719,,0.06666667,0.910714289
+COMPAS2,"SELECT * FROM df
+WHERE ""age"" >= 38.0 AND ""decile_score"" >= 4.0 AND ""c_charge_degree"" IN ('M');","SELECT * FROM df WHERE ""age"" >= 34.0 AND ""decile_score"" >= 3.0 AND ""c_charge_degree"" IN ('M');",0.118421053,1,106436,,0.05,0.927977839
+Students1,"SELECT * FROM df
+WHERE ""math_score"" >= 50.0 AND ""writing_score"" >= 60.0 
+AND ""parental_level_of_education"" IN ('masters_degree');","SELECT * FROM df WHERE ""math_score"" >= 45 AND ""writing_score"" >= 55 AND ""parental_level_of_education"" IN ('masters_degree', 'bachelors_degree', 'some_college');",0.283333333,1,37879,,0.17,0.863453816
+Students2,"SELECT * FROM df WHERE ""math_score"" >= 60.0 AND ""parental_level_of_education"" IN ('high_school', 'associates_degree');","SELECT * FROM df WHERE ""math_score"" >= 50.0 AND ""parental_level_of_education"" IN ('high_school', 'associates_degree', 'some_college');",0.25,1,45681,,0.25,1
+,,,,100%,75112.375,,,95.27%

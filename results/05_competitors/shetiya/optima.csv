@@ -1,0 +1,33 @@
+task_id,task,source,rows,range_attribute,group_attribute,positive_group,blue_weight,red_weight,threshold,original_sql,original_rows,original_disparity,distinct_values,sql_intervals,sql_feasible_intervals,sql_best_ties,j_star,exact_j_star,representative_sql,grid_feasible_outputs,grid_j_star,author_start_rank_1based,author_end_rank_1based,author_first_value,author_last_value,author_disparity,author_fair,author_j,author_exact_j,author_split_left,author_split_right,author_sql_representable,author_attains_sql_optimum,author_preprocessing_seconds,author_query_seconds,grouping_after_sort_seconds,sql_enumeration_seconds
+range_01,Texas Tribune1,datasets/range_query_refinement/texas_2024.csv,151647,ANNUAL,GENDER,FEMALE,3,4,2000,"
+SELECT * FROM df
+WHERE ""ANNUAL"" > 50000 AND ""ANNUAL"" < 125000;
+",102230,32292,35350,624828925,110023282,1,0.7641877343291223,50752/66413,"SELECT * FROM df WHERE ""ANNUAL"" > 39570.96 AND ""ANNUAL"" < 120929.52",14,0.711739560271245,11707,143769,39600.0,120890.76,1999,True,0.7643608048677631,101501/132792,True,False,False,False,0.030183667000000001,0.00027170800000000001,0.00020454100000000001,0.23945666700000001
+range_02,Texas Tribune2,datasets/range_query_refinement/texas_2024.csv,151647,ANNUAL,ETHNICITY,WHITE,2,3,1000,"
+SELECT * FROM df
+WHERE ""ANNUAL"" > 85000 AND ""ANNUAL"" < 140000;
+",23365,2570,35350,624828925,46028192,1,0.8791390728476821,531/604,"SELECT * FROM df WHERE ""ANNUAL"" > 85000.08 AND ""ANNUAL"" < 188670.6",34,0.8778224443025134,123947,150521,85001.52,188562.0,1000,True,0.8791390728476821,531/604,False,False,True,True,0.029333417000000001,4.1291000000000002e-05,0.000196959,0.209195292
+range_03,COMPASS1,datasets/range_query_refinement/compas.csv,60843,RawScore,Ethnic_Code_Text,Caucasian,1,2,800,"
+SELECT * FROM df
+WHERE ""RawScore"" >= 28 AND ""RawScore"" <= 45;
+",1465,1280,659,217470,13796,1,0.6348122866894198,186/293,"SELECT * FROM df WHERE ""RawScore"" >= 29.0 AND ""RawScore"" <= 34.0",34,0.6232081911262799,59802,60780,29.0,39.0,800,True,0.668259385665529,979/1465,True,True,False,False,0.0092924170000000007,1.6249999999999999e-05,4.5915999999999999e-05,9.7417000000000006e-05
+range_04,COMPASS2,datasets/range_query_refinement/compas.csv,60843,RawScore,Ethnic_Code_Text,Caucasian,2,3,600,"
+SELECT * FROM df
+WHERE ""RawScore"" >= 30 AND ""RawScore"" <= 40;
+",883,969,659,217470,10610,1,0.6217440543601359,549/883,"SELECT * FROM df WHERE ""RawScore"" >= 31.0 AND ""RawScore"" <= 35.0",28,0.6070215175537939,59953,60577,30.0,34.0,600,True,0.7078142695356738,625/883,True,True,False,False,0.0096614999999999999,1.3083e-05,4.4082999999999998e-05,9.1916999999999994e-05
+range_05,Housing Prices1,datasets/range_query_refinement/housing_prices.csv,545,price,response,yes,1,3,50,"
+SELECT * FROM df
+WHERE ""price"" >= 5000000 AND ""price"" <= 6000000
+",78,98,219,24090,2663,1,0.6153846153846154,8/13,"SELECT * FROM df WHERE ""price"" >= 5075000.0 AND ""price"" <= 5652500.0",18,0.4358974358974359,357,406,5075000.0,5740000.0,50,True,0.6410256410256411,25/39,False,True,False,False,7.8708999999999995e-05,7.5839999999999997e-06,3.7500000000000001e-06,1.5041999999999999e-05
+range_06,Housing Prices2,datasets/range_query_refinement/housing_prices.csv,545,area,basement,yes,1,2,50,"
+SELECT * FROM df
+WHERE ""area"" >= 6000 AND ""area"" <= 10000
+",163,122,284,40470,7689,1,0.6134969325153374,100/163,"SELECT * FROM df WHERE ""area"" >= 6040.0 AND ""area"" <= 7950.0",32,0.3128834355828221,391,490,6050.0,7980.0,50,True,0.6134969325153374,100/163,False,True,False,False,9.0875e-05,8.208e-06,3.9580000000000001e-06,2.7917000000000001e-05
+range_07,Fraud Detection1,datasets/range_query_refinement/fraud.csv,50000,Transaction_Amount,Fraud_Label,1,2,3,500,"
+SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 450 AND ""Transaction_Amount"" <= 1000
+",514,712,21763,236824966,4185353,5,0.7354085603112841,189/257,"SELECT * FROM df WHERE ""Transaction_Amount"" >= 457.74 AND ""Transaction_Amount"" <= 623.88",10,0.6284046692607004,49527,49904,458.6,627.91,499,True,0.7354085603112841,189/257,False,False,True,True,0.0090310419999999995,2.7333000000000001e-05,0.000143917,0.071419625
+range_08,Fraud Detection2,datasets/range_query_refinement/fraud.csv,50000,Transaction_Amount,Fraud_Label,1,1,2,500,"
+SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 400 AND ""Transaction_Amount"" <= 800
+",858,903,21763,236824966,5603667,1,0.6142191142191142,527/858,"SELECT * FROM df WHERE ""Transaction_Amount"" >= 432.23 AND ""Transaction_Amount"" <= 623.88",40,0.48717948717948717,49374,49900,432.23,623.88,499,True,0.6142191142191142,527/858,False,False,True,True,0.0091491669999999997,2.3e-05,0.00015712500000000001,0.076521124999999995

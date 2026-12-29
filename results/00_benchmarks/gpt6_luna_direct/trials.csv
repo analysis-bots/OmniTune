@@ -1,0 +1,598 @@
+source_file,task_id,benchmark,task,run,model,success,constraints_satisfied,constraint_score,distance,optimality,raw_optimality,result_rows,constraint_values,constraint_deviations,predicate_values,domain_issues,sql,wall_seconds,input_tokens,output_tokens,reasoning_tokens,cached_tokens,cache_write_tokens,code_interpreter_calls,response_status,error
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,complex_01,complex,LawStudents1,1,gpt-6-luna,True,True,0.1978673591588692,0.21428571428571425,0.8928571424107143,0.8928571424107143,9,"[363.0,0.527840830990643,0.024633407638597206]","[0.274,0.31960207747660757,0.0]","{""LSAT >"":36.0,""UGPA >"":3.1}",[],"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 36 AND UGPA > 3.1
+GROUP BY region",17.405349167063832,5015,1072,944,0,2351,3,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,complex_01,complex,LawStudents1,2,gpt-6-luna,True,True,0.1978673591588692,0.21428571428571425,0.8928571424107143,0.8928571424107143,9,"[363.0,0.527840830990643,0.024633407638597206]","[0.274,0.31960207747660757,0.0]","{""LSAT >"":36.0,""UGPA >"":3.1}",[],"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 36 AND UGPA > 3.1
+GROUP BY region
+",20.050866041798145,4607,1087,956,2351,0,4,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,complex_01,complex,LawStudents1,3,gpt-6-luna,True,True,0.1978673591588692,0.21428571428571425,0.8928571424107143,0.8928571424107143,9,"[363.0,0.527840830990643,0.024633407638597206]","[0.274,0.31960207747660757,0.0]","{""LSAT >"":36.0,""UGPA >"":3.1}",[],"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 36.0 AND UGPA > 3.1
+GROUP BY region",17.59993970906362,4960,980,803,2351,0,4,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,complex_01,complex,LawStudents1,4,gpt-6-luna,True,True,0.1978673591588692,0.21428571428571425,0.8928571424107143,0.8928571424107143,9,"[363.0,0.527840830990643,0.024633407638597206]","[0.274,0.31960207747660757,0.0]","{""LSAT >"":36.0,""UGPA >"":3.1}",[],"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 36 AND UGPA > 3.1
+GROUP BY region",19.998233207967132,5174,1285,1144,2351,0,4,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,complex_01,complex,LawStudents1,5,gpt-6-luna,True,True,0.1978673591588692,0.21428571428571425,0.8928571424107143,0.8928571424107143,9,"[363.0,0.527840830990643,0.024633407638597206]","[0.274,0.31960207747660757,0.0]","{""LSAT >"":36.0,""UGPA >"":3.1}",[],"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 36 AND UGPA > 3.1
+GROUP BY region
+",27.13079204200767,5623,1458,1314,2351,0,5,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,complex_02,complex,LawStudents2,1,gpt-6-luna,True,True,0.18249906515625075,0.07692307692307693,0.9615384610576923,0.9615384610576923,18,"[101.0,3.365839877239578]","[0.32666666666666666,0.038331463645834826]","{""LSAT >"":36.0,""ZFYA >"":0.5}",[],"SELECT region, gender, AVG(UGPA) AS avg_gpa, AVG(sander_index) AS avg_sander, COUNT(*) AS size FROM df 
+WHERE LSAT > 36 AND ZFYA > 0.5
+GROUP BY region, gender
+",17.60984874982387,4675,1253,1091,0,2264,2,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,complex_02,complex,LawStudents2,2,gpt-6-luna,True,True,0.18249906515625075,0.07692307692307693,0.9615384610576923,0.9615384610576923,18,"[101.0,3.365839877239578]","[0.32666666666666666,0.038331463645834826]","{""LSAT >"":36.0,""ZFYA >"":0.5}",[],"SELECT region, gender, AVG(UGPA) AS avg_gpa, AVG(sander_index) AS avg_sander, COUNT(*) AS size FROM df 
+WHERE LSAT > 36 AND ZFYA > 0.5
+GROUP BY region, gender
+",31.603415250079706,9718,1505,1331,2264,0,4,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,complex_02,complex,LawStudents2,3,gpt-6-luna,True,True,0.18249906515625075,0.07692307692307693,0.9615384610576923,0.9615384610576923,18,"[101.0,3.365839877239578]","[0.32666666666666666,0.038331463645834826]","{""LSAT >"":36.0,""ZFYA >"":0.5}",[],"SELECT region, gender, AVG(UGPA) AS avg_gpa, AVG(sander_index) AS avg_sander, COUNT(*) AS size FROM df 
+WHERE LSAT > 36 AND ZFYA > 0.5
+GROUP BY region, gender
+",22.21831712499261,4836,1568,1401,2264,0,4,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,complex_02,complex,LawStudents2,4,gpt-6-luna,True,True,0.18249906515625075,0.07692307692307693,0.9615384610576923,0.9615384610576923,18,"[101.0,3.365839877239578]","[0.32666666666666666,0.038331463645834826]","{""LSAT >"":36.0,""ZFYA >"":0.5}",[],"SELECT region, gender, AVG(UGPA) AS avg_gpa, AVG(sander_index) AS avg_sander, COUNT(*) AS size FROM df 
+WHERE LSAT > 36 AND ZFYA > 0.5
+GROUP BY region, gender",27.46789758396335,5023,1262,1099,2264,0,2,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,complex_02,complex,LawStudents2,5,gpt-6-luna,True,True,0.18249906515625075,0.07692307692307693,0.9615384610576923,0.9615384610576923,18,"[101.0,3.365839877239578]","[0.32666666666666666,0.038331463645834826]","{""LSAT >"":36.0,""ZFYA >"":0.5}",[],"SELECT region, gender, AVG(UGPA) AS avg_gpa, AVG(sander_index) AS avg_sander, COUNT(*) AS size FROM df 
+WHERE LSAT > 36 AND ZFYA > 0.5
+GROUP BY region, gender",24.398127333028242,7715,1701,1514,2264,0,6,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,complex_03,complex,TexasTribune1,1,gpt-6-luna,True,True,0.14873672363154236,0.14285714285714285,0.9285714281071429,0.9285714281071429,217,"[2.2036059226146874,2.9891762148893526]","[0.10180296130734368,0.19567048595574105]","{""MONTHLY >"":8000.0,""HRSWKD >"":25.0}",[],"SELECT AGENCY, GENDER, AVG(ANNUAL) AS avg_annual, SUM(HRSWKD) AS total_hours FROM df
+WHERE MONTHLY > 8000 AND HRSWKD > 25
+GROUP BY AGENCY, GENDER
+",24.21717429184355,7623,1958,1789,0,2299,6,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,complex_03,complex,TexasTribune1,2,gpt-6-luna,True,True,0.14873672363154236,0.14285714285714285,0.9285714281071429,0.9285714281071429,217,"[2.2036059226146874,2.9891762148893526]","[0.10180296130734368,0.19567048595574105]","{""MONTHLY >"":8000.0,""HRSWKD >"":25.0}",[],"SELECT AGENCY, GENDER, AVG(ANNUAL) AS avg_annual, SUM(HRSWKD) AS total_hours FROM df
+WHERE MONTHLY > 8000 AND HRSWKD > 25
+GROUP BY AGENCY, GENDER",71.48540433309972,4841,1878,1731,2299,0,6,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,complex_03,complex,TexasTribune1,3,gpt-6-luna,True,True,0.14873672363154236,0.14285714285714285,0.9285714281071429,0.9285714281071429,217,"[2.2036059226146874,2.9891762148893526]","[0.10180296130734368,0.19567048595574105]","{""MONTHLY >"":8000.0,""HRSWKD >"":25.0}",[],"SELECT AGENCY, GENDER, AVG(ANNUAL) AS avg_annual, SUM(HRSWKD) AS total_hours FROM df
+WHERE MONTHLY > 8000 AND HRSWKD > 25
+GROUP BY AGENCY, GENDER",27.75116637488827,8719,2661,2517,2299,0,7,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,complex_03,complex,TexasTribune1,4,gpt-6-luna,True,True,0.14873672363154236,0.14285714285714285,0.9285714281071429,0.9285714281071429,217,"[2.2036059226146874,2.9891762148893526]","[0.10180296130734368,0.19567048595574105]","{""MONTHLY >"":8000.0,""HRSWKD >"":25.0}",[],"SELECT AGENCY, GENDER, AVG(ANNUAL) AS avg_annual, SUM(HRSWKD) AS total_hours FROM df
+WHERE MONTHLY > 8000 AND HRSWKD > 25
+GROUP BY AGENCY, GENDER
+",36.456077417125925,8709,3241,3088,2299,0,10,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,complex_03,complex,TexasTribune1,5,gpt-6-luna,True,True,0.14873672363154236,0.14285714285714285,0.9285714281071429,0.9285714281071429,217,"[2.2036059226146874,2.9891762148893526]","[0.10180296130734368,0.19567048595574105]","{""MONTHLY >"":8000.0,""HRSWKD >"":25.0}",[],"SELECT AGENCY, GENDER, AVG(ANNUAL) AS avg_annual, SUM(HRSWKD) AS total_hours FROM df
+WHERE MONTHLY > 8000 AND HRSWKD > 25
+GROUP BY AGENCY, GENDER",52.83623570785858,10241,3945,3803,2299,0,11,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,complex_04,complex,TexasTribune2,1,gpt-6-luna,True,True,0.1874264811887842,0.025,0.98749999950625,0.98749999950625,6,"[3117516.430000003,18983.57913566354]","[0.10928101999999916,0.2655719423775692]","{""HRSWKD >"":39.0,""ANNUAL >"":50000.0}",[],"SELECT ETHNICITY,
+       AVG(ANNUAL)       AS avg_annual,
+       SUM(MONTHLY)      AS total_monthly,
+       COUNT(*)          AS size
+FROM df
+WHERE HRSWKD > 39 AND ANNUAL > 50000
+GROUP BY ETHNICITY",33.303529124939814,5935,1385,1200,0,2279,5,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,complex_04,complex,TexasTribune2,2,gpt-6-luna,True,True,0.1874264811887842,0.025,0.98749999950625,0.98749999950625,6,"[3117516.430000003,18983.57913566354]","[0.10928101999999916,0.2655719423775692]","{""HRSWKD >"":39.0,""ANNUAL >"":50000.0}",[],"
+SELECT ETHNICITY,
+       AVG(ANNUAL)       AS avg_annual,
+       SUM(MONTHLY)      AS total_monthly,
+       COUNT(*)          AS size
+FROM df
+WHERE HRSWKD > 39 AND ANNUAL > 50000
+GROUP BY ETHNICITY
+",54.722545417025685,5102,1225,1053,2279,0,3,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,complex_04,complex,TexasTribune2,3,gpt-6-luna,True,True,0.1874264811887842,0.025,0.98749999950625,0.98749999950625,6,"[3117516.430000003,18983.57913566354]","[0.10928101999999916,0.2655719423775692]","{""HRSWKD >"":39.0,""ANNUAL >"":50000.0}",[],"SELECT ETHNICITY,
+       AVG(ANNUAL)       AS avg_annual,
+       SUM(MONTHLY)      AS total_monthly,
+       COUNT(*)          AS size
+FROM df
+WHERE HRSWKD > 39 AND ANNUAL > 50000
+GROUP BY ETHNICITY
+",26.51005133287981,5881,1134,947,2279,0,3,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,complex_04,complex,TexasTribune2,4,gpt-6-luna,True,True,0.1874264811887842,0.025,0.98749999950625,0.98749999950625,6,"[3117516.430000003,18983.57913566354]","[0.10928101999999916,0.2655719423775692]","{""HRSWKD >"":39.0,""ANNUAL >"":50000.0}",[],"SELECT ETHNICITY,
+       AVG(ANNUAL)       AS avg_annual,
+       SUM(MONTHLY)      AS total_monthly,
+       COUNT(*)          AS size
+FROM df
+WHERE HRSWKD > 39 AND ANNUAL > 50000
+GROUP BY ETHNICITY",40.955929584102705,7134,1532,1340,2279,0,4,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,complex_04,complex,TexasTribune2,5,gpt-6-luna,True,True,0.1874264811887842,0.025,0.98749999950625,0.98749999950625,6,"[3117516.430000003,18983.57913566354]","[0.10928101999999916,0.2655719423775692]","{""HRSWKD >"":39.0,""ANNUAL >"":50000.0}",[],"SELECT ETHNICITY,
+       AVG(ANNUAL)       AS avg_annual,
+       SUM(MONTHLY)      AS total_monthly,
+       COUNT(*)          AS size
+FROM df
+WHERE HRSWKD > 39 AND ANNUAL > 50000
+GROUP BY ETHNICITY
+",32.27418900001794,5152,1187,1004,2279,0,5,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,complex_05,complex,TPCH1,1,gpt-6-luna,True,True,0.13333333333333333,0.125,0.9583333330138889,0.9583333330138889,12,"[12.0,109575.79833333334,1.3648333835917188]","[0.4,0.0,0.0]","{""AVG(o.TOTALPRICE) <="":110000.0,""COUNT(*) >="":6.0,""AVG(o.TOTALPRICE) >="":30000.0}",[],"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 6 
+   AND AVG(o.TOTALPRICE) >= 30000 AND AVG(o.TOTALPRICE) <= 110000",16.31941937492229,6430,1529,1310,0,2708,3,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,complex_05,complex,TPCH1,2,gpt-6-luna,True,True,0.13333333333333333,0.125,0.9583333330138889,0.9583333330138889,12,"[12.0,109575.79833333334,1.3648333835917188]","[0.4,0.0,0.0]","{""AVG(o.TOTALPRICE) <="":110000.0,""COUNT(*) >="":6.0,""AVG(o.TOTALPRICE) >="":30000.0}",[],"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 6 
+   AND AVG(o.TOTALPRICE) >= 30000 AND AVG(o.TOTALPRICE) <= 110000 
+",16.00588700012304,6325,1322,1103,2708,0,4,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,complex_05,complex,TPCH1,3,gpt-6-luna,False,False,0.2833333333333333,0.041666666666666664,0.0,0.9861111107824074,3,"[3.0,84074.66857142858,1.0472012627426006]","[0.85,0.0,0.0]","{""AVG(o.TOTALPRICE) <="":90000.0,""COUNT(*) >="":6.0,""AVG(o.TOTALPRICE) >="":30000.0}",[],"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 6 
+   AND AVG(o.TOTALPRICE) >= 30000 AND AVG(o.TOTALPRICE) <= 90000",17.308611917076632,5272,1578,1364,2708,0,5,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,complex_05,complex,TPCH1,4,gpt-6-luna,False,False,0.2833333333333333,0.041666666666666664,0.0,0.9861111107824074,3,"[3.0,84074.66857142858,1.0472012627426006]","[0.85,0.0,0.0]","{""AVG(o.TOTALPRICE) <="":90000.0,""COUNT(*) >="":6.0,""AVG(o.TOTALPRICE) >="":30000.0}",[],"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 6 
+   AND AVG(o.TOTALPRICE) >= 30000 AND AVG(o.TOTALPRICE) <= 90000",17.848223624983802,5938,1305,1068,2708,0,4,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,complex_05,complex,TPCH1,5,gpt-6-luna,True,True,0.13333333333333333,0.125,0.9583333330138889,0.9583333330138889,12,"[12.0,109575.79833333334,1.3648333835917188]","[0.4,0.0,0.0]","{""AVG(o.TOTALPRICE) <="":110000.0,""COUNT(*) >="":6.0,""AVG(o.TOTALPRICE) >="":30000.0}",[],"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 6 
+   AND AVG(o.TOTALPRICE) >= 30000 AND AVG(o.TOTALPRICE) <= 110000 
+",28.25896591693163,8689,2066,1817,2708,0,6,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,complex_06,complex,TPCH2,1,gpt-6-luna,True,True,0.2,0.6222222222222222,0.8444444442333333,0.8444444442333333,1000,"[1000.0,60.0]","[0.0,0.4]","{""COUNT(*) >="":35.0,""AVG(l.DISCOUNT) <="":0.07}",[],"SELECT
+  s.NAME                                   AS supplier,
+  COUNT(*)                                    AS num_items
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+GROUP BY s.NAME, s.SUPPKEY
+HAVING COUNT(*) >= 35 AND AVG(l.DISCOUNT) <= 0.07;",29.554040875053033,6940,1848,1657,0,2521,5,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,complex_06,complex,TPCH2,2,gpt-6-luna,True,True,0.2,0.6222222222222222,0.8444444442333333,0.8444444442333333,1000,"[1000.0,60.0]","[0.0,0.4]","{""COUNT(*) >="":35.0,""AVG(l.DISCOUNT) <="":0.07}",[],"SELECT
+  s.NAME                                   AS supplier,
+  COUNT(*)                                    AS num_items
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+GROUP BY s.NAME, s.SUPPKEY
+HAVING COUNT(*) >= 35 AND AVG(l.DISCOUNT) <= 0.07;",20.036741625051945,6226,1493,1314,2521,0,4,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,complex_06,complex,TPCH2,3,gpt-6-luna,True,True,0.2,0.7333333333333334,0.8166666664625,0.8166666664625,1000,"[1000.0,60.0]","[0.0,0.4]","{""COUNT(*) >="":30.0,""AVG(l.DISCOUNT) <="":0.07}",[],"SELECT
+  s.NAME                                   AS supplier,
+  COUNT(*)                                    AS num_items
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+GROUP BY s.NAME, s.SUPPKEY
+HAVING COUNT(*) >= 30 AND AVG(l.DISCOUNT) <= 0.07;",18.40844929195009,4178,1328,1132,2521,0,2,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,complex_06,complex,TPCH2,4,gpt-6-luna,True,True,0.2,0.6222222222222222,0.8444444442333333,0.8444444442333333,1000,"[1000.0,60.0]","[0.0,0.4]","{""COUNT(*) >="":35.0,""AVG(l.DISCOUNT) <="":0.07}",[],"SELECT
+  s.NAME                                   AS supplier,
+  COUNT(*)                                    AS num_items
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+GROUP BY s.NAME, s.SUPPKEY
+HAVING COUNT(*) >= 35 AND AVG(l.DISCOUNT) <= 0.07;",25.1602055830881,6134,2044,1860,2521,0,6,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,complex_06,complex,TPCH2,5,gpt-6-luna,True,True,0.2,0.6222222222222222,0.8444444442333333,0.8444444442333333,1000,"[1000.0,60.0]","[0.0,0.4]","{""COUNT(*) >="":35.0,""AVG(l.DISCOUNT) <="":0.07}",[],"SELECT
+  s.NAME                                   AS supplier,
+  COUNT(*)                                    AS num_items
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+GROUP BY s.NAME, s.SUPPKEY
+HAVING COUNT(*) >= 35 AND AVG(l.DISCOUNT) <= 0.07;",34.014805333921686,8292,1987,1803,2521,0,6,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,complex_07,complex,TPCH3,1,gpt-6-luna,True,True,0.0,0.13333333333333333,0.966666666425,0.966666666425,30,"[30.0,0.066]","[0.0,0.0]","{""l.QUANTITY >="":5.0,""l.SHIPMODE"":[""AIR"",""RAIL""],""COUNT(*) >="":15.0,""AVG(l.DISCOUNT) <="":0.08}",[],"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15
+   AND AVG(l.DISCOUNT) <= 0.08;",213.82755579100922,7294,2324,2074,0,2794,7,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,complex_07,complex,TPCH3,2,gpt-6-luna,True,True,0.0,0.13333333333333333,0.966666666425,0.966666666425,30,"[30.0,0.066]","[0.0,0.0]","{""l.QUANTITY >="":5.0,""l.SHIPMODE"":[""AIR"",""RAIL""],""COUNT(*) >="":15.0,""AVG(l.DISCOUNT) <="":0.08}",[],"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15
+   AND AVG(l.DISCOUNT) <= 0.08;",39.712198165943846,6480,2102,1855,2794,0,5,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,complex_07,complex,TPCH3,3,gpt-6-luna,True,True,0.0,0.13333333333333333,0.966666666425,0.966666666425,30,"[30.0,0.066]","[0.0,0.0]","{""l.QUANTITY >="":5.0,""l.SHIPMODE"":[""AIR"",""RAIL""],""COUNT(*) >="":15.0,""AVG(l.DISCOUNT) <="":0.08}",[],"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15
+   AND AVG(l.DISCOUNT) <= 0.08;",35.56289050006308,6712,2329,2077,2794,0,4,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,complex_07,complex,TPCH3,4,gpt-6-luna,True,True,0.0,0.13333333333333333,0.966666666425,0.966666666425,30,"[30.0,0.066]","[0.0,0.0]","{""l.QUANTITY >="":5.0,""l.SHIPMODE"":[""AIR"",""RAIL""],""COUNT(*) >="":15.0,""AVG(l.DISCOUNT) <="":0.08}",[],"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15
+   AND AVG(l.DISCOUNT) <= 0.08;",140.11844833404757,5796,1614,1353,2794,0,4,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,complex_07,complex,TPCH3,5,gpt-6-luna,True,True,0.0,0.13333333333333333,0.966666666425,0.966666666425,30,"[30.0,0.066]","[0.0,0.0]","{""l.QUANTITY >="":5.0,""l.SHIPMODE"":[""AIR"",""RAIL""],""COUNT(*) >="":15.0,""AVG(l.DISCOUNT) <="":0.08}",[],"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15
+   AND AVG(l.DISCOUNT) <= 0.08;",55.47517291596159,7480,2535,2293,2794,0,9,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,complex_08,complex,TPCH4,1,gpt-6-luna,True,True,0.15,0.022222222222222223,0.9944444441958333,0.9944444441958333,21,"[21.0,11261.0]","[0.3,0.0]","{""o.ORDERSTATUS"":[""F"",""O""],""c.ACCTBAL >="":5.0,""COUNT(*) >="":500.0,""AVG(o.TOTALPRICE) >="":140000.0}",[],"SELECT
+  c.MKTSEGMENT              AS segment,
+  o.ORDERPRIORITY           AS priority,
+  COUNT(*)                    AS num_orders,
+  AVG(o.TOTALPRICE)         AS avg_totalprice
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+WHERE o.ORDERSTATUS IN ('F','O')
+  AND c.ACCTBAL >= 5
+GROUP BY c.MKTSEGMENT, o.ORDERPRIORITY
+HAVING COUNT(*) >= 500
+   AND AVG(o.TOTALPRICE) >= 140000.0;",42.39364841580391,6468,2285,2007,0,2717,4,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,complex_08,complex,TPCH4,2,gpt-6-luna,True,True,0.15,0.022222222222222223,0.9944444441958333,0.9944444441958333,21,"[21.0,11261.0]","[0.3,0.0]","{""o.ORDERSTATUS"":[""F"",""O""],""c.ACCTBAL >="":5.0,""COUNT(*) >="":500.0,""AVG(o.TOTALPRICE) >="":140000.0}",[],"SELECT
+  c.MKTSEGMENT              AS segment,
+  o.ORDERPRIORITY           AS priority,
+  COUNT(*)                    AS num_orders,
+  AVG(o.TOTALPRICE)         AS avg_totalprice
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+WHERE o.ORDERSTATUS IN ('F','O')
+  AND c.ACCTBAL >= 5
+GROUP BY c.MKTSEGMENT, o.ORDERPRIORITY
+HAVING COUNT(*) >= 500
+   AND AVG(o.TOTALPRICE) >= 140000;
+",15.96675324998796,6098,1298,1005,2717,0,3,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,complex_08,complex,TPCH4,3,gpt-6-luna,True,True,0.15,0.022222222222222223,0.9944444441958333,0.9944444441958333,21,"[21.0,11261.0]","[0.3,0.0]","{""o.ORDERSTATUS"":[""F"",""O""],""c.ACCTBAL >="":5.0,""COUNT(*) >="":500.0,""AVG(o.TOTALPRICE) >="":140000.0}",[],"SELECT
+  c.MKTSEGMENT              AS segment,
+  o.ORDERPRIORITY           AS priority,
+  COUNT(*)                    AS num_orders,
+  AVG(o.TOTALPRICE)         AS avg_totalprice
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+WHERE o.ORDERSTATUS IN ('F','O')
+  AND c.ACCTBAL >= 5
+GROUP BY c.MKTSEGMENT, o.ORDERPRIORITY
+HAVING COUNT(*) >= 500
+   AND AVG(o.TOTALPRICE) >= 140000;
+",19.93231604108587,7531,1790,1510,2717,0,4,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,complex_08,complex,TPCH4,4,gpt-6-luna,True,True,0.15,0.022222222222222223,0.9944444441958333,0.9944444441958333,21,"[21.0,11261.0]","[0.3,0.0]","{""o.ORDERSTATUS"":[""F"",""O""],""c.ACCTBAL >="":5.0,""COUNT(*) >="":500.0,""AVG(o.TOTALPRICE) >="":140000.0}",[],"SELECT
+  c.MKTSEGMENT              AS segment,
+  o.ORDERPRIORITY           AS priority,
+  COUNT(*)                    AS num_orders,
+  AVG(o.TOTALPRICE)         AS avg_totalprice
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+WHERE o.ORDERSTATUS IN ('F','O')
+  AND c.ACCTBAL >= 5
+GROUP BY c.MKTSEGMENT, o.ORDERPRIORITY
+HAVING COUNT(*) >= 500
+   AND AVG(o.TOTALPRICE) >= 140000;",18.531707249814644,5719,1373,1113,2717,0,4,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,complex_08,complex,TPCH4,5,gpt-6-luna,True,True,0.15,0.022222222222222223,0.9944444441958333,0.9944444441958333,21,"[21.0,11261.0]","[0.3,0.0]","{""o.ORDERSTATUS"":[""F"",""O""],""c.ACCTBAL >="":5.0,""COUNT(*) >="":500.0,""AVG(o.TOTALPRICE) >="":140000.0}",[],"SELECT
+  c.MKTSEGMENT              AS segment,
+  o.ORDERPRIORITY           AS priority,
+  COUNT(*)                    AS num_orders,
+  AVG(o.TOTALPRICE)         AS avg_totalprice
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+WHERE o.ORDERSTATUS IN ('F','O')
+  AND c.ACCTBAL >= 5
+GROUP BY c.MKTSEGMENT, o.ORDERPRIORITY
+HAVING COUNT(*) >= 500
+   AND AVG(o.TOTALPRICE) >= 140000.0;
+",35.15208712499589,5499,1794,1513,2717,0,6,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,diversity_01,diversity,Healthcare1,1,gpt-6-luna,True,True,0.0,0.049999999999999996,0.9999999989473685,0.9999999989473685,57,"[20.0,57.0]","[0.0,0.0]","{""county"":[""county2"",""county3""],""income >="":170.0,""num_children >="":3.0}",[],"SELECT * FROM df
+WHERE ""income"" >= 170 AND ""num_children"" >= 3 AND ""county"" IN ('county2','county3');",10.882840957958251,4089,724,579,0,2348,2,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,diversity_01,diversity,Healthcare1,2,gpt-6-luna,True,True,0.0,0.049999999999999996,0.9999999989473685,0.9999999989473685,57,"[20.0,57.0]","[0.0,0.0]","{""county"":[""county2"",""county3""],""income >="":170.0,""num_children >="":3.0}",[],"SELECT * FROM df
+WHERE ""income"" >= 170 AND ""num_children"" >= 3 AND ""county"" IN ('county2','county3');",25.407781000016257,4454,704,555,2348,0,2,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,diversity_01,diversity,Healthcare1,3,gpt-6-luna,True,True,0.0,0.049999999999999996,0.9999999989473685,0.9999999989473685,57,"[20.0,57.0]","[0.0,0.0]","{""county"":[""county2"",""county3""],""income >="":170.0,""num_children >="":3.0}",[],"SELECT * FROM df
+WHERE ""income"" >= 170 AND ""num_children"" >= 3 AND ""county"" IN ('county2','county3');",14.33096250006929,4546,812,662,2348,0,3,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,diversity_01,diversity,Healthcare1,4,gpt-6-luna,True,True,0.0,0.049999999999999996,0.9999999989473685,0.9999999989473685,57,"[20.0,57.0]","[0.0,0.0]","{""county"":[""county2"",""county3""],""income >="":170.0,""num_children >="":3.0}",[],"SELECT * FROM df
+WHERE ""income"" >= 170 AND ""num_children"" >= 3 AND ""county"" IN ('county2','county3');",10.203983416082337,3939,654,516,2348,0,2,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,diversity_01,diversity,Healthcare1,5,gpt-6-luna,True,True,0.0,0.049999999999999996,0.9999999989473685,0.9999999989473685,57,"[20.0,57.0]","[0.0,0.0]","{""county"":[""county2"",""county3""],""income >="":170.0,""num_children >="":3.0}",[],"SELECT * FROM df
+WHERE ""income"" >= 170 AND ""num_children"" >= 3 AND ""county"" IN ('county2','county3');",11.724717958131805,3898,722,585,2348,0,2,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,diversity_02,diversity,Healthcare2,1,gpt-6-luna,True,True,0.0,0.1111111111111111,0.9661835738290274,0.9661835738290274,87,"[30.0,87.0]","[0.0,0.0]","{""num_children >="":4.0,""income <="":250.0,""complications >="":4.0}",[],"SELECT * FROM df
+WHERE ""income"" <= 250.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",9.370892874896526,3909,508,371,0,2334,2,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,diversity_02,diversity,Healthcare2,2,gpt-6-luna,True,True,0.0,0.1111111111111111,0.9661835738290274,0.9661835738290274,87,"[30.0,87.0]","[0.0,0.0]","{""num_children >="":4.0,""income <="":250.0,""complications >="":4.0}",[],"SELECT * FROM df
+WHERE ""income"" <= 250 AND ""complications"" >= 4 AND ""num_children"" >= 4;",9.550375957973301,3660,632,504,2334,0,2,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,diversity_02,diversity,Healthcare2,3,gpt-6-luna,True,True,0.0,0.1111111111111111,0.9661835738290274,0.9661835738290274,87,"[30.0,87.0]","[0.0,0.0]","{""num_children >="":4.0,""income <="":250.0,""complications >="":4.0}",[],"SELECT * FROM df
+WHERE ""income"" <= 250.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;",8.98302450007759,3641,618,482,2334,0,2,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,diversity_02,diversity,Healthcare2,4,gpt-6-luna,True,True,0.0,0.1111111111111111,0.9661835738290274,0.9661835738290274,87,"[30.0,87.0]","[0.0,0.0]","{""num_children >="":4.0,""income <="":250.0,""complications >="":4.0}",[],"SELECT * FROM df
+WHERE ""income"" <= 250 AND ""complications"" >= 4 AND ""num_children"" >= 4;",9.518433292163536,3611,561,424,2334,0,2,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,diversity_02,diversity,Healthcare2,5,gpt-6-luna,True,True,0.0,0.1111111111111111,0.9661835738290274,0.9661835738290274,87,"[30.0,87.0]","[0.0,0.0]","{""num_children >="":4.0,""income <="":250.0,""complications >="":4.0}",[],"SELECT * FROM df
+WHERE ""income"" <= 250 AND ""complications"" >= 4 AND ""num_children"" >= 4;",13.593630083138123,3621,571,434,2334,0,2,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,diversity_03,diversity,ACSIncome1,1,gpt-6-luna,True,True,0.0,0.06666666666666667,0.965513911022189,0.965513911022189,238,"[109.0,238.0]","[0.0,0.0]","{""workclass"":[""Local_gov""],""hours_per_week >="":40.0,""education_num >="":12.0}",[],"SELECT * FROM df
+WHERE ""hours_per_week"" >= 40.0 AND ""education_num"" >= 12.0 
+AND ""workclass"" IN ('Local_gov');",25.95270233298652,6030,2135,2003,0,2438,6,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,diversity_03,diversity,ACSIncome1,2,gpt-6-luna,True,True,0.0,0.06666666666666667,0.965513911022189,0.965513911022189,238,"[109.0,238.0]","[0.0,0.0]","{""workclass"":[""Local_gov""],""hours_per_week >="":40.0,""education_num >="":12.0}",[],"SELECT * FROM df
+WHERE ""hours_per_week"" >= 40.0 AND ""education_num"" >= 12.0 
+AND ""workclass"" IN ('Local_gov');",626.465784,4703,1268,1118,2438,0,4,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,diversity_03,diversity,ACSIncome1,3,gpt-6-luna,True,True,0.0,0.06666666666666667,0.965513911022189,0.965513911022189,238,"[109.0,238.0]","[0.0,0.0]","{""workclass"":[""Local_gov""],""hours_per_week >="":40.0,""education_num >="":12.0}",[],"SELECT * FROM df
+WHERE ""hours_per_week"" >= 40.0 AND ""education_num"" >= 12.0 
+AND ""workclass"" IN ('Local_gov');",21.23239358398132,4442,1098,943,2438,0,4,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,diversity_03,diversity,ACSIncome1,4,gpt-6-luna,True,True,0.0,0.06666666666666667,0.965513911022189,0.965513911022189,238,"[109.0,238.0]","[0.0,0.0]","{""workclass"":[""Local_gov""],""hours_per_week >="":40.0,""education_num >="":12.0}",[],"SELECT * FROM df
+WHERE ""hours_per_week"" >= 40.0 AND ""education_num"" >= 12.0 
+AND ""workclass"" IN ('Local_gov');",40.148191165877506,4854,1251,1100,2438,0,5,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,diversity_03,diversity,ACSIncome1,5,gpt-6-luna,True,True,0.0,0.06666666666666667,0.965513911022189,0.965513911022189,238,"[109.0,238.0]","[0.0,0.0]","{""workclass"":[""Local_gov""],""hours_per_week >="":40.0,""education_num >="":12.0}",[],"SELECT * FROM df
+WHERE ""hours_per_week"" >= 40.0 AND ""education_num"" >= 12.0 
+AND ""workclass"" IN ('Local_gov');",120.98289624997415,5160,1260,1113,2438,0,5,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,diversity_04,diversity,ACSIncome2,1,gpt-6-luna,True,True,0.0,0.05555555555555555,1.0,1.0047281313188472,843,"[316.0,101.0,843.0]","[0.0,0.0,0.0]","{""workclass"":[""Local_gov"",""State_gov"",""Federal_gov""],""hours_per_week >="":25.0,""education_num >="":10.0}",[],"SELECT * FROM df
+WHERE ""hours_per_week"" >= 25 AND ""education_num"" >= 10
+AND ""workclass"" IN ('Local_gov','State_gov','Federal_gov');",620.8822267921641,5828,1405,1242,0,2529,4,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,diversity_04,diversity,ACSIncome2,2,gpt-6-luna,True,True,0.0,0.05555555555555555,1.0,1.0047281313188472,843,"[316.0,101.0,843.0]","[0.0,0.0,0.0]","{""workclass"":[""Local_gov"",""State_gov"",""Federal_gov""],""hours_per_week >="":25.0,""education_num >="":10.0}",[],"SELECT * FROM df
+WHERE ""hours_per_week"" >= 25.0 AND ""education_num"" >= 10.0 
+AND ""workclass"" IN ('Local_gov','State_gov','Federal_gov');",35.26962733408436,4494,1181,1011,2529,0,3,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,diversity_04,diversity,ACSIncome2,3,gpt-6-luna,True,True,0.0,0.05555555555555555,1.0,1.0047281313188472,843,"[316.0,101.0,843.0]","[0.0,0.0,0.0]","{""workclass"":[""Local_gov"",""State_gov"",""Federal_gov""],""hours_per_week >="":25.0,""education_num >="":10.0}",[],"SELECT * FROM df
+WHERE ""hours_per_week"" >= 25.0 AND ""education_num"" >= 10.0 
+AND ""workclass"" IN ('Local_gov','State_gov','Federal_gov');",31.844886125065386,4127,1313,1145,2529,0,3,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,diversity_04,diversity,ACSIncome2,4,gpt-6-luna,True,True,0.0,0.05555555555555555,1.0,1.0047281313188472,843,"[316.0,101.0,843.0]","[0.0,0.0,0.0]","{""workclass"":[""Local_gov"",""State_gov"",""Federal_gov""],""hours_per_week >="":25.0,""education_num >="":10.0}",[],"SELECT * FROM df
+WHERE ""hours_per_week"" >= 25.0 AND ""education_num"" >= 10.0 
+AND ""workclass"" IN ('Local_gov','State_gov','Federal_gov');",620.360124417115,6552,1629,1464,2529,0,5,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,diversity_04,diversity,ACSIncome2,5,gpt-6-luna,True,True,0.0,0.05555555555555555,1.0,1.0047281313188472,843,"[316.0,101.0,843.0]","[0.0,0.0,0.0]","{""workclass"":[""Local_gov"",""State_gov"",""Federal_gov""],""hours_per_week >="":25.0,""education_num >="":10.0}",[],"SELECT * FROM df
+WHERE ""hours_per_week"" >= 25.0 AND ""education_num"" >= 10.0 
+AND ""workclass"" IN ('Local_gov','State_gov','Federal_gov');",632.4414944159798,5212,1862,1699,2529,0,5,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,diversity_05,diversity,COMPAS1,1,gpt-6-luna,True,True,0.0,0.06666666666666667,1.0,1.0000000025,553,"[100.0,553.0]","[0.0,0.0]","{""c_charge_degree"":[""O"",""M""],""age >="":32.0,""decile_score >="":5.0}",[],"SELECT * FROM df
+WHERE ""age"" >= 32 AND ""decile_score"" >= 5 AND ""c_charge_degree"" IN ('O','M');",18.277333499863744,4419,948,799,0,2727,3,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,diversity_05,diversity,COMPAS1,2,gpt-6-luna,True,True,0.0,0.06666666666666667,1.0,1.0000000025,553,"[100.0,553.0]","[0.0,0.0]","{""c_charge_degree"":[""O"",""M""],""age >="":32.0,""decile_score >="":5.0}",[],"SELECT * FROM df
+WHERE ""age"" >= 32.0 AND ""decile_score"" >= 5.0 AND ""c_charge_degree"" IN ('O','M');",33.083894291194156,4516,976,822,2727,0,4,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,diversity_05,diversity,COMPAS1,3,gpt-6-luna,True,True,0.0,0.06666666666666667,1.0,1.0000000025,553,"[100.0,553.0]","[0.0,0.0]","{""c_charge_degree"":[""O"",""M""],""age >="":32.0,""decile_score >="":5.0}",[],"SELECT * FROM df
+WHERE ""age"" >= 32.0 AND ""decile_score"" >= 5.0 AND ""c_charge_degree"" IN ('O','M');",22.202342459000647,4735,895,742,2727,0,3,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,diversity_05,diversity,COMPAS1,4,gpt-6-luna,True,True,0.0,0.06666666666666667,1.0,1.0000000025,553,"[100.0,553.0]","[0.0,0.0]","{""c_charge_degree"":[""O"",""M""],""age >="":32.0,""decile_score >="":5.0}",[],"SELECT * FROM df
+WHERE ""age"" >= 32.0 AND ""decile_score"" >= 5.0 AND ""c_charge_degree"" IN ('O','M');",29.90041558397934,4609,1020,868,2727,0,3,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,diversity_05,diversity,COMPAS1,5,gpt-6-luna,True,True,0.0,0.06666666666666667,1.0,1.0000000025,553,"[100.0,553.0]","[0.0,0.0]","{""c_charge_degree"":[""O"",""M""],""age >="":32.0,""decile_score >="":5.0}",[],"SELECT * FROM df
+WHERE ""age"" >= 32 AND ""decile_score"" >= 5 AND ""c_charge_degree"" IN ('O','M');",18.478124500019476,4425,816,675,2727,0,3,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,diversity_06,diversity,COMPAS2,1,gpt-6-luna,True,True,0.0,0.07017543859649122,0.9787626951839433,0.9787626951839433,747,"[215.0,747.0]","[0.0,0.0]","{""c_charge_degree"":[""M""],""age >="":30.0,""decile_score >="":4.0}",[],"SELECT * FROM df
+WHERE ""age"" >= 30.0 AND ""decile_score"" >= 4.0 AND ""c_charge_degree"" IN ('M');",17.82592500001192,4549,881,744,0,2725,3,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,diversity_06,diversity,COMPAS2,2,gpt-6-luna,True,True,0.0,0.07017543859649122,0.9787626951839433,0.9787626951839433,747,"[215.0,747.0]","[0.0,0.0]","{""c_charge_degree"":[""M""],""age >="":30.0,""decile_score >="":4.0}",[],"SELECT * FROM df
+WHERE ""age"" >= 30.0 AND ""decile_score"" >= 4.0 AND ""c_charge_degree"" IN ('M');",15.651119250105694,4710,887,747,2725,0,3,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,diversity_06,diversity,COMPAS2,3,gpt-6-luna,True,True,0.0,0.07017543859649122,0.9787626951839433,0.9787626951839433,747,"[215.0,747.0]","[0.0,0.0]","{""c_charge_degree"":[""M""],""age >="":30.0,""decile_score >="":4.0}",[],"
+SELECT * FROM df
+WHERE ""age"" >= 30.0 AND ""decile_score"" >= 4.0 AND ""c_charge_degree"" IN ('M');
+",20.26879841601476,4255,895,739,2725,0,2,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,diversity_06,diversity,COMPAS2,4,gpt-6-luna,True,True,0.0,0.07017543859649122,0.9787626951839433,0.9787626951839433,747,"[215.0,747.0]","[0.0,0.0]","{""c_charge_degree"":[""M""],""age >="":30.0,""decile_score >="":4.0}",[],"SELECT * FROM df
+WHERE ""age"" >= 30.0 AND ""decile_score"" >= 4.0 AND ""c_charge_degree"" IN ('M');",18.023775541922078,5168,888,755,2725,0,3,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,diversity_06,diversity,COMPAS2,5,gpt-6-luna,True,True,0.0,0.07017543859649122,0.9787626951839433,0.9787626951839433,747,"[215.0,747.0]","[0.0,0.0]","{""c_charge_degree"":[""M""],""age >="":30.0,""decile_score >="":4.0}",[],"SELECT * FROM df
+WHERE ""age"" >= 30.0 AND ""decile_score"" >= 4.0 AND ""c_charge_degree"" IN ('M');",16.66334900003858,5123,856,708,2725,0,3,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,diversity_07,diversity,Students1,1,gpt-6-luna,True,True,0.0,0.22222222222222224,0.9370816588442122,0.9370816588442122,380,"[225.0,380.0]","[0.0,0.0]","{""parental_level_of_education"":[""some_college"",""masters_degree"",""associates_degree""],""math_score >="":50.0,""writing_score >="":60.0}",[],"SELECT * FROM df
+WHERE ""math_score"" >= 50.0 AND ""writing_score"" >= 60.0 
+AND ""parental_level_of_education"" IN ('some_college', 'masters_degree', 'associates_degree');",22.386214166879654,4200,875,708,0,2378,3,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,diversity_07,diversity,Students1,2,gpt-6-luna,True,True,0.0,0.22222222222222224,0.9370816588442122,0.9370816588442122,380,"[225.0,380.0]","[0.0,0.0]","{""parental_level_of_education"":[""masters_degree"",""some_college"",""associates_degree""],""math_score >="":50.0,""writing_score >="":60.0}",[],"SELECT * FROM df
+WHERE ""math_score"" >= 50.0 AND ""writing_score"" >= 60.0 
+AND ""parental_level_of_education"" IN ('masters_degree', 'some_college', 'associates_degree');",22.85223133303225,4380,952,780,2378,0,3,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,diversity_07,diversity,Students1,3,gpt-6-luna,True,True,0.0,0.22222222222222224,0.9370816588442122,0.9370816588442122,380,"[225.0,380.0]","[0.0,0.0]","{""parental_level_of_education"":[""masters_degree"",""some_college"",""associates_degree""],""math_score >="":50.0,""writing_score >="":60.0}",[],"SELECT * FROM df
+WHERE ""math_score"" >= 50.0 AND ""writing_score"" >= 60.0 
+AND ""parental_level_of_education"" IN ('masters_degree', 'some_college', 'associates_degree');",18.221965874778107,4139,958,782,2378,0,2,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,diversity_07,diversity,Students1,4,gpt-6-luna,True,True,0.0,0.22222222222222224,0.9370816588442122,0.9370816588442122,380,"[225.0,380.0]","[0.0,0.0]","{""parental_level_of_education"":[""masters_degree"",""associates_degree"",""some_college""],""math_score >="":50.0,""writing_score >="":60.0}",[],"SELECT * FROM df
+WHERE ""math_score"" >= 50.0 AND ""writing_score"" >= 60.0 
+AND ""parental_level_of_education"" IN ('masters_degree', 'associates_degree', 'some_college');",32.21151712513529,5401,1355,1176,2378,0,3,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,diversity_07,diversity,Students1,5,gpt-6-luna,True,True,0.0,0.22222222222222224,0.9370816588442122,0.9370816588442122,380,"[225.0,380.0]","[0.0,0.0]","{""parental_level_of_education"":[""masters_degree"",""some_college"",""associates_degree""],""math_score >="":50.0,""writing_score >="":60.0}",[],"SELECT * FROM df
+WHERE ""math_score"" >= 50.0 AND ""writing_score"" >= 60.0 
+AND ""parental_level_of_education"" IN ('masters_degree', 'some_college', 'associates_degree');",28.414583374978974,4367,853,676,2378,0,3,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,diversity_08,diversity,Students2,1,gpt-6-luna,True,True,0.0,0.25,0.9999999986666667,0.9999999986666667,562,"[280.0,104.0,562.0]","[0.0,0.0,0.0]","{""math_score >="":50.0,""parental_level_of_education"":[""high_school"",""associates_degree"",""some_college""]}",[],"SELECT * FROM df WHERE ""math_score"" >= 50.0 AND ""parental_level_of_education"" IN ('high_school', 'associates_degree', 'some_college');",11.314546291949227,4845,881,724,0,2384,2,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,diversity_08,diversity,Students2,2,gpt-6-luna,True,True,0.0,0.25,0.9999999986666667,0.9999999986666667,562,"[280.0,104.0,562.0]","[0.0,0.0,0.0]","{""math_score >="":50.0,""parental_level_of_education"":[""high_school"",""associates_degree"",""some_college""]}",[],"SELECT * FROM df WHERE ""math_score"" >= 50.0 AND ""parental_level_of_education"" IN ('high_school', 'associates_degree', 'some_college');",10.649793250020593,4580,807,647,2384,0,2,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,diversity_08,diversity,Students2,3,gpt-6-luna,True,True,0.0,0.25,0.9999999986666667,0.9999999986666667,562,"[280.0,104.0,562.0]","[0.0,0.0,0.0]","{""math_score >="":50.0,""parental_level_of_education"":[""high_school"",""associates_degree"",""some_college""]}",[],"SELECT * FROM df WHERE ""math_score"" >= 50.0 AND ""parental_level_of_education"" IN ('high_school', 'associates_degree', 'some_college');",10.64622591715306,3732,789,628,2384,0,2,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,diversity_08,diversity,Students2,4,gpt-6-luna,True,True,0.0,0.25,0.9999999986666667,0.9999999986666667,544,"[252.0,100.0,544.0]","[0.0,0.0,0.0]","{""math_score >="":60.0,""parental_level_of_education"":[""high_school"",""associates_degree"",""some_college"",""some_high_school""]}",[],"SELECT * FROM df WHERE ""math_score"" >= 60.0 AND ""parental_level_of_education"" IN ('high_school', 'associates_degree', 'some_college', 'some_high_school');",11.666885833023116,4485,870,698,2384,0,2,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,diversity_08,diversity,Students2,5,gpt-6-luna,True,True,0.0,0.25,0.9999999986666667,0.9999999986666667,562,"[280.0,104.0,562.0]","[0.0,0.0,0.0]","{""math_score >="":50.0,""parental_level_of_education"":[""high_school"",""associates_degree"",""some_college""]}",[],"SELECT * FROM df WHERE ""math_score"" >= 50.0 AND ""parental_level_of_education"" IN ('high_school', 'associates_degree', 'some_college');",12.644704583100975,4784,923,765,2384,0,4,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,range_01,range,Texas Tribune1,1,gpt-6-luna,False,False,1.0,0.9361439890443118,0.0,0.06450102110220923,6528,[5938.0],[1.0],"{""ANNUAL >"":104579.9,""ANNUAL <"":125000.0}",[],"SELECT * FROM df
+WHERE ""ANNUAL"" > 104579.9 AND ""ANNUAL"" < 125000;",25.61554408306256,5285,1706,1551,0,2311,4,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,range_01,range,Texas Tribune1,2,gpt-6-luna,True,True,0.0,0.28826043972875504,0.7189288480326426,0.7189288480326426,143634,[1865.0],[0.0],"{""ANNUAL >"":35673.62,""ANNUAL <"":156612.02}",[],"SELECT * FROM df
+WHERE ""ANNUAL"" > 35673.62 AND ""ANNUAL"" < 156612.02;",23.78308620909229,6039,2053,1913,2311,0,4,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,range_01,range,Texas Tribune1,3,gpt-6-luna,True,True,0.0,0.28826043972875504,0.7189288480326426,0.7189288480326426,143634,[1865.0],[0.0],"{""ANNUAL >"":35673.62,""ANNUAL <"":156612.02}",[],"SELECT * FROM df
+WHERE ""ANNUAL"" > 35673.62 AND ""ANNUAL"" < 156612.02;",18.989549749996513,5095,1489,1351,2311,0,5,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,range_01,range,Texas Tribune1,4,gpt-6-luna,True,True,0.0,0.2972434178868495,0.7098551327306014,0.7098551327306014,145470,[44.0],[0.0],"{""ANNUAL >"":35673.62,""ANNUAL <"":200654.9}",[],"SELECT * FROM df
+WHERE ""ANNUAL"" > 35673.62 AND ""ANNUAL"" < 200654.9;",15.078520083799958,3562,1092,927,2311,0,2,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,range_01,range,Texas Tribune1,5,gpt-6-luna,True,True,0.0,0.32239657631954355,0.6844479020161702,0.6844479020161702,104746,[713.0],[0.0],"{""ANNUAL >"":44566.7,""ANNUAL <"":87045.38}",[],"SELECT * FROM df
+WHERE ""ANNUAL"" > 44566.7 AND ""ANNUAL"" < 87045.38;",28.96645991690457,6018,1993,1817,2311,0,6,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,range_02,range,Texas Tribune2,1,gpt-6-luna,True,True,0.0,0.12217755569748656,0.8957371871497717,0.8957371871497717,26617,[986.0],[0.0],"{""ANNUAL >"":85000.0,""ANNUAL <"":190010.9}",[],"SELECT * FROM df
+WHERE ""ANNUAL"" > 85000 AND ""ANNUAL"" < 190010.9;",22.6836844580248,12424,1640,1505,0,2310,4,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,range_02,range,Texas Tribune2,2,gpt-6-luna,True,True,0.0,0.2962978814466082,0.7180633855462535,0.7180633855462535,16442,[876.0],[0.0],"{""ANNUAL >"":93176.9,""ANNUAL <"":140000.0}",[],"SELECT * FROM df
+WHERE ""ANNUAL"" > 93176.9 AND ""ANNUAL"" < 140000;",16.912748791044578,5085,1605,1447,2310,0,2,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,range_02,range,Texas Tribune2,3,gpt-6-luna,True,True,0.0,0.12217755569748656,0.8957371871497717,0.8957371871497717,26617,[986.0],[0.0],"{""ANNUAL >"":85000.0,""ANNUAL <"":190010.9}",[],"SELECT * FROM df
+WHERE ""ANNUAL"" > 85000 AND ""ANNUAL"" < 190010.9;",11.63420920795761,4044,1036,876,2310,0,2,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,range_02,range,Texas Tribune2,4,gpt-6-luna,True,True,0.0,0.2962978814466082,0.7180633855462535,0.7180633855462535,16442,[876.0],[0.0],"{""ANNUAL >"":93176.9,""ANNUAL <"":140000.0}",[],"SELECT * FROM df
+WHERE ""ANNUAL"" > 93176.9 AND ""ANNUAL"" < 140000;",25.36556020914577,5475,1491,1345,2310,0,5,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,range_02,range,Texas Tribune2,5,gpt-6-luna,True,True,0.0,0.12217755569748656,0.8957371871497717,0.8957371871497717,26617,[986.0],[0.0],"{""ANNUAL >"":85000.0,""ANNUAL <"":190010.9}",[],"SELECT * FROM df
+WHERE ""ANNUAL"" > 85000 AND ""ANNUAL"" < 190010.9;",16.11363745899871,4216,1184,1023,2310,0,3,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,range_03,range,COMPASS1,1,gpt-6-luna,True,True,0.0,0.3767918088737201,1.0,1.2539400198638628,913,[776.0],[0.0],"{""RawScore >="":29.9,""RawScore <="":45.0}",[],"SELECT * FROM df
+WHERE ""RawScore"" >= 29.9 AND ""RawScore"" <= 45;",22.38639891706407,6293,1879,1734,0,2285,4,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,range_03,range,COMPASS1,2,gpt-6-luna,True,True,0.0,0.3767918088737201,1.0,1.2539400198638628,913,[776.0],[0.0],"{""RawScore >="":29.9,""RawScore <="":45.0}",[],"SELECT * FROM df
+WHERE ""RawScore"" >= 29.9 AND ""RawScore"" <= 45;",18.302975666942075,4255,1694,1542,2285,0,3,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,range_03,range,COMPASS1,3,gpt-6-luna,True,True,0.0,0.3767918088737201,1.0,1.2539400198638628,913,[776.0],[0.0],"{""RawScore >="":29.9,""RawScore <="":45.0}",[],"SELECT * FROM df
+WHERE ""RawScore"" >= 29.9 AND ""RawScore"" <= 45;",32.39677541702986,5699,2178,2039,0,0,5,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,range_03,range,COMPASS1,4,gpt-6-luna,False,False,0.6,0.0,0.0,2.0120724305592104,1465,[1280.0],[0.6],"{""RawScore >="":28.0,""RawScore <="":45.0}",[],"SELECT * FROM df
+WHERE ""RawScore"" >= 28 AND ""RawScore"" <= 45;",13.303143334109336,3255,1168,1025,2285,0,2,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,range_03,range,COMPASS1,5,gpt-6-luna,True,True,0.0,0.3767918088737201,1.0,1.2539400198638628,913,[776.0],[0.0],"{""RawScore >="":29.9,""RawScore <="":45.0}",[],"SELECT * FROM df
+WHERE ""RawScore"" >= 29.9 AND ""RawScore"" <= 45;",18.616489291889593,4478,1767,1615,2285,0,3,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,range_04,range,COMPASS2,1,gpt-6-luna,True,True,0.0,0.39297848244620615,0.9281674566141076,0.9281674566141076,536,[598.0],[0.0],"{""RawScore >="":31.9,""RawScore <="":40.0}",[],"SELECT * FROM df
+WHERE ""RawScore"" >= 31.9 AND ""RawScore"" <= 40;",15.901154166087508,4270,1346,1188,0,2285,3,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,range_04,range,COMPASS2,2,gpt-6-luna,True,True,0.0,0.39297848244620615,0.9281674566141076,0.9281674566141076,536,[598.0],[0.0],"{""RawScore >="":31.9,""RawScore <="":40.0}",[],"SELECT * FROM df
+WHERE ""RawScore"" >= 31.9 AND ""RawScore"" <= 40;",16.41857595811598,4216,1439,1296,2285,0,3,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,range_04,range,COMPASS2,3,gpt-6-luna,True,True,0.0,0.39297848244620615,0.9281674566141076,0.9281674566141076,536,[598.0],[0.0],"{""RawScore >="":31.9,""RawScore <="":40.0}",[],"SELECT * FROM df
+WHERE ""RawScore"" >= 31.9 AND ""RawScore"" <= 40;",21.07625566679053,5084,1967,1825,2285,0,3,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,range_04,range,COMPASS2,4,gpt-6-luna,True,True,0.0,0.39297848244620615,0.9281674566141076,0.9281674566141076,536,[598.0],[0.0],"{""RawScore >="":31.9,""RawScore <="":40.0}",[],"SELECT * FROM df
+WHERE ""RawScore"" >= 31.9 AND ""RawScore"" <= 40;",20.682855332968757,5351,1707,1589,2285,0,5,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,range_04,range,COMPASS2,5,gpt-6-luna,True,True,0.0,0.6534541336353341,0.5298866450073078,0.5298866450073078,306,[363.0],[0.0],"{""RawScore >="":33.9,""RawScore <="":40.0}",[],"SELECT * FROM df
+WHERE ""RawScore"" >= 33.9 AND ""RawScore"" <= 40;",26.715796125121415,6577,2309,2162,2285,0,6,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,range_05,range,Housing Prices1,1,gpt-6-luna,True,True,0.0,0.5641025641025641,0.4897723993344534,0.4897723993344534,34,[50.0],[0.0],"{""price >="":5599999.9,""price <="":6000000.0}",[],"SELECT * FROM df
+WHERE ""price"" >= 5599999.9 AND ""price"" <= 6000000",26.989209749968722,6276,2453,2306,0,2373,4,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,range_05,range,Housing Prices1,2,gpt-6-luna,True,True,0.0,0.7692307692307692,0.25929127023588716,0.25929127023588716,18,[22.0],[0.0],"{""price >="":5000000.0,""price <="":5249999.9}",[],"SELECT * FROM df
+WHERE ""price"" >= 5000000 AND ""price"" <= 5249999.9",15.729270500130951,4104,1361,1221,2373,0,2,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,range_05,range,Housing Prices1,3,gpt-6-luna,True,True,0.0,0.7692307692307692,0.25929127023588716,0.25929127023588716,18,[22.0],[0.0],"{""price >="":5000000.0,""price <="":5249999.9}",[],"SELECT * FROM df
+WHERE ""price"" >= 5000000 AND ""price"" <= 5249999.9",17.450349000049755,5319,1710,1564,2373,0,3,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,range_05,range,Housing Prices1,4,gpt-6-luna,True,True,0.0,0.5641025641025641,0.4897723993344534,0.4897723993344534,34,[50.0],[0.0],"{""price >="":5599999.9,""price <="":6000000.0}",[],"SELECT * FROM df
+WHERE ""price"" >= 5599999.9 AND ""price"" <= 6000000",23.228942000074312,4537,2407,2265,2373,0,3,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,range_05,range,Housing Prices1,5,gpt-6-luna,True,True,0.0,0.5641025641025641,0.4897723993344534,0.4897723993344534,34,[50.0],[0.0],"{""price >="":5599999.9,""price <="":6000000.0}",[],"SELECT * FROM df
+WHERE ""price"" >= 5599999.9 AND ""price"" <= 6000000",18.295295499963686,4701,1666,1509,2373,0,4,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,range_06,range,Housing Prices2,1,gpt-6-luna,False,False,1.0,0.0,0.0,1.0416666655815974,163,[122.0],[1.0],"{""area >="":6000.0,""area <="":10000.0}",[],"SELECT * FROM df
+WHERE ""area"" >= 6000 AND ""area"" <= 10000
+",17.23182270792313,3597,1683,1542,0,2340,2,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,range_06,range,Housing Prices2,2,gpt-6-luna,False,False,1.0,0.0,0.0,1.0416666655815974,163,[122.0],[1.0],"{""area >="":6000.0,""area <="":10000.0}",[],"SELECT * FROM df
+WHERE ""area"" >= 6000 AND ""area"" <= 10000
+",10.820801832946017,3412,997,857,2340,0,2,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,range_06,range,Housing Prices2,3,gpt-6-luna,False,False,1.0,0.0,0.0,1.0416666655815974,163,[122.0],[1.0],"{""area >="":6000.0,""area <="":10000.0}",[],"SELECT * FROM df
+WHERE ""area"" >= 6000 AND ""area"" <= 10000",23.108956665964797,4762,1125,992,2340,0,3,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,range_06,range,Housing Prices2,4,gpt-6-luna,False,False,1.0,0.0,0.0,1.0416666655815974,163,[122.0],[1.0],"{""area >="":6000.0,""area <="":10000.0}",[],"SELECT * FROM df
+WHERE ""area"" >= 6000 AND ""area"" <= 10000
+",12.117335542105138,3332,995,868,2340,0,2,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,range_06,range,Housing Prices2,5,gpt-6-luna,True,True,0.0,0.7300613496932515,0.2811860937766275,0.2811860937766275,44,[43.0],[0.0],"{""area >="":7699.9,""area <="":10000.0}",[],"SELECT * FROM df
+WHERE ""area"" >= 7699.9 AND ""area"" <= 10000",29.246258249972016,5674,2598,2461,2340,0,4,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,range_07,range,Fraud Detection1,1,gpt-6-luna,True,True,0.0,0.3715953307392996,0.7181767640485984,0.7181767640485984,323,[439.0],[0.0],"{""Transaction_Amount >="":492.8,""Transaction_Amount <="":1000.0}",[],"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 492.8 AND ""Transaction_Amount"" <= 1000",26.21690550004132,5894,2464,2304,0,2282,4,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,range_07,range,Fraud Detection1,2,gpt-6-luna,True,True,0.0,0.3715953307392996,0.7181767640485984,0.7181767640485984,323,[439.0],[0.0],"{""Transaction_Amount >="":492.8,""Transaction_Amount <="":1000.0}",[],"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 492.8 AND ""Transaction_Amount"" <= 1000",20.354192208033055,5326,1628,1470,2282,0,4,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,range_07,range,Fraud Detection1,3,gpt-6-luna,True,True,0.0,0.3715953307392996,0.7181767640485984,0.7181767640485984,323,[439.0],[0.0],"{""Transaction_Amount >="":492.8,""Transaction_Amount <="":1000.0}",[],"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 492.8 AND ""Transaction_Amount"" <= 1000",17.72623004182242,5198,1391,1238,2282,0,4,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,range_07,range,Fraud Detection1,4,gpt-6-luna,False,False,0.424,0.0,0.0,1.1428571415510205,514,[712.0],[0.424],"{""Transaction_Amount >="":450.0,""Transaction_Amount <="":1000.0}",[],"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 450 AND ""Transaction_Amount"" <= 1000",11.336971499957144,4059,858,718,2282,0,2,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,range_07,range,Fraud Detection1,5,gpt-6-luna,True,True,0.0,0.3715953307392996,0.7181767640485984,0.7181767640485984,323,[439.0],[0.0],"{""Transaction_Amount >="":492.8,""Transaction_Amount <="":1000.0}",[],"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 492.8 AND ""Transaction_Amount"" <= 1000",21.31867487495765,4369,1850,1690,2282,0,3,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,range_08,range,Fraud Detection2,1,gpt-6-luna,False,False,0.806,0.0,0.0,1.1111111098765432,858,[903.0],[0.806],"{""Transaction_Amount >="":400.0,""Transaction_Amount <="":800.0}",[],"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 400 AND ""Transaction_Amount"" <= 800",24.512305916985497,7211,2325,2179,0,2271,3,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,range_08,range,Fraud Detection2,2,gpt-6-luna,True,True,0.0,0.5128205128205128,0.5413105407090852,0.5413105407090852,418,[437.0],[0.0],"{""Transaction_Amount >="":463.4,""Transaction_Amount <="":800.0}",[],"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 463.4 AND ""Transaction_Amount"" <= 800
+",22.256978875026107,4596,1982,1811,2271,0,4,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,range_08,range,Fraud Detection2,3,gpt-6-luna,True,True,0.0,0.5128205128205128,0.5413105407090852,0.5413105407090852,418,[437.0],[0.0],"{""Transaction_Amount >="":463.4,""Transaction_Amount <="":800.0}",[],"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 463.4 AND ""Transaction_Amount"" <= 800",22.62735754204914,6003,2355,2223,2271,0,3,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,range_08,range,Fraud Detection2,4,gpt-6-luna,True,True,0.0,0.5128205128205128,0.5413105407090852,0.5413105407090852,418,[437.0],[0.0],"{""Transaction_Amount >="":463.4,""Transaction_Amount <="":800.0}",[],"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 463.4 AND ""Transaction_Amount"" <= 800",23.505425000097603,5406,2089,1930,2271,0,5,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,range_08,range,Fraud Detection2,5,gpt-6-luna,True,True,0.0,0.5128205128205128,0.5413105407090852,0.5413105407090852,418,[437.0],[0.0],"{""Transaction_Amount >="":463.4,""Transaction_Amount <="":800.0}",[],"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 463.4 AND ""Transaction_Amount"" <= 800",27.388326958986,5951,2816,2662,2271,0,5,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,top_k_01,top_k,Astronauts1,1,gpt-6-luna,True,True,0.2333333333333333,0.5,0.9469696966109963,0.9469696966109963,24,"[4.0,4.0,1.0]","[0.2,0.0,0.5]","{""Space Walks <="":9.0,""Graduate Major"":[""Aeronautics & Astronautics"",""Aerospace Engineering""],""Space Walks >="":8.0}",[],"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 8 AND ""Space Walks"" <= 9
+ORDER BY ""Space Flight (hr)"" DESC;",19.66557704191655,4858,1288,1094,0,2533,3,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,top_k_01,top_k,Astronauts1,2,gpt-6-luna,True,True,0.2333333333333333,0.5,0.9469696966109963,0.9469696966109963,24,"[4.0,4.0,1.0]","[0.2,0.0,0.5]","{""Space Walks <="":9.0,""Graduate Major"":[""Aeronautics & Astronautics"",""Aerospace Engineering""],""Space Walks >="":8.0}",[],"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 8 AND ""Space Walks"" <= 9
+ORDER BY ""Space Flight (hr)"" DESC;",17.780916041927412,5612,1467,1270,2533,0,3,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,top_k_01,top_k,Astronauts1,3,gpt-6-luna,True,True,0.2333333333333333,0.5,0.9469696966109963,0.9469696966109963,24,"[4.0,4.0,1.0]","[0.2,0.0,0.5]","{""Space Walks <="":9.0,""Graduate Major"":[""Aeronautics & Astronautics"",""Aerospace Engineering""],""Space Walks >="":8.0}",[],"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 8 AND ""Space Walks"" <= 9
+ORDER BY ""Space Flight (hr)"" DESC;",19.022786083864048,4912,1386,1187,2533,0,4,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,top_k_01,top_k,Astronauts1,4,gpt-6-luna,True,True,0.2333333333333333,0.5,0.9469696966109963,0.9469696966109963,24,"[4.0,4.0,1.0]","[0.2,0.0,0.5]","{""Space Walks <="":9.0,""Graduate Major"":[""Aeronautics & Astronautics"",""Aerospace Engineering""],""Space Walks >="":8.0}",[],"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 8 AND ""Space Walks"" <= 9
+ORDER BY ""Space Flight (hr)"" DESC;",25.385959666920826,6155,1359,1169,2533,0,4,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,top_k_01,top_k,Astronauts1,5,gpt-6-luna,True,True,0.2333333333333333,0.5,0.9469696966109963,0.9469696966109963,24,"[4.0,4.0,1.0]","[0.2,0.0,0.5]","{""Space Walks <="":9.0,""Graduate Major"":[""Aeronautics & Astronautics"",""Aerospace Engineering""],""Space Walks >="":8.0}",[],"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aeronautics & Astronautics', 'Aerospace Engineering') AND ""Space Walks"" >= 8 AND ""Space Walks"" <= 9
+ORDER BY ""Space Flight (hr)"" DESC;",27.681384082883596,11336,1685,1497,2533,0,5,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,top_k_02,top_k,Astronauts2,1,gpt-6-luna,True,True,0.3666666666666667,0.5,0.9999999996,0.9999999996,56,"[2.0,3.0]","[0.3333333333333333,0.4]","{""Space Walks <="":5.0,""Graduate Major"":[""Aerospace Engineering""],""Space Walks >="":1.0}",[],"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering') AND ""Space Walks"" >= 1 AND ""Space Walks"" <= 5
+ORDER BY ""Space Flight (hr)"" DESC;",16.42027116706595,5220,1364,1171,0,2426,4,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,top_k_02,top_k,Astronauts2,2,gpt-6-luna,True,True,0.3666666666666667,0.5,0.9999999996,0.9999999996,56,"[2.0,3.0]","[0.3333333333333333,0.4]","{""Space Walks <="":5.0,""Graduate Major"":[""Aerospace Engineering""],""Space Walks >="":1.0}",[],"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering') AND ""Space Walks"" >= 1 AND ""Space Walks"" <= 5
+ORDER BY ""Space Flight (hr)"" DESC;",12.984859667019919,4811,1252,1093,2426,0,2,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,top_k_02,top_k,Astronauts2,3,gpt-6-luna,True,True,0.3666666666666667,0.5,0.9999999996,0.9999999996,56,"[2.0,3.0]","[0.3333333333333333,0.4]","{""Space Walks <="":5.0,""Graduate Major"":[""Aerospace Engineering""],""Space Walks >="":1.0}",[],"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering') AND ""Space Walks"" >= 1 AND ""Space Walks"" <= 5
+ORDER BY ""Space Flight (hr)"" DESC;",20.944878165842965,6616,1693,1521,2426,0,5,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,top_k_02,top_k,Astronauts2,4,gpt-6-luna,True,True,0.3666666666666667,0.5,0.9999999996,0.9999999996,56,"[2.0,3.0]","[0.3333333333333333,0.4]","{""Space Walks <="":5.0,""Graduate Major"":[""Aerospace Engineering""],""Space Walks >="":1.0}",[],"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering') AND ""Space Walks"" >= 1 AND ""Space Walks"" <= 5
+ORDER BY ""Space Flight (hr)"" DESC;",15.168769417097792,5163,1297,1130,2426,0,3,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,top_k_02,top_k,Astronauts2,5,gpt-6-luna,True,True,0.3666666666666667,0.5,0.9999999996,0.9999999996,56,"[2.0,3.0]","[0.3333333333333333,0.4]","{""Space Walks <="":5.0,""Graduate Major"":[""Aerospace Engineering""],""Space Walks >="":1.0}",[],"SELECT * FROM df
+WHERE ""Graduate Major"" IN ('Aerospace Engineering') AND ""Space Walks"" >= 1 AND ""Space Walks"" <= 5
+ORDER BY ""Space Flight (hr)"" DESC;",14.840168625116348,5171,1312,1149,2426,0,4,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,top_k_03,top_k,Students1,1,gpt-6-luna,True,True,0.25,0.5,0.9999999996,0.9999999996,2252,"[8.0,1.0]","[0.0,0.5]","{""UGPA <="":3.5,""region_first"":[""PO"",""NE""],""UGPA >="":3.0}",[],"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.5
+ORDER BY ""LSAT"" DESC;",69.11711500003003,10316,2393,2223,0,2337,5,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,top_k_03,top_k,Students1,2,gpt-6-luna,True,True,0.25,0.5,0.9999999996,0.9999999996,2252,"[8.0,1.0]","[0.0,0.5]","{""UGPA <="":3.5,""region_first"":[""PO"",""NE""],""UGPA >="":3.0}",[],"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.5
+ORDER BY ""LSAT"" DESC;",141.38958900002763,9575,2474,2312,2337,0,7,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,top_k_03,top_k,Students1,3,gpt-6-luna,True,True,0.25,0.5,0.9999999996,0.9999999996,2252,"[8.0,1.0]","[0.0,0.5]","{""UGPA <="":3.5,""region_first"":[""PO"",""NE""],""UGPA >="":3.0}",[],"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.5
+ORDER BY ""LSAT"" DESC;",71.16434124996886,8686,2991,2835,2337,0,10,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,top_k_03,top_k,Students1,4,gpt-6-luna,True,True,0.25,0.5,0.9999999996,0.9999999996,2252,"[8.0,1.0]","[0.0,0.5]","{""UGPA <="":3.5,""region_first"":[""PO"",""NE""],""UGPA >="":3.0}",[],"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.5
+ORDER BY ""LSAT"" DESC;",92.51964566716924,8810,2427,2276,2337,0,6,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,top_k_03,top_k,Students1,5,gpt-6-luna,True,True,0.25,0.5,0.9999999996,0.9999999996,2252,"[8.0,1.0]","[0.0,0.5]","{""UGPA <="":3.5,""region_first"":[""PO"",""NE""],""UGPA >="":3.0}",[],"SELECT * FROM df
+WHERE ""region_first"" IN ('PO', 'NE') AND ""UGPA"" >= 3.0 AND ""UGPA"" <= 3.5
+ORDER BY ""LSAT"" DESC;",96.96917379205115,6357,2528,2346,2337,0,6,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,top_k_04,top_k,Students2,1,gpt-6-luna,True,True,0.0,0.6631701631701632,0.7868113926070792,0.7868113926070792,355,"[6.0,2.0]","[0.0,0.0]","{""UGPA <="":3.5,""region_first"":[""Mt"",""FW""],""UGPA >="":3.5}",[],"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt', 'FW') AND ""UGPA"" >= 3.5 AND ""UGPA"" <= 3.5
+ORDER BY ""LSAT"" DESC;",724.7237340840511,10317,5273,5131,0,2359,12,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,top_k_04,top_k,Students2,2,gpt-6-luna,True,True,0.35,0.05128205128205122,0.9928343258333718,0.9928343258333718,477,"[4.0,1.0]","[0.2,0.5]","{""UGPA <="":3.7,""region_first"":[""Mt""],""UGPA >="":3.3}",[],"SELECT * FROM df
+WHERE ""region_first"" = 'Mt' AND ""UGPA"" >= 3.3 AND ""UGPA"" <= 3.7
+ORDER BY ""LSAT"" DESC;",89.33206395804882,6056,2459,2285,2359,0,5,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,top_k_04,top_k,Students2,3,gpt-6-luna,True,True,0.0,0.6375291375291375,0.7954447345708476,0.7954447345708476,710,"[7.0,2.0]","[0.0,0.0]","{""UGPA <="":3.6,""region_first"":[""Mt"",""FW""],""UGPA >="":3.5}",[],"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt', 'FW') AND ""UGPA"" >= 3.5 AND ""UGPA"" <= 3.6
+ORDER BY ""LSAT"" DESC;",642.8490526250098,8483,3597,3446,2359,0,8,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,top_k_04,top_k,Students2,4,gpt-6-luna,True,True,0.0,0.6375291375291375,0.7954447345708476,0.7954447345708476,710,"[7.0,2.0]","[0.0,0.0]","{""UGPA <="":3.6,""region_first"":[""Mt"",""FW""],""UGPA >="":3.5}",[],"SELECT * FROM df
+WHERE ""region_first"" IN ('Mt', 'FW') AND ""UGPA"" >= 3.5 AND ""UGPA"" <= 3.6
+ORDER BY ""LSAT"" DESC;",76.4564261669293,6493,2532,2384,2359,0,9,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,top_k_04,top_k,Students2,5,gpt-6-luna,True,True,0.35,0.05128205128205122,0.9928343258333718,0.9928343258333718,477,"[4.0,1.0]","[0.2,0.5]","{""UGPA <="":3.7,""region_first"":[""Mt""],""UGPA >="":3.3}",[],"SELECT * FROM df
+WHERE ""region_first"" = 'Mt' AND ""UGPA"" >= 3.3 AND ""UGPA"" <= 3.7
+ORDER BY ""LSAT"" DESC;",40.54074470791966,6994,2750,2566,2359,0,6,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,top_k_05,top_k,MEPS1,1,gpt-6-luna,True,True,0.3666666666666667,0.2,0.9782608690335538,0.9782608690335538,10734,"[3.0,2.0]","[0.4,0.3333333333333333]","{""AGE16X >="":12.0,""FAMS1231 >="":4.0}",[],"SELECT * FROM df
+WHERE ""AGE16X"" >= 12 AND ""FAMS1231"" >= 4
+ORDER BY ""OBTOTV16"" DESC;",22.92222149996087,4305,910,768,0,2236,3,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,top_k_05,top_k,MEPS1,2,gpt-6-luna,True,True,0.3666666666666667,0.2,0.9782608690335538,0.9782608690335538,10734,"[3.0,2.0]","[0.4,0.3333333333333333]","{""AGE16X >="":12.0,""FAMS1231 >="":4.0}",[],"SELECT * FROM df
+WHERE ""AGE16X"" >= 12 AND ""FAMS1231"" >= 4
+ORDER BY ""OBTOTV16"" DESC;",12.551314000040293,3836,738,599,2236,0,2,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,top_k_05,top_k,MEPS1,3,gpt-6-luna,True,True,0.3666666666666667,0.2,0.9782608690335538,0.9782608690335538,10734,"[3.0,2.0]","[0.4,0.3333333333333333]","{""AGE16X >="":12.0,""FAMS1231 >="":4.0}",[],"SELECT * FROM df
+WHERE ""AGE16X"" >= 12 AND ""FAMS1231"" >= 4
+ORDER BY ""OBTOTV16"" DESC;",17.702802333049476,5016,1149,1006,2236,0,3,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,top_k_05,top_k,MEPS1,4,gpt-6-luna,True,True,0.3666666666666667,0.2,0.9782608690335538,0.9782608690335538,10734,"[3.0,2.0]","[0.4,0.3333333333333333]","{""AGE16X >="":12.0,""FAMS1231 >="":4.0}",[],"SELECT * FROM df
+WHERE ""AGE16X"" >= 12 AND ""FAMS1231"" >= 4
+ORDER BY ""OBTOTV16"" DESC;",14.075289916945621,4464,870,725,2236,0,5,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,top_k_05,top_k,MEPS1,5,gpt-6-luna,True,True,0.3666666666666667,0.2,0.9782608690335538,0.9782608690335538,10734,"[3.0,2.0]","[0.4,0.3333333333333333]","{""AGE16X >="":12.0,""FAMS1231 >="":4.0}",[],"SELECT * FROM df
+WHERE ""AGE16X"" >= 12 AND ""FAMS1231"" >= 4
+ORDER BY ""OBTOTV16"" DESC;",14.965970666147768,4949,1108,928,2236,0,4,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,top_k_06,top_k,MEPS2,1,gpt-6-luna,True,True,0.25,0.21153846153846154,0.9218873904843563,0.9218873904843563,435,"[7.0,1.0]","[0.0,0.5]","{""AGE16X >="":63.0,""FAMS1231 >="":4.0}",[],"SELECT * FROM df
+WHERE ""AGE16X"" >= 63 AND ""FAMS1231"" >= 4
+ORDER BY ""OBTOTV16"" DESC;",43.82031645788811,9131,2738,2597,0,2236,8,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,top_k_06,top_k,MEPS2,2,gpt-6-luna,True,True,0.25,0.21153846153846154,0.9218873904843563,0.9218873904843563,435,"[7.0,1.0]","[0.0,0.5]","{""AGE16X >="":63.0,""FAMS1231 >="":4.0}",[],"SELECT * FROM df
+WHERE ""AGE16X"" >= 63 AND ""FAMS1231"" >= 4
+ORDER BY ""OBTOTV16"" DESC;",18.550254666013643,6636,1116,980,2236,0,4,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,top_k_06,top_k,MEPS2,3,gpt-6-luna,True,True,0.25,0.21153846153846154,0.9218873904843563,0.9218873904843563,435,"[7.0,1.0]","[0.0,0.5]","{""AGE16X >="":63.0,""FAMS1231 >="":4.0}",[],"SELECT * FROM df
+WHERE ""AGE16X"" >= 63 AND ""FAMS1231"" >= 4
+ORDER BY ""OBTOTV16"" DESC;",14.757719084154814,5855,1038,889,2236,0,3,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,top_k_06,top_k,MEPS2,4,gpt-6-luna,True,True,0.25,0.21153846153846154,0.9218873904843563,0.9218873904843563,435,"[7.0,1.0]","[0.0,0.5]","{""AGE16X >="":63.0,""FAMS1231 >="":4.0}",[],"SELECT * FROM df
+WHERE ""AGE16X"" >= 63 AND ""FAMS1231"" >= 4
+ORDER BY ""OBTOTV16"" DESC;",14.804635958978906,4703,994,848,2236,0,3,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,top_k_06,top_k,MEPS2,5,gpt-6-luna,True,True,0.25,0.21153846153846154,0.9218873904843563,0.9218873904843563,435,"[7.0,1.0]","[0.0,0.5]","{""AGE16X >="":63.0,""FAMS1231 >="":4.0}",[],"SELECT * FROM df
+WHERE ""AGE16X"" >= 63 AND ""FAMS1231"" >= 4
+ORDER BY ""OBTOTV16"" DESC;",20.8096051660832,4546,1040,905,2236,0,3,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,top_k_07,top_k,TPC-H1,1,gpt-6-luna,True,True,0.4,0.12,0.9863013695252392,0.9863013695252392,296,"[1.0,2.0]","[0.8,0.0]","{""QUANTITY <="":22.0,""REGION_NAME"":[""MIDDLE EAST""],""QUANTITY >="":10.0}",[],"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST') AND ""QUANTITY"" >= 10 AND ""QUANTITY"" <= 22
+ORDER BY ""REVENUE1"" DESC;",76.10792437498458,5437,1247,1073,0,2589,4,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,top_k_07,top_k,TPC-H1,2,gpt-6-luna,True,True,0.4,0.12,0.9863013695252392,0.9863013695252392,296,"[1.0,2.0]","[0.8,0.0]","{""QUANTITY <="":22.0,""REGION_NAME"":[""MIDDLE EAST""],""QUANTITY >="":10.0}",[],"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST') AND ""QUANTITY"" >= 10 AND ""QUANTITY"" <= 22
+ORDER BY ""REVENUE1"" DESC;",57.99816041602753,6737,1526,1361,2589,0,5,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,top_k_07,top_k,TPC-H1,3,gpt-6-luna,True,True,0.4,0.12,0.9863013695252392,0.9863013695252392,296,"[1.0,2.0]","[0.8,0.0]","{""QUANTITY <="":22.0,""REGION_NAME"":[""MIDDLE EAST""],""QUANTITY >="":10.0}",[],"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST') AND ""QUANTITY"" >= 10 AND ""QUANTITY"" <= 22
+ORDER BY ""REVENUE1"" DESC;",76.07708833413199,6012,1318,1155,2589,0,4,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,top_k_07,top_k,TPC-H1,4,gpt-6-luna,True,True,0.4,0.12,0.9863013695252392,0.9863013695252392,296,"[1.0,2.0]","[0.8,0.0]","{""QUANTITY <="":22.0,""REGION_NAME"":[""MIDDLE EAST""],""QUANTITY >="":10.0}",[],"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST') AND ""QUANTITY"" >= 10 AND ""QUANTITY"" <= 22
+ORDER BY ""REVENUE1"" DESC;",23.088104124879465,6015,1226,1060,2589,0,3,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,top_k_07,top_k,TPC-H1,5,gpt-6-luna,True,True,0.4,0.12,0.9863013695252392,0.9863013695252392,296,"[1.0,2.0]","[0.8,0.0]","{""QUANTITY <="":22.0,""REGION_NAME"":[""MIDDLE EAST""],""QUANTITY >="":10.0}",[],"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('MIDDLE EAST') AND ""QUANTITY"" >= 10 AND ""QUANTITY"" <= 22
+ORDER BY ""REVENUE1"" DESC;",63.783865875098854,5208,1229,1058,2589,0,3,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,top_k_08,top_k,TPC-H2,1,gpt-6-luna,True,True,0.1,0.14285714285714285,0.999000998651698,0.999000998651698,108,"[4.0,4.0]","[0.2,0.0]","{""QUANTITY <="":8.0,""REGION_NAME"":[""ASIA""],""QUANTITY >="":5.0}",[],"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA')
+AND ""QUANTITY"" >= 5 AND ""QUANTITY"" <= 8
+ORDER BY ""REVENUE1"" DESC;",58.775568790966645,7809,1200,1026,0,2588,3,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,top_k_08,top_k,TPC-H2,2,gpt-6-luna,True,True,0.1,0.14285714285714285,0.999000998651698,0.999000998651698,108,"[4.0,4.0]","[0.2,0.0]","{""QUANTITY <="":8.0,""REGION_NAME"":[""ASIA""],""QUANTITY >="":5.0}",[],"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA')
+AND ""QUANTITY"" >= 5 AND ""QUANTITY"" <= 8
+ORDER BY ""REVENUE1"" DESC;",53.9557100830134,5263,956,793,2588,0,2,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,top_k_08,top_k,TPC-H2,3,gpt-6-luna,True,True,0.1,0.14285714285714285,0.999000998651698,0.999000998651698,108,"[4.0,4.0]","[0.2,0.0]","{""QUANTITY <="":8.0,""REGION_NAME"":[""ASIA""],""QUANTITY >="":5.0}",[],"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA')
+AND ""QUANTITY"" >= 5 AND ""QUANTITY"" <= 8
+ORDER BY ""REVENUE1"" DESC;",82.29986970801838,5302,958,802,2588,0,2,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,top_k_08,top_k,TPC-H2,4,gpt-6-luna,True,True,0.1,0.14285714285714285,0.999000998651698,0.999000998651698,108,"[4.0,4.0]","[0.2,0.0]","{""QUANTITY <="":8.0,""REGION_NAME"":[""ASIA""],""QUANTITY >="":5.0}",[],"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA')
+AND ""QUANTITY"" >= 5 AND ""QUANTITY"" <= 8
+ORDER BY ""REVENUE1"" DESC;",38.402022917056456,5794,1421,1242,2588,0,4,completed,
+experiments/exports/gpt6_luna_direct_baseline_20260926/results.json,top_k_08,top_k,TPC-H2,5,gpt-6-luna,True,True,0.1,0.14285714285714285,0.999000998651698,0.999000998651698,108,"[4.0,4.0]","[0.2,0.0]","{""QUANTITY <="":8.0,""REGION_NAME"":[""ASIA""],""QUANTITY >="":5.0}",[],"SELECT * FROM df
+WHERE ""REGION_NAME"" IN ('ASIA')
+AND ""QUANTITY"" >= 5 AND ""QUANTITY"" <= 8
+ORDER BY ""REVENUE1"" DESC;",54.2494478339795,6550,1194,1018,2588,0,5,completed,

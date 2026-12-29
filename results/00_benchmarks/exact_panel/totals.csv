@@ -1,0 +1,16 @@
+model,arm,trials,feasible,exact
+GPT-5.6 Luna,OmniTune,40,39,16
+GPT-5.6 Luna,direct base 25,40,37,19
+GPT-5.6 Luna,direct base 5,40,29,10
+GPT-5.6 Luna,direct thinking 25,40,34,23
+GPT-5.6 Luna,direct thinking 5,40,34,15
+Gemini 2.5 Flash-Lite,OmniTune,40,20,0
+Gemini 2.5 Flash-Lite,direct base 25,40,5,0
+Gemini 2.5 Flash-Lite,direct thinking 25,40,20,5
+Gemini 3 Flash,OmniTune,40,34,23
+Gemini 3 Flash,OmniTune original Range,10,8,5
+Gemini 3 Flash,direct base 5,40,30,7
+Gemini 3 Flash,direct thinking 5,40,29,5
+Mistral family,OmniTune,8,5,1
+Mistral family,direct base historical,8,3,0
+Mistral family,direct thinking historical,8,2,0

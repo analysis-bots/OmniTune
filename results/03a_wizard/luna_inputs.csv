@@ -1,0 +1,226 @@
+dataset,case,request,fixture,input_sha256
+Olist,1,"- The output should contain AT LEAST 4 distinct product segments.
+- The average order value across returned segments should be AT LEAST 500.",original,4058243a3a296b2802caf8324da583a29c1047a1fbae7d27a798ec853dabe9a5
+Olist,1,"- The output should contain AT LEAST 4 distinct product segments.
+- The average order value across returned segments should be AT LEAST 500.",refined,f8bf101f321d74fc0b6c6fd4bfdd346ab0f9d8c8d86803be609988d3c7526b69
+Olist,1,"- The output should contain AT LEAST 4 distinct product segments.
+- The average order value across returned segments should be AT LEAST 500.",satisfying,51c64321bb4e64d7a6da829f424f086976935121552af0bc656468a7de50f8d1
+Olist,1,"- The output should contain AT LEAST 4 distinct product segments.
+- The average order value across returned segments should be AT LEAST 500.",boundary,1a0c04d181168f8f20a2035c599511e9b8177991fb2a251194df953b4964a685
+Olist,1,"- The output should contain AT LEAST 4 distinct product segments.
+- The average order value across returned segments should be AT LEAST 500.",violates_second,be9a02ca37d5463e5f193f6189d3d74a6b0a6bf2d869609e77a7d3b4981cd739
+Olist,1,"- The output should contain AT LEAST 4 distinct product segments.
+- The average order value across returned segments should be AT LEAST 500.",violates_first,aa144c3dfa8ccfbe36abe7f0d86b2ef28160664f2553590b312a4afeb11415e4
+Olist,1,"- The output should contain AT LEAST 4 distinct product segments.
+- The average order value across returned segments should be AT LEAST 500.",violates_both,1489ccd89080483c9435396cefcdc63badabeb408da039e44acff0eb872f94f6
+Olist,1,"- The output should contain AT LEAST 4 distinct product segments.
+- The average order value across returned segments should be AT LEAST 500.",aggregation_trap,57a2baa982e24b2262ef6439f13ec9913c8505f390837200a11921ec34e4fe0c
+Olist,1,"- The output should contain AT LEAST 4 distinct product segments.
+- The average order value across returned segments should be AT LEAST 500.",empty,c32673d107577454fb54ca038df2d5339deeaa5c96e1512b369d4590f432af00
+Olist,1,"- The output should contain AT LEAST 4 distinct product segments.
+- The average order value across returned segments should be AT LEAST 500.",segments_2_mean_350,09a6df3831249eff57e409fad67b748864f74f51ff5522efa3b6394a91cabaa0
+Olist,1,"- The output should contain AT LEAST 4 distinct product segments.
+- The average order value across returned segments should be AT LEAST 500.",segments_2_mean_498,6f01a60e3caebaa37d97286e6036d232eeec21d31f6435b819c60bacebebf85c
+Olist,1,"- The output should contain AT LEAST 4 distinct product segments.
+- The average order value across returned segments should be AT LEAST 500.",segments_2_mean_502,1e866fbcd18cc639c9bff44bf3ae605699937964178b9c4a5b4ccac5a653b9f6
+Olist,1,"- The output should contain AT LEAST 4 distinct product segments.
+- The average order value across returned segments should be AT LEAST 500.",segments_2_mean_650,7cbade0defbdf1b4573ff6ea3686f564454a6c2f6b61115857973de933332c76
+Olist,1,"- The output should contain AT LEAST 4 distinct product segments.
+- The average order value across returned segments should be AT LEAST 500.",segments_3_mean_350,5ae8b028684e39ab74f2863a0bb70bc713804464a3c5f7499e250a3bf5dd3ca2
+Olist,1,"- The output should contain AT LEAST 4 distinct product segments.
+- The average order value across returned segments should be AT LEAST 500.",segments_3_mean_498,d81130913d4b3e34310851686617af274437e69bb6f71d84dc7adc6534871872
+Olist,1,"- The output should contain AT LEAST 4 distinct product segments.
+- The average order value across returned segments should be AT LEAST 500.",segments_3_mean_502,fdfdd043830c8b4844f5ea650524ec1e11fdd579f432baa147744397f101711e
+Olist,1,"- The output should contain AT LEAST 4 distinct product segments.
+- The average order value across returned segments should be AT LEAST 500.",segments_3_mean_650,63e30f2a7f352603151afb4b3b4329aaf07e288f08dd8444046b9edbf468896a
+Olist,1,"- The output should contain AT LEAST 4 distinct product segments.
+- The average order value across returned segments should be AT LEAST 500.",segments_4_mean_350,ea988e00f94adee3965a5edbd97e3b941c5820149bb177d17e32bbdca956ca4c
+Olist,1,"- The output should contain AT LEAST 4 distinct product segments.
+- The average order value across returned segments should be AT LEAST 500.",segments_4_mean_498,75b89d94d6f1cc68108e7dfc4453e7c3cd4466f8acbb5abe89e61a5c5c786f32
+Olist,1,"- The output should contain AT LEAST 4 distinct product segments.
+- The average order value across returned segments should be AT LEAST 500.",segments_4_mean_502,0a29cc8768894f3acdb5e14c316c1d4695a94b52f2b42679171a44ccceea5371
+Olist,1,"- The output should contain AT LEAST 4 distinct product segments.
+- The average order value across returned segments should be AT LEAST 500.",segments_4_mean_650,76a5ed648097eaf6e1d742e5a3e1730130f32e376c28915f614278f7653f4ab0
+Olist,1,"- The output should contain AT LEAST 4 distinct product segments.
+- The average order value across returned segments should be AT LEAST 500.",segments_5_mean_350,826b3ccdfea5cdeee081e22681cec784491f241d3db40744e1f682ff224ad57d
+Olist,1,"- The output should contain AT LEAST 4 distinct product segments.
+- The average order value across returned segments should be AT LEAST 500.",segments_5_mean_498,bacca1f5e17eb87ede99a246971242131938645c972471bdaeede4d1b333f3fd
+Olist,1,"- The output should contain AT LEAST 4 distinct product segments.
+- The average order value across returned segments should be AT LEAST 500.",segments_5_mean_502,ac6258a74cae7a579b4952161a6b2210c4a3a919ba28984677f58cb815900076
+Olist,1,"- The output should contain AT LEAST 4 distinct product segments.
+- The average order value across returned segments should be AT LEAST 500.",segments_5_mean_650,0f7ff96d7f9e0ab7a2642e3d98c13bc78e40b3ca8c7b132f77b38d996505c222
+HomesForSale,2,"- The output should contain AT LEAST 6 distinct cities.
+- The average price-per-square-foot across returned properties should be AT MOST 520.",original,ed47d6ac0b8bbbbb1663dc9046ec73e12e8315a07f56de6cf1a01c63d70daa65
+HomesForSale,2,"- The output should contain AT LEAST 6 distinct cities.
+- The average price-per-square-foot across returned properties should be AT MOST 520.",refined,2476f6a2013ea7892c971daf7706655fd3999ef0445ee5e07560ad906cc816a6
+HomesForSale,2,"- The output should contain AT LEAST 6 distinct cities.
+- The average price-per-square-foot across returned properties should be AT MOST 520.",satisfying,0e5c5ca1d7177f8676432b35021b2e38aa0a977312442f3761d28f18a8e19cec
+HomesForSale,2,"- The output should contain AT LEAST 6 distinct cities.
+- The average price-per-square-foot across returned properties should be AT MOST 520.",boundary,a11a0db871e16aadd21279b4c679edd792955e87d193f8a4ea032f574e5149a7
+HomesForSale,2,"- The output should contain AT LEAST 6 distinct cities.
+- The average price-per-square-foot across returned properties should be AT MOST 520.",violates_second,9a940174ca2ac9b3be32b252d7ffe530c781f649b3b70b273f196935dc5fdc43
+HomesForSale,2,"- The output should contain AT LEAST 6 distinct cities.
+- The average price-per-square-foot across returned properties should be AT MOST 520.",violates_first,6996dd6b80aadfac535a94c484db3ff3e54eafccb9a56b577ea4599542ae983a
+HomesForSale,2,"- The output should contain AT LEAST 6 distinct cities.
+- The average price-per-square-foot across returned properties should be AT MOST 520.",violates_both,35f8d76b0e749ecb63b4801b35792547e51e7fe073ae91d9ad3f88e6f2b22134
+HomesForSale,2,"- The output should contain AT LEAST 6 distinct cities.
+- The average price-per-square-foot across returned properties should be AT MOST 520.",aggregation_trap,185671e8425fb7960eb631e084cf79a465df0c974f8a491e58be705173fef140
+HomesForSale,2,"- The output should contain AT LEAST 6 distinct cities.
+- The average price-per-square-foot across returned properties should be AT MOST 520.",empty,ca0fe1c65e32e491cf61fb12f506a94b967e3f33031647420234f44ccec52040
+HomesForSale,2,"- The output should contain AT LEAST 6 distinct cities.
+- The average price-per-square-foot across returned properties should be AT MOST 520.",cities_4_mean_420,62cb22cddc00dd28b6d5d5a0a0d5c7e8ed2d7a43ac86279691d86585de8f9b3c
+HomesForSale,2,"- The output should contain AT LEAST 6 distinct cities.
+- The average price-per-square-foot across returned properties should be AT MOST 520.",cities_4_mean_517,48a4baebd596b7f4268b7cb89932f11437fba5511dea5faa50fef3c981c5d2df
+HomesForSale,2,"- The output should contain AT LEAST 6 distinct cities.
+- The average price-per-square-foot across returned properties should be AT MOST 520.",cities_4_mean_523,f05b360055ff57cb2a09555b200aa97c670192f7c80b96eeee0f2e55d8faa0ae
+HomesForSale,2,"- The output should contain AT LEAST 6 distinct cities.
+- The average price-per-square-foot across returned properties should be AT MOST 520.",cities_4_mean_620,b5dce3641f3d873a006df9110b552e0841d91aee3e055d51facd97353f91c41c
+HomesForSale,2,"- The output should contain AT LEAST 6 distinct cities.
+- The average price-per-square-foot across returned properties should be AT MOST 520.",cities_5_mean_420,a86e364726819d569d6c9add5591f4f44d214af679deaafb1e87a5cce05269e5
+HomesForSale,2,"- The output should contain AT LEAST 6 distinct cities.
+- The average price-per-square-foot across returned properties should be AT MOST 520.",cities_5_mean_517,b4cddeb001408c835e17f91b21c604004837b58f094320e59d74535df0e98c16
+HomesForSale,2,"- The output should contain AT LEAST 6 distinct cities.
+- The average price-per-square-foot across returned properties should be AT MOST 520.",cities_5_mean_523,511040df651040467767ecef0964d947afc654187ec720e7f8a71f8b3d1ed272
+HomesForSale,2,"- The output should contain AT LEAST 6 distinct cities.
+- The average price-per-square-foot across returned properties should be AT MOST 520.",cities_5_mean_620,9ecfe1881406dd0543606f2159571702dd52d7315a6989854e8f0e3f1c73b2e3
+HomesForSale,2,"- The output should contain AT LEAST 6 distinct cities.
+- The average price-per-square-foot across returned properties should be AT MOST 520.",cities_6_mean_420,4891f51a3f563efd61f13ac6ce497571aae87bd63c95c8d6e024d47634771f9b
+HomesForSale,2,"- The output should contain AT LEAST 6 distinct cities.
+- The average price-per-square-foot across returned properties should be AT MOST 520.",cities_6_mean_517,b573086c444460033b046f9e425ff884895eeacc906af42521a3b5f8348edad6
+HomesForSale,2,"- The output should contain AT LEAST 6 distinct cities.
+- The average price-per-square-foot across returned properties should be AT MOST 520.",cities_6_mean_523,e0af64442f5ea4753693dc45b387121dc6352491a6352d69bb2986568d1a39eb
+HomesForSale,2,"- The output should contain AT LEAST 6 distinct cities.
+- The average price-per-square-foot across returned properties should be AT MOST 520.",cities_6_mean_620,93d1f636d0f5984ed61c3223805183f9a311ebbcd988f2f4824f8c9957c7aaf7
+HomesForSale,2,"- The output should contain AT LEAST 6 distinct cities.
+- The average price-per-square-foot across returned properties should be AT MOST 520.",cities_7_mean_420,69ebaa04aa34a31fe5f25a18e277aaab5c8821d2204d3f0b24714e6acc2a12e1
+HomesForSale,2,"- The output should contain AT LEAST 6 distinct cities.
+- The average price-per-square-foot across returned properties should be AT MOST 520.",cities_7_mean_517,4c7767b405dbd41a6c295617afba101edc059aade4c14341d49c0be0848a78c8
+HomesForSale,2,"- The output should contain AT LEAST 6 distinct cities.
+- The average price-per-square-foot across returned properties should be AT MOST 520.",cities_7_mean_523,c36111e934d562ef58d19fa8696b0cccf4a572469e135c54b2443c14779c535f
+HomesForSale,2,"- The output should contain AT LEAST 6 distinct cities.
+- The average price-per-square-foot across returned properties should be AT MOST 520.",cities_7_mean_620,60870e4ec0ad60acac1ca352fb2cfb620a0989f694d94ffba28fdbf5cf7e4a84
+Texas payroll,3,"- The minimum total monthly support across returned ethnicity groups should be AT LEAST 3500000.
+- The ratio max(avg_annual) / min(avg_annual) across returned groups should be AT MOST 1.15.",original,e957f3d8f13cdb7bb2fb87f057a2e27c2d93bcfdad644233a56da6ff2c20ace7
+Texas payroll,3,"- The minimum total monthly support across returned ethnicity groups should be AT LEAST 3500000.
+- The ratio max(avg_annual) / min(avg_annual) across returned groups should be AT MOST 1.15.",refined,739a8ccda095dd6bcd118a3f3788b5deca2db72bd9b30fc6750d97dc81a67889
+Texas payroll,3,"- The minimum total monthly support across returned ethnicity groups should be AT LEAST 3500000.
+- The ratio max(avg_annual) / min(avg_annual) across returned groups should be AT MOST 1.15.",satisfying,234d6fbb5047a67ea432e675b33e2bbc19582d12c514c89a7571df62a5dcd6f0
+Texas payroll,3,"- The minimum total monthly support across returned ethnicity groups should be AT LEAST 3500000.
+- The ratio max(avg_annual) / min(avg_annual) across returned groups should be AT MOST 1.15.",boundary,3ce990847768b4d36432e135ac4a3b36a22920aea962020777aa1bcbbf47a5e7
+Texas payroll,3,"- The minimum total monthly support across returned ethnicity groups should be AT LEAST 3500000.
+- The ratio max(avg_annual) / min(avg_annual) across returned groups should be AT MOST 1.15.",violates_second,e197a27da446f5328436498156777edb520a9cafd968e8a04782d2402121304e
+Texas payroll,3,"- The minimum total monthly support across returned ethnicity groups should be AT LEAST 3500000.
+- The ratio max(avg_annual) / min(avg_annual) across returned groups should be AT MOST 1.15.",violates_first,c35d5ae87069d7bf6ecff256873a61682f44d93545a4cee32616d51f2d0e4c02
+Texas payroll,3,"- The minimum total monthly support across returned ethnicity groups should be AT LEAST 3500000.
+- The ratio max(avg_annual) / min(avg_annual) across returned groups should be AT MOST 1.15.",violates_both,21ef33b0efb9f5f759b81051e1550eb18ad97ca9b793bab88b2a60b8e6ab0c60
+Texas payroll,3,"- The minimum total monthly support across returned ethnicity groups should be AT LEAST 3500000.
+- The ratio max(avg_annual) / min(avg_annual) across returned groups should be AT MOST 1.15.",aggregation_trap,375da551da064ba35f2da7cccfe8b45d34c355935168e9f176b201c449cfe90a
+Texas payroll,3,"- The minimum total monthly support across returned ethnicity groups should be AT LEAST 3500000.
+- The ratio max(avg_annual) / min(avg_annual) across returned groups should be AT MOST 1.15.",empty,061e3016edcb07fe39d5065e7a980f67c68e6a17bfc16b3402528643036f7561
+Texas payroll,3,"- The minimum total monthly support across returned ethnicity groups should be AT LEAST 3500000.
+- The ratio max(avg_annual) / min(avg_annual) across returned groups should be AT MOST 1.15.",minimum_1300000_ratio_105,afb015de626ddf2fb34401ddbec3df7f6462c1856886e8452f6035cb7c573675
+Texas payroll,3,"- The minimum total monthly support across returned ethnicity groups should be AT LEAST 3500000.
+- The ratio max(avg_annual) / min(avg_annual) across returned groups should be AT MOST 1.15.",minimum_1300000_ratio_114,dd2364b1d14606cf8c03f0425c27368e215c3906e5f7e4169d38e82f9c551551
+Texas payroll,3,"- The minimum total monthly support across returned ethnicity groups should be AT LEAST 3500000.
+- The ratio max(avg_annual) / min(avg_annual) across returned groups should be AT MOST 1.15.",minimum_1300000_ratio_116,65f809b5efa3b875622575d8f3cded7b564abb4e1cb921414b198d4075cdf97b
+Texas payroll,3,"- The minimum total monthly support across returned ethnicity groups should be AT LEAST 3500000.
+- The ratio max(avg_annual) / min(avg_annual) across returned groups should be AT MOST 1.15.",minimum_1300000_ratio_160,543f72420e06af0a619a140dd4c0fe094d3a649b4a3be35ad752e592a4a221d7
+Texas payroll,3,"- The minimum total monthly support across returned ethnicity groups should be AT LEAST 3500000.
+- The ratio max(avg_annual) / min(avg_annual) across returned groups should be AT MOST 1.15.",minimum_3499000_ratio_105,fe7a4c06cd5003c6ee42daa8bf2b500c2f58b7835606b6b32835579ea3fd0a56
+Texas payroll,3,"- The minimum total monthly support across returned ethnicity groups should be AT LEAST 3500000.
+- The ratio max(avg_annual) / min(avg_annual) across returned groups should be AT MOST 1.15.",minimum_3499000_ratio_114,84412c98d91fd70ddf01959cc26cdcf7d163de0293291c2853923f2f649a10cb
+Texas payroll,3,"- The minimum total monthly support across returned ethnicity groups should be AT LEAST 3500000.
+- The ratio max(avg_annual) / min(avg_annual) across returned groups should be AT MOST 1.15.",minimum_3499000_ratio_116,8fa649fbf23fc0679e211c152c527d6e02339860faa1053893924481d80e059a
+Texas payroll,3,"- The minimum total monthly support across returned ethnicity groups should be AT LEAST 3500000.
+- The ratio max(avg_annual) / min(avg_annual) across returned groups should be AT MOST 1.15.",minimum_3499000_ratio_160,c3a2698024d74895f85c3e56fcf5ce45b0ecc6ec1376eec41e7a088a53fd313f
+Texas payroll,3,"- The minimum total monthly support across returned ethnicity groups should be AT LEAST 3500000.
+- The ratio max(avg_annual) / min(avg_annual) across returned groups should be AT MOST 1.15.",minimum_3501000_ratio_105,a5ed7f658c80b2c227643a10d1e91f604409c0c3160a7a8979b079f547a5037d
+Texas payroll,3,"- The minimum total monthly support across returned ethnicity groups should be AT LEAST 3500000.
+- The ratio max(avg_annual) / min(avg_annual) across returned groups should be AT MOST 1.15.",minimum_3501000_ratio_114,f6672e0a841cc5ecb5e3216b65d482a3a123bf9acba96c310b0c19fc509d2a31
+Texas payroll,3,"- The minimum total monthly support across returned ethnicity groups should be AT LEAST 3500000.
+- The ratio max(avg_annual) / min(avg_annual) across returned groups should be AT MOST 1.15.",minimum_3501000_ratio_116,9beba6d3153ad1d5e62c6cba21a22a19482e3f72b4634d455a2d257391881e86
+Texas payroll,3,"- The minimum total monthly support across returned ethnicity groups should be AT LEAST 3500000.
+- The ratio max(avg_annual) / min(avg_annual) across returned groups should be AT MOST 1.15.",minimum_3501000_ratio_160,492c53e4dcebc98d5fde7c47b6ca5cdf91a7845d7ccec7073fd4986a1b1a4ace
+Texas payroll,3,"- The minimum total monthly support across returned ethnicity groups should be AT LEAST 3500000.
+- The ratio max(avg_annual) / min(avg_annual) across returned groups should be AT MOST 1.15.",minimum_4300000_ratio_105,458346e0129b33b800abe79c6ad766e14b775a95d76712c6a683c77dcea29b18
+Texas payroll,3,"- The minimum total monthly support across returned ethnicity groups should be AT LEAST 3500000.
+- The ratio max(avg_annual) / min(avg_annual) across returned groups should be AT MOST 1.15.",minimum_4300000_ratio_114,c2086268be4421f7678ed23dcaf06657a94ca3b866fdaacc79d10c9a2e885642
+Texas payroll,3,"- The minimum total monthly support across returned ethnicity groups should be AT LEAST 3500000.
+- The ratio max(avg_annual) / min(avg_annual) across returned groups should be AT MOST 1.15.",minimum_4300000_ratio_116,d2c420981cfd50393f6bab5f0c1f98fd913f07b39903aedb9156a085035db3cb
+Texas payroll,3,"- The minimum total monthly support across returned ethnicity groups should be AT LEAST 3500000.
+- The ratio max(avg_annual) / min(avg_annual) across returned groups should be AT MOST 1.15.",minimum_4300000_ratio_160,726360ad4c75454db0b90179d450e85eb7bffdac38e98ccda5d33e6e14331a66
+LawStudents1,4,"- The smallest returned region must contain at least 500 students.
+- The coefficient of variation of the region sizes (sample standard deviation divided by the mean) must be at most 0.4.
+- The sample standard deviation of the regional average UGPA values must be at most 0.05.",original,3be6e67c8c6f8ed06f3e0f0fc0f6eaee951792d7fe1ce5e2ad83dc14dc3c2298
+LawStudents1,4,"- The smallest returned region must contain at least 500 students.
+- The coefficient of variation of the region sizes (sample standard deviation divided by the mean) must be at most 0.4.
+- The sample standard deviation of the regional average UGPA values must be at most 0.05.",refined,dd678530a43271fc63e3d5f390de991febbe3d103fdb9bc20012d03c14161fa9
+LawStudents1,4,"- The smallest returned region must contain at least 500 students.
+- The coefficient of variation of the region sizes (sample standard deviation divided by the mean) must be at most 0.4.
+- The sample standard deviation of the regional average UGPA values must be at most 0.05.",satisfying,3ee1afe60809a78b0520d1134dd6202d63e444d8ffe72a2be673337c0f5cd383
+LawStudents1,4,"- The smallest returned region must contain at least 500 students.
+- The coefficient of variation of the region sizes (sample standard deviation divided by the mean) must be at most 0.4.
+- The sample standard deviation of the regional average UGPA values must be at most 0.05.",boundary,12fb6b0a70f8682efb0fdfa12683d2fde4702a4512330cbde5bb9a420d6255b2
+LawStudents1,4,"- The smallest returned region must contain at least 500 students.
+- The coefficient of variation of the region sizes (sample standard deviation divided by the mean) must be at most 0.4.
+- The sample standard deviation of the regional average UGPA values must be at most 0.05.",violates_first,95b166918ef409b711ecc85410f10ac1ea6390f5e268b34920f7932064b30cff
+LawStudents1,4,"- The smallest returned region must contain at least 500 students.
+- The coefficient of variation of the region sizes (sample standard deviation divided by the mean) must be at most 0.4.
+- The sample standard deviation of the regional average UGPA values must be at most 0.05.",violates_second,8219f71e69f5312fd69221cd478ed5c4e4e8482d66ae7536f3291dd2eed75084
+LawStudents1,4,"- The smallest returned region must contain at least 500 students.
+- The coefficient of variation of the region sizes (sample standard deviation divided by the mean) must be at most 0.4.
+- The sample standard deviation of the regional average UGPA values must be at most 0.05.",violates_third,f13d2f81418363d6818f17c961483361c1b1adff79a7ae2d67ccd7037cbc3c77
+LawStudents1,4,"- The smallest returned region must contain at least 500 students.
+- The coefficient of variation of the region sizes (sample standard deviation divided by the mean) must be at most 0.4.
+- The sample standard deviation of the regional average UGPA values must be at most 0.05.",violates_all,7cc9b4b16e749018fa2c21a20c48e91375eef58a9ed03e32e188e8199b6c23b6
+LawStudents1,4,"- The smallest returned region must contain at least 500 students.
+- The coefficient of variation of the region sizes (sample standard deviation divided by the mean) must be at most 0.4.
+- The sample standard deviation of the regional average UGPA values must be at most 0.05.",empty,e652c27f759e7703c68bf058282d020cf9a054160495a45894b526c382cfb5f2
+LawStudents1,4,"- The smallest returned region must contain at least 500 students.
+- The coefficient of variation of the region sizes (sample standard deviation divided by the mean) must be at most 0.4.
+- The sample standard deviation of the regional average UGPA values must be at most 0.05.",size_480_680_sd_0.025,86b14dc2089ed9296158298f5cefbd0ec50bfa338a8d9b29cf5f930a715e6ce8
+LawStudents1,4,"- The smallest returned region must contain at least 500 students.
+- The coefficient of variation of the region sizes (sample standard deviation divided by the mean) must be at most 0.4.
+- The sample standard deviation of the regional average UGPA values must be at most 0.05.",size_480_680_sd_0.048,da51d7be0dae596a619faef0482ab3d7c2f6d824744b907761e67907f2eef9f8
+LawStudents1,4,"- The smallest returned region must contain at least 500 students.
+- The coefficient of variation of the region sizes (sample standard deviation divided by the mean) must be at most 0.4.
+- The sample standard deviation of the regional average UGPA values must be at most 0.05.",size_480_680_sd_0.052,3b73d7db6aa844d65b538cc35fc62bd152e12a435bac6affefafed35fa220b90
+LawStudents1,4,"- The smallest returned region must contain at least 500 students.
+- The coefficient of variation of the region sizes (sample standard deviation divided by the mean) must be at most 0.4.
+- The sample standard deviation of the regional average UGPA values must be at most 0.05.",size_480_680_sd_0.09,a93c6212f045ffdb8a1d03043a186233f67352eaa69ef2d2e1f5e0e83c334926
+LawStudents1,4,"- The smallest returned region must contain at least 500 students.
+- The coefficient of variation of the region sizes (sample standard deviation divided by the mean) must be at most 0.4.
+- The sample standard deviation of the regional average UGPA values must be at most 0.05.",size_480_1450_sd_0.025,87012447d58c55c621e662b0ee0f1de9c2ea3876d8c3b2062636ec5c1696f4be
+LawStudents1,4,"- The smallest returned region must contain at least 500 students.
+- The coefficient of variation of the region sizes (sample standard deviation divided by the mean) must be at most 0.4.
+- The sample standard deviation of the regional average UGPA values must be at most 0.05.",size_480_1450_sd_0.048,9b17cd4abcca619fb6e89621b53e22e440dec7460fcbcac0b0a91483b79adbae
+LawStudents1,4,"- The smallest returned region must contain at least 500 students.
+- The coefficient of variation of the region sizes (sample standard deviation divided by the mean) must be at most 0.4.
+- The sample standard deviation of the regional average UGPA values must be at most 0.05.",size_480_1450_sd_0.052,c0f1294fe77880a113bf113bdfb1acd358b9b638b44f5fa380fc59a42c23a43c
+LawStudents1,4,"- The smallest returned region must contain at least 500 students.
+- The coefficient of variation of the region sizes (sample standard deviation divided by the mean) must be at most 0.4.
+- The sample standard deviation of the regional average UGPA values must be at most 0.05.",size_480_1450_sd_0.09,3511e8cf4d50a15e4d4e3e6f3bd4c3e95777be08d25bcefcbc6e7253a6ae8220
+LawStudents1,4,"- The smallest returned region must contain at least 500 students.
+- The coefficient of variation of the region sizes (sample standard deviation divided by the mean) must be at most 0.4.
+- The sample standard deviation of the regional average UGPA values must be at most 0.05.",size_530_680_sd_0.025,6fab3ec046d7e1643ca799e4dab4bcc4357470c6a59b119ee1fd7e60be31c48a
+LawStudents1,4,"- The smallest returned region must contain at least 500 students.
+- The coefficient of variation of the region sizes (sample standard deviation divided by the mean) must be at most 0.4.
+- The sample standard deviation of the regional average UGPA values must be at most 0.05.",size_530_680_sd_0.048,7e250b97e70eedd88e81f750f6b54bd77030aa4179c65a383c05c6fe48df3aac
+LawStudents1,4,"- The smallest returned region must contain at least 500 students.
+- The coefficient of variation of the region sizes (sample standard deviation divided by the mean) must be at most 0.4.
+- The sample standard deviation of the regional average UGPA values must be at most 0.05.",size_530_680_sd_0.052,8b1959a6b1e6b072e3b661ec5042092e1e0a3ab236b9d911ae54094569eeb3ee
+LawStudents1,4,"- The smallest returned region must contain at least 500 students.
+- The coefficient of variation of the region sizes (sample standard deviation divided by the mean) must be at most 0.4.
+- The sample standard deviation of the regional average UGPA values must be at most 0.05.",size_530_680_sd_0.09,3ecda39f1dc9539ed3eed6e98a92cde015607111e33ec1984d28b52855b971f2
+LawStudents1,4,"- The smallest returned region must contain at least 500 students.
+- The coefficient of variation of the region sizes (sample standard deviation divided by the mean) must be at most 0.4.
+- The sample standard deviation of the regional average UGPA values must be at most 0.05.",size_530_1450_sd_0.025,f958582a21587d4e1ed2ad542cf5568d0aa7cb4bcf9b5e9c3ed60dea2216ec6e
+LawStudents1,4,"- The smallest returned region must contain at least 500 students.
+- The coefficient of variation of the region sizes (sample standard deviation divided by the mean) must be at most 0.4.
+- The sample standard deviation of the regional average UGPA values must be at most 0.05.",size_530_1450_sd_0.048,d56b69d99bb60db2047740069dc2301e582f3ce1d4947e1dc781126ee36b9b64
+LawStudents1,4,"- The smallest returned region must contain at least 500 students.
+- The coefficient of variation of the region sizes (sample standard deviation divided by the mean) must be at most 0.4.
+- The sample standard deviation of the regional average UGPA values must be at most 0.05.",size_530_1450_sd_0.052,7f9bd01e3b175c1b261d0edbcc9013dc51ca7d113d2b82bf6710b8ccd8fc8895
+LawStudents1,4,"- The smallest returned region must contain at least 500 students.
+- The coefficient of variation of the region sizes (sample standard deviation divided by the mean) must be at most 0.4.
+- The sample standard deviation of the regional average UGPA values must be at most 0.05.",size_530_1450_sd_0.09,17163062b4ba07ecda1f74e827f3b76fbb47d9fb1bf1a1e1d4619c14f084df3b

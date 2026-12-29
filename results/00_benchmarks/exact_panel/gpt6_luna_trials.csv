@@ -1,0 +1,212 @@
+task_id,arm,run,feasible,exact,distance,optimum,status,sql
+top_k_05,OmniTune,1,True,False,0.9333333333333333,0.2,feasible,"SELECT * FROM df WHERE ""AGE16X"" >= 8 AND ""FAMS1231"" >= 2 ORDER BY ""OBTOTV16"" DESC;"
+top_k_05,OmniTune,2,True,False,3.4833333333333334,0.2,feasible,"SELECT * FROM df WHERE ""AGE16X"" >= 49 AND ""FAMS1231"" >= 3 ORDER BY ""OBTOTV16"" DESC;"
+top_k_05,OmniTune,3,True,False,0.8,0.2,feasible,"SELECT * FROM df WHERE ""AGE16X"" >= 12 AND ""FAMS1231"" >= 1 ORDER BY ""OBTOTV16"" DESC;"
+top_k_05,OmniTune,4,True,False,0.6,0.2,feasible,"SELECT * FROM df WHERE ""AGE16X"" >= 12 AND ""FAMS1231"" >= 2 ORDER BY ""OBTOTV16"" DESC;"
+top_k_05,OmniTune,5,True,False,1.2666666666666666,0.2,feasible,"SELECT * FROM df WHERE ""AGE16X"" >= 4 AND ""FAMS1231"" >= 2 ORDER BY ""OBTOTV16"" DESC;"
+top_k_05,Code Interpreter,1,True,True,0.2,0.2,feasible,"SELECT * FROM df
+WHERE ""AGE16X"" >= 12 AND ""FAMS1231"" >= 4
+ORDER BY ""OBTOTV16"" DESC;"
+top_k_05,Code Interpreter,2,True,True,0.2,0.2,feasible,"SELECT * FROM df
+WHERE ""AGE16X"" >= 12 AND ""FAMS1231"" >= 4
+ORDER BY ""OBTOTV16"" DESC;"
+top_k_05,Code Interpreter,3,True,True,0.2,0.2,feasible,"SELECT * FROM df
+WHERE ""AGE16X"" >= 12 AND ""FAMS1231"" >= 4
+ORDER BY ""OBTOTV16"" DESC;"
+top_k_05,Code Interpreter,4,True,True,0.2,0.2,feasible,"SELECT * FROM df
+WHERE ""AGE16X"" >= 12 AND ""FAMS1231"" >= 4
+ORDER BY ""OBTOTV16"" DESC;"
+top_k_05,Code Interpreter,5,True,True,0.2,0.2,feasible,"SELECT * FROM df
+WHERE ""AGE16X"" >= 12 AND ""FAMS1231"" >= 4
+ORDER BY ""OBTOTV16"" DESC;"
+top_k_06,OmniTune,1,True,False,0.3846153846153846,0.21153846153846154,feasible,"SELECT * FROM df WHERE ""AGE16X"" >= 59 AND ""FAMS1231"" >= 5 ORDER BY ""OBTOTV16"" DESC;"
+top_k_06,OmniTune,2,False,False,,0.21153846153846154,missing SQL or incomplete output,
+top_k_06,OmniTune,3,False,False,,0.21153846153846154,missing SQL or incomplete output,
+top_k_06,OmniTune,4,False,False,,0.21153846153846154,missing SQL or incomplete output,
+top_k_06,OmniTune,5,False,False,,0.21153846153846154,missing SQL or incomplete output,
+top_k_06,Code Interpreter,1,True,True,0.21153846153846154,0.21153846153846154,feasible,"SELECT * FROM df
+WHERE ""AGE16X"" >= 63 AND ""FAMS1231"" >= 4
+ORDER BY ""OBTOTV16"" DESC;"
+top_k_06,Code Interpreter,2,True,True,0.21153846153846154,0.21153846153846154,feasible,"SELECT * FROM df
+WHERE ""AGE16X"" >= 63 AND ""FAMS1231"" >= 4
+ORDER BY ""OBTOTV16"" DESC;"
+top_k_06,Code Interpreter,3,True,True,0.21153846153846154,0.21153846153846154,feasible,"SELECT * FROM df
+WHERE ""AGE16X"" >= 63 AND ""FAMS1231"" >= 4
+ORDER BY ""OBTOTV16"" DESC;"
+top_k_06,Code Interpreter,4,True,True,0.21153846153846154,0.21153846153846154,feasible,"SELECT * FROM df
+WHERE ""AGE16X"" >= 63 AND ""FAMS1231"" >= 4
+ORDER BY ""OBTOTV16"" DESC;"
+top_k_06,Code Interpreter,5,True,True,0.21153846153846154,0.21153846153846154,feasible,"SELECT * FROM df
+WHERE ""AGE16X"" >= 63 AND ""FAMS1231"" >= 4
+ORDER BY ""OBTOTV16"" DESC;"
+range_03,OmniTune,1,True,True,0.3767918088737201,0.3767918088737201,feasible,"SELECT * FROM df WHERE ""RawScore"" >= 29.9 AND ""RawScore"" <= 45;"
+range_03,OmniTune,2,True,False,0.5030716723549489,0.3767918088737201,feasible,"SELECT * FROM df WHERE ""RawScore"" >= 30.9 AND ""RawScore"" <= 45.0;"
+range_03,OmniTune,3,False,False,,0.3767918088737201,missing SQL or incomplete output,
+range_03,OmniTune,4,True,False,0.6996587030716723,0.3767918088737201,feasible,"SELECT * FROM df WHERE ""RawScore"" >= 32.9 AND ""RawScore"" <= 45.9;"
+range_03,OmniTune,5,True,True,0.3767918088737201,0.3767918088737201,feasible,"SELECT * FROM df WHERE ""RawScore"" >= 29.9 AND ""RawScore"" <= 45.0;"
+range_03,Code Interpreter,1,True,True,0.3767918088737201,0.3767918088737201,feasible,"SELECT * FROM df
+WHERE ""RawScore"" >= 29.9 AND ""RawScore"" <= 45;"
+range_03,Code Interpreter,2,True,True,0.3767918088737201,0.3767918088737201,feasible,"SELECT * FROM df
+WHERE ""RawScore"" >= 29.9 AND ""RawScore"" <= 45;"
+range_03,Code Interpreter,3,True,True,0.3767918088737201,0.3767918088737201,feasible,"SELECT * FROM df
+WHERE ""RawScore"" >= 29.9 AND ""RawScore"" <= 45;"
+range_03,Code Interpreter,4,False,False,,0.3767918088737201,constraint or empty/nonfinite result,"SELECT * FROM df
+WHERE ""RawScore"" >= 28 AND ""RawScore"" <= 45;"
+range_03,Code Interpreter,5,True,True,0.3767918088737201,0.3767918088737201,feasible,"SELECT * FROM df
+WHERE ""RawScore"" >= 29.9 AND ""RawScore"" <= 45;"
+range_05,OmniTune,1,True,False,0.7692307692307692,0.5641025641025641,feasible,"SELECT * FROM df WHERE ""price"" >= 5000000 AND ""price"" <= 5249999.9"
+range_05,OmniTune,2,True,True,0.5641025641025641,0.5641025641025641,feasible,"SELECT * FROM df
+WHERE ""price"" >= 5599999.9 AND ""price"" <= 6000000"
+range_05,OmniTune,3,True,False,1.0,0.5641025641025641,feasible,"SELECT * FROM df WHERE ""price"" >= 4234999.9 AND ""price"" <= 4269999.9"
+range_05,OmniTune,4,True,True,0.5641025641025641,0.5641025641025641,feasible,"SELECT * FROM df WHERE ""price"" >= 5599999.9 AND ""price"" <= 6000000"
+range_05,OmniTune,5,True,True,0.5641025641025641,0.5641025641025641,feasible,"SELECT * FROM df WHERE ""price"" >= 5599999.9 AND ""price"" <= 6000000.0"
+range_05,Code Interpreter,1,True,True,0.5641025641025641,0.5641025641025641,feasible,"SELECT * FROM df
+WHERE ""price"" >= 5599999.9 AND ""price"" <= 6000000"
+range_05,Code Interpreter,2,True,False,0.7692307692307692,0.5641025641025641,feasible,"SELECT * FROM df
+WHERE ""price"" >= 5000000 AND ""price"" <= 5249999.9"
+range_05,Code Interpreter,3,True,False,0.7692307692307692,0.5641025641025641,feasible,"SELECT * FROM df
+WHERE ""price"" >= 5000000 AND ""price"" <= 5249999.9"
+range_05,Code Interpreter,4,True,True,0.5641025641025641,0.5641025641025641,feasible,"SELECT * FROM df
+WHERE ""price"" >= 5599999.9 AND ""price"" <= 6000000"
+range_05,Code Interpreter,5,True,True,0.5641025641025641,0.5641025641025641,feasible,"SELECT * FROM df
+WHERE ""price"" >= 5599999.9 AND ""price"" <= 6000000"
+diversity_02,OmniTune,1,True,False,0.16666666666666666,0.1111111111111111,feasible,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 6 AND ""num_children"" >= 3;"
+diversity_02,OmniTune,2,True,True,0.1111111111111111,0.1111111111111111,feasible,"SELECT * FROM df
+WHERE ""income"" <= 250.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;"
+diversity_02,OmniTune,3,True,True,0.1111111111111111,0.1111111111111111,feasible,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;"
+diversity_02,OmniTune,4,True,False,0.15,0.1111111111111111,feasible,"SELECT * FROM df WHERE ""income"" <= 200.0 AND ""complications"" >= 5.0 AND ""num_children"" >= 3.0;"
+diversity_02,OmniTune,5,True,False,0.16666666666666666,0.1111111111111111,feasible,"SELECT * FROM df WHERE ""income"" <= 250.0 AND ""complications"" >= 6 AND ""num_children"" >= 3;"
+diversity_02,Code Interpreter,1,True,True,0.1111111111111111,0.1111111111111111,feasible,"SELECT * FROM df
+WHERE ""income"" <= 250.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;"
+diversity_02,Code Interpreter,2,True,True,0.1111111111111111,0.1111111111111111,feasible,"SELECT * FROM df
+WHERE ""income"" <= 250 AND ""complications"" >= 4 AND ""num_children"" >= 4;"
+diversity_02,Code Interpreter,3,True,True,0.1111111111111111,0.1111111111111111,feasible,"SELECT * FROM df
+WHERE ""income"" <= 250.0 AND ""complications"" >= 4 AND ""num_children"" >= 4;"
+diversity_02,Code Interpreter,4,True,True,0.1111111111111111,0.1111111111111111,feasible,"SELECT * FROM df
+WHERE ""income"" <= 250 AND ""complications"" >= 4 AND ""num_children"" >= 4;"
+diversity_02,Code Interpreter,5,True,True,0.1111111111111111,0.1111111111111111,feasible,"SELECT * FROM df
+WHERE ""income"" <= 250 AND ""complications"" >= 4 AND ""num_children"" >= 4;"
+diversity_08,OmniTune,1,True,True,0.25,0.25,feasible,"SELECT * FROM df WHERE ""math_score"" >= 60.0 AND ""parental_level_of_education"" IN ('high_school', 'associates_degree', 'some_college', 'some_high_school');"
+diversity_08,OmniTune,2,True,False,0.3,0.25,feasible,"SELECT * FROM df WHERE ""math_score"" >= 60.0 AND ""parental_level_of_education"" IN ('high_school', 'associates_degree', 'some_college', 'masters_degree', 'some_high_school');"
+diversity_08,OmniTune,3,True,False,0.3416666666666667,0.25,feasible,"SELECT * FROM df WHERE ""math_score"" >= 55.0 AND ""parental_level_of_education"" IN ('high_school', 'associates_degree', 'bachelors_degree', 'masters_degree', 'some_high_school');"
+diversity_08,OmniTune,4,True,True,0.25,0.25,feasible,"SELECT * FROM df WHERE ""math_score"" >= 60.0 AND ""parental_level_of_education"" IN ('high_school', 'associates_degree', 'some_college', 'some_high_school');"
+diversity_08,OmniTune,5,False,False,,0.25,missing SQL or incomplete output,
+diversity_08,Code Interpreter,1,True,True,0.25,0.25,feasible,"SELECT * FROM df WHERE ""math_score"" >= 50.0 AND ""parental_level_of_education"" IN ('high_school', 'associates_degree', 'some_college');"
+diversity_08,Code Interpreter,2,True,True,0.25,0.25,feasible,"SELECT * FROM df WHERE ""math_score"" >= 50.0 AND ""parental_level_of_education"" IN ('high_school', 'associates_degree', 'some_college');"
+diversity_08,Code Interpreter,3,True,True,0.25,0.25,feasible,"SELECT * FROM df WHERE ""math_score"" >= 50.0 AND ""parental_level_of_education"" IN ('high_school', 'associates_degree', 'some_college');"
+diversity_08,Code Interpreter,4,True,True,0.25,0.25,feasible,"SELECT * FROM df WHERE ""math_score"" >= 60.0 AND ""parental_level_of_education"" IN ('high_school', 'associates_degree', 'some_college', 'some_high_school');"
+diversity_08,Code Interpreter,5,True,True,0.25,0.25,feasible,"SELECT * FROM df WHERE ""math_score"" >= 50.0 AND ""parental_level_of_education"" IN ('high_school', 'associates_degree', 'some_college');"
+complex_01,OmniTune,1,True,False,0.2928571428571428,0.21428571428571425,feasible,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 34.0 AND UGPA > 3.0 GROUP BY region"
+complex_01,OmniTune,2,True,False,0.5928571428571429,0.21428571428571425,feasible,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 22.0 AND UGPA > 3.0 GROUP BY region"
+complex_01,OmniTune,3,True,False,0.4642857142857143,0.21428571428571425,feasible,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 34.0 AND UGPA > 2.4 GROUP BY region"
+complex_01,OmniTune,4,True,True,0.21428571428571425,0.21428571428571425,feasible,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 36.0 AND UGPA > 3.1 GROUP BY region"
+complex_01,OmniTune,5,True,False,0.5071428571428571,0.21428571428571425,feasible,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df WHERE LSAT > 30.0 AND UGPA > 2.6 GROUP BY region"
+complex_01,Code Interpreter,1,True,True,0.21428571428571425,0.21428571428571425,feasible,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 36 AND UGPA > 3.1
+GROUP BY region"
+complex_01,Code Interpreter,2,True,True,0.21428571428571425,0.21428571428571425,feasible,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 36 AND UGPA > 3.1
+GROUP BY region
+"
+complex_01,Code Interpreter,3,True,True,0.21428571428571425,0.21428571428571425,feasible,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 36.0 AND UGPA > 3.1
+GROUP BY region"
+complex_01,Code Interpreter,4,True,True,0.21428571428571425,0.21428571428571425,feasible,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 36 AND UGPA > 3.1
+GROUP BY region"
+complex_01,Code Interpreter,5,True,True,0.21428571428571425,0.21428571428571425,feasible,"SELECT region, AVG(UGPA) as avg_gpa, AVG(LSAT) as avg_sat, COUNT(*) as size FROM df
+WHERE LSAT > 36 AND UGPA > 3.1
+GROUP BY region
+"
+complex_05,OmniTune,1,True,False,1.125,0.29166666666666663,feasible,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 4
+   AND AVG(o.TOTALPRICE) >= 50000 AND AVG(o.TOTALPRICE) <= 90000"
+complex_05,OmniTune,2,True,False,0.6666666666666666,0.29166666666666663,feasible,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 4 
+   AND AVG(o.TOTALPRICE) >= 40000 AND AVG(o.TOTALPRICE) <= 80000"
+complex_05,OmniTune,3,True,False,0.9583333333333333,0.29166666666666663,feasible,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 5 
+   AND AVG(o.TOTALPRICE) >= 50000 AND AVG(o.TOTALPRICE) <= 90000"
+complex_05,OmniTune,4,True,False,0.7916666666666666,0.29166666666666663,feasible,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 4 
+   AND AVG(o.TOTALPRICE) >= 40000 AND AVG(o.TOTALPRICE) <= 90000"
+complex_05,OmniTune,5,True,False,0.9583333333333333,0.29166666666666663,feasible,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 5
+   AND AVG(o.TOTALPRICE) >= 50000 AND AVG(o.TOTALPRICE) <= 90000"
+complex_05,Code Interpreter,1,True,False,0.375,0.29166666666666663,feasible,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 6 
+   AND AVG(o.TOTALPRICE) >= 30000 AND AVG(o.TOTALPRICE) <= 110000"
+complex_05,Code Interpreter,2,True,False,0.375,0.29166666666666663,feasible,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 6 
+   AND AVG(o.TOTALPRICE) >= 30000 AND AVG(o.TOTALPRICE) <= 110000 
+"
+complex_05,Code Interpreter,3,False,False,,0.29166666666666663,constraint or empty/nonfinite result,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 6 
+   AND AVG(o.TOTALPRICE) >= 30000 AND AVG(o.TOTALPRICE) <= 90000"
+complex_05,Code Interpreter,4,False,False,,0.29166666666666663,constraint or empty/nonfinite result,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 6 
+   AND AVG(o.TOTALPRICE) >= 30000 AND AVG(o.TOTALPRICE) <= 90000"
+complex_05,Code Interpreter,5,True,False,0.375,0.29166666666666663,feasible,"SELECT
+  c.CUSTKEY AS segment,
+  COUNT(*)                 AS num_orders,
+  AVG(o.TOTALPRICE)      AS avg_order_total
+FROM customer c
+JOIN orders   o ON o.CUSTKEY = c.CUSTKEY
+GROUP BY c.MKTSEGMENT, c.CUSTKEY
+HAVING COUNT(*) >= 6 
+   AND AVG(o.TOTALPRICE) >= 30000 AND AVG(o.TOTALPRICE) <= 110000 
+"

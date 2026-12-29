@@ -1,0 +1,177 @@
+model,task_id,task,run,seed,proposals_n,legal_n,feasible_unique_n,regions,saved_winners,all_winners_match,front,reference,reference_n,returned_n,hits,precision,recall,omni_to_reference,reference_to_omni,hausdorff,empty
+gpt-5.6-luna,diversity_01,Healthcare1,1,20261001,10,10,1,2,2,1,internal_replay,PS_benchmark_grid,4,1,1,1.0,0.25,0.0,1.0,1.0,0
+gpt-5.6-luna,diversity_01,Healthcare1,1,20261001,10,10,1,2,2,1,li_order,PS_benchmark_grid,4,1,1,1.0,0.25,0.0,1.0,1.0,0
+gpt-5.6-luna,diversity_01,Healthcare1,2,20261002,10,10,2,2,2,1,internal_replay,PS_benchmark_grid,4,1,1,1.0,0.25,0.0,1.0,1.0,0
+gpt-5.6-luna,diversity_01,Healthcare1,2,20261002,10,10,2,2,2,1,li_order,PS_benchmark_grid,4,1,1,1.0,0.25,0.0,1.0,1.0,0
+gpt-5.6-luna,diversity_01,Healthcare1,3,20261003,10,10,2,2,2,1,internal_replay,PS_benchmark_grid,4,1,1,1.0,0.25,0.0,1.0,1.0,0
+gpt-5.6-luna,diversity_01,Healthcare1,3,20261003,10,10,2,2,2,1,li_order,PS_benchmark_grid,4,1,1,1.0,0.25,0.0,1.0,1.0,0
+gpt-5.6-luna,diversity_01,Healthcare1,4,20261004,10,10,2,2,2,1,internal_replay,PS_benchmark_grid,4,1,1,1.0,0.25,0.0,1.0,1.0,0
+gpt-5.6-luna,diversity_01,Healthcare1,4,20261004,10,10,2,2,2,1,li_order,PS_benchmark_grid,4,1,1,1.0,0.25,0.0,1.0,1.0,0
+gpt-5.6-luna,diversity_01,Healthcare1,5,20261005,10,10,1,2,2,1,internal_replay,PS_benchmark_grid,4,1,1,1.0,0.25,0.0,1.0,1.0,0
+gpt-5.6-luna,diversity_01,Healthcare1,5,20261005,10,10,1,2,2,1,li_order,PS_benchmark_grid,4,1,1,1.0,0.25,0.0,1.0,1.0,0
+gpt-5.6-luna,diversity_02,Healthcare2,1,20261001,15,15,4,3,3,1,internal_replay,PS_benchmark_grid,4,1,1,1.0,0.25,0.0,0.20454545454545456,0.20454545454545456,0
+gpt-5.6-luna,diversity_02,Healthcare2,1,20261001,15,15,4,3,3,1,li_order,PS_benchmark_grid,4,1,1,1.0,0.25,0.0,0.20454545454545456,0.20454545454545456,0
+gpt-5.6-luna,diversity_02,Healthcare2,2,20261002,20,20,8,4,4,1,internal_replay,PS_benchmark_grid,4,1,1,1.0,0.25,0.0,0.20454545454545456,0.20454545454545456,0
+gpt-5.6-luna,diversity_02,Healthcare2,2,20261002,20,20,8,4,4,1,li_order,PS_benchmark_grid,4,1,1,1.0,0.25,0.0,0.20454545454545456,0.20454545454545456,0
+gpt-5.6-luna,diversity_02,Healthcare2,3,20261003,10,10,5,2,2,1,internal_replay,PS_benchmark_grid,4,1,1,1.0,0.25,0.0,0.20454545454545456,0.20454545454545456,0
+gpt-5.6-luna,diversity_02,Healthcare2,3,20261003,10,10,5,2,2,1,li_order,PS_benchmark_grid,4,2,1,0.5,0.25,0.1,0.20454545454545456,0.20454545454545456,0
+gpt-5.6-luna,diversity_02,Healthcare2,4,20261004,10,10,2,2,2,1,internal_replay,PS_benchmark_grid,4,1,1,1.0,0.25,0.0,0.20454545454545456,0.20454545454545456,0
+gpt-5.6-luna,diversity_02,Healthcare2,4,20261004,10,10,2,2,2,1,li_order,PS_benchmark_grid,4,2,1,0.5,0.25,0.1,0.20454545454545456,0.20454545454545456,0
+gpt-5.6-luna,diversity_02,Healthcare2,5,20261005,15,15,5,3,3,1,internal_replay,PS_benchmark_grid,4,1,1,1.0,0.25,0.0,0.20454545454545456,0.20454545454545456,0
+gpt-5.6-luna,diversity_02,Healthcare2,5,20261005,15,15,5,3,3,1,li_order,PS_benchmark_grid,4,1,1,1.0,0.25,0.0,0.20454545454545456,0.20454545454545456,0
+gpt-5.6-luna,diversity_03,ACSIncome1,1,20261001,25,25,0,5,5,1,internal_replay,PS_benchmark_grid,6,0,0,,0.0,,,,1
+gpt-5.6-luna,diversity_03,ACSIncome1,1,20261001,25,25,0,5,5,1,li_order,PS_benchmark_grid,6,0,0,,0.0,,,,1
+gpt-5.6-luna,diversity_03,ACSIncome1,2,20261002,10,10,1,2,2,1,internal_replay,PS_benchmark_grid,6,1,1,1.0,0.16666666666666666,0.0,1.0,1.0,0
+gpt-5.6-luna,diversity_03,ACSIncome1,2,20261002,10,10,1,2,2,1,li_order,PS_benchmark_grid,6,1,1,1.0,0.16666666666666666,0.0,1.0,1.0,0
+gpt-5.6-luna,diversity_03,ACSIncome1,3,20261003,10,10,1,2,2,1,internal_replay,PS_benchmark_grid,6,1,1,1.0,0.16666666666666666,0.0,1.0,1.0,0
+gpt-5.6-luna,diversity_03,ACSIncome1,3,20261003,10,10,1,2,2,1,li_order,PS_benchmark_grid,6,1,1,1.0,0.16666666666666666,0.0,1.0,1.0,0
+gpt-5.6-luna,diversity_03,ACSIncome1,4,20261004,25,25,2,5,5,1,internal_replay,PS_benchmark_grid,6,1,1,1.0,0.16666666666666666,0.0,1.0,1.0,0
+gpt-5.6-luna,diversity_03,ACSIncome1,4,20261004,25,25,2,5,5,1,li_order,PS_benchmark_grid,6,1,1,1.0,0.16666666666666666,0.0,1.0,1.0,0
+gpt-5.6-luna,diversity_03,ACSIncome1,5,20261005,25,25,1,5,5,1,internal_replay,PS_benchmark_grid,6,1,1,1.0,0.16666666666666666,0.0,1.0,1.0,0
+gpt-5.6-luna,diversity_03,ACSIncome1,5,20261005,25,25,1,5,5,1,li_order,PS_benchmark_grid,6,1,1,1.0,0.16666666666666666,0.0,1.0,1.0,0
+gpt-5.6-luna,diversity_04,ACSIncome2,1,20261001,20,20,2,4,4,1,internal_replay,PS_benchmark_grid,1,1,1,1.0,1.0,0.0,0.0,0.0,0
+gpt-5.6-luna,diversity_04,ACSIncome2,1,20261001,20,20,2,4,4,1,li_order,PS_benchmark_grid,1,1,1,1.0,1.0,0.0,0.0,0.0,0
+gpt-5.6-luna,diversity_04,ACSIncome2,2,20261002,25,25,2,5,5,1,internal_replay,PS_benchmark_grid,1,1,1,1.0,1.0,0.0,0.0,0.0,0
+gpt-5.6-luna,diversity_04,ACSIncome2,2,20261002,25,25,2,5,5,1,li_order,PS_benchmark_grid,1,1,1,1.0,1.0,0.0,0.0,0.0,0
+gpt-5.6-luna,diversity_04,ACSIncome2,3,20261003,25,25,4,5,5,1,internal_replay,PS_benchmark_grid,1,1,1,1.0,1.0,0.0,0.0,0.0,0
+gpt-5.6-luna,diversity_04,ACSIncome2,3,20261003,25,25,4,5,5,1,li_order,PS_benchmark_grid,1,1,1,1.0,1.0,0.0,0.0,0.0,0
+gpt-5.6-luna,diversity_04,ACSIncome2,4,20261004,25,25,6,5,5,1,internal_replay,PS_benchmark_grid,1,1,1,1.0,1.0,0.0,0.0,0.0,0
+gpt-5.6-luna,diversity_04,ACSIncome2,4,20261004,25,25,6,5,5,1,li_order,PS_benchmark_grid,1,1,1,1.0,1.0,0.0,0.0,0.0,0
+gpt-5.6-luna,diversity_04,ACSIncome2,5,20261005,15,15,3,3,3,1,internal_replay,PS_benchmark_grid,1,1,1,1.0,1.0,0.0,0.0,0.0,0
+gpt-5.6-luna,diversity_04,ACSIncome2,5,20261005,15,15,3,3,3,1,li_order,PS_benchmark_grid,1,1,1,1.0,1.0,0.0,0.0,0.0,0
+gpt-5.6-luna,diversity_05,COMPAS1,1,20261001,15,15,1,3,3,1,internal_replay,PS_benchmark_grid,7,1,1,1.0,0.14285714285714285,0.0,1.0,1.0,0
+gpt-5.6-luna,diversity_05,COMPAS1,1,20261001,15,15,1,3,3,1,li_order,PS_benchmark_grid,7,1,1,1.0,0.14285714285714285,0.0,1.0,1.0,0
+gpt-5.6-luna,diversity_05,COMPAS1,2,20261002,10,10,1,2,2,1,internal_replay,PS_benchmark_grid,7,1,0,0.0,0.0,0.09090909090909091,1.0,1.0,0
+gpt-5.6-luna,diversity_05,COMPAS1,2,20261002,10,10,1,2,2,1,li_order,PS_benchmark_grid,7,1,0,0.0,0.0,0.09090909090909091,1.0,1.0,0
+gpt-5.6-luna,diversity_05,COMPAS1,3,20261003,15,15,1,3,3,1,internal_replay,PS_benchmark_grid,7,1,0,0.0,0.0,0.09090909090909091,1.0,1.0,0
+gpt-5.6-luna,diversity_05,COMPAS1,3,20261003,15,15,1,3,3,1,li_order,PS_benchmark_grid,7,1,0,0.0,0.0,0.09090909090909091,1.0,1.0,0
+gpt-5.6-luna,diversity_05,COMPAS1,4,20261004,20,20,1,4,4,1,internal_replay,PS_benchmark_grid,7,1,1,1.0,0.14285714285714285,0.0,1.0,1.0,0
+gpt-5.6-luna,diversity_05,COMPAS1,4,20261004,20,20,1,4,4,1,li_order,PS_benchmark_grid,7,1,1,1.0,0.14285714285714285,0.0,1.0,1.0,0
+gpt-5.6-luna,diversity_05,COMPAS1,5,20261005,10,10,1,2,2,1,internal_replay,PS_benchmark_grid,7,1,0,0.0,0.0,0.18181818181818182,1.0,1.0,0
+gpt-5.6-luna,diversity_05,COMPAS1,5,20261005,10,10,1,2,2,1,li_order,PS_benchmark_grid,7,1,0,0.0,0.0,0.18181818181818182,1.0,1.0,0
+gpt-5.6-luna,diversity_06,COMPAS2,1,20261001,10,10,1,2,2,1,internal_replay,PS_benchmark_grid,8,1,1,1.0,0.125,0.0,1.0,1.0,0
+gpt-5.6-luna,diversity_06,COMPAS2,1,20261001,10,10,1,2,2,1,li_order,PS_benchmark_grid,8,1,1,1.0,0.125,0.0,1.0,1.0,0
+gpt-5.6-luna,diversity_06,COMPAS2,2,20261002,10,10,1,2,2,1,internal_replay,PS_benchmark_grid,8,1,1,1.0,0.125,0.0,1.0,1.0,0
+gpt-5.6-luna,diversity_06,COMPAS2,2,20261002,10,10,1,2,2,1,li_order,PS_benchmark_grid,8,1,1,1.0,0.125,0.0,1.0,1.0,0
+gpt-5.6-luna,diversity_06,COMPAS2,3,20261003,10,10,1,2,2,1,internal_replay,PS_benchmark_grid,8,1,1,1.0,0.125,0.0,1.0,1.0,0
+gpt-5.6-luna,diversity_06,COMPAS2,3,20261003,10,10,1,2,2,1,li_order,PS_benchmark_grid,8,1,1,1.0,0.125,0.0,1.0,1.0,0
+gpt-5.6-luna,diversity_06,COMPAS2,4,20261004,10,10,1,2,2,1,internal_replay,PS_benchmark_grid,8,1,1,1.0,0.125,0.0,1.0,1.0,0
+gpt-5.6-luna,diversity_06,COMPAS2,4,20261004,10,10,1,2,2,1,li_order,PS_benchmark_grid,8,1,1,1.0,0.125,0.0,1.0,1.0,0
+gpt-5.6-luna,diversity_06,COMPAS2,5,20261005,10,10,1,2,2,1,internal_replay,PS_benchmark_grid,8,1,1,1.0,0.125,0.0,1.0,1.0,0
+gpt-5.6-luna,diversity_06,COMPAS2,5,20261005,10,10,1,2,2,1,li_order,PS_benchmark_grid,8,1,1,1.0,0.125,0.0,1.0,1.0,0
+gpt-5.6-luna,diversity_07,Students1,1,20261001,15,15,1,3,3,1,internal_replay,PS_benchmark_grid,22,1,1,1.0,0.045454545454545456,0.0,1.0,1.0,0
+gpt-5.6-luna,diversity_07,Students1,1,20261001,15,15,1,3,3,1,li_order,PS_benchmark_grid,22,1,1,1.0,0.045454545454545456,0.0,1.0,1.0,0
+gpt-5.6-luna,diversity_07,Students1,2,20261002,10,10,1,2,2,1,internal_replay,PS_benchmark_grid,22,1,1,1.0,0.045454545454545456,0.0,1.0,1.0,0
+gpt-5.6-luna,diversity_07,Students1,2,20261002,10,10,1,2,2,1,li_order,PS_benchmark_grid,22,1,1,1.0,0.045454545454545456,0.0,1.0,1.0,0
+gpt-5.6-luna,diversity_07,Students1,3,20261003,10,10,1,2,2,1,internal_replay,PS_benchmark_grid,22,1,1,1.0,0.045454545454545456,0.0,1.0,1.0,0
+gpt-5.6-luna,diversity_07,Students1,3,20261003,10,10,1,2,2,1,li_order,PS_benchmark_grid,22,1,1,1.0,0.045454545454545456,0.0,1.0,1.0,0
+gpt-5.6-luna,diversity_07,Students1,4,20261004,10,10,1,2,2,1,internal_replay,PS_benchmark_grid,22,1,1,1.0,0.045454545454545456,0.0,1.0,1.0,0
+gpt-5.6-luna,diversity_07,Students1,4,20261004,10,10,1,2,2,1,li_order,PS_benchmark_grid,22,1,1,1.0,0.045454545454545456,0.0,1.0,1.0,0
+gpt-5.6-luna,diversity_07,Students1,5,20261005,20,20,3,4,4,1,internal_replay,PS_benchmark_grid,22,1,0,0.0,0.0,1.0,1.0,1.0,0
+gpt-5.6-luna,diversity_07,Students1,5,20261005,20,20,3,4,4,1,li_order,PS_benchmark_grid,22,2,0,0.0,0.0,1.0,1.0,1.0,0
+gpt-5.6-luna,diversity_08,Students2,1,20261001,10,10,1,2,2,1,internal_replay,PS_benchmark_grid,5,1,1,1.0,0.2,0.0,1.0,1.0,0
+gpt-5.6-luna,diversity_08,Students2,1,20261001,10,10,1,2,2,1,li_order,PS_benchmark_grid,5,1,1,1.0,0.2,0.0,1.0,1.0,0
+gpt-5.6-luna,diversity_08,Students2,2,20261002,20,20,1,4,4,1,internal_replay,PS_benchmark_grid,5,1,1,1.0,0.2,0.0,1.0,1.0,0
+gpt-5.6-luna,diversity_08,Students2,2,20261002,20,20,1,4,4,1,li_order,PS_benchmark_grid,5,1,1,1.0,0.2,0.0,1.0,1.0,0
+gpt-5.6-luna,diversity_08,Students2,3,20261003,20,20,2,4,4,1,internal_replay,PS_benchmark_grid,5,1,1,1.0,0.2,0.0,1.0,1.0,0
+gpt-5.6-luna,diversity_08,Students2,3,20261003,20,20,2,4,4,1,li_order,PS_benchmark_grid,5,1,1,1.0,0.2,0.0,1.0,1.0,0
+gpt-5.6-luna,diversity_08,Students2,4,20261004,15,15,1,3,3,1,internal_replay,PS_benchmark_grid,5,1,1,1.0,0.2,0.0,1.0,1.0,0
+gpt-5.6-luna,diversity_08,Students2,4,20261004,15,15,1,3,3,1,li_order,PS_benchmark_grid,5,1,1,1.0,0.2,0.0,1.0,1.0,0
+gpt-5.6-luna,diversity_08,Students2,5,20261005,15,15,2,3,3,1,internal_replay,PS_benchmark_grid,5,1,1,1.0,0.2,0.0,1.0,1.0,0
+gpt-5.6-luna,diversity_08,Students2,5,20261005,15,15,2,3,3,1,li_order,PS_benchmark_grid,5,1,1,1.0,0.2,0.0,1.0,1.0,0
+gemini-3-flash-preview,diversity_01,Healthcare1,1,20261001,20,20,5,4,4,1,internal_replay,PS_benchmark_grid,4,1,1,1.0,0.25,0.0,1.0,1.0,0
+gemini-3-flash-preview,diversity_01,Healthcare1,1,20261001,20,20,5,4,4,1,li_order,PS_benchmark_grid,4,1,1,1.0,0.25,0.0,1.0,1.0,0
+gemini-3-flash-preview,diversity_01,Healthcare1,2,20261002,15,15,7,3,3,1,internal_replay,PS_benchmark_grid,4,1,1,1.0,0.25,0.0,1.0,1.0,0
+gemini-3-flash-preview,diversity_01,Healthcare1,2,20261002,15,15,7,3,3,1,li_order,PS_benchmark_grid,4,3,2,0.6666666666666666,0.5,0.022727272727272728,0.25,0.25,0
+gemini-3-flash-preview,diversity_01,Healthcare1,3,20261003,15,15,5,3,3,1,internal_replay,PS_benchmark_grid,4,1,1,1.0,0.25,0.0,1.0,1.0,0
+gemini-3-flash-preview,diversity_01,Healthcare1,3,20261003,15,15,5,3,3,1,li_order,PS_benchmark_grid,4,2,1,0.5,0.25,0.09090909090909091,0.25,0.25,0
+gemini-3-flash-preview,diversity_01,Healthcare1,4,20261004,20,20,6,4,4,1,internal_replay,PS_benchmark_grid,4,1,1,1.0,0.25,0.0,1.0,1.0,0
+gemini-3-flash-preview,diversity_01,Healthcare1,4,20261004,20,20,6,4,4,1,li_order,PS_benchmark_grid,4,2,1,0.5,0.25,0.022727272727272728,1.0,1.0,0
+gemini-3-flash-preview,diversity_01,Healthcare1,5,20261005,20,20,5,4,4,1,internal_replay,PS_benchmark_grid,4,2,1,0.5,0.25,1.0,1.0,1.0,0
+gemini-3-flash-preview,diversity_01,Healthcare1,5,20261005,20,20,5,4,4,1,li_order,PS_benchmark_grid,4,2,1,0.5,0.25,1.0,1.0,1.0,0
+gemini-3-flash-preview,diversity_02,Healthcare2,1,20261001,10,10,2,2,2,1,internal_replay,PS_benchmark_grid,4,1,1,1.0,0.25,0.0,0.20454545454545456,0.20454545454545456,0
+gemini-3-flash-preview,diversity_02,Healthcare2,1,20261001,10,10,2,2,2,1,li_order,PS_benchmark_grid,4,1,1,1.0,0.25,0.0,0.20454545454545456,0.20454545454545456,0
+gemini-3-flash-preview,diversity_02,Healthcare2,2,20261002,10,10,4,2,2,1,internal_replay,PS_benchmark_grid,4,1,1,1.0,0.25,0.0,0.20454545454545456,0.20454545454545456,0
+gemini-3-flash-preview,diversity_02,Healthcare2,2,20261002,10,10,4,2,2,1,li_order,PS_benchmark_grid,4,2,2,1.0,0.5,0.0,0.20454545454545456,0.20454545454545456,0
+gemini-3-flash-preview,diversity_02,Healthcare2,3,20261003,10,10,4,2,2,1,internal_replay,PS_benchmark_grid,4,1,1,1.0,0.25,0.0,0.20454545454545456,0.20454545454545456,0
+gemini-3-flash-preview,diversity_02,Healthcare2,3,20261003,10,10,4,2,2,1,li_order,PS_benchmark_grid,4,2,2,1.0,0.5,0.0,0.20454545454545456,0.20454545454545456,0
+gemini-3-flash-preview,diversity_02,Healthcare2,4,20261004,10,10,2,2,2,1,internal_replay,PS_benchmark_grid,4,1,1,1.0,0.25,0.0,0.20454545454545456,0.20454545454545456,0
+gemini-3-flash-preview,diversity_02,Healthcare2,4,20261004,10,10,2,2,2,1,li_order,PS_benchmark_grid,4,1,1,1.0,0.25,0.0,0.20454545454545456,0.20454545454545456,0
+gemini-3-flash-preview,diversity_02,Healthcare2,5,20261005,10,10,3,2,2,1,internal_replay,PS_benchmark_grid,4,1,1,1.0,0.25,0.0,0.20454545454545456,0.20454545454545456,0
+gemini-3-flash-preview,diversity_02,Healthcare2,5,20261005,10,10,3,2,2,1,li_order,PS_benchmark_grid,4,1,1,1.0,0.25,0.0,0.20454545454545456,0.20454545454545456,0
+gemini-3-flash-preview,diversity_03,ACSIncome1,1,20261001,20,20,2,4,4,1,internal_replay,PS_benchmark_grid,6,1,1,1.0,0.16666666666666666,0.0,1.0,1.0,0
+gemini-3-flash-preview,diversity_03,ACSIncome1,1,20261001,20,20,2,4,4,1,li_order,PS_benchmark_grid,6,1,1,1.0,0.16666666666666666,0.0,1.0,1.0,0
+gemini-3-flash-preview,diversity_03,ACSIncome1,2,20261002,20,20,2,4,4,1,internal_replay,PS_benchmark_grid,6,2,1,0.5,0.16666666666666666,0.01020408163265306,1.0,1.0,0
+gemini-3-flash-preview,diversity_03,ACSIncome1,2,20261002,20,20,2,4,4,1,li_order,PS_benchmark_grid,6,1,1,1.0,0.16666666666666666,0.0,1.0,1.0,0
+gemini-3-flash-preview,diversity_03,ACSIncome1,3,20261003,20,20,2,4,4,1,internal_replay,PS_benchmark_grid,6,2,1,0.5,0.16666666666666666,0.01020408163265306,1.0,1.0,0
+gemini-3-flash-preview,diversity_03,ACSIncome1,3,20261003,20,20,2,4,4,1,li_order,PS_benchmark_grid,6,1,1,1.0,0.16666666666666666,0.0,1.0,1.0,0
+gemini-3-flash-preview,diversity_03,ACSIncome1,4,20261004,15,15,2,3,3,1,internal_replay,PS_benchmark_grid,6,1,1,1.0,0.16666666666666666,0.0,1.0,1.0,0
+gemini-3-flash-preview,diversity_03,ACSIncome1,4,20261004,15,15,2,3,3,1,li_order,PS_benchmark_grid,6,1,1,1.0,0.16666666666666666,0.0,1.0,1.0,0
+gemini-3-flash-preview,diversity_03,ACSIncome1,5,20261005,25,25,2,5,5,1,internal_replay,PS_benchmark_grid,6,1,0,0.0,0.0,0.08163265306122448,1.0,1.0,0
+gemini-3-flash-preview,diversity_03,ACSIncome1,5,20261005,25,25,2,5,5,1,li_order,PS_benchmark_grid,6,1,0,0.0,0.0,0.08163265306122448,1.0,1.0,0
+gemini-3-flash-preview,diversity_04,ACSIncome2,1,20261001,15,15,3,3,3,1,internal_replay,PS_benchmark_grid,1,1,1,1.0,1.0,0.0,0.0,0.0,0
+gemini-3-flash-preview,diversity_04,ACSIncome2,1,20261001,15,15,3,3,3,1,li_order,PS_benchmark_grid,1,1,1,1.0,1.0,0.0,0.0,0.0,0
+gemini-3-flash-preview,diversity_04,ACSIncome2,2,20261002,15,15,3,3,3,1,internal_replay,PS_benchmark_grid,1,1,1,1.0,1.0,0.0,0.0,0.0,0
+gemini-3-flash-preview,diversity_04,ACSIncome2,2,20261002,15,15,3,3,3,1,li_order,PS_benchmark_grid,1,1,1,1.0,1.0,0.0,0.0,0.0,0
+gemini-3-flash-preview,diversity_04,ACSIncome2,3,20261003,20,20,8,4,4,1,internal_replay,PS_benchmark_grid,1,1,1,1.0,1.0,0.0,0.0,0.0,0
+gemini-3-flash-preview,diversity_04,ACSIncome2,3,20261003,20,20,8,4,4,1,li_order,PS_benchmark_grid,1,1,1,1.0,1.0,0.0,0.0,0.0,0
+gemini-3-flash-preview,diversity_04,ACSIncome2,4,20261004,20,20,7,4,4,1,internal_replay,PS_benchmark_grid,1,1,1,1.0,1.0,0.0,0.0,0.0,0
+gemini-3-flash-preview,diversity_04,ACSIncome2,4,20261004,20,20,7,4,4,1,li_order,PS_benchmark_grid,1,1,1,1.0,1.0,0.0,0.0,0.0,0
+gemini-3-flash-preview,diversity_04,ACSIncome2,5,20261005,20,20,7,4,4,1,internal_replay,PS_benchmark_grid,1,1,1,1.0,1.0,0.0,0.0,0.0,0
+gemini-3-flash-preview,diversity_04,ACSIncome2,5,20261005,20,20,7,4,4,1,li_order,PS_benchmark_grid,1,1,1,1.0,1.0,0.0,0.0,0.0,0
+gemini-3-flash-preview,diversity_05,COMPAS1,1,20261001,20,20,1,4,4,1,internal_replay,PS_benchmark_grid,7,1,1,1.0,0.14285714285714285,0.0,1.0,1.0,0
+gemini-3-flash-preview,diversity_05,COMPAS1,1,20261001,20,20,1,4,4,1,li_order,PS_benchmark_grid,7,1,1,1.0,0.14285714285714285,0.0,1.0,1.0,0
+gemini-3-flash-preview,diversity_05,COMPAS1,2,20261002,25,25,1,5,5,1,internal_replay,PS_benchmark_grid,7,1,1,1.0,0.14285714285714285,0.0,1.0,1.0,0
+gemini-3-flash-preview,diversity_05,COMPAS1,2,20261002,25,25,1,5,5,1,li_order,PS_benchmark_grid,7,1,1,1.0,0.14285714285714285,0.0,1.0,1.0,0
+gemini-3-flash-preview,diversity_05,COMPAS1,3,20261003,20,20,1,4,4,1,internal_replay,PS_benchmark_grid,7,1,1,1.0,0.14285714285714285,0.0,1.0,1.0,0
+gemini-3-flash-preview,diversity_05,COMPAS1,3,20261003,20,20,1,4,4,1,li_order,PS_benchmark_grid,7,1,1,1.0,0.14285714285714285,0.0,1.0,1.0,0
+gemini-3-flash-preview,diversity_05,COMPAS1,4,20261004,20,20,1,4,4,1,internal_replay,PS_benchmark_grid,7,1,1,1.0,0.14285714285714285,0.0,1.0,1.0,0
+gemini-3-flash-preview,diversity_05,COMPAS1,4,20261004,20,20,1,4,4,1,li_order,PS_benchmark_grid,7,1,1,1.0,0.14285714285714285,0.0,1.0,1.0,0
+gemini-3-flash-preview,diversity_05,COMPAS1,5,20261005,25,25,0,5,5,1,internal_replay,PS_benchmark_grid,7,0,0,,0.0,,,,1
+gemini-3-flash-preview,diversity_05,COMPAS1,5,20261005,25,25,0,5,5,1,li_order,PS_benchmark_grid,7,0,0,,0.0,,,,1
+gemini-3-flash-preview,diversity_06,COMPAS2,1,20261001,20,20,1,4,4,1,internal_replay,PS_benchmark_grid,8,1,1,1.0,0.125,0.0,1.0,1.0,0
+gemini-3-flash-preview,diversity_06,COMPAS2,1,20261001,20,20,1,4,4,1,li_order,PS_benchmark_grid,8,1,1,1.0,0.125,0.0,1.0,1.0,0
+gemini-3-flash-preview,diversity_06,COMPAS2,2,20261002,10,10,1,2,2,1,internal_replay,PS_benchmark_grid,8,1,1,1.0,0.125,0.0,1.0,1.0,0
+gemini-3-flash-preview,diversity_06,COMPAS2,2,20261002,10,10,1,2,2,1,li_order,PS_benchmark_grid,8,1,1,1.0,0.125,0.0,1.0,1.0,0
+gemini-3-flash-preview,diversity_06,COMPAS2,3,20261003,10,10,1,2,2,1,internal_replay,PS_benchmark_grid,8,1,1,1.0,0.125,0.0,1.0,1.0,0
+gemini-3-flash-preview,diversity_06,COMPAS2,3,20261003,10,10,1,2,2,1,li_order,PS_benchmark_grid,8,1,1,1.0,0.125,0.0,1.0,1.0,0
+gemini-3-flash-preview,diversity_06,COMPAS2,4,20261004,20,20,1,4,4,1,internal_replay,PS_benchmark_grid,8,1,1,1.0,0.125,0.0,1.0,1.0,0
+gemini-3-flash-preview,diversity_06,COMPAS2,4,20261004,20,20,1,4,4,1,li_order,PS_benchmark_grid,8,1,1,1.0,0.125,0.0,1.0,1.0,0
+gemini-3-flash-preview,diversity_06,COMPAS2,5,20261005,10,10,1,2,2,1,internal_replay,PS_benchmark_grid,8,1,1,1.0,0.125,0.0,1.0,1.0,0
+gemini-3-flash-preview,diversity_06,COMPAS2,5,20261005,10,10,1,2,2,1,li_order,PS_benchmark_grid,8,1,1,1.0,0.125,0.0,1.0,1.0,0
+gemini-3-flash-preview,diversity_07,Students1,1,20261001,15,15,5,3,3,1,internal_replay,PS_benchmark_grid,22,1,1,1.0,0.045454545454545456,0.0,1.0,1.0,0
+gemini-3-flash-preview,diversity_07,Students1,1,20261001,15,15,5,3,3,1,li_order,PS_benchmark_grid,22,1,1,1.0,0.045454545454545456,0.0,1.0,1.0,0
+gemini-3-flash-preview,diversity_07,Students1,2,20261002,20,20,7,4,4,1,internal_replay,PS_benchmark_grid,22,1,1,1.0,0.045454545454545456,0.0,1.0,1.0,0
+gemini-3-flash-preview,diversity_07,Students1,2,20261002,20,20,7,4,4,1,li_order,PS_benchmark_grid,22,1,1,1.0,0.045454545454545456,0.0,1.0,1.0,0
+gemini-3-flash-preview,diversity_07,Students1,3,20261003,15,15,3,3,3,1,internal_replay,PS_benchmark_grid,22,1,1,1.0,0.045454545454545456,0.0,1.0,1.0,0
+gemini-3-flash-preview,diversity_07,Students1,3,20261003,15,15,3,3,3,1,li_order,PS_benchmark_grid,22,1,1,1.0,0.045454545454545456,0.0,1.0,1.0,0
+gemini-3-flash-preview,diversity_07,Students1,4,20261004,15,15,5,3,3,1,internal_replay,PS_benchmark_grid,22,2,1,0.5,0.045454545454545456,0.05555555555555555,1.0,1.0,0
+gemini-3-flash-preview,diversity_07,Students1,4,20261004,15,15,5,3,3,1,li_order,PS_benchmark_grid,22,1,1,1.0,0.045454545454545456,0.0,1.0,1.0,0
+gemini-3-flash-preview,diversity_07,Students1,5,20261005,15,15,4,3,3,1,internal_replay,PS_benchmark_grid,22,1,1,1.0,0.045454545454545456,0.0,1.0,1.0,0
+gemini-3-flash-preview,diversity_07,Students1,5,20261005,15,15,4,3,3,1,li_order,PS_benchmark_grid,22,1,1,1.0,0.045454545454545456,0.0,1.0,1.0,0
+gemini-3-flash-preview,diversity_08,Students2,1,20261001,20,20,1,4,4,1,internal_replay,PS_benchmark_grid,5,1,1,1.0,0.2,0.0,1.0,1.0,0
+gemini-3-flash-preview,diversity_08,Students2,1,20261001,20,20,1,4,4,1,li_order,PS_benchmark_grid,5,1,1,1.0,0.2,0.0,1.0,1.0,0
+gemini-3-flash-preview,diversity_08,Students2,2,20261002,10,10,2,2,2,1,internal_replay,PS_benchmark_grid,5,1,1,1.0,0.2,0.0,1.0,1.0,0
+gemini-3-flash-preview,diversity_08,Students2,2,20261002,10,10,2,2,2,1,li_order,PS_benchmark_grid,5,1,1,1.0,0.2,0.0,1.0,1.0,0
+gemini-3-flash-preview,diversity_08,Students2,3,20261003,20,20,5,4,4,1,internal_replay,PS_benchmark_grid,5,2,1,0.5,0.2,0.05,1.0,1.0,0
+gemini-3-flash-preview,diversity_08,Students2,3,20261003,20,20,5,4,4,1,li_order,PS_benchmark_grid,5,2,1,0.5,0.2,0.05,1.0,1.0,0
+gemini-3-flash-preview,diversity_08,Students2,4,20261004,25,25,7,5,5,1,internal_replay,PS_benchmark_grid,5,2,2,1.0,0.4,0.0,1.0,1.0,0
+gemini-3-flash-preview,diversity_08,Students2,4,20261004,25,25,7,5,5,1,li_order,PS_benchmark_grid,5,3,2,0.6666666666666666,0.4,0.2,1.0,1.0,0
+gemini-3-flash-preview,diversity_08,Students2,5,20261005,10,10,2,2,2,1,internal_replay,PS_benchmark_grid,5,2,2,1.0,0.4,0.0,1.0,1.0,0
+gemini-3-flash-preview,diversity_08,Students2,5,20261005,10,10,2,2,2,1,li_order,PS_benchmark_grid,5,2,2,1.0,0.4,0.0,1.0,1.0,0
+Mistral Small 3.1 24B,diversity_01,Healthcare1,1,,15,15,5,3,3,1,internal_replay,PS_benchmark_grid,4,1,0,0.0,0.0,0.045454545454545456,1.0,1.0,0
+Mistral Small 3.1 24B,diversity_01,Healthcare1,1,,15,15,5,3,3,1,li_order,PS_benchmark_grid,4,1,0,0.0,0.0,0.045454545454545456,1.0,1.0,0
+Mistral Small 3.1 24B,diversity_02,Healthcare2,1,,10,10,3,2,2,1,internal_replay,PS_benchmark_grid,4,1,1,1.0,0.25,0.0,0.2,0.2,0
+Mistral Small 3.1 24B,diversity_02,Healthcare2,1,,10,10,3,2,2,1,li_order,PS_benchmark_grid,4,2,1,0.5,0.25,0.1,0.11363636363636363,0.11363636363636363,0
+Mistral Small 3.1 24B,diversity_03,ACSIncome1,1,,25,25,0,5,5,1,internal_replay,PS_benchmark_grid,6,0,0,,0.0,,,,1
+Mistral Small 3.1 24B,diversity_03,ACSIncome1,1,,25,25,0,5,5,1,li_order,PS_benchmark_grid,6,0,0,,0.0,,,,1
+Mistral Small 3.1 24B,diversity_04,ACSIncome2,1,,10,10,1,2,2,1,internal_replay,PS_benchmark_grid,1,1,0,0.0,0.0,0.05102040816326531,0.05102040816326531,0.05102040816326531,0
+Mistral Small 3.1 24B,diversity_04,ACSIncome2,1,,10,10,1,2,2,1,li_order,PS_benchmark_grid,1,1,0,0.0,0.0,0.05102040816326531,0.05102040816326531,0.05102040816326531,0
+Mistral Small 3.1 24B,diversity_05,COMPAS1,1,,10,10,0,2,2,1,internal_replay,PS_benchmark_grid,7,0,0,,0.0,,,,1
+Mistral Small 3.1 24B,diversity_05,COMPAS1,1,,10,10,0,2,2,1,li_order,PS_benchmark_grid,7,0,0,,0.0,,,,1
+Mistral Small 3.1 24B,diversity_06,COMPAS2,1,,7,7,1,2,2,1,internal_replay,PS_benchmark_grid,8,1,1,1.0,0.125,0.0,1.0,1.0,0
+Mistral Small 3.1 24B,diversity_06,COMPAS2,1,,7,7,1,2,2,1,li_order,PS_benchmark_grid,8,1,1,1.0,0.125,0.0,1.0,1.0,0
+Mistral Small 3.1 24B,diversity_07,Students1,1,,10,10,1,2,2,1,internal_replay,PS_benchmark_grid,22,1,1,1.0,0.045454545454545456,0.0,1.0,1.0,0
+Mistral Small 3.1 24B,diversity_07,Students1,1,,10,10,1,2,2,1,li_order,PS_benchmark_grid,22,1,1,1.0,0.045454545454545456,0.0,1.0,1.0,0
+Mistral Small 3.1 24B,diversity_08,Students2,1,,10,10,1,2,2,1,internal_replay,PS_benchmark_grid,5,1,1,1.0,0.2,0.0,1.0,1.0,0
+Mistral Small 3.1 24B,diversity_08,Students2,1,,10,10,1,2,2,1,li_order,PS_benchmark_grid,5,1,1,1.0,0.2,0.0,1.0,1.0,0

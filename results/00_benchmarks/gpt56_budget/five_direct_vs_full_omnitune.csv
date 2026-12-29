@@ -1,0 +1,16 @@
+arm,benchmark,protocol,success_rate,best_of_five_optimality,included_response_cost_usd
+luna_low_baseline,top_k,5 direct candidate calls,0.55,0.6552492332319666,0.14509334999999998
+luna_low_baseline,range,5 direct candidate calls,0.575,0.5997622384745382,0.13371337
+luna_low_baseline,diversity,5 direct candidate calls,0.65,0.8625997927388631,0.16165933
+luna_low_baseline,complex,5 direct candidate calls,0.825,0.7575808910331194,0.16433152999999998
+luna_low_baseline,overall,5 direct candidate calls,0.65,0.7187980388696218,0.6047975799999996
+luna_high_baseline,top_k,5 direct candidate calls,0.725,0.6931662517442791,0.7085786199999998
+luna_high_baseline,range,5 direct candidate calls,0.725,0.6186232045677489,0.82039469
+luna_high_baseline,diversity,5 direct candidate calls,0.875,0.9809427295616759,0.7574283599999999
+luna_high_baseline,complex,5 direct candidate calls,0.8,0.7956837603742289,0.60297327
+luna_high_baseline,overall,5 direct candidate calls,0.78125,0.7721039865619832,2.889374939999999
+luna_low_omnitune,top_k,up to 5 subspace rounds x 5 candidate calls,0.95,0.926793738064858,0.8058295299999997
+luna_low_omnitune,range,up to 5 subspace rounds x 5 candidate calls,1.0,0.69724147523824,0.39409501
+luna_low_omnitune,diversity,up to 5 subspace rounds x 5 candidate calls,0.975,0.9809427295616759,0.6572020199999999
+luna_low_omnitune,complex,up to 5 subspace rounds x 5 candidate calls,0.975,0.9112211280556413,0.65208354
+luna_low_omnitune,overall,up to 5 subspace rounds x 5 candidate calls,0.975,0.8790497677301038,2.5092100999999984

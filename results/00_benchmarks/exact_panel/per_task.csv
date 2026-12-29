@@ -1,0 +1,115 @@
+model,arm,task_id,trials,feasible,exact,mean_feasible_gap,sd_feasible_gap
+GPT-5.6 Luna,OmniTune,complex_01,5,5,3,0.015714285714285726,0.023770801846133924
+GPT-5.6 Luna,OmniTune,complex_05,5,5,1,0.2166666666666667,0.18018123592033047
+GPT-5.6 Luna,OmniTune,diversity_02,5,5,1,0.04444444444444444,0.024845199749997663
+GPT-5.6 Luna,OmniTune,diversity_08,5,5,2,0.025000000000000012,0.022821773229381934
+GPT-5.6 Luna,OmniTune,range_03,5,5,5,0.0,0.0
+GPT-5.6 Luna,OmniTune,range_05,5,5,3,0.08205128205128202,0.11235334512926481
+GPT-5.6 Luna,OmniTune,top_k_05,5,5,1,0.22000000000000003,0.14879142747110427
+GPT-5.6 Luna,OmniTune,top_k_06,5,4,0,0.04807692307692307,0.019230769230769218
+GPT-5.6 Luna,direct base 25,complex_01,5,5,0,0.5585714285714287,0.3784753921313507
+GPT-5.6 Luna,direct base 25,complex_05,5,5,0,0.375,0.0
+GPT-5.6 Luna,direct base 25,diversity_02,5,5,4,0.0077777777777777776,0.017391639824998365
+GPT-5.6 Luna,direct base 25,diversity_08,5,5,4,0.009999999999999998,0.022360679774997894
+GPT-5.6 Luna,direct base 25,range_03,5,5,5,0.0,0.0
+GPT-5.6 Luna,direct base 25,range_05,5,2,2,0.0,0.0
+GPT-5.6 Luna,direct base 25,top_k_05,5,5,4,0.04,0.0894427190999916
+GPT-5.6 Luna,direct base 25,top_k_06,5,5,0,0.049999999999999996,0.017200522903844523
+GPT-5.6 Luna,direct base 5,complex_01,5,5,0,0.9650000000000001,0.6034044570398119
+GPT-5.6 Luna,direct base 5,complex_05,5,5,0,0.8583333333333334,0.2074983266331456
+GPT-5.6 Luna,direct base 5,diversity_02,5,5,0,0.018222222222222223,0.020869967789998035
+GPT-5.6 Luna,direct base 5,diversity_08,5,3,2,0.016666666666666663,0.02886751345948128
+GPT-5.6 Luna,direct base 5,range_03,5,4,4,0.0,0.0
+GPT-5.6 Luna,direct base 5,range_05,5,2,2,0.0,0.0
+GPT-5.6 Luna,direct base 5,top_k_05,5,5,2,0.27999999999999997,0.33466401061363027
+GPT-5.6 Luna,direct base 5,top_k_06,5,0,0,,
+GPT-5.6 Luna,direct thinking 25,complex_01,5,5,0,0.19428571428571434,0.07628992765250524
+GPT-5.6 Luna,direct thinking 25,complex_05,5,5,2,0.18333333333333335,0.17824374696839532
+GPT-5.6 Luna,direct thinking 25,diversity_02,5,5,5,0.0,0.0
+GPT-5.6 Luna,direct thinking 25,diversity_08,5,5,5,0.0,0.0
+GPT-5.6 Luna,direct thinking 25,range_03,5,5,5,0.0,0.0
+GPT-5.6 Luna,direct thinking 25,range_05,5,2,2,0.0,0.0
+GPT-5.6 Luna,direct thinking 25,top_k_05,5,5,4,0.04,0.08944271909999159
+GPT-5.6 Luna,direct thinking 25,top_k_06,5,2,0,0.038461538461538464,0.0
+GPT-5.6 Luna,direct thinking 5,complex_01,5,5,0,0.3064285714285715,0.2311572483600455
+GPT-5.6 Luna,direct thinking 5,complex_05,5,5,0,1.05,0.5577733510227169
+GPT-5.6 Luna,direct thinking 5,diversity_02,5,5,4,0.001777777777777778,0.003975231959999627
+GPT-5.6 Luna,direct thinking 5,diversity_08,5,5,5,0.0,0.0
+GPT-5.6 Luna,direct thinking 5,range_03,5,5,2,0.15440273037542665,0.16219714156079296
+GPT-5.6 Luna,direct thinking 5,range_05,5,3,3,0.0,0.0
+GPT-5.6 Luna,direct thinking 5,top_k_05,5,5,1,0.8466666666666667,0.5042045440317077
+GPT-5.6 Luna,direct thinking 5,top_k_06,5,1,0,0.038461538461538464,
+Gemini 2.5 Flash-Lite,OmniTune,complex_01,5,0,0,,
+Gemini 2.5 Flash-Lite,OmniTune,complex_05,5,5,0,2.3750000000000004,0.0
+Gemini 2.5 Flash-Lite,OmniTune,diversity_02,5,0,0,,
+Gemini 2.5 Flash-Lite,OmniTune,diversity_08,5,0,0,,
+Gemini 2.5 Flash-Lite,OmniTune,range_03,5,5,0,0.12627986348122877,0.0
+Gemini 2.5 Flash-Lite,OmniTune,range_05,5,0,0,,
+Gemini 2.5 Flash-Lite,OmniTune,top_k_05,5,5,0,0.7833333333333334,0.0
+Gemini 2.5 Flash-Lite,OmniTune,top_k_06,5,5,0,0.038461538461538464,0.0
+Gemini 2.5 Flash-Lite,direct base 25,complex_01,5,0,0,,
+Gemini 2.5 Flash-Lite,direct base 25,complex_05,5,5,0,2.541666666666667,0.0
+Gemini 2.5 Flash-Lite,direct base 25,diversity_02,5,0,0,,
+Gemini 2.5 Flash-Lite,direct base 25,diversity_08,5,0,0,,
+Gemini 2.5 Flash-Lite,direct base 25,range_03,5,0,0,,
+Gemini 2.5 Flash-Lite,direct base 25,range_05,5,0,0,,
+Gemini 2.5 Flash-Lite,direct base 25,top_k_05,5,0,0,,
+Gemini 2.5 Flash-Lite,direct base 25,top_k_06,5,0,0,,
+Gemini 2.5 Flash-Lite,direct thinking 25,complex_01,5,5,5,0.0,0.0
+Gemini 2.5 Flash-Lite,direct thinking 25,complex_05,5,5,0,0.375,0.0
+Gemini 2.5 Flash-Lite,direct thinking 25,diversity_02,5,5,0,0.00888888888888889,0.0
+Gemini 2.5 Flash-Lite,direct thinking 25,diversity_08,5,0,0,,
+Gemini 2.5 Flash-Lite,direct thinking 25,range_03,5,0,0,,
+Gemini 2.5 Flash-Lite,direct thinking 25,range_05,5,0,0,,
+Gemini 2.5 Flash-Lite,direct thinking 25,top_k_05,5,5,0,0.16666666666666669,0.0
+Gemini 2.5 Flash-Lite,direct thinking 25,top_k_06,5,0,0,,
+Gemini 3 Flash,OmniTune,complex_01,5,5,0,0.04571428571428573,0.021189138534559032
+Gemini 3 Flash,OmniTune,complex_05,5,5,4,0.008333333333333337,0.018633899812498255
+Gemini 3 Flash,OmniTune,diversity_02,5,5,5,0.0,0.0
+Gemini 3 Flash,OmniTune,diversity_08,5,5,5,0.0,0.0
+Gemini 3 Flash,OmniTune,range_03,5,5,5,0.0,0.0
+Gemini 3 Flash,OmniTune,range_05,5,4,1,0.1538461538461538,0.10256410256410253
+Gemini 3 Flash,OmniTune,top_k_05,5,5,3,0.1,0.13693063937629152
+Gemini 3 Flash,OmniTune,top_k_06,5,0,0,,
+Gemini 3 Flash,OmniTune original Range,range_03,5,5,5,0.0,0.0
+Gemini 3 Flash,OmniTune original Range,range_05,5,3,0,0.282051282051282,0.13323467750529827
+Gemini 3 Flash,direct base 5,complex_01,5,5,0,0.44642857142857145,0.0
+Gemini 3 Flash,direct base 5,complex_05,5,5,0,0.5416666666666666,0.0
+Gemini 3 Flash,direct base 5,diversity_02,5,5,0,0.00888888888888889,0.0
+Gemini 3 Flash,direct base 5,diversity_08,5,0,0,,
+Gemini 3 Flash,direct base 5,range_03,5,5,5,0.0,0.0
+Gemini 3 Flash,direct base 5,range_05,5,5,2,0.12307692307692304,0.11235334512926481
+Gemini 3 Flash,direct base 5,top_k_05,5,5,0,0.12999999999999998,0.0639009650422694
+Gemini 3 Flash,direct base 5,top_k_06,5,0,0,,
+Gemini 3 Flash,direct thinking 5,complex_01,5,5,0,0.44642857142857145,0.0
+Gemini 3 Flash,direct thinking 5,complex_05,5,5,0,0.5416666666666666,0.0
+Gemini 3 Flash,direct thinking 5,diversity_02,5,4,0,0.00888888888888889,0.0
+Gemini 3 Flash,direct thinking 5,diversity_08,5,0,0,,
+Gemini 3 Flash,direct thinking 5,range_03,5,5,5,0.0,0.0
+Gemini 3 Flash,direct thinking 5,range_05,5,5,0,0.20512820512820507,0.0
+Gemini 3 Flash,direct thinking 5,top_k_05,5,5,0,0.25,0.0
+Gemini 3 Flash,direct thinking 5,top_k_06,5,0,0,,
+Mistral family,OmniTune,complex_01,1,1,0,0.0535714285714286,
+Mistral family,OmniTune,complex_05,1,0,0,,
+Mistral family,OmniTune,diversity_02,1,1,0,0.03888888888888889,
+Mistral family,OmniTune,diversity_08,1,1,1,0.0,
+Mistral family,OmniTune,range_03,1,0,0,,
+Mistral family,OmniTune,range_05,1,0,0,,
+Mistral family,OmniTune,top_k_05,1,1,0,0.2833333333333333,
+Mistral family,OmniTune,top_k_06,1,1,0,0.038461538461538464,
+Mistral family,direct base historical,complex_01,1,1,0,0.0535714285714286,
+Mistral family,direct base historical,complex_05,1,1,0,0.7083333333333334,
+Mistral family,direct base historical,diversity_02,1,1,0,0.03888888888888889,
+Mistral family,direct base historical,diversity_08,1,0,0,,
+Mistral family,direct base historical,range_03,1,0,0,,
+Mistral family,direct base historical,range_05,1,0,0,,
+Mistral family,direct base historical,top_k_05,1,0,0,,
+Mistral family,direct base historical,top_k_06,1,0,0,,
+Mistral family,direct thinking historical,complex_01,1,0,0,,
+Mistral family,direct thinking historical,complex_05,1,0,0,,
+Mistral family,direct thinking historical,diversity_02,1,1,0,0.08333333333333331,
+Mistral family,direct thinking historical,diversity_08,1,0,0,,
+Mistral family,direct thinking historical,range_03,1,0,0,,
+Mistral family,direct thinking historical,range_05,1,0,0,,
+Mistral family,direct thinking historical,top_k_05,1,1,0,0.08333333333333331,
+Mistral family,direct thinking historical,top_k_06,1,0,0,,

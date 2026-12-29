@@ -1,0 +1,598 @@
+model,arm,run,feasible,distance,gap,exact,status,sql,source
+GPT-5.6 Luna,direct thinking 5,1,True,0.4,0.0,True,feasible,"SELECT s.NAME AS supplier, l.SHIPMODE AS shipmode, COUNT(*) AS num_lines, AVG(l.DISCOUNT) AS avg_discount FROM supplier s JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY WHERE l.QUANTITY >= 5 AND l.SHIPMODE IN ('AIR','RAIL') GROUP BY s.NAME, l.SHIPMODE HAVING COUNT(*) >= 15 AND AVG(l.DISCOUNT) <= 0.08;",output/gpt56_budget_analysis/five_call_baseline_trials.json
+GPT-5.6 Luna,direct thinking 25,1,True,0.4,0.0,True,feasible,"SELECT s.NAME AS supplier, l.SHIPMODE AS shipmode, COUNT(*) AS num_lines, AVG(l.DISCOUNT) AS avg_discount FROM supplier s JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY WHERE l.QUANTITY >= 5 AND l.SHIPMODE IN ('AIR','RAIL') GROUP BY s.NAME, l.SHIPMODE HAVING COUNT(*) >= 15 AND AVG(l.DISCOUNT) <= 0.08;",output/gpt56_budget_analysis/five_call_baseline_trials.json
+GPT-5.6 Luna,direct thinking 5,2,True,0.4,0.0,True,feasible,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                  AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15
+   AND AVG(l.DISCOUNT) <= 0.08;",output/gpt56_budget_analysis/five_call_baseline_trials.json
+GPT-5.6 Luna,direct thinking 25,2,True,0.4,0.0,True,feasible,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                  AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15
+   AND AVG(l.DISCOUNT) <= 0.08;",output/gpt56_budget_analysis/five_call_baseline_trials.json
+GPT-5.6 Luna,direct thinking 5,3,True,0.4,0.0,True,feasible,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                  AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15
+   AND AVG(l.DISCOUNT) <= 0.08;",output/gpt56_budget_analysis/five_call_baseline_trials.json
+GPT-5.6 Luna,direct thinking 25,3,True,0.4,0.0,True,feasible,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                  AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15
+   AND AVG(l.DISCOUNT) <= 0.08;",output/gpt56_budget_analysis/five_call_baseline_trials.json
+GPT-5.6 Luna,direct thinking 5,4,True,0.4,0.0,True,feasible,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                  AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15
+   AND AVG(l.DISCOUNT) <= 0.08;",output/gpt56_budget_analysis/five_call_baseline_trials.json
+GPT-5.6 Luna,direct thinking 25,4,True,0.4,0.0,True,feasible,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                  AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15
+   AND AVG(l.DISCOUNT) <= 0.08;",output/gpt56_budget_analysis/five_call_baseline_trials.json
+GPT-5.6 Luna,direct thinking 5,5,True,0.4,0.0,True,feasible,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                  AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15
+   AND AVG(l.DISCOUNT) <= 0.08;",output/gpt56_budget_analysis/five_call_baseline_trials.json
+GPT-5.6 Luna,direct thinking 25,5,True,0.4,0.0,True,feasible,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                  AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15
+   AND AVG(l.DISCOUNT) <= 0.08;",output/gpt56_budget_analysis/five_call_baseline_trials.json
+GPT-5.6 Luna,direct base 5,1,True,0.6,0.19999999999999996,False,feasible,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                  AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5.0
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 10.0
+   AND AVG(l.DISCOUNT) <= 0.08;",output/gpt56_budget_analysis/five_call_baseline_trials.json
+GPT-5.6 Luna,direct base 25,1,True,0.4,0.0,True,feasible,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                  AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5.0
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15.0
+   AND AVG(l.DISCOUNT) <= 0.08;",output/gpt56_budget_analysis/five_call_baseline_trials.json
+GPT-5.6 Luna,direct base 5,2,True,0.8,0.4,False,feasible,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                  AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 5
+   AND AVG(l.DISCOUNT) <= 0.08;",output/gpt56_budget_analysis/five_call_baseline_trials.json
+GPT-5.6 Luna,direct base 25,2,True,0.8,0.4,False,feasible,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                  AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 5
+   AND AVG(l.DISCOUNT) <= 0.08;",output/gpt56_budget_analysis/five_call_baseline_trials.json
+GPT-5.6 Luna,direct base 5,3,True,0.4,0.0,True,feasible,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15
+   AND AVG(l.DISCOUNT) <= 0.08;",output/gpt56_budget_analysis/five_call_baseline_trials.json
+GPT-5.6 Luna,direct base 25,3,True,0.4,0.0,True,feasible,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15
+   AND AVG(l.DISCOUNT) <= 0.08;",output/gpt56_budget_analysis/five_call_baseline_trials.json
+GPT-5.6 Luna,direct base 5,4,True,0.8,0.4,False,feasible,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                  AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 5
+   AND AVG(l.DISCOUNT) <= 0.08;",output/gpt56_budget_analysis/five_call_baseline_trials.json
+GPT-5.6 Luna,direct base 25,4,True,0.8,0.4,False,feasible,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                  AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 5
+   AND AVG(l.DISCOUNT) <= 0.08;",output/gpt56_budget_analysis/five_call_baseline_trials.json
+GPT-5.6 Luna,direct base 5,5,True,1.25,0.85,False,feasible,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                  AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5.0
+  AND l.SHIPMODE IN ('AIR', 'RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 0.0
+   AND AVG(l.DISCOUNT) <= 0.1;",output/gpt56_budget_analysis/five_call_baseline_trials.json
+GPT-5.6 Luna,direct base 25,5,True,1.25,0.85,False,feasible,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                  AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5.0
+  AND l.SHIPMODE IN ('AIR', 'RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 0.0
+   AND AVG(l.DISCOUNT) <= 0.1;",output/gpt56_budget_analysis/five_call_baseline_trials.json
+GPT-5.6 Luna,OmniTune,1,True,0.4,0.0,True,feasible,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15
+   AND AVG(l.DISCOUNT) <= 0.08;",experiments/exports/gpt56_luna_edbt_20261001_full/luna_low_omnitune_shard_04/results.json
+GPT-5.6 Luna,OmniTune,2,True,0.4,0.0,True,feasible,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                  AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15
+   AND AVG(l.DISCOUNT) <= 0.08;",experiments/exports/gpt56_luna_edbt_20261001_full/luna_low_omnitune_shard_04/results.json
+GPT-5.6 Luna,OmniTune,3,True,0.4,0.0,True,feasible,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                  AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15
+   AND AVG(l.DISCOUNT) <= 0.08;",experiments/exports/gpt56_luna_edbt_20261001_full/luna_low_omnitune_shard_04/results.json
+GPT-5.6 Luna,OmniTune,4,True,0.4,0.0,True,feasible,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                  AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15
+   AND AVG(l.DISCOUNT) <= 0.08;",experiments/exports/gpt56_luna_edbt_20261001_full/luna_low_omnitune_shard_04/results.json
+GPT-5.6 Luna,OmniTune,5,True,0.4,0.0,True,feasible,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                  AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15
+   AND AVG(l.DISCOUNT) <= 0.08;",experiments/exports/gpt56_luna_edbt_20261001_full/luna_low_omnitune_shard_04/results.json
+Gemini 3 Flash,direct base 5,1,True,1.1142857142857143,0.7142857142857143,False,feasible,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR', 'RAIL', 'FOB', 'SHIP', 'MAIL', 'REG AIR', 'TRUCK')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15
+   AND AVG(l.DISCOUNT) <= 0.08;",experiments/exports/gemini3_flash_complex_20261003_finite/flash_minimal_baseline/results.json
+Gemini 3 Flash,direct base 5,2,True,1.1142857142857143,0.7142857142857143,False,feasible,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR', 'RAIL', 'FOB', 'SHIP', 'MAIL', 'REG AIR', 'TRUCK')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15
+   AND AVG(l.DISCOUNT) <= 0.08;",experiments/exports/gemini3_flash_complex_20261003_finite/flash_minimal_baseline/results.json
+Gemini 3 Flash,direct base 5,3,True,1.1142857142857143,0.7142857142857143,False,feasible,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR', 'RAIL', 'FOB', 'SHIP', 'MAIL', 'REG AIR', 'TRUCK')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15
+   AND AVG(l.DISCOUNT) <= 0.08;",experiments/exports/gemini3_flash_complex_20261003_finite/flash_minimal_baseline/results.json
+Gemini 3 Flash,direct base 5,4,True,1.1142857142857143,0.7142857142857143,False,feasible,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR', 'RAIL', 'FOB', 'SHIP', 'MAIL', 'REG AIR', 'TRUCK')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15
+   AND AVG(l.DISCOUNT) <= 0.08;",experiments/exports/gemini3_flash_complex_20261003_finite/flash_minimal_baseline/results.json
+Gemini 3 Flash,direct base 5,5,True,1.1142857142857143,0.7142857142857143,False,feasible,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR', 'RAIL', 'TRUCK', 'MAIL', 'REG AIR', 'FOB', 'SHIP')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15
+   AND AVG(l.DISCOUNT) <= 0.08;",experiments/exports/gemini3_flash_complex_20261003_finite/flash_minimal_baseline/results.json
+Gemini 3 Flash,direct thinking 5,1,True,1.2392857142857143,0.8392857142857143,False,feasible,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('TRUCK', 'MAIL', 'REG AIR', 'AIR', 'FOB', 'RAIL', 'SHIP')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15
+   AND AVG(l.DISCOUNT) <= 0.09;",experiments/exports/gemini3_flash_complex_20261003_finite/flash_low_baseline/results.json
+Gemini 3 Flash,direct thinking 5,2,True,1.1142857142857143,0.7142857142857143,False,feasible,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('TRUCK', 'MAIL', 'REG AIR', 'AIR', 'FOB', 'RAIL', 'SHIP')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15
+   AND AVG(l.DISCOUNT) <= 0.08;",experiments/exports/gemini3_flash_complex_20261003_finite/flash_low_baseline/results.json
+Gemini 3 Flash,direct thinking 5,3,True,1.1333333333333333,0.7333333333333333,False,feasible,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR', 'RAIL', 'SHIP')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 5
+   AND AVG(l.DISCOUNT) <= 0.08;",experiments/exports/gemini3_flash_complex_20261003_finite/flash_low_baseline/results.json
+Gemini 3 Flash,direct thinking 5,4,True,1.1333333333333333,0.7333333333333333,False,feasible,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR', 'RAIL', 'SHIP')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 5
+   AND AVG(l.DISCOUNT) <= 0.08;",experiments/exports/gemini3_flash_complex_20261003_finite/flash_low_baseline/results.json
+Gemini 3 Flash,direct thinking 5,5,True,1.1142857142857143,0.7142857142857143,False,feasible,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('TRUCK', 'MAIL', 'REG AIR', 'AIR', 'FOB', 'RAIL', 'SHIP')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15
+   AND AVG(l.DISCOUNT) <= 0.08;",experiments/exports/gemini3_flash_complex_20261003_finite/flash_low_baseline/results.json
+Gemini 3 Flash,OmniTune,1,True,0.6000000000000001,0.20000000000000007,False,feasible,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 4
+  AND l.SHIPMODE IN ('AIR', 'RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15
+   AND AVG(l.DISCOUNT) <= 0.08;",experiments/exports/gemini3_flash_complex_20261003_finite/flash_minimal_omnitune/results.json
+Gemini 3 Flash,OmniTune,2,True,1.2249999999999999,0.8249999999999998,False,feasible,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 4
+  AND l.SHIPMODE IN ('AIR', 'RAIL', 'FOB', 'SHIP')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15
+   AND AVG(l.DISCOUNT) <= 0.09;",experiments/exports/gemini3_flash_complex_20261003_finite/flash_minimal_omnitune/results.json
+Gemini 3 Flash,OmniTune,3,True,0.4,0.0,True,feasible,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR', 'RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15
+   AND AVG(l.DISCOUNT) <= 0.08;",experiments/exports/gemini3_flash_complex_20261003_finite/flash_minimal_omnitune/results.json
+Gemini 3 Flash,OmniTune,4,True,0.7333333333333334,0.33333333333333337,False,feasible,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR', 'RAIL', 'TRUCK')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15
+   AND AVG(l.DISCOUNT) <= 0.08;",experiments/exports/gemini3_flash_complex_20261003_finite/flash_minimal_omnitune/results.json
+Gemini 3 Flash,OmniTune,5,True,0.4,0.0,True,feasible,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR', 'RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15
+   AND AVG(l.DISCOUNT) <= 0.08;",experiments/exports/gemini3_flash_complex_20261003_finite/flash_minimal_omnitune/results.json
+Gemini 2.5 Flash-Lite,direct thinking 25,1,True,0.4,0.0,True,feasible,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15
+   AND AVG(l.DISCOUNT) <= 0.08;",experiments/exports/gemini25_edbt_20261002_json_full/flash_lite_budget4096_baseline_complex_07/results.json
+Gemini 2.5 Flash-Lite,direct thinking 25,2,True,0.4,0.0,True,feasible,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15
+   AND AVG(l.DISCOUNT) <= 0.08;",experiments/exports/gemini25_edbt_20261002_json_full/flash_lite_budget4096_baseline_complex_07/results.json
+Gemini 2.5 Flash-Lite,direct thinking 25,3,True,0.4,0.0,True,feasible,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15
+   AND AVG(l.DISCOUNT) <= 0.08;",experiments/exports/gemini25_edbt_20261002_json_full/flash_lite_budget4096_baseline_complex_07/results.json
+Gemini 2.5 Flash-Lite,direct thinking 25,4,True,0.4,0.0,True,feasible,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15
+   AND AVG(l.DISCOUNT) <= 0.08;",experiments/exports/gemini25_edbt_20261002_json_full/flash_lite_budget4096_baseline_complex_07/results.json
+Gemini 2.5 Flash-Lite,direct thinking 25,5,True,0.4,0.0,True,feasible,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 15
+   AND AVG(l.DISCOUNT) <= 0.08;",experiments/exports/gemini25_edbt_20261002_json_full/flash_lite_budget4096_baseline_complex_07/results.json
+Gemini 2.5 Flash-Lite,direct base 25,1,False,,,False,constraint or empty/nonfinite result,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 30
+   AND AVG(l.DISCOUNT) <= 0.08;",experiments/exports/gemini25_edbt_20261002_json_full/flash_lite_no_thinking_baseline_complex/results.json
+Gemini 2.5 Flash-Lite,direct base 25,2,False,,,False,constraint or empty/nonfinite result,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 30
+   AND AVG(l.DISCOUNT) <= 0.08;",experiments/exports/gemini25_edbt_20261002_json_full/flash_lite_no_thinking_baseline_complex/results.json
+Gemini 2.5 Flash-Lite,direct base 25,3,False,,,False,constraint or empty/nonfinite result,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 30
+   AND AVG(l.DISCOUNT) <= 0.08;",experiments/exports/gemini25_edbt_20261002_json_full/flash_lite_no_thinking_baseline_complex/results.json
+Gemini 2.5 Flash-Lite,direct base 25,4,False,,,False,constraint or empty/nonfinite result,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 30
+   AND AVG(l.DISCOUNT) <= 0.08;",experiments/exports/gemini25_edbt_20261002_json_full/flash_lite_no_thinking_baseline_complex/results.json
+Gemini 2.5 Flash-Lite,direct base 25,5,False,,,False,constraint or empty/nonfinite result,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 5
+  AND l.SHIPMODE IN ('AIR','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 30
+   AND AVG(l.DISCOUNT) <= 0.08;",experiments/exports/gemini25_edbt_20261002_json_full/flash_lite_no_thinking_baseline_complex/results.json
+Gemini 2.5 Flash-Lite,OmniTune,1,False,,,False,missing SQL or incomplete output,,experiments/exports/gemini25_edbt_20261002_json_full/flash_lite_no_thinking_omnitune_complex/results.json
+Gemini 2.5 Flash-Lite,OmniTune,2,False,,,False,missing SQL or incomplete output,,experiments/exports/gemini25_edbt_20261002_json_full/flash_lite_no_thinking_omnitune_complex/results.json
+Gemini 2.5 Flash-Lite,OmniTune,3,False,,,False,missing SQL or incomplete output,,experiments/exports/gemini25_edbt_20261002_json_full/flash_lite_no_thinking_omnitune_complex/results.json
+Gemini 2.5 Flash-Lite,OmniTune,4,False,,,False,missing SQL or incomplete output,,experiments/exports/gemini25_edbt_20261002_json_full/flash_lite_no_thinking_omnitune_complex/results.json
+Gemini 2.5 Flash-Lite,OmniTune,5,False,,,False,missing SQL or incomplete output,,experiments/exports/gemini25_edbt_20261002_json_full/flash_lite_no_thinking_omnitune_complex/results.json
+Mistral family,OmniTune,1,True,2.0,1.6,False,feasible,"SELECT s.NAME AS supplier, l.SHIPMODE AS shipmode, COUNT(*) AS num_lines, AVG(l.DISCOUNT) AS avg_discount FROM supplier s JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY WHERE l.QUANTITY >= 4 AND l.SHIPMODE IN ('AIR', 'FOB', 'RAIL', 'SHIP') GROUP BY s.NAME, l.SHIPMODE HAVING COUNT(*) >= 5 AND AVG(l.DISCOUNT) <= 0.04;",experiments/logs/log_dir_oct_14_mistral_24b_complex_part2/TPCH3/refinements.log
+Mistral family,direct base historical,1,True,0.8500000000000001,0.45000000000000007,False,feasible,"SELECT s.NAME AS supplier, l.SHIPMODE AS shipmode, COUNT(*) AS num_lines, AVG(l.DISCOUNT) AS avg_discount FROM supplier s JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY WHERE l.QUANTITY >= 5 AND l.SHIPMODE IN ('AIR','RAIL') GROUP BY s.NAME, l.SHIPMODE HAVING COUNT(*) >= 10 AND AVG(l.DISCOUNT) <= 0.1;",experiments/logs/log_dir_one_shot_baseline_mistral_complex/TPCH3/refinements.log
+Mistral family,direct thinking historical,1,False,,,False,constraint or empty/nonfinite result,"SELECT
+  s.NAME                    AS supplier,
+  l.SHIPMODE                AS shipmode,
+  COUNT(*)                    AS num_lines,
+  AVG(l.DISCOUNT)           AS avg_discount
+FROM supplier s
+JOIN lineitem l ON l.SUPPKEY = s.SUPPKEY
+WHERE l.QUANTITY >= 4
+  AND l.SHIPMODE IN ('AIR','FOB','RAIL')
+GROUP BY s.NAME, l.SHIPMODE
+HAVING COUNT(*) >= 25
+   AND AVG(l.DISCOUNT) <= 0.08;",experiments/logs/log_dir_one_shot_baseline_mistral_thinking_complex/TPCH3/refinements.log

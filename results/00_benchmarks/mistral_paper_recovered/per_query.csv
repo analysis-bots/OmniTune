@@ -1,0 +1,35 @@
+workload,task_id,task,original_query,refined_query,distance,historical_success,token_use,reference_distance,max_distance,optimality,source_file,source_commit,repeat,campaign_date
+range,range_01,Texas Tribune1,"SELECT * FROM df
+WHERE ""ANNUAL"" > 50000 AND ""ANNUAL"" < 125000;","SELECT * FROM df WHERE ""ANNUAL"" > 39570.86 AND ""ANNUAL"" < 125000;",0.240275858,1,84259,0.01,1,0.767398123,oct_12_mistral_range_v2.csv,979221a0db36117906f1f4edadd5cc87ed78aa5d,,2025-10-12
+range,range_02,Texas Tribune2,"SELECT * FROM df
+WHERE ""ANNUAL"" > 85000 AND ""ANNUAL"" < 140000;","SELECT * FROM df WHERE ""ANNUAL"" > 88577.9 AND ""ANNUAL"" < 140000;",0.148127541,1,85172,0.02,1,0.869257611,oct_12_mistral_range_v2.csv,979221a0db36117906f1f4edadd5cc87ed78aa5d,,2025-10-12
+range,range_03,COMPASS1,"SELECT * FROM df
+WHERE ""RawScore"" >= 28 AND ""RawScore"" <= 45;","SELECT * FROM df WHERE ""RawScore"" >= 28.9 AND ""RawScore"" <= 45.9;",0.202047782,1,53005,0.50307167,1,1.605769222,oct_12_mistral_range_v2.csv,979221a0db36117906f1f4edadd5cc87ed78aa5d,,2025-10-12
+range,range_04,COMPASS2,"SELECT * FROM df
+WHERE ""RawScore"" >= 30 AND ""RawScore"" <= 40;","SELECT * FROM df WHERE ""RawScore"" >= 30.9 AND ""RawScore"" <= 40.9;",0.209513024,1,52547,0.34654587,1,1.209705379,oct_12_mistral_range_v2.csv,979221a0db36117906f1f4edadd5cc87ed78aa5d,,2025-10-12
+range,range_05,Housing Prices1,"SELECT * FROM df
+WHERE ""price"" >= 5000000 AND ""price"" <= 6000000","SELECT * FROM df WHERE ""price"" >= 5249999.9 AND ""price"" <= 5949999.9",0.333333333,1,86626,0.11,1,0.749063671,oct_12_mistral_range_v2.csv,979221a0db36117906f1f4edadd5cc87ed78aa5d,,2025-10-12
+range,range_06,Housing Prices2,"SELECT * FROM df
+WHERE ""area"" >= 6000 AND ""area"" <= 10000","SELECT * FROM df WHERE ""area"" >= 6000 AND ""area"" <= 6359.9",0.760736196,1,111837,0.04,1,0.249233129,oct_12_mistral_range_v2.csv,979221a0db36117906f1f4edadd5cc87ed78aa5d,,2025-10-12
+range,range_07,Fraud Detection1,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 450 AND ""Transaction_Amount"" <= 1000","SELECT * FROM df WHERE ""Transaction_Amount"" >= 492.8 AND ""Transaction_Amount"" <= 1000",0.371595331,1,81959,0.12451362,1,0.717777779,oct_12_mistral_range_v2.csv,979221a0db36117906f1f4edadd5cc87ed78aa5d,,2025-10-12
+range,range_08,Fraud Detection2,"SELECT * FROM df
+WHERE ""Transaction_Amount"" >= 400 AND ""Transaction_Amount"" <= 800","SELECT * FROM df WHERE ""Transaction_Amount"" >= 427.58 AND ""Transaction_Amount"" <= 800",0.256410256,1,136688,0.1,1,0.826210827,oct_12_mistral_range_v2.csv,979221a0db36117906f1f4edadd5cc87ed78aa5d,,2025-10-12
+diversity,diversity_01,Healthcare1,"SELECT * FROM df
+WHERE ""income"" >= 200.0 AND ""num_children"" >= 3 AND ""county"" IN ('county2','county3');","SELECT * FROM df WHERE ""income"" >= 170.0 AND ""num_children"" >= 3 AND ""county"" IN ('county2','county3');",0.05,1,68344,0.05,1,1,oct_13_mistral_24b_new_prompts_diversity.csv,979221a0db36117906f1f4edadd5cc87ed78aa5d,,2025-10-13
+diversity,diversity_02,Healthcare2,"SELECT * FROM df
+WHERE ""income"" <= 250.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;","SELECT * FROM df WHERE ""income"" <= 165.0 AND ""complications"" >= 4 AND ""num_children"" >= 3;",0.113333333,1,43249,0.08,1,0.963768116,oct_13_mistral_24b_new_prompts_diversity.csv,979221a0db36117906f1f4edadd5cc87ed78aa5d,,2025-10-13
+diversity,diversity_03,ACSIncome1,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 40.0 AND ""education_num"" >= 10.0 
+AND ""workclass"" IN ('Local_gov');","SELECT * FROM df WHERE ""hours_per_week"" >= 40.0 AND ""education_num"" >= 12.0 AND ""workclass"" IN ('Local_gov');",0.066666667,1,104548,0.03333333,1,0.965517238,oct_13_mistral_24b_new_prompts_diversity.csv,979221a0db36117906f1f4edadd5cc87ed78aa5d,,2025-10-13
+diversity,diversity_04,ACSIncome2,"SELECT * FROM df
+WHERE ""hours_per_week"" >= 25.0 AND ""education_num"" >= 12.0 
+AND ""workclass"" IN ('Local_gov','State_gov','Federal_gov');","SELECT * FROM df WHERE ""hours_per_week"" >= 24.0 AND ""education_num"" >= 10.0 AND ""workclass"" IN ('Local_gov','State_gov','Federal_gov');",0.068888889,1,117043,0.06,1,0.990543735,oct_13_mistral_24b_new_prompts_diversity.csv,979221a0db36117906f1f4edadd5cc87ed78aa5d,,2025-10-13
+diversity,diversity_05,COMPAS1,"SELECT * FROM df
+WHERE ""age"" >= 40.0 AND ""decile_score"" >= 5.0 AND ""c_charge_degree"" IN ('O','M');","SELECT * FROM df WHERE ""age"" >= 38.0 AND ""decile_score"" >= 3.0 AND ""c_charge_degree"" IN ('O','M');",0.15,1,77719,0.06666667,1,0.910714289,oct_13_mistral_24b_new_prompts_diversity.csv,979221a0db36117906f1f4edadd5cc87ed78aa5d,,2025-10-13
+diversity,diversity_06,COMPAS2,"SELECT * FROM df
+WHERE ""age"" >= 38.0 AND ""decile_score"" >= 4.0 AND ""c_charge_degree"" IN ('M');","SELECT * FROM df WHERE ""age"" >= 34.0 AND ""decile_score"" >= 3.0 AND ""c_charge_degree"" IN ('M');",0.118421053,1,106436,0.05,1,0.927977839,oct_13_mistral_24b_new_prompts_diversity.csv,979221a0db36117906f1f4edadd5cc87ed78aa5d,,2025-10-13
+diversity,diversity_07,Students1,"SELECT * FROM df
+WHERE ""math_score"" >= 50.0 AND ""writing_score"" >= 60.0 
+AND ""parental_level_of_education"" IN ('masters_degree');","SELECT * FROM df WHERE ""math_score"" >= 45 AND ""writing_score"" >= 55 AND ""parental_level_of_education"" IN ('masters_degree', 'bachelors_degree', 'some_college');",0.283333333,1,37879,0.17,1,0.863453816,oct_13_mistral_24b_new_prompts_diversity.csv,979221a0db36117906f1f4edadd5cc87ed78aa5d,,2025-10-14
+diversity,diversity_08,Students2,"SELECT * FROM df WHERE ""math_score"" >= 60.0 AND ""parental_level_of_education"" IN ('high_school', 'associates_degree');","SELECT * FROM df WHERE ""math_score"" >= 50.0 AND ""parental_level_of_education"" IN ('high_school', 'associates_degree', 'some_college');",0.25,1,45681,0.25,1,1,oct_13_mistral_24b_new_prompts_diversity.csv,979221a0db36117906f1f4edadd5cc87ed78aa5d,,2025-10-13

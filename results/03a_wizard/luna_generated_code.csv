@@ -1,0 +1,1521 @@
+dataset,case,rep,policy,model,request,python,usage,events,initial_error,preview_error,seed,initial_formula,retry_formula,retry_usage
+Olist,1,1,luna,gpt-5.6-luna,"- The output should contain AT LEAST 4 distinct product segments.
+- The average order value across returned segments should be AT LEAST 500.","import pandas as pd
+
+
+def get_constraints_satisfaction_objective(
+    d_in: dict[str, pd.DataFrame],
+    original_query: str
+):
+    """"""
+    Returns an objective function that scores how well a refined query
+    satisfies the following constraints:
+
+    1. At least 4 distinct product segments.
+    2. Average order value, represented by `avg_price`, is at least 500.
+
+    The returned score is normalized to [0, 1], where:
+      - 0 means all constraints are satisfied.
+      - 1 means the constraints are maximally violated.
+    """"""
+
+    def constraints_satisfaction_objective(refined_query: str) -> float:
+        sql_engine = SQLEngineAdvanced(d_in)
+        result, error = sql_engine.execute(refined_query)
+
+        # A query execution failure provides no valid result satisfying the
+        # constraints, so return the maximum deviation.
+        if error:
+            return 1.0
+
+        if not isinstance(result, pd.DataFrame) or result.empty:
+            return 1.0
+
+        # Constraint 1: at least 4 distinct product segments.
+        if ""segment"" not in result.columns:
+            segment_deviation = 1.0
+        else:
+            distinct_segments = result[""segment""].dropna().nunique()
+            required_segments = 4
+
+            segment_deviation = max(
+                0.0,
+                (required_segments - float(distinct_segments))
+                / float(required_segments)
+            )
+            segment_deviation = min(1.0, segment_deviation)
+
+        # Constraint 2: average order value is at least 500.
+        # `avg_price` represents the order value in the result structure.
+        if ""avg_price"" not in result.columns:
+            average_value_deviation = 1.0
+        else:
+            average_order_value = pd.to_numeric(
+                result[""avg_price""], errors=""coerce""
+            ).mean()
+
+            if pd.isna(average_order_value):
+                average_value_deviation = 1.0
+            else:
+                required_average_value = 500.0
+                average_value_deviation = max(
+                    0.0,
+                    (required_average_value - float(average_order_value))
+                    / required_average_value
+                )
+                average_value_deviation = min(1.0, average_value_deviation)
+
+        # Equal weighting across the two constraints.
+        final_score = (
+            segment_deviation + average_value_deviation
+        ) / 2.0
+
+        # Guarantee a normalized non-negative result.
+        return float(min(1.0, max(0.0, final_score)))
+
+    return constraints_satisfaction_objective",,"[{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1491,""input_tokens_details"":{""cached_tokens"":1181,""cache_write_tokens"":307,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":307}},""output_tokens"":28,""output_tokens_details"":{""reasoning_tokens"":10},""total_tokens"":1519},""tools"":[""get_columns_and_types""],""status"":""completed""},{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1568,""input_tokens_details"":{""cached_tokens"":1488,""cache_write_tokens"":77,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":77}},""output_tokens"":89,""output_tokens_details"":{""reasoning_tokens"":0},""total_tokens"":1657},""tools"":[""get_specific_column_info"",""get_specific_column_info"",""get_specific_column_info"",""get_specific_column_info""],""status"":""completed""},{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1803,""input_tokens_details"":{""cached_tokens"":1565,""cache_write_tokens"":235,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":235}},""output_tokens"":717,""output_tokens_details"":{""reasoning_tokens"":155},""total_tokens"":2520},""tools"":[],""status"":""completed""}]",,,,,,
+Olist,1,2,luna,gpt-5.6-luna,"- The output should contain AT LEAST 4 distinct product segments.
+- The average order value across returned segments should be AT LEAST 500.","import pandas as pd
+
+def get_constraints_satisfaction_objective(
+    d_in: dict[str, pd.DataFrame],
+    original_query: str
+):
+    """"""
+    Returns an objective function that evaluates whether a refined query:
+      1. Returns at least 4 distinct product segments.
+      2. Has an average avg_price of at least 500.
+
+    The returned score is normalized to [0, 1], where:
+      0.0 = all constraints satisfied
+      1.0 = maximum deviation
+    """"""
+
+    sql_engine = SQLEngineAdvanced(d_in)
+
+    def constraints_satisfaction_objective(refined_query: str) -> float:
+        try:
+            result, error = sql_engine.execute(refined_query)
+
+            if error:
+                return 1.0
+
+            if not isinstance(result, pd.DataFrame):
+                return 1.0
+
+            # If the query returns no rows, neither constraint is satisfied.
+            if result.empty:
+                return 1.0
+
+            # Constraint 1: at least 4 distinct product segments.
+            if ""segment"" not in result.columns:
+                segment_deviation = 1.0
+            else:
+                distinct_segments = result[""segment""].dropna().nunique()
+
+                # Normalize the shortfall relative to the required value.
+                # Values of 4 or more produce zero deviation.
+                segment_deviation = max(
+                    0.0,
+                    min(1.0, (4.0 - float(distinct_segments)) / 4.0)
+                )
+
+            # Constraint 2: average order value (avg_price) at least 500.
+            if ""avg_price"" not in result.columns:
+                price_deviation = 1.0
+            else:
+                prices = pd.to_numeric(result[""avg_price""], errors=""coerce"").dropna()
+
+                if prices.empty:
+                    price_deviation = 1.0
+                else:
+                    average_order_value = float(prices.mean())
+
+                    # Normalize the shortfall relative to the required value.
+                    # Values of 500 or more produce zero deviation.
+                    price_deviation = max(
+                        0.0,
+                        min(1.0, (500.0 - average_order_value) / 500.0)
+                    )
+
+            # Equal weighting across the two constraints.
+            score = (segment_deviation + price_deviation) / 2.0
+
+            # Defensive normalization to guarantee [0, 1].
+            return float(max(0.0, min(1.0, score)))
+
+        except Exception:
+            # An invalid query or unexpected result cannot satisfy the constraints.
+            return 1.0
+
+    return constraints_satisfaction_objective",,"[{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1491,""input_tokens_details"":{""cached_tokens"":1488,""cache_write_tokens"":0,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":0}},""output_tokens"":28,""output_tokens_details"":{""reasoning_tokens"":10},""total_tokens"":1519},""tools"":[""get_columns_and_types""],""status"":""completed""},{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1568,""input_tokens_details"":{""cached_tokens"":1565,""cache_write_tokens"":0,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":0}},""output_tokens"":72,""output_tokens_details"":{""reasoning_tokens"":0},""total_tokens"":1640},""tools"":[""get_specific_column_info"",""get_specific_column_info"",""get_specific_column_info""],""status"":""completed""},{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1743,""input_tokens_details"":{""cached_tokens"":1565,""cache_write_tokens"":175,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":175}},""output_tokens"":662,""output_tokens_details"":{""reasoning_tokens"":96},""total_tokens"":2405},""tools"":[],""status"":""completed""}]",,,,,,
+Olist,1,3,luna,gpt-5.6-luna,"- The output should contain AT LEAST 4 distinct product segments.
+- The average order value across returned segments should be AT LEAST 500.","def get_constraints_satisfaction_objective(
+    d_in: dict[str, pd.DataFrame],
+    original_query: str
+):
+    def constraints_satisfaction_objective(refined_query: str) -> float:
+        sql_engine = SQLEngineAdvanced(d_in)
+        resp_df, error = sql_engine.execute(refined_query)
+
+        # Invalid queries or non-dataframe results fully violate both constraints.
+        if error or not isinstance(resp_df, pd.DataFrame):
+            return 1.0
+
+        required_columns = {""segment"", ""avg_price""}
+        if not required_columns.issubset(resp_df.columns):
+            return 1.0
+
+        # Constraint 1: at least 4 distinct product segments.
+        distinct_segments = resp_df[""segment""].dropna().nunique()
+        segment_deviation = max(0.0, (4.0 - float(distinct_segments)) / 4.0)
+        segment_deviation = min(1.0, segment_deviation)
+
+        # Constraint 2: average order value must be at least 500.
+        avg_values = pd.to_numeric(resp_df[""avg_price""], errors=""coerce"").dropna()
+
+        if len(avg_values) == 0:
+            average_value_deviation = 1.0
+        else:
+            average_order_value = float(avg_values.mean())
+            average_value_deviation = max(
+                0.0,
+                (500.0 - average_order_value) / 500.0
+            )
+            average_value_deviation = min(1.0, average_value_deviation)
+
+        # Equal weighting across the two normalized constraint deviations.
+        final_score = (
+            segment_deviation + average_value_deviation
+        ) / 2.0
+
+        # Guard against numerical or implementation anomalies.
+        return float(max(0.0, min(1.0, final_score)))
+
+    return constraints_satisfaction_objective",,"[{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1491,""input_tokens_details"":{""cached_tokens"":1488,""cache_write_tokens"":0,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":0}},""output_tokens"":28,""output_tokens_details"":{""reasoning_tokens"":10},""total_tokens"":1519},""tools"":[""get_columns_and_types""],""status"":""completed""},{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1568,""input_tokens_details"":{""cached_tokens"":1565,""cache_write_tokens"":0,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":0}},""output_tokens"":89,""output_tokens_details"":{""reasoning_tokens"":0},""total_tokens"":1657},""tools"":[""get_specific_column_info"",""get_specific_column_info"",""get_specific_column_info"",""get_specific_column_info""],""status"":""completed""},{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1803,""input_tokens_details"":{""cached_tokens"":1565,""cache_write_tokens"":235,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":235}},""output_tokens"":640,""output_tokens_details"":{""reasoning_tokens"":239},""total_tokens"":2443},""tools"":[],""status"":""completed""}]",,,,,,
+Olist,1,4,luna,gpt-5.6-luna,"- The output should contain AT LEAST 4 distinct product segments.
+- The average order value across returned segments should be AT LEAST 500.","import pandas as pd
+
+def get_constraints_satisfaction_objective(
+    d_in: dict[str, pd.DataFrame],
+    original_query: str
+):
+    """"""
+    Returns an objective function that measures deviation from:
+      1. At least 4 distinct product segments.
+      2. Average avg_price of returned rows being at least 500.
+
+    The returned score is normalized to [0, 1], with lower values being better.
+    """"""
+
+    def constraints_satisfaction_objective(refined_query: str) -> float:
+        sql_engine = SQLEngineAdvanced(d_in)
+        result, error = sql_engine.execute(refined_query)
+
+        # Invalid queries or non-DataFrame results fully violate the constraints.
+        if error or not isinstance(result, pd.DataFrame):
+            return 1.0
+
+        # Constraint 1: at least 4 distinct product segments.
+        if ""segment"" not in result.columns:
+            segment_deviation = 1.0
+        else:
+            distinct_segments = result[""segment""].dropna().nunique()
+            segment_deviation = max(0.0, (4.0 - float(distinct_segments)) / 4.0)
+            segment_deviation = min(1.0, segment_deviation)
+
+        # Constraint 2: average order value (avg_price) at least 500.
+        if ""avg_price"" not in result.columns or result.empty:
+            average_value_deviation = 1.0
+        else:
+            average_order_value = pd.to_numeric(
+                result[""avg_price""], errors=""coerce""
+            ).mean()
+
+            if pd.isna(average_order_value):
+                average_value_deviation = 1.0
+            else:
+                average_value_deviation = max(
+                    0.0, (500.0 - float(average_order_value)) / 500.0
+                )
+                average_value_deviation = min(1.0, average_value_deviation)
+
+        # Equal weighting across the two constraints.
+        final_score = (
+            segment_deviation + average_value_deviation
+        ) / 2.0
+
+        # Numerical safety: always return a normalized value in [0, 1].
+        return float(min(1.0, max(0.0, final_score)))
+
+    return constraints_satisfaction_objective",,"[{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1491,""input_tokens_details"":{""cached_tokens"":1488,""cache_write_tokens"":0,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":0}},""output_tokens"":28,""output_tokens_details"":{""reasoning_tokens"":10},""total_tokens"":1519},""tools"":[""get_columns_and_types""],""status"":""completed""},{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1568,""input_tokens_details"":{""cached_tokens"":1565,""cache_write_tokens"":0,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":0}},""output_tokens"":72,""output_tokens_details"":{""reasoning_tokens"":0},""total_tokens"":1640},""tools"":[""get_specific_column_info"",""get_specific_column_info"",""get_specific_column_info""],""status"":""completed""},{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1743,""input_tokens_details"":{""cached_tokens"":1740,""cache_write_tokens"":0,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":0}},""output_tokens"":605,""output_tokens_details"":{""reasoning_tokens"":118},""total_tokens"":2348},""tools"":[],""status"":""completed""}]",,,,,,
+Olist,1,5,luna,gpt-5.6-luna,"- The output should contain AT LEAST 4 distinct product segments.
+- The average order value across returned segments should be AT LEAST 500.","import pandas as pd
+
+def get_constraints_satisfaction_objective(
+    d_in: dict[str, pd.DataFrame],
+    original_query: str
+):
+    """"""
+    Returns an objective function that evaluates whether a refined query:
+      1. Returns at least 4 distinct product segments.
+      2. Has an average avg_price of at least 500 across its returned rows.
+
+    The returned score is normalized to [0, 1], where:
+      - 0.0 means all constraints are satisfied.
+      - 1.0 means none of the constraints are satisfied.
+    """"""
+
+    def constraints_satisfaction_objective(refined_query: str) -> float:
+        try:
+            sql_engine = SQLEngineAdvanced(d_in)
+            result, error = sql_engine.execute(refined_query)
+
+            if error or not isinstance(result, pd.DataFrame):
+                return 1.0
+
+            # Constraint 1: at least 4 distinct product segments.
+            if ""segment"" not in result.columns:
+                segment_deviation = 1.0
+            else:
+                distinct_segments = result[""segment""].dropna().nunique()
+
+                # Relative shortfall from the required value of 4,
+                # capped at 1 to guarantee normalization.
+                segment_deviation = max(
+                    0.0,
+                    min(1.0, (4.0 - float(distinct_segments)) / 4.0)
+                )
+
+            # Constraint 2: average order value (avg_price) at least 500.
+            if ""avg_price"" not in result.columns:
+                average_value_deviation = 1.0
+            else:
+                average_values = pd.to_numeric(
+                    result[""avg_price""],
+                    errors=""coerce""
+                ).dropna()
+
+                if average_values.empty:
+                    average_value_deviation = 1.0
+                else:
+                    average_order_value = float(average_values.mean())
+
+                    # Relative shortfall from the required value of 500,
+                    # capped at 1 to guarantee normalization.
+                    average_value_deviation = max(
+                        0.0,
+                        min(1.0, (500.0 - average_order_value) / 500.0)
+                    )
+
+            # Equal weighting across the two constraints.
+            score = (
+                segment_deviation + average_value_deviation
+            ) / 2.0
+
+            # Defensive normalization to [0, 1].
+            return float(max(0.0, min(1.0, score)))
+
+        except Exception:
+            # Invalid SQL, execution failures, or unexpected output
+            # are treated as complete constraint failure.
+            return 1.0
+
+    return constraints_satisfaction_objective",,"[{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1491,""input_tokens_details"":{""cached_tokens"":1488,""cache_write_tokens"":0,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":0}},""output_tokens"":28,""output_tokens_details"":{""reasoning_tokens"":10},""total_tokens"":1519},""tools"":[""get_columns_and_types""],""status"":""completed""},{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1568,""input_tokens_details"":{""cached_tokens"":1565,""cache_write_tokens"":0,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":0}},""output_tokens"":89,""output_tokens_details"":{""reasoning_tokens"":0},""total_tokens"":1657},""tools"":[""get_specific_column_info"",""get_specific_column_info"",""get_specific_column_info"",""get_specific_column_info""],""status"":""completed""},{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1803,""input_tokens_details"":{""cached_tokens"":1800,""cache_write_tokens"":0,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":0}},""output_tokens"":700,""output_tokens_details"":{""reasoning_tokens"":138},""total_tokens"":2503},""tools"":[],""status"":""completed""}]",,,,,,
+HomesForSale,2,1,luna,gpt-5.6-luna,"- The output should contain AT LEAST 6 distinct cities.
+- The average price-per-square-foot across returned properties should be AT MOST 520.","import pandas as pd
+
+def get_constraints_satisfaction_objective(
+    d_in: dict[str, pd.DataFrame],
+    original_query: str
+):
+    """"""
+    Returns an objective function measuring how well a refined query satisfies:
+
+    1. At least 6 distinct cities.
+    2. Average price-per-square-foot is at most 520.
+
+    The returned score is normalized to [0, 1], where lower is better.
+    """"""
+
+    def constraints_satisfaction_objective(refined_query: str) -> float:
+        sql_engine = SQLEngineAdvanced(d_in)
+        result, error = sql_engine.execute(refined_query)
+
+        # A query execution failure is treated as complete constraint failure.
+        if error:
+            return 1.0
+
+        if not isinstance(result, pd.DataFrame):
+            return 1.0
+
+        # Constraint 1: at least 6 distinct cities.
+        if ""city"" not in result.columns:
+            city_deviation = 1.0
+        else:
+            distinct_cities = result[""city""].dropna().nunique()
+
+            if distinct_cities >= 6:
+                city_deviation = 0.0
+            else:
+                # Normalize the shortfall relative to the required count.
+                city_deviation = (6 - distinct_cities) / 6.0
+                city_deviation = min(max(city_deviation, 0.0), 1.0)
+
+        # Constraint 2: average price-per-square-foot must be at most 520.
+        if (
+            result.empty
+            or ""price"" not in result.columns
+            or ""sqft"" not in result.columns
+        ):
+            # No returned properties cannot establish a valid average.
+            ppsf_deviation = 1.0
+        else:
+            valid_rows = result[
+                result[""price""].notna()
+                & result[""sqft""].notna()
+                & (result[""sqft""] > 0)
+            ]
+
+            if valid_rows.empty:
+                ppsf_deviation = 1.0
+            else:
+                average_ppsf = (
+                    valid_rows[""price""] / valid_rows[""sqft""]
+                ).mean()
+
+                if average_ppsf <= 520:
+                    ppsf_deviation = 0.0
+                else:
+                    # Normalize excess over the threshold. Values at or above
+                    # twice the threshold receive the maximum deviation.
+                    ppsf_deviation = (average_ppsf - 520) / 520.0
+                    ppsf_deviation = min(max(ppsf_deviation, 0.0), 1.0)
+
+        # Equal weighting across the two constraints.
+        score = (city_deviation + ppsf_deviation) / 2.0
+
+        # Guard against floating-point or unexpected-value issues.
+        return float(min(max(score, 0.0), 1.0))
+
+    return constraints_satisfaction_objective",,"[{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1490,""input_tokens_details"":{""cached_tokens"":1181,""cache_write_tokens"":306,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":306}},""output_tokens"":28,""output_tokens_details"":{""reasoning_tokens"":10},""total_tokens"":1518},""tools"":[""get_columns_and_types""],""status"":""completed""},{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1566,""input_tokens_details"":{""cached_tokens"":1487,""cache_write_tokens"":76,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":76}},""output_tokens"":89,""output_tokens_details"":{""reasoning_tokens"":0},""total_tokens"":1655},""tools"":[""get_specific_column_info"",""get_specific_column_info"",""get_specific_column_info"",""get_specific_column_info""],""status"":""completed""},{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1788,""input_tokens_details"":{""cached_tokens"":1563,""cache_write_tokens"":222,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":222}},""output_tokens"":751,""output_tokens_details"":{""reasoning_tokens"":132},""total_tokens"":2539},""tools"":[],""status"":""completed""}]",,,,,,
+HomesForSale,2,2,luna,gpt-5.6-luna,"- The output should contain AT LEAST 6 distinct cities.
+- The average price-per-square-foot across returned properties should be AT MOST 520.","def get_constraints_satisfaction_objective(
+    d_in: dict[str, pd.DataFrame],
+    original_query: str
+):
+    def constraints_satisfaction_objective(refined_query: str) -> float:
+        sql_engine = SQLEngineAdvanced(d_in)
+        result, error = sql_engine.execute(refined_query)
+
+        # A query execution failure cannot satisfy either constraint.
+        if error:
+            return 1.0
+
+        if not isinstance(result, pd.DataFrame):
+            return 1.0
+
+        # An empty result cannot satisfy the required output constraints.
+        if result.empty:
+            return 1.0
+
+        # Constraint 1: at least 6 distinct cities.
+        if ""city"" not in result.columns:
+            city_deviation = 1.0
+        else:
+            distinct_city_count = result[""city""].nunique(dropna=True)
+            city_deviation = max(0.0, (6.0 - float(distinct_city_count)) / 6.0)
+            city_deviation = min(1.0, city_deviation)
+
+        # Constraint 2: average price-per-square-foot must be at most 520.
+        if ""price"" not in result.columns or ""sqft"" not in result.columns:
+            price_per_sqft_deviation = 1.0
+        else:
+            numeric_values = result[[""price"", ""sqft""]].apply(
+                pd.to_numeric, errors=""coerce""
+            ).dropna()
+
+            # Square footage must be positive to calculate price per square foot.
+            numeric_values = numeric_values[numeric_values[""sqft""] > 0]
+
+            if numeric_values.empty:
+                price_per_sqft_deviation = 1.0
+            else:
+                price_per_sqft = (
+                    numeric_values[""price""] / numeric_values[""sqft""]
+                )
+                average_price_per_sqft = float(price_per_sqft.mean())
+
+                if pd.isna(average_price_per_sqft):
+                    price_per_sqft_deviation = 1.0
+                else:
+                    price_per_sqft_deviation = max(
+                        0.0,
+                        (average_price_per_sqft - 520.0) / 520.0
+                    )
+                    price_per_sqft_deviation = min(
+                        1.0, price_per_sqft_deviation
+                    )
+
+        # Equal weighting across the two constraints.
+        final_score = (
+            city_deviation + price_per_sqft_deviation
+        ) / 2.0
+
+        # Ensure the result is always normalized to [0, 1].
+        return float(max(0.0, min(1.0, final_score)))
+
+    return constraints_satisfaction_objective",,"[{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1490,""input_tokens_details"":{""cached_tokens"":1487,""cache_write_tokens"":0,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":0}},""output_tokens"":16,""output_tokens_details"":{""reasoning_tokens"":0},""total_tokens"":1506},""tools"":[""get_columns_and_types""],""status"":""completed""},{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1566,""input_tokens_details"":{""cached_tokens"":1563,""cache_write_tokens"":0,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":0}},""output_tokens"":89,""output_tokens_details"":{""reasoning_tokens"":0},""total_tokens"":1655},""tools"":[""get_specific_column_info"",""get_specific_column_info"",""get_specific_column_info"",""get_specific_column_info""],""status"":""completed""},{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1788,""input_tokens_details"":{""cached_tokens"":1785,""cache_write_tokens"":0,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":0}},""output_tokens"":775,""output_tokens_details"":{""reasoning_tokens"":205},""total_tokens"":2563},""tools"":[],""status"":""completed""}]",,,,,,
+HomesForSale,2,3,luna,gpt-5.6-luna,"- The output should contain AT LEAST 6 distinct cities.
+- The average price-per-square-foot across returned properties should be AT MOST 520.","import pandas as pd
+
+
+def get_constraints_satisfaction_objective(
+    d_in: dict[str, pd.DataFrame],
+    original_query: str
+):
+    """"""
+    Returns an objective function that scores how well a refined SQL query
+    satisfies the following constraints:
+
+    1. At least 6 distinct cities.
+    2. Average price per square foot is at most 520.
+
+    The returned score is normalized to [0, 1], where:
+      - 0 means all constraints are satisfied.
+      - 1 means the constraints are maximally violated.
+    """"""
+
+    sql_engine = SQLEngineAdvanced(d_in)
+
+    def constraints_satisfaction_objective(refined_query: str) -> float:
+        resp_df, error = sql_engine.execute(refined_query)
+
+        # A query execution failure is treated as maximal deviation.
+        if error or not isinstance(resp_df, pd.DataFrame):
+            return 1.0
+
+        # Empty output cannot satisfy either constraint.
+        if resp_df.empty:
+            return 1.0
+
+        # Constraint 1: at least 6 distinct cities.
+        if ""city"" in resp_df.columns:
+            distinct_cities = float(resp_df[""city""].dropna().nunique())
+        else:
+            distinct_cities = 0.0
+
+        city_deficit = max(0.0, 6.0 - distinct_cities)
+
+        # Normalize the deficit by the required number of cities.
+        city_deviation = min(1.0, city_deficit / 6.0)
+
+        # Constraint 2: average price per square foot <= 520.
+        if ""price"" not in resp_df.columns or ""sqft"" not in resp_df.columns:
+            price_sqft_deviation = 1.0
+        else:
+            prices = pd.to_numeric(resp_df[""price""], errors=""coerce"")
+            square_feet = pd.to_numeric(resp_df[""sqft""], errors=""coerce"")
+
+            valid = (
+                prices.notna()
+                & square_feet.notna()
+                & (square_feet > 0)
+            )
+
+            if not valid.any():
+                price_sqft_deviation = 1.0
+            else:
+                price_per_sqft = prices[valid] / square_feet[valid]
+                average_price_per_sqft = float(price_per_sqft.mean())
+
+                excess = max(0.0, average_price_per_sqft - 520.0)
+
+                # Normalize the excess relative to the constraint threshold.
+                price_sqft_deviation = min(1.0, excess / 520.0)
+
+        # Equal weighting across the two constraints.
+        final_score = (city_deviation + price_sqft_deviation) / 2.0
+
+        # Guard against floating-point or unexpected-value issues.
+        return float(max(0.0, min(1.0, final_score)))
+
+    return constraints_satisfaction_objective",,"[{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1490,""input_tokens_details"":{""cached_tokens"":1487,""cache_write_tokens"":0,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":0}},""output_tokens"":28,""output_tokens_details"":{""reasoning_tokens"":10},""total_tokens"":1518},""tools"":[""get_columns_and_types""],""status"":""completed""},{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1566,""input_tokens_details"":{""cached_tokens"":1563,""cache_write_tokens"":0,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":0}},""output_tokens"":89,""output_tokens_details"":{""reasoning_tokens"":0},""total_tokens"":1655},""tools"":[""get_specific_column_info"",""get_specific_column_info"",""get_specific_column_info"",""get_specific_column_info""],""status"":""completed""},{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1788,""input_tokens_details"":{""cached_tokens"":1785,""cache_write_tokens"":0,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":0}},""output_tokens"":827,""output_tokens_details"":{""reasoning_tokens"":215},""total_tokens"":2615},""tools"":[],""status"":""completed""}]",,,,,,
+HomesForSale,2,4,luna,gpt-5.6-luna,"- The output should contain AT LEAST 6 distinct cities.
+- The average price-per-square-foot across returned properties should be AT MOST 520.","import pandas as pd
+
+def get_constraints_satisfaction_objective(
+    d_in: dict[str, pd.DataFrame],
+    original_query: str
+):
+    """"""
+    Returns an objective function that evaluates whether a refined SQL query:
+      1. Returns properties from at least 6 distinct cities.
+      2. Has an average price-per-square-foot of at most 520.
+
+    The returned score is normalized to [0, 1], where:
+      - 0 means all constraints are satisfied.
+      - 1 means the constraints are maximally violated.
+    """"""
+
+    def constraints_satisfaction_objective(refined_query: str) -> float:
+        sql_engine = SQLEngineAdvanced(d_in)
+        result, error = sql_engine.execute(refined_query)
+
+        # A query execution failure is treated as maximal deviation.
+        if error:
+            return 1.0
+
+        if not isinstance(result, pd.DataFrame):
+            return 1.0
+
+        # An empty result cannot satisfy either constraint.
+        if result.empty:
+            return 1.0
+
+        required_columns = {""city"", ""price"", ""sqft""}
+        if not required_columns.issubset(result.columns):
+            return 1.0
+
+        # Constraint 1: at least 6 distinct cities.
+        distinct_city_count = result[""city""].nunique(dropna=True)
+        city_shortfall = max(0, 6 - distinct_city_count)
+
+        # Normalize the shortfall. A result with zero distinct cities has
+        # maximal deviation, while six or more cities has zero deviation.
+        city_deviation = min(city_shortfall / 6.0, 1.0)
+
+        # Constraint 2: average price per square foot must be at most 520.
+        numeric_values = result[[""price"", ""sqft""]].apply(
+            pd.to_numeric, errors=""coerce""
+        )
+
+        valid_rows = (
+            numeric_values[""price""].notna()
+            & numeric_values[""sqft""].notna()
+            & (numeric_values[""sqft""] > 0)
+        )
+
+        if not valid_rows.any():
+            price_per_sqft_deviation = 1.0
+        else:
+            price_per_sqft = (
+                numeric_values.loc[valid_rows, ""price""]
+                / numeric_values.loc[valid_rows, ""sqft""]
+            )
+            average_price_per_sqft = float(price_per_sqft.mean())
+
+            # Normalize excess over the threshold relative to the threshold.
+            # Values at or below 520 receive zero deviation.
+            excess = max(0.0, average_price_per_sqft - 520.0)
+            price_per_sqft_deviation = min(excess / 520.0, 1.0)
+
+        # Equal weighting across the two constraints.
+        final_score = (
+            city_deviation + price_per_sqft_deviation
+        ) / 2.0
+
+        # Guard against numerical anomalies and guarantee [0, 1].
+        return float(max(0.0, min(1.0, final_score)))
+
+    return constraints_satisfaction_objective",,"[{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1490,""input_tokens_details"":{""cached_tokens"":1487,""cache_write_tokens"":0,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":0}},""output_tokens"":28,""output_tokens_details"":{""reasoning_tokens"":10},""total_tokens"":1518},""tools"":[""get_columns_and_types""],""status"":""completed""},{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1566,""input_tokens_details"":{""cached_tokens"":1563,""cache_write_tokens"":0,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":0}},""output_tokens"":89,""output_tokens_details"":{""reasoning_tokens"":0},""total_tokens"":1655},""tools"":[""get_specific_column_info"",""get_specific_column_info"",""get_specific_column_info"",""get_specific_column_info""],""status"":""completed""},{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1788,""input_tokens_details"":{""cached_tokens"":1785,""cache_write_tokens"":0,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":0}},""output_tokens"":800,""output_tokens_details"":{""reasoning_tokens"":151},""total_tokens"":2588},""tools"":[],""status"":""completed""}]",,,,,,
+HomesForSale,2,5,luna,gpt-5.6-luna,"- The output should contain AT LEAST 6 distinct cities.
+- The average price-per-square-foot across returned properties should be AT MOST 520.","import pandas as pd
+
+
+def get_constraints_satisfaction_objective(
+    d_in: dict[str, pd.DataFrame],
+    original_query: str
+):
+    """"""
+    Returns an objective function measuring how well a refined SQL query
+    satisfies the requested constraints:
+
+    1. At least 6 distinct cities.
+    2. Average price per square foot is at most 520.
+
+    The returned inner function produces a float in [0, 1].
+    """"""
+
+    def constraints_satisfaction_objective(refined_query: str) -> float:
+        sql_engine = SQLEngineAdvanced(d_in)
+        result, error = sql_engine.execute(refined_query)
+
+        # An invalid query or non-dataframe result fully violates both constraints.
+        if error or not isinstance(result, pd.DataFrame):
+            return 1.0
+
+        # Constraint 1: at least 6 distinct cities.
+        if ""city"" not in result.columns:
+            city_deviation = 1.0
+        else:
+            distinct_city_count = result[""city""].dropna().nunique()
+            city_shortfall = max(0, 6 - distinct_city_count)
+
+            # Normalize the shortfall relative to the required value.
+            city_deviation = min(1.0, city_shortfall / 6.0)
+
+        # Constraint 2: average price per square foot <= 520.
+        if ""price"" not in result.columns or ""sqft"" not in result.columns:
+            price_per_sqft_deviation = 1.0
+        else:
+            valid_rows = result[
+                result[""price""].notna()
+                & result[""sqft""].notna()
+                & (result[""sqft""] > 0)
+            ]
+
+            if valid_rows.empty:
+                price_per_sqft_deviation = 1.0
+            else:
+                average_price_per_sqft = (
+                    valid_rows[""price""] / valid_rows[""sqft""]
+                ).mean()
+
+                excess = max(0.0, float(average_price_per_sqft) - 520.0)
+
+                # Normalize the excess relative to the constraint threshold.
+                price_per_sqft_deviation = min(1.0, excess / 520.0)
+
+        # Equal weighting across the two constraints.
+        final_score = (
+            city_deviation + price_per_sqft_deviation
+        ) / 2.0
+
+        # Guarantee a valid normalized float in [0, 1].
+        return float(max(0.0, min(1.0, final_score)))
+
+    return constraints_satisfaction_objective",,"[{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1490,""input_tokens_details"":{""cached_tokens"":1487,""cache_write_tokens"":0,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":0}},""output_tokens"":28,""output_tokens_details"":{""reasoning_tokens"":10},""total_tokens"":1518},""tools"":[""get_columns_and_types""],""status"":""completed""},{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1566,""input_tokens_details"":{""cached_tokens"":1563,""cache_write_tokens"":0,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":0}},""output_tokens"":89,""output_tokens_details"":{""reasoning_tokens"":0},""total_tokens"":1655},""tools"":[""get_specific_column_info"",""get_specific_column_info"",""get_specific_column_info"",""get_specific_column_info""],""status"":""completed""},{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1788,""input_tokens_details"":{""cached_tokens"":1785,""cache_write_tokens"":0,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":0}},""output_tokens"":786,""output_tokens_details"":{""reasoning_tokens"":245},""total_tokens"":2574},""tools"":[],""status"":""completed""}]",,,,,,
+Texas payroll,3,1,luna,gpt-5.6-luna,"- The minimum total monthly support across returned ethnicity groups should be AT LEAST 3500000.
+- The ratio max(avg_annual) / min(avg_annual) across returned groups should be AT MOST 1.15.","import pandas as pd
+
+
+def get_constraints_satisfaction_objective(
+    d_in: dict[str, pd.DataFrame],
+    original_query: str
+):
+    """"""
+    Returns an objective function measuring how well a refined query satisfies:
+
+    1. Sum of total_monthly across returned ethnicity groups >= 3,500,000
+    2. max(avg_annual) / min(avg_annual) <= 1.15
+
+    The returned score is normalized to [0, 1], with:
+      0.0 = all constraints satisfied
+      1.0 = maximum constraint deviation
+    """"""
+
+    minimum_total_monthly = 3_500_000.0
+    maximum_avg_ratio = 1.15
+    number_of_constraints = 2.0
+
+    def constraints_satisfaction_objective(refined_query: str) -> float:
+        try:
+            sql_engine = SQLEngineAdvanced(d_in)
+            result, error = sql_engine.execute(refined_query)
+
+            if error or not isinstance(result, pd.DataFrame):
+                return 1.0
+
+            required_columns = {""avg_annual"", ""total_monthly""}
+            if not required_columns.issubset(result.columns):
+                return 1.0
+
+            if result.empty:
+                return 1.0
+
+            avg_annual = pd.to_numeric(
+                result[""avg_annual""],
+                errors=""coerce""
+            ).dropna()
+
+            total_monthly = pd.to_numeric(
+                result[""total_monthly""],
+                errors=""coerce""
+            ).dropna()
+
+            if avg_annual.empty or total_monthly.empty:
+                return 1.0
+
+            # Constraint 1:
+            # Sum of total_monthly must be at least 3,500,000.
+            actual_total_monthly = float(total_monthly.sum())
+            monthly_shortfall = max(
+                0.0,
+                minimum_total_monthly - actual_total_monthly
+            )
+
+            # Normalize the shortfall relative to the requirement.
+            monthly_deviation = monthly_shortfall / minimum_total_monthly
+            monthly_deviation = min(1.0, max(0.0, monthly_deviation))
+
+            # Constraint 2:
+            # max(avg_annual) / min(avg_annual) must be at most 1.15.
+            minimum_avg_annual = float(avg_annual.min())
+            maximum_avg_annual = float(avg_annual.max())
+
+            if minimum_avg_annual <= 0.0:
+                ratio_deviation = 1.0
+            else:
+                annual_ratio = maximum_avg_annual / minimum_avg_annual
+                ratio_excess = max(
+                    0.0,
+                    annual_ratio - maximum_avg_ratio
+                )
+
+                # Normalize the excess relative to the allowed ratio.
+                ratio_deviation = ratio_excess / maximum_avg_ratio
+                ratio_deviation = min(1.0, max(0.0, ratio_deviation))
+
+            final_score = (
+                monthly_deviation + ratio_deviation
+            ) / number_of_constraints
+
+            # Defensive clamp to guarantee the required [0, 1] range.
+            return float(min(1.0, max(0.0, final_score)))
+
+        except Exception:
+            return 1.0
+
+    return constraints_satisfaction_objective",,"[{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1496,""input_tokens_details"":{""cached_tokens"":0,""cache_write_tokens"":1493,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":1493}},""output_tokens"":28,""output_tokens_details"":{""reasoning_tokens"":10},""total_tokens"":1524},""tools"":[""get_columns_and_types""],""status"":""completed""},{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1573,""input_tokens_details"":{""cached_tokens"":1493,""cache_write_tokens"":77,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":77}},""output_tokens"":77,""output_tokens_details"":{""reasoning_tokens"":0},""total_tokens"":1650},""tools"":[""get_specific_column_info"",""get_specific_column_info"",""get_specific_column_info""],""status"":""completed""},{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1776,""input_tokens_details"":{""cached_tokens"":1570,""cache_write_tokens"":203,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":203}},""output_tokens"":861,""output_tokens_details"":{""reasoning_tokens"":171},""total_tokens"":2637},""tools"":[],""status"":""completed""}]",,,,,,
+Texas payroll,3,2,luna,gpt-5.6-luna,"- The minimum total monthly support across returned ethnicity groups should be AT LEAST 3500000.
+- The ratio max(avg_annual) / min(avg_annual) across returned groups should be AT MOST 1.15.","import pandas as pd
+
+def get_constraints_satisfaction_objective(
+    d_in: dict[str, pd.DataFrame],
+    original_query: str
+):
+    """"""
+    Create an objective function for the refined query.
+
+    Constraints:
+    1. Sum of total_monthly across returned groups >= 3,500,000.
+    2. max(avg_annual) / min(avg_annual) <= 1.15.
+
+    The returned score is normalized to [0, 1]:
+    - 0.0 means all constraints are satisfied.
+    - 1.0 means maximum deviation.
+    """"""
+
+    required_monthly_total = 3_500_000.0
+    maximum_annual_ratio = 1.15
+
+    def constraints_satisfaction_objective(refined_query: str) -> float:
+        sql_engine = SQLEngineAdvanced(d_in)
+        result, error = sql_engine.execute(refined_query)
+
+        # Invalid queries or non-dataframe results receive the worst score.
+        if error or not isinstance(result, pd.DataFrame):
+            return 1.0
+
+        required_columns = {""avg_annual"", ""total_monthly""}
+        if result.empty or not required_columns.issubset(result.columns):
+            return 1.0
+
+        numeric_result = result[
+            [""avg_annual"", ""total_monthly""]
+        ].copy()
+
+        numeric_result[""avg_annual""] = pd.to_numeric(
+            numeric_result[""avg_annual""],
+            errors=""coerce""
+        )
+        numeric_result[""total_monthly""] = pd.to_numeric(
+            numeric_result[""total_monthly""],
+            errors=""coerce""
+        )
+        numeric_result = numeric_result.dropna()
+
+        if numeric_result.empty:
+            return 1.0
+
+        # Constraint 1:
+        # Sum of total_monthly must be at least 3,500,000.
+        actual_monthly_total = float(
+            numeric_result[""total_monthly""].sum()
+        )
+        monthly_deficit = max(
+            0.0,
+            required_monthly_total - actual_monthly_total
+        )
+
+        # Normalize the deficit and cap it at 1.
+        monthly_deviation = min(
+            1.0,
+            monthly_deficit / required_monthly_total
+        )
+
+        # Constraint 2:
+        # max(avg_annual) / min(avg_annual) must be at most 1.15.
+        annual_values = numeric_result[""avg_annual""]
+        annual_minimum = float(annual_values.min())
+        annual_maximum = float(annual_values.max())
+
+        if annual_minimum <= 0:
+            ratio_deviation = 1.0
+        else:
+            actual_ratio = annual_maximum / annual_minimum
+            ratio_excess = max(
+                0.0,
+                actual_ratio - maximum_annual_ratio
+            )
+
+            # Normalize the excess relative to the allowed ratio.
+            ratio_deviation = min(
+                1.0,
+                ratio_excess / maximum_annual_ratio
+            )
+
+        # Equal weighting for the two constraints.
+        score = (monthly_deviation + ratio_deviation) / 2.0
+
+        # Ensure the result is always a float in [0, 1].
+        return float(max(0.0, min(1.0, score)))
+
+    return constraints_satisfaction_objective",,"[{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1496,""input_tokens_details"":{""cached_tokens"":1493,""cache_write_tokens"":0,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":0}},""output_tokens"":109,""output_tokens_details"":{""reasoning_tokens"":17},""total_tokens"":1605},""tools"":[""get_columns_and_types"",""get_specific_column_info"",""get_specific_column_info"",""get_specific_column_info""],""status"":""completed""},{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1757,""input_tokens_details"":{""cached_tokens"":1493,""cache_write_tokens"":261,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":261}},""output_tokens"":983,""output_tokens_details"":{""reasoning_tokens"":320},""total_tokens"":2740},""tools"":[],""status"":""completed""},{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":2446,""input_tokens_details"":{""cached_tokens"":1754,""cache_write_tokens"":689,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":689}},""output_tokens"":125,""output_tokens_details"":{""reasoning_tokens"":0},""total_tokens"":2571},""tools"":[],""status"":""completed""},{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":2599,""input_tokens_details"":{""cached_tokens"":2443,""cache_write_tokens"":153,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":153}},""output_tokens"":175,""output_tokens_details"":{""reasoning_tokens"":0},""total_tokens"":2774},""tools"":[],""status"":""completed""},{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":2802,""input_tokens_details"":{""cached_tokens"":2596,""cache_write_tokens"":203,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":203}},""output_tokens"":115,""output_tokens_details"":{""reasoning_tokens"":23},""total_tokens"":2917},""tools"":[""get_columns_and_types"",""get_specific_column_info"",""get_specific_column_info"",""get_specific_column_info""],""status"":""completed""},{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":3051,""input_tokens_details"":{""cached_tokens"":2799,""cache_write_tokens"":249,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":249}},""output_tokens"":697,""output_tokens_details"":{""reasoning_tokens"":0},""total_tokens"":3748},""tools"":[],""status"":""completed""}]",,,,,,
+Texas payroll,3,3,luna,gpt-5.6-luna,"- The minimum total monthly support across returned ethnicity groups should be AT LEAST 3500000.
+- The ratio max(avg_annual) / min(avg_annual) across returned groups should be AT MOST 1.15.","import pandas as pd
+
+def get_constraints_satisfaction_objective(
+    d_in: dict[str, pd.DataFrame],
+    original_query: str
+):
+    """"""
+    Returns an objective function that evaluates:
+      1. Whether total_monthly sums to at least 3,500,000.
+      2. Whether max(avg_annual) / min(avg_annual) is at most 1.15.
+
+    The returned score is normalized to [0, 1], where:
+      0.0 = all constraints satisfied
+      1.0 = maximum deviation
+    """"""
+
+    sql_engine = SQLEngineAdvanced(d_in)
+
+    def constraints_satisfaction_objective(refined_query: str) -> float:
+        try:
+            result_df, error = sql_engine.execute(refined_query)
+
+            if error or not isinstance(result_df, pd.DataFrame):
+                return 1.0
+
+            required_columns = {""avg_annual"", ""total_monthly""}
+            if not required_columns.issubset(result_df.columns):
+                return 1.0
+
+            if result_df.empty:
+                return 1.0
+
+            values = result_df[[""avg_annual"", ""total_monthly""]].copy()
+
+            # Convert values where possible and remove invalid rows.
+            values[""avg_annual""] = pd.to_numeric(
+                values[""avg_annual""], errors=""coerce""
+            )
+            values[""total_monthly""] = pd.to_numeric(
+                values[""total_monthly""], errors=""coerce""
+            )
+            values = values.dropna()
+
+            if values.empty:
+                return 1.0
+
+            # Constraint 1:
+            # Sum of total_monthly must be at least 3,500,000.
+            required_total_monthly = 3_500_000
+            actual_total_monthly = float(values[""total_monthly""].sum())
+
+            if actual_total_monthly >= required_total_monthly:
+                total_monthly_deviation = 0.0
+            else:
+                total_monthly_deviation = (
+                    required_total_monthly - actual_total_monthly
+                ) / required_total_monthly
+
+            total_monthly_deviation = max(
+                0.0, min(1.0, total_monthly_deviation)
+            )
+
+            # Constraint 2:
+            # max(avg_annual) / min(avg_annual) must be at most 1.15.
+            maximum_ratio = 1.15
+            min_avg_annual = float(values[""avg_annual""].min())
+            max_avg_annual = float(values[""avg_annual""].max())
+
+            if min_avg_annual <= 0:
+                ratio_deviation = 1.0
+            else:
+                annual_ratio = max_avg_annual / min_avg_annual
+
+                if annual_ratio <= maximum_ratio:
+                    ratio_deviation = 0.0
+                else:
+                    ratio_deviation = (
+                        annual_ratio - maximum_ratio
+                    ) / maximum_ratio
+
+            ratio_deviation = max(0.0, min(1.0, ratio_deviation))
+
+            # Equal weighting across the two constraints.
+            final_score = (
+                total_monthly_deviation + ratio_deviation
+            ) / 2.0
+
+            return float(max(0.0, min(1.0, final_score)))
+
+        except Exception:
+            # An unexecutable query or unexpected result is treated as
+            # maximally violating the constraints.
+            return 1.0
+
+    return constraints_satisfaction_objective",,"[{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1496,""input_tokens_details"":{""cached_tokens"":1493,""cache_write_tokens"":0,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":0}},""output_tokens"":28,""output_tokens_details"":{""reasoning_tokens"":10},""total_tokens"":1524},""tools"":[""get_columns_and_types""],""status"":""completed""},{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1573,""input_tokens_details"":{""cached_tokens"":1570,""cache_write_tokens"":0,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":0}},""output_tokens"":77,""output_tokens_details"":{""reasoning_tokens"":0},""total_tokens"":1650},""tools"":[""get_specific_column_info"",""get_specific_column_info"",""get_specific_column_info""],""status"":""completed""},{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1776,""input_tokens_details"":{""cached_tokens"":1773,""cache_write_tokens"":0,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":0}},""output_tokens"":844,""output_tokens_details"":{""reasoning_tokens"":111},""total_tokens"":2620},""tools"":[],""status"":""completed""}]",,,,,,
+Texas payroll,3,4,luna,gpt-5.6-luna,"- The minimum total monthly support across returned ethnicity groups should be AT LEAST 3500000.
+- The ratio max(avg_annual) / min(avg_annual) across returned groups should be AT MOST 1.15.","import pandas as pd
+
+
+def get_constraints_satisfaction_objective(
+    d_in: dict[str, pd.DataFrame],
+    original_query: str
+):
+    """"""
+    Returns an objective function that evaluates whether a refined query
+    satisfies the required aggregate constraints.
+
+    Constraints:
+      1. SUM(total_monthly) >= 3,500,000
+      2. MAX(avg_annual) / MIN(avg_annual) <= 1.15
+    """"""
+
+    sql_engine = SQLEngineAdvanced(d_in)
+
+    minimum_total_monthly = 3_500_000.0
+    maximum_avg_ratio = 1.15
+
+    def constraints_satisfaction_objective(refined_query: str) -> float:
+        try:
+            result, error = sql_engine.execute(refined_query)
+
+            if error or not isinstance(result, pd.DataFrame):
+                return 1.0
+
+            required_columns = {""avg_annual"", ""total_monthly""}
+            if not required_columns.issubset(result.columns):
+                return 1.0
+
+            if result.empty:
+                return 1.0
+
+            values = result[[""avg_annual"", ""total_monthly""]].copy()
+
+            # Ignore rows with missing values needed for the constraints.
+            values = values.dropna(subset=[""avg_annual"", ""total_monthly""])
+
+            if values.empty:
+                return 1.0
+
+            # Constraint 1: total monthly support must be at least 3,500,000.
+            total_monthly = float(values[""total_monthly""].sum())
+            monthly_shortfall = max(
+                0.0,
+                minimum_total_monthly - total_monthly
+            )
+
+            # Normalize the shortfall to [0, 1].
+            monthly_deviation = min(
+                1.0,
+                monthly_shortfall / minimum_total_monthly
+            )
+
+            # Constraint 2: max(avg_annual) / min(avg_annual) <= 1.15.
+            minimum_avg = float(values[""avg_annual""].min())
+            maximum_avg = float(values[""avg_annual""].max())
+
+            if minimum_avg <= 0:
+                ratio_deviation = 1.0
+            else:
+                avg_ratio = maximum_avg / minimum_avg
+                ratio_excess = max(0.0, avg_ratio - maximum_avg_ratio)
+
+                # Normalize excess relative to the permitted threshold.
+                ratio_deviation = min(
+                    1.0,
+                    ratio_excess / maximum_avg_ratio
+                )
+
+            # Equal weighting across the two constraints.
+            final_score = (monthly_deviation + ratio_deviation) / 2.0
+
+            # Guarantee a normalized non-negative float.
+            return float(max(0.0, min(1.0, final_score)))
+
+        except Exception:
+            # An un-evaluable query is treated as fully unsatisfied.
+            return 1.0
+
+    return constraints_satisfaction_objective",,"[{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1496,""input_tokens_details"":{""cached_tokens"":1493,""cache_write_tokens"":0,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":0}},""output_tokens"":28,""output_tokens_details"":{""reasoning_tokens"":10},""total_tokens"":1524},""tools"":[""get_columns_and_types""],""status"":""completed""},{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1573,""input_tokens_details"":{""cached_tokens"":1570,""cache_write_tokens"":0,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":0}},""output_tokens"":77,""output_tokens_details"":{""reasoning_tokens"":0},""total_tokens"":1650},""tools"":[""get_specific_column_info"",""get_specific_column_info"",""get_specific_column_info""],""status"":""completed""},{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1776,""input_tokens_details"":{""cached_tokens"":1773,""cache_write_tokens"":0,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":0}},""output_tokens"":712,""output_tokens_details"":{""reasoning_tokens"":99},""total_tokens"":2488},""tools"":[],""status"":""completed""}]",,,,,,
+Texas payroll,3,5,luna,gpt-5.6-luna,"- The minimum total monthly support across returned ethnicity groups should be AT LEAST 3500000.
+- The ratio max(avg_annual) / min(avg_annual) across returned groups should be AT MOST 1.15.","import pandas as pd
+
+
+def get_constraints_satisfaction_objective(
+    d_in: dict[str, pd.DataFrame],
+    original_query: str
+):
+    """"""
+    Returns an objective function that evaluates whether a refined query
+    satisfies:
+
+    1. SUM(total_monthly) >= 3,500,000
+    2. MAX(avg_annual) / MIN(avg_annual) <= 1.15
+
+    The returned score is normalized to [0, 1], where:
+      - 0 means all constraints are satisfied
+      - 1 means both constraints are completely violated
+    """"""
+
+    minimum_total_monthly = 3_500_000.0
+    maximum_avg_ratio = 1.15
+
+    def constraints_satisfaction_objective(refined_query: str) -> float:
+        sql_engine = SQLEngineAdvanced(d_in)
+        result, error = sql_engine.execute(refined_query)
+
+        # An invalid query is treated as a complete constraint violation.
+        if error:
+            return 1.0
+
+        if not isinstance(result, pd.DataFrame):
+            return 1.0
+
+        required_columns = {""avg_annual"", ""total_monthly""}
+        if not required_columns.issubset(result.columns):
+            return 1.0
+
+        # No returned groups means neither aggregate constraint is satisfied.
+        if result.empty:
+            return 1.0
+
+        try:
+            total_monthly = float(result[""total_monthly""].sum())
+            avg_annual_values = result[""avg_annual""].dropna()
+
+            if avg_annual_values.empty:
+                return 1.0
+
+            minimum_avg_annual = float(avg_annual_values.min())
+            maximum_avg_annual = float(avg_annual_values.max())
+
+            if minimum_avg_annual <= 0:
+                ratio = float(""inf"")
+            else:
+                ratio = maximum_avg_annual / minimum_avg_annual
+
+            # Normalize the first constraint's shortfall to [0, 1].
+            if total_monthly >= minimum_total_monthly:
+                total_monthly_deviation = 0.0
+            else:
+                total_monthly_deviation = (
+                    minimum_total_monthly - total_monthly
+                ) / minimum_total_monthly
+                total_monthly_deviation = min(
+                    1.0, max(0.0, total_monthly_deviation)
+                )
+
+            # Normalize the second constraint's excess ratio to [0, 1].
+            if ratio <= maximum_avg_ratio:
+                avg_ratio_deviation = 0.0
+            else:
+                avg_ratio_deviation = (
+                    ratio - maximum_avg_ratio
+                ) / maximum_avg_ratio
+                avg_ratio_deviation = min(
+                    1.0, max(0.0, avg_ratio_deviation)
+                )
+
+            # Equal weighting across the two constraints.
+            score = (
+                total_monthly_deviation + avg_ratio_deviation
+            ) / 2.0
+
+            # Guarantee a finite normalized result in [0, 1].
+            return float(min(1.0, max(0.0, score)))
+
+        except (TypeError, ValueError, ZeroDivisionError):
+            return 1.0
+
+    return constraints_satisfaction_objective",,"[{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1496,""input_tokens_details"":{""cached_tokens"":1493,""cache_write_tokens"":0,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":0}},""output_tokens"":28,""output_tokens_details"":{""reasoning_tokens"":10},""total_tokens"":1524},""tools"":[""get_columns_and_types""],""status"":""completed""},{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1573,""input_tokens_details"":{""cached_tokens"":1570,""cache_write_tokens"":0,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":0}},""output_tokens"":77,""output_tokens_details"":{""reasoning_tokens"":0},""total_tokens"":1650},""tools"":[""get_specific_column_info"",""get_specific_column_info"",""get_specific_column_info""],""status"":""completed""},{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1776,""input_tokens_details"":{""cached_tokens"":1773,""cache_write_tokens"":0,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":0}},""output_tokens"":802,""output_tokens_details"":{""reasoning_tokens"":125},""total_tokens"":2578},""tools"":[],""status"":""completed""}]",,,,,,
+LawStudents1,4,1,luna,gpt-5.6-luna,"- The smallest returned region must contain at least 500 students.
+- The coefficient of variation of the region sizes (sample standard deviation divided by the mean) must be at most 0.4.
+- The sample standard deviation of the regional average UGPA values must be at most 0.05.","import pandas as pd
+
+
+def get_constraints_satisfaction_objective(
+    d_in: dict[str, pd.DataFrame],
+    original_query: str
+):
+    def constraints_satisfaction_objective(refined_query: str) -> float:
+        sql_engine = SQLEngineAdvanced(d_in)
+        result, error = sql_engine.execute(refined_query)
+
+        # Invalid queries or missing results are treated as maximally
+        # violating the constraints.
+        if error or not isinstance(result, pd.DataFrame):
+            return 1.0
+
+        required_columns = {""size"", ""avg_gpa""}
+        if not required_columns.issubset(result.columns) or result.empty:
+            return 1.0
+
+        try:
+            sizes = pd.to_numeric(result[""size""], errors=""coerce"").dropna()
+            avg_gpas = pd.to_numeric(result[""avg_gpa""], errors=""coerce"").dropna()
+
+            if sizes.empty or avg_gpas.empty:
+                return 1.0
+
+            # Constraint 1: smallest region must contain at least 500 students.
+            min_size = float(sizes.min())
+            size_deficit = max(0.0, 500.0 - min_size)
+
+            # Normalize by the required value and cap at 1.
+            size_deviation = min(1.0, size_deficit / 500.0)
+
+            # Constraint 2: coefficient of variation of region sizes <= 0.4.
+            mean_size = float(sizes.mean())
+            if len(sizes) >= 2 and mean_size != 0:
+                size_std = float(sizes.std(ddof=1))
+                coefficient_of_variation = size_std / abs(mean_size)
+            else:
+                coefficient_of_variation = 1.0
+
+            cv_deviation = max(0.0, coefficient_of_variation - 0.4) / 0.4
+            cv_deviation = min(1.0, cv_deviation)
+
+            # Constraint 3: sample standard deviation of regional average UGPAs
+            # must be at most 0.05.
+            if len(avg_gpas) >= 2:
+                gpa_std = float(avg_gpas.std(ddof=1))
+            else:
+                gpa_std = 0.0
+
+            gpa_std_deviation = max(0.0, gpa_std - 0.05) / 0.05
+            gpa_std_deviation = min(1.0, gpa_std_deviation)
+
+            # Equal weighting across the three constraints.
+            score = (
+                size_deviation
+                + cv_deviation
+                + gpa_std_deviation
+            ) / 3.0
+
+            return float(max(0.0, min(1.0, score)))
+
+        except (TypeError, ValueError, ZeroDivisionError):
+            return 1.0
+
+    return constraints_satisfaction_objective",,"[{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1549,""input_tokens_details"":{""cached_tokens"":1181,""cache_write_tokens"":365,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":365}},""output_tokens"":28,""output_tokens_details"":{""reasoning_tokens"":10},""total_tokens"":1577},""tools"":[""get_columns_and_types""],""status"":""completed""},{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1629,""input_tokens_details"":{""cached_tokens"":1546,""cache_write_tokens"":80,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":80}},""output_tokens"":73,""output_tokens_details"":{""reasoning_tokens"":0},""total_tokens"":1702},""tools"":[""get_specific_column_info"",""get_specific_column_info"",""get_specific_column_info""],""status"":""completed""},{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1840,""input_tokens_details"":{""cached_tokens"":1626,""cache_write_tokens"":211,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":211}},""output_tokens"":811,""output_tokens_details"":{""reasoning_tokens"":198},""total_tokens"":2651},""tools"":[],""status"":""completed""}]",,,,,,
+LawStudents1,4,2,luna,gpt-5.6-luna,"- The smallest returned region must contain at least 500 students.
+- The coefficient of variation of the region sizes (sample standard deviation divided by the mean) must be at most 0.4.
+- The sample standard deviation of the regional average UGPA values must be at most 0.05.","def get_constraints_satisfaction_objective(
+    d_in: dict[str, pd.DataFrame],
+    original_query: str
+):
+    def constraints_satisfaction_objective(refined_query: str) -> float:
+        sql_engine = SQLEngineAdvanced(d_in)
+        result, error = sql_engine.execute(refined_query)
+
+        if error or not isinstance(result, pd.DataFrame):
+            return 1.0
+
+        required_columns = {""size"", ""avg_gpa""}
+        if not required_columns.issubset(result.columns):
+            return 1.0
+
+        # Convert relevant columns to numeric values.
+        sizes = pd.to_numeric(result[""size""], errors=""coerce"").dropna()
+        gpas = pd.to_numeric(result[""avg_gpa""], errors=""coerce"").dropna()
+
+        # Constraint 1: smallest region must contain at least 500 students.
+        if len(sizes) == 0:
+            smallest_region_deviation = 1.0
+        else:
+            smallest_size = float(sizes.min())
+            smallest_region_deviation = max(0.0, (500.0 - smallest_size) / 500.0)
+            smallest_region_deviation = min(1.0, smallest_region_deviation)
+
+        # Constraint 2: coefficient of variation of region sizes must be at most 0.4.
+        if len(sizes) < 2:
+            cv_deviation = 1.0
+        else:
+            mean_size = float(sizes.mean())
+            sample_std_size = float(sizes.std(ddof=1))
+
+            if pd.isna(mean_size) or pd.isna(sample_std_size) or mean_size <= 0:
+                cv_deviation = 1.0
+            else:
+                coefficient_of_variation = sample_std_size / mean_size
+                cv_deviation = max(0.0, (coefficient_of_variation - 0.4) / 0.4)
+                cv_deviation = min(1.0, cv_deviation)
+
+        # Constraint 3: sample standard deviation of regional average UGPA
+        # must be at most 0.05.
+        if len(gpas) < 2:
+            gpa_std_deviation = 1.0
+        else:
+            sample_std_gpa = float(gpas.std(ddof=1))
+
+            if pd.isna(sample_std_gpa):
+                gpa_std_deviation = 1.0
+            else:
+                gpa_std_deviation = max(0.0, (sample_std_gpa - 0.05) / 0.05)
+                gpa_std_deviation = min(1.0, gpa_std_deviation)
+
+        # Equal weighting across the three constraints.
+        score = (
+            smallest_region_deviation
+            + cv_deviation
+            + gpa_std_deviation
+        ) / 3.0
+
+        # Ensure the normalized result is always within [0, 1].
+        return float(min(1.0, max(0.0, score)))
+
+    return constraints_satisfaction_objective",,"[{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1549,""input_tokens_details"":{""cached_tokens"":1546,""cache_write_tokens"":0,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":0}},""output_tokens"":28,""output_tokens_details"":{""reasoning_tokens"":10},""total_tokens"":1577},""tools"":[""get_columns_and_types""],""status"":""completed""},{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1629,""input_tokens_details"":{""cached_tokens"":1626,""cache_write_tokens"":0,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":0}},""output_tokens"":73,""output_tokens_details"":{""reasoning_tokens"":0},""total_tokens"":1702},""tools"":[""get_specific_column_info"",""get_specific_column_info"",""get_specific_column_info""],""status"":""completed""},{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1840,""input_tokens_details"":{""cached_tokens"":1837,""cache_write_tokens"":0,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":0}},""output_tokens"":893,""output_tokens_details"":{""reasoning_tokens"":247},""total_tokens"":2733},""tools"":[],""status"":""completed""}]",,,,,,
+LawStudents1,4,3,luna,gpt-5.6-luna,"- The smallest returned region must contain at least 500 students.
+- The coefficient of variation of the region sizes (sample standard deviation divided by the mean) must be at most 0.4.
+- The sample standard deviation of the regional average UGPA values must be at most 0.05.","import pandas as pd
+
+
+def get_constraints_satisfaction_objective(
+    d_in: dict[str, pd.DataFrame],
+    original_query: str
+):
+    sql_engine = SQLEngineAdvanced(d_in)
+
+    def constraints_satisfaction_objective(refined_query: str) -> float:
+        result, error = sql_engine.execute(refined_query)
+
+        if error or not isinstance(result, pd.DataFrame):
+            return 1.0
+
+        required_columns = {""region"", ""avg_gpa"", ""size""}
+        if result.empty or not required_columns.issubset(result.columns):
+            return 1.0
+
+        try:
+            sizes = pd.to_numeric(result[""size""], errors=""coerce"").dropna()
+            gpas = pd.to_numeric(result[""avg_gpa""], errors=""coerce"").dropna()
+
+            if sizes.empty or gpas.empty:
+                return 1.0
+
+            # Constraint 1:
+            # The smallest region must contain at least 500 students.
+            minimum_size = float(sizes.min())
+            size_deficit = max(0.0, 500.0 - minimum_size)
+
+            # Normalize the deficit relative to the required minimum.
+            size_deviation = min(1.0, size_deficit / 500.0)
+
+            # Constraint 2:
+            # The coefficient of variation of region sizes must be <= 0.4.
+            if len(sizes) < 2 or float(sizes.mean()) <= 0.0:
+                cv_deviation = 1.0
+            else:
+                mean_size = float(sizes.mean())
+                sample_std_size = float(sizes.std())  # sample std: ddof=1
+                coefficient_of_variation = sample_std_size / mean_size
+
+                cv_excess = max(0.0, coefficient_of_variation - 0.4)
+                cv_deviation = min(1.0, cv_excess / 0.4)
+
+            # Constraint 3:
+            # The sample standard deviation of regional average UGPA
+            # values must be <= 0.05.
+            if len(gpas) < 2:
+                gpa_deviation = 1.0
+            else:
+                sample_std_gpa = float(gpas.std())  # sample std: ddof=1
+
+                gpa_excess = max(0.0, sample_std_gpa - 0.05)
+                gpa_deviation = min(1.0, gpa_excess / 0.05)
+
+            # Equal weighting across the three constraints.
+            score = (
+                size_deviation
+                + cv_deviation
+                + gpa_deviation
+            ) / 3.0
+
+            # Guarantee a normalized result in [0, 1].
+            return float(max(0.0, min(1.0, score)))
+
+        except Exception:
+            return 1.0
+
+    return constraints_satisfaction_objective",,"[{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1549,""input_tokens_details"":{""cached_tokens"":1546,""cache_write_tokens"":0,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":0}},""output_tokens"":86,""output_tokens_details"":{""reasoning_tokens"":0},""total_tokens"":1635},""tools"":[""get_columns_and_types"",""get_specific_column_info"",""get_specific_column_info"",""get_specific_column_info""],""status"":""completed""},{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1821,""input_tokens_details"":{""cached_tokens"":1546,""cache_write_tokens"":272,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":272}},""output_tokens"":822,""output_tokens_details"":{""reasoning_tokens"":107},""total_tokens"":2643},""tools"":[],""status"":""completed""},{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":2562,""input_tokens_details"":{""cached_tokens"":1818,""cache_write_tokens"":741,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":741}},""output_tokens"":772,""output_tokens_details"":{""reasoning_tokens"":94},""total_tokens"":3334},""tools"":[],""status"":""completed""},{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":3266,""input_tokens_details"":{""cached_tokens"":2559,""cache_write_tokens"":704,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":704}},""output_tokens"":136,""output_tokens_details"":{""reasoning_tokens"":30},""total_tokens"":3402},""tools"":[""get_columns_and_types"",""get_specific_column_info"",""get_specific_column_info"",""get_specific_column_info"",""get_specific_column_info""],""status"":""completed""},{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":3588,""input_tokens_details"":{""cached_tokens"":3263,""cache_write_tokens"":322,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":322}},""output_tokens"":671,""output_tokens_details"":{""reasoning_tokens"":53},""total_tokens"":4259},""tools"":[],""status"":""completed""}]",,,,,,
+LawStudents1,4,4,luna,gpt-5.6-luna,"- The smallest returned region must contain at least 500 students.
+- The coefficient of variation of the region sizes (sample standard deviation divided by the mean) must be at most 0.4.
+- The sample standard deviation of the regional average UGPA values must be at most 0.05.","import pandas as pd
+
+
+def get_constraints_satisfaction_objective(
+    d_in: dict[str, pd.DataFrame],
+    original_query: str
+):
+    """"""
+    Returns an objective function that evaluates how well a refined query
+    satisfies the regional size and UGPA constraints.
+    """"""
+
+    def constraints_satisfaction_objective(refined_query: str) -> float:
+        sql_engine = SQLEngineAdvanced(d_in)
+        result, error = sql_engine.execute(refined_query)
+
+        # Invalid queries or unavailable results receive the worst score.
+        if error or not isinstance(result, pd.DataFrame):
+            return 1.0
+
+        required_columns = {""size"", ""avg_gpa""}
+        if not required_columns.issubset(result.columns):
+            return 1.0
+
+        if len(result) == 0:
+            return 1.0
+
+        sizes = pd.to_numeric(result[""size""], errors=""coerce"").dropna()
+        avg_gpas = pd.to_numeric(result[""avg_gpa""], errors=""coerce"").dropna()
+
+        if len(sizes) == 0 or len(avg_gpas) == 0:
+            return 1.0
+
+        constraint_scores = []
+
+        # Constraint 1:
+        # The smallest returned region must contain at least 500 students.
+        minimum_size = float(sizes.min())
+        size_violation = max(0.0, 500.0 - minimum_size)
+
+        # Normalize relative to the required value and cap at 1.
+        size_score = min(1.0, size_violation / 500.0)
+        constraint_scores.append(size_score)
+
+        # A sample standard deviation requires at least two observations.
+        if len(sizes) < 2:
+            cv_score = 1.0
+        else:
+            mean_size = float(sizes.mean())
+            sample_std_size = float(sizes.std(ddof=1))
+
+            if mean_size <= 0:
+                cv_score = 1.0
+            else:
+                coefficient_of_variation = sample_std_size / mean_size
+                cv_violation = max(0.0, coefficient_of_variation - 0.4)
+
+                # Normalize by the constraint threshold.
+                cv_score = min(1.0, cv_violation / 0.4)
+
+        constraint_scores.append(cv_score)
+
+        # Constraint 3:
+        # Sample standard deviation of regional average UGPA must be at most 0.05.
+        if len(avg_gpas) < 2:
+            ugpa_score = 1.0
+        else:
+            sample_std_ugpa = float(avg_gpas.std(ddof=1))
+            ugpa_violation = max(0.0, sample_std_ugpa - 0.05)
+
+            # Normalize by the constraint threshold.
+            ugpa_score = min(1.0, ugpa_violation / 0.05)
+
+        constraint_scores.append(ugpa_score)
+
+        # Equal-weighted average of the normalized constraint deviations.
+        final_score = sum(constraint_scores) / len(constraint_scores)
+
+        # Numerical safety guarantee: output is always in [0, 1].
+        return float(max(0.0, min(1.0, final_score)))
+
+    return constraints_satisfaction_objective",,"[{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1549,""input_tokens_details"":{""cached_tokens"":1546,""cache_write_tokens"":0,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":0}},""output_tokens"":16,""output_tokens_details"":{""reasoning_tokens"":0},""total_tokens"":1565},""tools"":[""get_columns_and_types""],""status"":""completed""},{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1629,""input_tokens_details"":{""cached_tokens"":1626,""cache_write_tokens"":0,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":0}},""output_tokens"":73,""output_tokens_details"":{""reasoning_tokens"":0},""total_tokens"":1702},""tools"":[""get_specific_column_info"",""get_specific_column_info"",""get_specific_column_info""],""status"":""completed""},{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1840,""input_tokens_details"":{""cached_tokens"":1837,""cache_write_tokens"":0,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":0}},""output_tokens"":829,""output_tokens_details"":{""reasoning_tokens"":144},""total_tokens"":2669},""tools"":[],""status"":""completed""}]",,,,,,
+LawStudents1,4,5,luna,gpt-5.6-luna,"- The smallest returned region must contain at least 500 students.
+- The coefficient of variation of the region sizes (sample standard deviation divided by the mean) must be at most 0.4.
+- The sample standard deviation of the regional average UGPA values must be at most 0.05.","import pandas as pd
+
+
+def get_constraints_satisfaction_objective(
+    d_in: dict[str, pd.DataFrame],
+    original_query: str
+):
+    """"""
+    Create an objective function for evaluating refined SQL queries.
+
+    Constraints:
+      1. Minimum regional size >= 500.
+      2. Size coefficient of variation <= 0.4.
+      3. Sample standard deviation of avg_gpa <= 0.05.
+
+    The returned score is in [0, 1], where lower is better.
+    """"""
+
+    def constraints_satisfaction_objective(refined_query: str) -> float:
+        sql_engine = SQLEngineAdvanced(d_in)
+        result, error = sql_engine.execute(refined_query)
+
+        if error or not isinstance(result, pd.DataFrame):
+            return 1.0
+
+        required_columns = {""size"", ""avg_gpa""}
+        if not required_columns.issubset(result.columns) or result.empty:
+            return 1.0
+
+        sizes = pd.to_numeric(result[""size""], errors=""coerce"").dropna()
+        gpas = pd.to_numeric(result[""avg_gpa""], errors=""coerce"").dropna()
+
+        if sizes.empty or gpas.empty:
+            return 1.0
+
+        # Constraint 1: minimum region size must be at least 500.
+        minimum_size = float(sizes.min())
+        minimum_size_deviation = max(0.0, (500.0 - minimum_size) / 500.0)
+        minimum_size_deviation = min(1.0, minimum_size_deviation)
+
+        # Constraint 2: coefficient of variation of region sizes <= 0.4.
+        # Series.std() uses the sample standard deviation by default.
+        mean_size = float(sizes.mean())
+
+        if mean_size <= 0.0:
+            coefficient_variation_deviation = 1.0
+        elif len(sizes) < 2:
+            coefficient_variation_deviation = 0.0
+        else:
+            size_std = float(sizes.std())
+            coefficient_variation = size_std / mean_size
+            coefficient_variation_deviation = max(
+                0.0,
+                (coefficient_variation - 0.4) / 0.4
+            )
+            coefficient_variation_deviation = min(
+                1.0,
+                coefficient_variation_deviation
+            )
+
+        # Constraint 3: sample standard deviation of avg_gpa <= 0.05.
+        if len(gpas) < 2:
+            gpa_std_deviation = 0.0
+        else:
+            gpa_std = float(gpas.std())
+            gpa_std_deviation = max(0.0, (gpa_std - 0.05) / 0.05)
+            gpa_std_deviation = min(1.0, gpa_std_deviation)
+
+        # Equal weighting across all three constraints.
+        score = (
+            minimum_size_deviation
+            + coefficient_variation_deviation
+            + gpa_std_deviation
+        ) / 3.0
+
+        # Ensure the result is always a valid normalized float.
+        return float(max(0.0, min(1.0, score)))
+
+    return constraints_satisfaction_objective",,"[{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1549,""input_tokens_details"":{""cached_tokens"":1546,""cache_write_tokens"":0,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":0}},""output_tokens"":86,""output_tokens_details"":{""reasoning_tokens"":0},""total_tokens"":1635},""tools"":[""get_columns_and_types"",""get_specific_column_info"",""get_specific_column_info"",""get_specific_column_info""],""status"":""completed""},{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":1821,""input_tokens_details"":{""cached_tokens"":1818,""cache_write_tokens"":0,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":0}},""output_tokens"":886,""output_tokens_details"":{""reasoning_tokens"":187},""total_tokens"":2707},""tools"":[],""status"":""completed""},{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":2546,""input_tokens_details"":{""cached_tokens"":1818,""cache_write_tokens"":725,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":725}},""output_tokens"":139,""output_tokens_details"":{""reasoning_tokens"":0},""total_tokens"":2685},""tools"":[],""status"":""completed""},{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":2713,""input_tokens_details"":{""cached_tokens"":2543,""cache_write_tokens"":167,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":167}},""output_tokens"":134,""output_tokens_details"":{""reasoning_tokens"":28},""total_tokens"":2847},""tools"":[""get_columns_and_types"",""get_specific_column_info"",""get_specific_column_info"",""get_specific_column_info"",""get_specific_column_info""],""status"":""completed""},{""model"":""gpt-5.6-luna"",""tokens"":{""input_tokens"":3035,""input_tokens_details"":{""cached_tokens"":2710,""cache_write_tokens"":322,""cache_write_tokens_details"":{""ttl_12h_tokens"":0,""ttl_30m_tokens"":322}},""output_tokens"":743,""output_tokens_details"":{""reasoning_tokens"":61},""total_tokens"":3778},""tools"":[],""status"":""completed""}]",,,,,,

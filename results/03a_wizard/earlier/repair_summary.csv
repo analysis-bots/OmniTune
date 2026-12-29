@@ -1,0 +1,85 @@
+panel,policy,dataset,decisions,correct,inputs,consistent,unanimously_correct,false_accept,false_reject,invalid
+original,first,Olist,27,27,9,9,9,0,0,0
+original,first,HomesForSale,27,26,9,8,8,1,0,0
+original,first,Texas payroll,27,18,9,4,3,7,0,2
+original,first,LawStudents1,27,17,9,0,0,1,0,9
+original,first,Original three,81,71,27,21,20,8,0,2
+original,first,Replacement three,81,70,27,17,17,2,0,9
+original,first,All four,108,88,36,21,20,9,0,11
+original,runtime_only,Olist,27,27,9,9,9,0,0,0
+original,runtime_only,HomesForSale,27,26,9,8,8,1,0,0
+original,runtime_only,Texas payroll,27,18,9,4,3,7,0,2
+original,runtime_only,LawStudents1,27,24,9,6,6,1,2,0
+original,runtime_only,Original three,81,71,27,21,20,8,0,2
+original,runtime_only,Replacement three,81,77,27,23,23,2,2,0
+original,runtime_only,All four,108,95,36,27,26,9,2,2
+original,review_all,Olist,27,27,9,9,9,0,0,0
+original,review_all,HomesForSale,27,26,9,8,8,1,0,0
+original,review_all,Texas payroll,27,20,9,5,4,7,0,0
+original,review_all,LawStudents1,27,25,9,7,7,0,2,0
+original,review_all,Original three,81,73,27,22,21,8,0,0
+original,review_all,Replacement three,81,78,27,24,24,1,2,0
+original,review_all,All four,108,98,36,29,28,8,2,0
+original,plan_first,Olist,27,0,9,0,0,0,0,27
+original,plan_first,HomesForSale,27,6,9,0,0,0,3,18
+original,plan_first,Texas payroll,27,16,9,0,0,1,0,10
+original,plan_first,LawStudents1,27,0,9,0,0,0,0,27
+original,plan_first,Original three,81,22,27,0,0,1,3,55
+original,plan_first,Replacement three,81,6,27,0,0,0,3,72
+original,plan_first,All four,108,22,36,0,0,1,3,82
+original,structured,Olist,27,27,9,9,9,0,0,0
+original,structured,HomesForSale,27,27,9,9,9,0,0,0
+original,structured,Texas payroll,27,27,9,9,9,0,0,0
+original,structured,LawStudents1,27,27,9,9,9,0,0,0
+original,structured,Original three,81,81,27,27,27,0,0,0
+original,structured,Replacement three,81,81,27,27,27,0,0,0
+original,structured,All four,108,108,36,36,36,0,0,0
+original,structured_confirm,Olist,27,26,9,8,8,1,0,0
+original,structured_confirm,HomesForSale,27,27,9,9,9,0,0,0
+original,structured_confirm,Texas payroll,27,18,9,0,0,0,0,9
+original,structured_confirm,LawStudents1,27,23,9,7,7,0,4,0
+original,structured_confirm,Original three,81,71,27,17,17,1,0,9
+original,structured_confirm,Replacement three,81,76,27,24,24,1,4,0
+original,structured_confirm,All four,108,94,36,24,24,1,4,9
+additional,first,Olist,48,48,16,16,16,0,0,0
+additional,first,HomesForSale,48,44,16,12,12,4,0,0
+additional,first,Texas payroll,48,28,16,8,4,20,0,0
+additional,first,LawStudents1,48,32,16,0,0,0,0,16
+additional,first,Original three,144,120,48,36,32,24,0,0
+additional,first,Replacement three,144,124,48,28,28,4,0,16
+additional,first,All four,192,152,64,36,32,24,0,16
+additional,runtime_only,Olist,48,48,16,16,16,0,0,0
+additional,runtime_only,HomesForSale,48,44,16,12,12,4,0,0
+additional,runtime_only,Texas payroll,48,28,16,8,4,20,0,0
+additional,runtime_only,LawStudents1,48,46,16,14,14,0,2,0
+additional,runtime_only,Original three,144,120,48,36,32,24,0,0
+additional,runtime_only,Replacement three,144,138,48,42,42,4,2,0
+additional,runtime_only,All four,192,166,64,50,46,24,2,0
+additional,review_all,Olist,48,48,16,16,16,0,0,0
+additional,review_all,HomesForSale,48,44,16,12,12,4,0,0
+additional,review_all,Texas payroll,48,28,16,8,4,20,0,0
+additional,review_all,LawStudents1,48,46,16,14,14,0,2,0
+additional,review_all,Original three,144,120,48,36,32,24,0,0
+additional,review_all,Replacement three,144,138,48,42,42,4,2,0
+additional,review_all,All four,192,166,64,50,46,24,2,0
+additional,plan_first,Olist,48,0,16,0,0,0,0,48
+additional,plan_first,HomesForSale,48,12,16,0,0,0,4,32
+additional,plan_first,Texas payroll,48,28,16,0,0,4,0,16
+additional,plan_first,LawStudents1,48,0,16,0,0,0,0,48
+additional,plan_first,Original three,144,40,48,0,0,4,4,96
+additional,plan_first,Replacement three,144,12,48,0,0,0,4,128
+additional,plan_first,All four,192,40,64,0,0,4,4,144
+additional,structured,Olist,48,48,16,16,16,0,0,0
+additional,structured,HomesForSale,48,48,16,16,16,0,0,0
+additional,structured,Texas payroll,48,48,16,16,16,0,0,0
+additional,structured,LawStudents1,48,48,16,16,16,0,0,0
+additional,structured,Original three,144,144,48,48,48,0,0,0
+additional,structured,Replacement three,144,144,48,48,48,0,0,0
+additional,structured,All four,192,192,64,64,64,0,0,0
+additional,structured_confirm,Olist,48,44,16,12,12,4,0,0
+additional,structured_confirm,HomesForSale,48,48,16,16,16,0,0,0
+additional,structured_confirm,Texas payroll,48,32,16,0,0,0,0,16
+additional,structured_confirm,LawStudents1,48,44,16,14,14,0,4,0
+additional,structured_confirm,Original three,144,124,48,28,28,4,0,16
+additional,structured_confirm,Replacement three,144,136,48,42,42,4,4,0
+additional,structured_confirm,All four,192,168,64,42,42,4,4,16

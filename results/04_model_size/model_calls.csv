@@ -1,0 +1,2736 @@
+task,size,model,seed,call,region,stage,assignment,decoding_seed,output,finish_reason,prompt_tokens,completion_tokens,build
+top_k_01,14,ministral-14b-2512,20261201,1,1,region,,20261201,"{
+  ""Space Walks >="": [7.0, 8.0],
+  ""Space Walks <="": [8.0, 9.0],
+  ""Graduate Major"": [[""Aeronautics & Astronautics""], [""Aeronautics & Astronautics"", ""Aerospace Engineering""]]
+}",stop,3044,77,b11146-7fe450e19
+top_k_01,14,ministral-14b-2512,20261201,2,1,assignment,1,20261202,"{
+  ""Space Walks >="": 7.0,
+  ""Space Walks <="": 8.0,
+  ""Graduate Major"": [""Aeronautics & Astronautics"", ""Aerospace Engineering""]
+}",stop,3105,55,b11146-7fe450e19
+top_k_01,14,ministral-14b-2512,20261201,3,1,assignment,2,20261203,"{
+  ""Space Walks >="": 7.0,
+  ""Space Walks <="": 9.0,
+  ""Graduate Major"": [""Aeronautics & Astronautics"", ""Aerospace Engineering"", ""Medicine""]
+}",stop,3176,59,b11146-7fe450e19
+top_k_01,14,ministral-14b-2512,20261201,4,1,assignment,3,20261204,"{
+  ""Space Walks >="": 7.0,
+  ""Space Walks <="": 9.0,
+  ""Graduate Major"": [""Aeronautics & Astronautics"", ""Aerospace Engineering"", ""Physics""]
+}",stop,3266,58,b11146-7fe450e19
+top_k_01,14,ministral-14b-2512,20261201,5,2,region,,20261205,"{
+  ""Space Walks >="": [7.0, 8.0],
+  ""Space Walks <="": [8.0, 9.0],
+  ""Graduate Major"": [[""Aeronautics & Astronautics""], [""Aeronautics & Astronautics"", ""Aerospace Engineering""]]
+}",stop,3315,77,b11146-7fe450e19
+top_k_01,14,ministral-14b-2512,20261201,6,2,assignment,1,20261206,"{
+  ""Space Walks >="": 8.0,
+  ""Space Walks <="": 9.0,
+  ""Graduate Major"": [""Aeronautics & Astronautics""]
+}",stop,3523,49,b11146-7fe450e19
+top_k_01,14,ministral-14b-2512,20261201,7,2,assignment,2,20261207,"{
+  ""Space Walks >="": 8.0,
+  ""Space Walks <="": 8.0,
+  ""Graduate Major"": [""Aeronautics & Astronautics"", ""Aerospace Engineering""]
+}",stop,3601,55,b11146-7fe450e19
+top_k_01,14,ministral-14b-2512,20261201,8,2,assignment,3,20261208,"{
+  ""Space Walks >="": 8.0,
+  ""Space Walks <="": 8.0,
+  ""Graduate Major"": [""Aeronautics & Astronautics"", ""Aerospace Engineering""]
+}",stop,3687,55,b11146-7fe450e19
+top_k_01,14,ministral-14b-2512,20261202,1,1,region,,20261202,"{
+  ""Space Walks >="": [7.0, 9.0],
+  ""Space Walks <="": [7.0, 10.0],
+  ""Graduate Major"": [[""Aeronautics & Astronautics"", ""Aerospace Engineering""], [""Aeronautics & Astronautics"", ""Aerospace Engineering"", ""Aeronautical Engineering""]]
+}",stop,3044,91,b11146-7fe450e19
+top_k_01,14,ministral-14b-2512,20261202,2,1,assignment,1,20261203,"{
+  ""Space Walks >="": 7.0,
+  ""Space Walks <="": 10.0,
+  ""Graduate Major"": [""Aeronautics & Astronautics"", ""Aerospace Engineering"", ""Aeronautical Engineering""]
+}",stop,3134,63,b11146-7fe450e19
+top_k_01,14,ministral-14b-2512,20261202,3,1,assignment,2,20261204,"{
+  ""Space Walks >="": 7.0,
+  ""Space Walks <="": 7.0,
+  ""Graduate Major"": [""Aeronautics & Astronautics"", ""Aerospace Engineering""]
+}",stop,3211,55,b11146-7fe450e19
+top_k_01,14,ministral-14b-2512,20261202,4,1,assignment,3,20261205,"{
+  ""Space Walks >="": 7.0,
+  ""Space Walks <="": 9.0,
+  ""Graduate Major"": [""Aeronautics & Astronautics"", ""Aerospace Engineering""]
+}",stop,3299,55,b11146-7fe450e19
+top_k_01,14,ministral-14b-2512,20261202,5,2,region,,20261206,"{
+  ""Space Walks >="": [7.0, 8.0],
+  ""Space Walks <="": [8.0, 9.0],
+  ""Graduate Major"": [[""Aeronautics & Astronautics""], [""Aeronautics & Astronautics"", ""Aerospace Engineering""]]
+}",stop,3316,77,b11146-7fe450e19
+top_k_01,14,ministral-14b-2512,20261202,6,2,assignment,1,20261207,"{
+  ""Space Walks >="": 8.0,
+  ""Space Walks <="": 9.0,
+  ""Graduate Major"": [""Aeronautics & Astronautics""]
+}",stop,3524,49,b11146-7fe450e19
+top_k_01,14,ministral-14b-2512,20261202,7,2,assignment,2,20261208,"{
+  ""Space Walks >="": 7.0,
+  ""Space Walks <="": 9.0,
+  ""Graduate Major"": [""Aeronautics & Astronautics"", ""Aerospace Engineering""]
+}",stop,3602,55,b11146-7fe450e19
+top_k_01,14,ministral-14b-2512,20261202,8,2,assignment,3,20261209,"{
+  ""Space Walks >="": 8.0,
+  ""Space Walks <="": 8.0,
+  ""Graduate Major"": [""Aeronautics & Astronautics"", ""Aerospace Engineering""]
+}",stop,3690,55,b11146-7fe450e19
+top_k_01,14,ministral-14b-2512,20261203,1,1,region,,20261203,"{
+  ""Space Walks >="": [7.0, 8.0],
+  ""Space Walks <="": [9.0, 10.0],
+  ""Graduate Major"": [[""Aeronautics & Astronautics"", ""Aerospace Engineering""], [""Aeronautics & Astronautics"", ""Aerospace Engineering"", ""Aeronautical Engineering""]]
+}",stop,3044,91,b11146-7fe450e19
+top_k_01,14,ministral-14b-2512,20261203,2,1,assignment,1,20261204,"{
+  ""Space Walks >="": 7.0,
+  ""Space Walks <="": 10.0,
+  ""Graduate Major"": [""Aeronautics & Astronautics"", ""Aerospace Engineering"", ""Aeronautical Engineering""]
+}",stop,3119,63,b11146-7fe450e19
+top_k_01,14,ministral-14b-2512,20261203,3,1,assignment,2,20261205,"{
+  ""Space Walks >="": 7.0,
+  ""Space Walks <="": 9.0,
+  ""Graduate Major"": [""Aeronautics & Astronautics"", ""Aerospace Engineering""]
+}",stop,3196,55,b11146-7fe450e19
+top_k_01,14,ministral-14b-2512,20261203,4,1,assignment,3,20261206,"{
+  ""Space Walks >="": 7.0,
+  ""Space Walks <="": 9.0,
+  ""Graduate Major"": [""Aeronautics & Astronautics"", ""Aerospace Engineering"", ""Aeronautical Engineering""]
+}",stop,3284,62,b11146-7fe450e19
+top_k_01,14,ministral-14b-2512,20261203,5,2,region,,20261207,"{
+  ""Space Walks >="": [7.0, 8.0],
+  ""Space Walks <="": [8.0, 9.0],
+  ""Graduate Major"": [[""Aeronautics & Astronautics""], [""Aeronautics & Astronautics"", ""Aerospace Engineering""]]
+}",stop,3316,77,b11146-7fe450e19
+top_k_01,14,ministral-14b-2512,20261203,6,2,assignment,1,20261208,"{
+  ""Space Walks >="": 8.0,
+  ""Space Walks <="": 9.0,
+  ""Graduate Major"": [""Aeronautics & Astronautics""]
+}",stop,3531,49,b11146-7fe450e19
+top_k_01,14,ministral-14b-2512,20261203,7,2,assignment,2,20261209,"{
+  ""Space Walks >="": 8.0,
+  ""Space Walks <="": 8.0,
+  ""Graduate Major"": [""Aeronautics & Astronautics"", ""Aerospace Engineering""]
+}",stop,3609,55,b11146-7fe450e19
+top_k_01,14,ministral-14b-2512,20261203,8,2,assignment,3,20261210,"{
+  ""Space Walks >="": 7.0,
+  ""Space Walks <="": 9.0,
+  ""Graduate Major"": [""Aeronautics & Astronautics"", ""Aerospace Engineering""]
+}",stop,3695,55,b11146-7fe450e19
+top_k_02,14,ministral-14b-2512,20261201,1,1,region,,20261201,"{
+  ""Space Walks >="": [0.0, 3.0],
+  ""Space Walks <="": [3.0, 10.0],
+  ""Graduate Major"": [[""Astronautics"", ""Aeronautical Engineering""], [""Astronautics"", ""Aeronautical Engineering"", ""Aerospace Engineering""]]
+}",stop,2974,84,b11146-7fe450e19
+top_k_02,14,ministral-14b-2512,20261201,2,1,assignment,1,20261202,"{
+  ""Space Walks >="": 1.0,
+  ""Space Walks <="": 4.0,
+  ""Graduate Major"": [""Astronautics"", ""Aeronautical Engineering"", ""Aerospace Engineering""]
+}",stop,3003,58,b11146-7fe450e19
+top_k_02,14,ministral-14b-2512,20261201,3,1,assignment,2,20261203,"{
+  ""Space Walks >="": 0.0,
+  ""Space Walks <="": 3.0,
+  ""Graduate Major"": [""Astronautics"", ""Aeronautical Engineering"", ""Aerospace Engineering""]
+}",stop,3076,58,b11146-7fe450e19
+top_k_02,14,ministral-14b-2512,20261201,4,1,assignment,3,20261204,"{
+  ""Space Walks >="": 1.0,
+  ""Space Walks <="": 6.0,
+  ""Graduate Major"": [""Astronautics"", ""Aerospace Engineering""]
+}",stop,3164,51,b11146-7fe450e19
+top_k_02,14,ministral-14b-2512,20261201,5,2,region,,20261205,"{
+  ""Space Walks >="": [1.0, 2.0],
+  ""Space Walks <="": [5.0, 6.0],
+  ""Graduate Major"": [[""Aerospace Engineering""], [""Aeronautical Engineering"", ""Aerospace Engineering"", ""Astronautics""]]
+}",stop,3233,76,b11146-7fe450e19
+top_k_02,14,ministral-14b-2512,20261201,6,2,assignment,1,20261206,"{
+  ""Space Walks >="": 2.0,
+  ""Space Walks <="": 5.0,
+  ""Graduate Major"": [""Aerospace Engineering"", ""Astronautics""]
+}",stop,3382,51,b11146-7fe450e19
+top_k_02,14,ministral-14b-2512,20261201,7,2,assignment,2,20261207,"{
+  ""Space Walks >="": 2.0,
+  ""Space Walks <="": 5.0,
+  ""Graduate Major"": [""Aerospace Engineering"", ""Astronautics""]
+}",stop,3459,51,b11146-7fe450e19
+top_k_02,14,ministral-14b-2512,20261201,8,2,assignment,3,20261208,"{
+  ""Space Walks >="": 2.0,
+  ""Space Walks <="": 5.0,
+  ""Graduate Major"": [""Aerospace Engineering"", ""Astronautics""]
+}",stop,3536,51,b11146-7fe450e19
+top_k_02,14,ministral-14b-2512,20261202,1,1,region,,20261202,"{
+  ""Space Walks >="": [1.0, 3.0],
+  ""Space Walks <="": [4.0, 6.0],
+  ""Graduate Major"": [[""Aerospace Engineering""], [""Astronautics"", ""Aerospace Engineering"", ""Aeronautical Engineering""]]
+}",stop,2974,76,b11146-7fe450e19
+top_k_02,14,ministral-14b-2512,20261202,2,1,assignment,1,20261203,"{
+  ""Space Walks >="": 1.0,
+  ""Space Walks <="": 6.0,
+  ""Graduate Major"": [""Astronautics"", ""Aerospace Engineering"", ""Aeronautical Engineering""]
+}",stop,2990,58,b11146-7fe450e19
+top_k_02,14,ministral-14b-2512,20261202,3,1,assignment,2,20261204,"{
+  ""Space Walks >="": 2.0,
+  ""Space Walks <="": 5.0,
+  ""Graduate Major"": [""Astronautics"", ""Aerospace Engineering"", ""Aeronautical Engineering""]
+}",stop,3063,58,b11146-7fe450e19
+top_k_02,14,ministral-14b-2512,20261202,4,1,assignment,3,20261205,"{
+  ""Space Walks >="": 2.0,
+  ""Space Walks <="": 4.0,
+  ""Graduate Major"": [""Astronautics"", ""Aerospace Engineering""]
+}",stop,3151,51,b11146-7fe450e19
+top_k_02,14,ministral-14b-2512,20261202,5,2,region,,20261206,"{
+  ""Space Walks >="": [3.0, 5.0],
+  ""Space Walks <="": [3.0, 5.0],
+  ""Graduate Major"": [[""Astronautics"", ""Aeronautical Engineering""], [""Astronautics"", ""Aeronautical Engineering"", ""Aerospace Engineering""]]
+}",stop,3085,83,b11146-7fe450e19
+top_k_02,14,ministral-14b-2512,20261202,6,2,assignment,1,20261207,"{
+  ""Space Walks >="": 3.0,
+  ""Space Walks <="": 4.0,
+  ""Graduate Major"": [""Astronautics"", ""Aerospace Engineering""]
+}",stop,3210,51,b11146-7fe450e19
+top_k_02,14,ministral-14b-2512,20261202,7,2,assignment,2,20261208,"{
+  ""Space Walks >="": 3.0,
+  ""Space Walks <="": 5.0,
+  ""Graduate Major"": [""Astronautics"", ""Aerospace Engineering""]
+}",stop,3289,51,b11146-7fe450e19
+top_k_02,14,ministral-14b-2512,20261202,8,2,assignment,3,20261209,"{
+  ""Space Walks >="": 3.0,
+  ""Space Walks <="": 4.0,
+  ""Graduate Major"": [""Astronautics"", ""Aerospace Engineering""]
+}",stop,3368,51,b11146-7fe450e19
+top_k_02,14,ministral-14b-2512,20261203,1,1,region,,20261203,"{
+  ""Space Walks >="": [1.0, 3.0],
+  ""Space Walks <="": [4.0, 6.0],
+  ""Graduate Major"": [[""Aerospace Engineering""], [""Astronautics"", ""Aerospace Engineering"", ""Aeronautical Engineering""]]
+}",stop,2974,76,b11146-7fe450e19
+top_k_02,14,ministral-14b-2512,20261203,2,1,assignment,1,20261204,"{
+  ""Space Walks >="": 1.0,
+  ""Space Walks <="": 4.0,
+  ""Graduate Major"": [""Astronautics"", ""Aerospace Engineering""]
+}",stop,2990,51,b11146-7fe450e19
+top_k_02,14,ministral-14b-2512,20261203,3,1,assignment,2,20261205,"{
+  ""Space Walks >="": 1.0,
+  ""Space Walks <="": 5.0,
+  ""Graduate Major"": [""Astronautics"", ""Aerospace Engineering"", ""Aeronautical Engineering""]
+}",stop,3052,58,b11146-7fe450e19
+top_k_02,14,ministral-14b-2512,20261203,4,1,assignment,3,20261206,"{
+  ""Space Walks >="": 2.0,
+  ""Space Walks <="": 5.0,
+  ""Graduate Major"": [""Astronautics"", ""Aerospace Engineering"", ""Aeronautical Engineering""]
+}",stop,3140,58,b11146-7fe450e19
+top_k_02,14,ministral-14b-2512,20261203,5,2,region,,20261207,"{
+  ""Space Walks >="": [1.0, 2.0],
+  ""Space Walks <="": [4.0, 5.0],
+  ""Graduate Major"": [[""Aerospace Engineering""], [""Astronautics"", ""Aerospace Engineering"", ""Aeronautical Engineering""]]
+}",stop,3210,76,b11146-7fe450e19
+top_k_02,14,ministral-14b-2512,20261203,6,2,assignment,1,20261208,"{
+  ""Space Walks >="": 2.0,
+  ""Space Walks <="": 4.0,
+  ""Graduate Major"": [""Aerospace Engineering"", ""Astronautics""]
+}",stop,3380,51,b11146-7fe450e19
+top_k_02,14,ministral-14b-2512,20261203,7,2,assignment,2,20261209,"{
+  ""Space Walks >="": 2.0,
+  ""Space Walks <="": 4.0,
+  ""Graduate Major"": [""Aerospace Engineering"", ""Astronautics""]
+}",stop,3457,51,b11146-7fe450e19
+top_k_02,14,ministral-14b-2512,20261203,8,2,assignment,3,20261210,"{
+  ""Space Walks >="": 2.0,
+  ""Space Walks <="": 4.0,
+  ""Graduate Major"": [""Aerospace Engineering"", ""Astronautics""]
+}",stop,3534,51,b11146-7fe450e19
+top_k_03,14,ministral-14b-2512,20261201,1,1,region,,20261201,"{
+  ""UGPA >="": [2.8, 3.2],
+  ""UGPA <="": [3.3, 3.7],
+  ""region_first"": [[""PO""], [""PO"", ""NE"", ""GL""]]
+}",stop,2816,60,b11146-7fe450e19
+top_k_03,14,ministral-14b-2512,20261201,2,1,assignment,1,20261202,"{
+  ""UGPA >="": 2.8,
+  ""UGPA <="": 3.8,
+  ""region_first"": [""PO"", ""GL""]
+}",stop,2854,42,b11146-7fe450e19
+top_k_03,14,ministral-14b-2512,20261201,3,1,assignment,2,20261203,"{
+  ""UGPA >="": 2.9,
+  ""UGPA <="": 3.3,
+  ""region_first"": [""PO"", ""NE""]
+}",stop,2907,42,b11146-7fe450e19
+top_k_03,14,ministral-14b-2512,20261201,4,1,assignment,3,20261204,"{
+  ""UGPA >="": 3.0,
+  ""UGPA <="": 3.4,
+  ""region_first"": [""PO"", ""NE"", ""GL""]
+}",stop,2975,45,b11146-7fe450e19
+top_k_03,14,ministral-14b-2512,20261201,5,2,region,,20261205,"{
+  ""UGPA >="": [2.9, 3.1],
+  ""UGPA <="": [3.3, 3.5],
+  ""region_first"": [[""PO""], [""PO"", ""NE""]]
+}",stop,3041,57,b11146-7fe450e19
+top_k_03,14,ministral-14b-2512,20261201,6,2,assignment,1,20261206,"{
+  ""UGPA >="": 3.0,
+  ""UGPA <="": 3.3,
+  ""region_first"": [""PO"", ""NE""]
+}",stop,3163,42,b11146-7fe450e19
+top_k_03,14,ministral-14b-2512,20261201,7,2,assignment,2,20261207,"{
+  ""UGPA >="": 3.0,
+  ""UGPA <="": 3.3,
+  ""region_first"": [""PO"", ""NE""]
+}",stop,3232,42,b11146-7fe450e19
+top_k_03,14,ministral-14b-2512,20261201,8,2,assignment,3,20261208,"{
+  ""UGPA >="": 3.0,
+  ""UGPA <="": 3.3,
+  ""region_first"": [""PO"", ""NE""]
+}",stop,3301,42,b11146-7fe450e19
+top_k_03,14,ministral-14b-2512,20261202,1,1,region,,20261202,"{
+  ""UGPA >="": [2.8, 3.2],
+  ""UGPA <="": [3.3, 3.7],
+  ""region_first"": [[""PO""], [""PO"", ""NE"", ""FW""]]
+}",stop,2816,60,b11146-7fe450e19
+top_k_03,14,ministral-14b-2512,20261202,2,1,assignment,1,20261203,"{
+  ""UGPA >="": 2.8,
+  ""UGPA <="": 3.8,
+  ""region_first"": [""PO"", ""FW""]
+}",stop,2854,42,b11146-7fe450e19
+top_k_03,14,ministral-14b-2512,20261202,3,1,assignment,2,20261204,"{
+  ""UGPA >="": 2.9,
+  ""UGPA <="": 3.3,
+  ""region_first"": [""PO"", ""NE""]
+}",stop,2907,42,b11146-7fe450e19
+top_k_03,14,ministral-14b-2512,20261202,4,1,assignment,3,20261205,"{
+  ""UGPA >="": 2.9,
+  ""UGPA <="": 3.4,
+  ""region_first"": [""PO"", ""FW"", ""NE""]
+}",stop,2975,45,b11146-7fe450e19
+top_k_03,14,ministral-14b-2512,20261202,5,2,region,,20261206,"{
+  ""UGPA >="": [2.9, 3.1],
+  ""UGPA <="": [3.3, 3.5],
+  ""region_first"": [[""PO""], [""PO"", ""NE""]]
+}",stop,3041,57,b11146-7fe450e19
+top_k_03,14,ministral-14b-2512,20261202,6,2,assignment,1,20261207,"{
+  ""UGPA >="": 3.0,
+  ""UGPA <="": 3.3,
+  ""region_first"": [""PO"", ""NE""]
+}",stop,3163,42,b11146-7fe450e19
+top_k_03,14,ministral-14b-2512,20261202,7,2,assignment,2,20261208,"{
+  ""UGPA >="": 3.0,
+  ""UGPA <="": 3.3,
+  ""region_first"": [""PO"", ""NE""]
+}",stop,3232,42,b11146-7fe450e19
+top_k_03,14,ministral-14b-2512,20261202,8,2,assignment,3,20261209,"{
+  ""UGPA >="": 3.0,
+  ""UGPA <="": 3.3,
+  ""region_first"": [""PO"", ""NE""]
+}",stop,3301,42,b11146-7fe450e19
+top_k_03,14,ministral-14b-2512,20261203,1,1,region,,20261203,"{
+  ""UGPA >="": [2.8, 3.2],
+  ""UGPA <="": [3.3, 3.7],
+  ""region_first"": [[""PO""], [""PO"", ""NE"", ""GL""]]
+}",stop,2816,60,b11146-7fe450e19
+top_k_03,14,ministral-14b-2512,20261203,2,1,assignment,1,20261204,"{
+  ""UGPA >="": 2.8,
+  ""UGPA <="": 3.8,
+  ""region_first"": [""PO"", ""GL""]
+}",stop,2854,42,b11146-7fe450e19
+top_k_03,14,ministral-14b-2512,20261203,3,1,assignment,2,20261205,"{
+  ""UGPA >="": 2.9,
+  ""UGPA <="": 3.3,
+  ""region_first"": [""PO"", ""NE""]
+}",stop,2907,42,b11146-7fe450e19
+top_k_03,14,ministral-14b-2512,20261203,4,1,assignment,3,20261206,"{
+  ""UGPA >="": 2.9,
+  ""UGPA <="": 3.4,
+  ""region_first"": [""PO"", ""NE"", ""GL""]
+}",stop,2975,45,b11146-7fe450e19
+top_k_03,14,ministral-14b-2512,20261203,5,2,region,,20261207,"{
+  ""UGPA >="": [2.9, 3.1],
+  ""UGPA <="": [3.2, 3.4],
+  ""region_first"": [[""PO""], [""PO"", ""NE""]]
+}",stop,3041,57,b11146-7fe450e19
+top_k_03,14,ministral-14b-2512,20261203,6,2,assignment,1,20261208,"{
+  ""UGPA >="": 3.0,
+  ""UGPA <="": 3.2,
+  ""region_first"": [""PO""]
+}",stop,3158,39,b11146-7fe450e19
+top_k_03,14,ministral-14b-2512,20261203,7,2,assignment,2,20261209,"{
+  ""UGPA >="": 2.9,
+  ""UGPA <="": 3.3,
+  ""region_first"": [""PO"", ""NE""]
+}",stop,3223,42,b11146-7fe450e19
+top_k_03,14,ministral-14b-2512,20261203,8,2,assignment,3,20261210,"{
+  ""UGPA >="": 3.0,
+  ""UGPA <="": 3.2,
+  ""region_first"": [""PO"", ""NE""]
+}",stop,3291,42,b11146-7fe450e19
+top_k_04,14,ministral-14b-2512,20261201,1,1,region,,20261201,"{
+  ""UGPA >="": [3.2, 3.4],
+  ""UGPA <="": [3.7, 3.9],
+  ""region_first"": [[""Mt""], [""GL"", ""MS"", ""NE"", ""NG"", ""SE"", ""Mt"", ""FW""]]
+}",stop,2836,72,b11146-7fe450e19
+top_k_04,14,ministral-14b-2512,20261201,2,1,assignment,1,20261202,"{
+  ""UGPA >="": 3.2,
+  ""UGPA <="": 3.7,
+  ""region_first"": [""GL"", ""MS"", ""NE"", ""Mt""]
+}",stop,3585,48,b11146-7fe450e19
+top_k_04,14,ministral-14b-2512,20261201,3,1,assignment,2,20261203,"{
+  ""UGPA >="": 3.4,
+  ""UGPA <="": 3.8,
+  ""region_first"": [""GL"", ""MS"", ""NE"", ""Mt"", ""FW""]
+}",stop,3644,51,b11146-7fe450e19
+top_k_04,14,ministral-14b-2512,20261201,4,1,assignment,3,20261204,"{
+  ""UGPA >="": 3.4,
+  ""UGPA <="": 3.7,
+  ""region_first"": [""GL"", ""MS"", ""NE"", ""Mt"", ""FW"", ""SC""]
+}",stop,3722,54,b11146-7fe450e19
+top_k_04,14,ministral-14b-2512,20261201,5,2,region,,20261205,"{
+  ""UGPA >="": [3.3, 3.5],
+  ""UGPA <="": [3.7, 3.9],
+  ""region_first"": [[""Mt""], [""GL"", ""MS"", ""NE"", ""Mt"", ""FW""]]
+}",stop,3082,66,b11146-7fe450e19
+top_k_04,14,ministral-14b-2512,20261201,6,2,assignment,1,20261206,"{
+  ""UGPA >="": 3.4,
+  ""UGPA <="": 3.8,
+  ""region_first"": [""Mt"", ""FW""]
+}",stop,3343,42,b11146-7fe450e19
+top_k_04,14,ministral-14b-2512,20261201,7,2,assignment,2,20261207,"{
+  ""UGPA >="": 3.4,
+  ""UGPA <="": 3.8,
+  ""region_first"": [""Mt"", ""FW""]
+}",stop,3411,42,b11146-7fe450e19
+top_k_04,14,ministral-14b-2512,20261201,8,2,assignment,3,20261208,"{
+  ""UGPA >="": 3.4,
+  ""UGPA <="": 3.8,
+  ""region_first"": [""Mt"", ""FW""]
+}",stop,3479,42,b11146-7fe450e19
+top_k_04,14,ministral-14b-2512,20261202,1,1,region,,20261202,"{
+  ""UGPA >="": [3.2, 3.4],
+  ""UGPA <="": [3.8, 3.9],
+  ""region_first"": [[""Mt""], [""GL"", ""MS"", ""NE"", ""NG"", ""SE"", ""FW"", ""SC"", ""MW"", ""NW"", ""PO""]]
+}",stop,2836,82,b11146-7fe450e19
+top_k_04,14,ministral-14b-2512,20261202,2,1,assignment,1,20261203,"{
+  ""UGPA >="": 3.2,
+  ""UGPA <="": 3.8,
+  ""region_first"": [""Mt""]
+}",stop,2816,39,b11146-7fe450e19
+top_k_04,14,ministral-14b-2512,20261202,3,1,assignment,2,20261204,"{
+  ""UGPA >="": 3.4,
+  ""UGPA <="": 3.9,
+  ""region_first"": [""Mt""]
+}",stop,2867,39,b11146-7fe450e19
+top_k_04,14,ministral-14b-2512,20261202,4,1,assignment,3,20261205,"{
+  ""UGPA >="": 3.3,
+  ""UGPA <="": 3.8,
+  ""region_first"": [""Mt""]
+}",stop,2931,39,b11146-7fe450e19
+top_k_04,14,ministral-14b-2512,20261202,5,2,region,,20261206,"{
+  ""UGPA >="": [3.4, 3.8],
+  ""UGPA <="": [3.4, 3.8],
+  ""region_first"": [[""Mt""], [""GL"", ""MS"", ""NE"", ""NG"", ""SE"", ""FW"", ""SC"", ""MW"", ""NW""]]
+}",stop,2941,79,b11146-7fe450e19
+top_k_04,14,ministral-14b-2512,20261202,6,2,assignment,1,20261207,"{
+  ""UGPA >="": 3.5,
+  ""UGPA <="": 3.6,
+  ""region_first"": [""Mt""]
+}",stop,3017,39,b11146-7fe450e19
+top_k_04,14,ministral-14b-2512,20261202,7,2,assignment,2,20261208,"{
+  ""UGPA >="": 3.6,
+  ""UGPA <="": 3.7,
+  ""region_first"": [""Mt""]
+}",stop,3082,39,b11146-7fe450e19
+top_k_04,14,ministral-14b-2512,20261202,8,2,assignment,3,20261209,"{
+  ""UGPA >="": 3.7,
+  ""UGPA <="": 3.7,
+  ""region_first"": [""Mt""]
+}",stop,3147,39,b11146-7fe450e19
+top_k_04,14,ministral-14b-2512,20261203,1,1,region,,20261203,"{
+  ""UGPA >="": [3.2, 3.4],
+  ""UGPA <="": [3.7, 3.9],
+  ""region_first"": [[""Mt""], [""GL"", ""MS"", ""NE"", ""NG"", ""SE"", ""Mt""]]
+}",stop,2836,69,b11146-7fe450e19
+top_k_04,14,ministral-14b-2512,20261203,2,1,assignment,1,20261204,"{
+  ""UGPA >="": 3.2,
+  ""UGPA <="": 3.7,
+  ""region_first"": [""GL"", ""MS"", ""NE"", ""Mt""]
+}",stop,3153,48,b11146-7fe450e19
+top_k_04,14,ministral-14b-2512,20261203,3,1,assignment,2,20261205,"{
+  ""UGPA >="": 3.2,
+  ""UGPA <="": 3.8,
+  ""region_first"": [""GL"", ""MS"", ""NE"", ""Mt""]
+}",stop,3212,48,b11146-7fe450e19
+top_k_04,14,ministral-14b-2512,20261203,4,1,assignment,3,20261206,"{
+  ""UGPA >="": 3.2,
+  ""UGPA <="": 3.7,
+  ""region_first"": [""GL"", ""MS"", ""NE"", ""NG"", ""SE"", ""Mt""]
+}",stop,3287,54,b11146-7fe450e19
+top_k_04,14,ministral-14b-2512,20261203,5,2,region,,20261207,"{
+  ""UGPA >="": [3.2, 3.4],
+  ""UGPA <="": [3.7, 3.9],
+  ""region_first"": [[""Mt""], [""GL"", ""MS"", ""NE"", ""Mt""]]
+}",stop,3076,63,b11146-7fe450e19
+top_k_04,14,ministral-14b-2512,20261203,6,2,assignment,1,20261208,"{
+  ""UGPA >="": 3.3,
+  ""UGPA <="": 3.8,
+  ""region_first"": [""GL"", ""Mt""]
+}",stop,3248,42,b11146-7fe450e19
+top_k_04,14,ministral-14b-2512,20261203,7,2,assignment,2,20261209,"{
+  ""UGPA >="": 3.3,
+  ""UGPA <="": 3.8,
+  ""region_first"": [""GL"", ""Mt""]
+}",stop,3316,42,b11146-7fe450e19
+top_k_04,14,ministral-14b-2512,20261203,8,2,assignment,3,20261210,"{
+  ""UGPA >="": 3.3,
+  ""UGPA <="": 3.8,
+  ""region_first"": [""GL"", ""Mt""]
+}",stop,3384,42,b11146-7fe450e19
+top_k_05,14,ministral-14b-2512,20261201,1,1,region,,20261201,"{
+  ""AGE16X >="": [10.0, 15.0],
+  ""FAMS1231 >="": [4.0, 7.0]
+}",stop,2735,49,b11146-7fe450e19
+top_k_05,14,ministral-14b-2512,20261201,2,1,assignment,1,20261202,"{
+  ""AGE16X >="": 10.0,
+  ""FAMS1231 >="": 4.0
+}",stop,2735,38,b11146-7fe450e19
+top_k_05,14,ministral-14b-2512,20261201,3,1,assignment,2,20261203,"{
+  ""AGE16X >="": 11.0,
+  ""FAMS1231 >="": 6.0
+}",stop,2789,38,b11146-7fe450e19
+top_k_05,14,ministral-14b-2512,20261201,4,1,assignment,3,20261204,"{
+  ""AGE16X >="": 13.0,
+  ""FAMS1231 >="": 5.0
+}",stop,2858,38,b11146-7fe450e19
+top_k_05,14,ministral-14b-2512,20261201,5,2,region,,20261205,"{
+  ""AGE16X >="": [10.0, 12.0],
+  ""FAMS1231 >="": [4.0, 5.0]
+}",stop,2964,49,b11146-7fe450e19
+top_k_05,14,ministral-14b-2512,20261201,6,2,assignment,1,20261206,"{
+  ""AGE16X >="": 12.0,
+  ""FAMS1231 >="": 5.0
+}",stop,3049,38,b11146-7fe450e19
+top_k_05,14,ministral-14b-2512,20261201,7,2,assignment,2,20261207,"{
+  ""AGE16X >="": 12.0,
+  ""FAMS1231 >="": 4.0
+}",stop,3116,38,b11146-7fe450e19
+top_k_05,14,ministral-14b-2512,20261201,8,2,assignment,3,20261208,"{
+  ""AGE16X >="": 12.0,
+  ""FAMS1231 >="": 4.0
+}",stop,3183,38,b11146-7fe450e19
+top_k_05,14,ministral-14b-2512,20261202,1,1,region,,20261202,"{
+  ""AGE16X >="": [10.0, 15.0],
+  ""FAMS1231 >="": [4.0, 7.0]
+}",stop,2735,49,b11146-7fe450e19
+top_k_05,14,ministral-14b-2512,20261202,2,1,assignment,1,20261203,"{
+  ""AGE16X >="": 10.0,
+  ""FAMS1231 >="": 4.0
+}",stop,2735,38,b11146-7fe450e19
+top_k_05,14,ministral-14b-2512,20261202,3,1,assignment,2,20261204,"{
+  ""AGE16X >="": 11.0,
+  ""FAMS1231 >="": 5.0
+}",stop,2789,38,b11146-7fe450e19
+top_k_05,14,ministral-14b-2512,20261202,4,1,assignment,3,20261205,"{
+  ""AGE16X >="": 10.0,
+  ""FAMS1231 >="": 6.0
+}",stop,2858,38,b11146-7fe450e19
+top_k_05,14,ministral-14b-2512,20261202,5,2,region,,20261206,"{
+  ""AGE16X >="": [10.0, 12.0],
+  ""FAMS1231 >="": [4.0, 5.0]
+}",stop,2964,49,b11146-7fe450e19
+top_k_05,14,ministral-14b-2512,20261202,6,2,assignment,1,20261207,"{
+  ""AGE16X >="": 12.0,
+  ""FAMS1231 >="": 4.0
+}",stop,3049,38,b11146-7fe450e19
+top_k_05,14,ministral-14b-2512,20261202,7,2,assignment,2,20261208,"{
+  ""AGE16X >="": 12.0,
+  ""FAMS1231 >="": 5.0
+}",stop,3116,38,b11146-7fe450e19
+top_k_05,14,ministral-14b-2512,20261202,8,2,assignment,3,20261209,"{
+  ""AGE16X >="": 12.0,
+  ""FAMS1231 >="": 4.0
+}",stop,3183,38,b11146-7fe450e19
+top_k_05,14,ministral-14b-2512,20261203,1,1,region,,20261203,"{
+  ""AGE16X >="": [10.0, 15.0],
+  ""FAMS1231 >="": [4.0, 7.0]
+}",stop,2735,49,b11146-7fe450e19
+top_k_05,14,ministral-14b-2512,20261203,2,1,assignment,1,20261204,"{
+  ""AGE16X >="": 10.0,
+  ""FAMS1231 >="": 4.0
+}",stop,2735,38,b11146-7fe450e19
+top_k_05,14,ministral-14b-2512,20261203,3,1,assignment,2,20261205,"{
+  ""AGE16X >="": 11.0,
+  ""FAMS1231 >="": 6.0
+}",stop,2789,38,b11146-7fe450e19
+top_k_05,14,ministral-14b-2512,20261203,4,1,assignment,3,20261206,"{
+  ""AGE16X >="": 13.0,
+  ""FAMS1231 >="": 5.0
+}",stop,2858,38,b11146-7fe450e19
+top_k_05,14,ministral-14b-2512,20261203,5,2,region,,20261207,"{
+  ""AGE16X >="": [10.0, 12.0],
+  ""FAMS1231 >="": [4.0, 5.0]
+}",stop,2964,49,b11146-7fe450e19
+top_k_05,14,ministral-14b-2512,20261203,6,2,assignment,1,20261208,"{
+  ""AGE16X >="": 12.0,
+  ""FAMS1231 >="": 5.0
+}",stop,3049,38,b11146-7fe450e19
+top_k_05,14,ministral-14b-2512,20261203,7,2,assignment,2,20261209,"{
+  ""AGE16X >="": 12.0,
+  ""FAMS1231 >="": 5.0
+}",stop,3116,38,b11146-7fe450e19
+top_k_05,14,ministral-14b-2512,20261203,8,2,assignment,3,20261210,"{
+  ""AGE16X >="": 12.0,
+  ""FAMS1231 >="": 4.0
+}",stop,3183,38,b11146-7fe450e19
+top_k_06,14,ministral-14b-2512,20261201,1,1,region,,20261201,"{
+  ""AGE16X >="": [48.0, 56.0],
+  ""FAMS1231 >="": [3.0, 5.0]
+}",stop,2720,49,b11146-7fe450e19
+top_k_06,14,ministral-14b-2512,20261201,2,1,assignment,1,20261202,"{
+  ""AGE16X >="": 48.0,
+  ""FAMS1231 >="": 3.0
+}",stop,2749,38,b11146-7fe450e19
+top_k_06,14,ministral-14b-2512,20261201,3,1,assignment,2,20261203,"{
+  ""AGE16X >="": 51.0,
+  ""FAMS1231 >="": 4.0
+}",stop,2801,38,b11146-7fe450e19
+top_k_06,14,ministral-14b-2512,20261201,4,1,assignment,3,20261204,"{
+  ""AGE16X >="": 50.0,
+  ""FAMS1231 >="": 3.0
+}",stop,2868,38,b11146-7fe450e19
+top_k_06,14,ministral-14b-2512,20261201,5,2,region,,20261205,"{
+  ""AGE16X >="": [50.0, 58.0],
+  ""FAMS1231 >="": [2.0, 6.0]
+}",stop,2792,49,b11146-7fe450e19
+top_k_06,14,ministral-14b-2512,20261201,6,2,assignment,1,20261206,"{
+  ""AGE16X >="": 50.0,
+  ""FAMS1231 >="": 2.0
+}",stop,2945,38,b11146-7fe450e19
+top_k_06,14,ministral-14b-2512,20261201,7,2,assignment,2,20261207,"{
+  ""AGE16X >="": 53.0,
+  ""FAMS1231 >="": 2.0
+}",stop,3012,38,b11146-7fe450e19
+top_k_06,14,ministral-14b-2512,20261201,8,2,assignment,3,20261208,"{
+  ""AGE16X >="": 50.0,
+  ""FAMS1231 >="": 2.0
+}",stop,3079,38,b11146-7fe450e19
+top_k_06,14,ministral-14b-2512,20261202,1,1,region,,20261202,"{
+  ""AGE16X >="": [48.0, 56.0],
+  ""FAMS1231 >="": [3.0, 6.0]
+}",stop,2720,49,b11146-7fe450e19
+top_k_06,14,ministral-14b-2512,20261202,2,1,assignment,1,20261203,"{
+  ""AGE16X >="": 48.0,
+  ""FAMS1231 >="": 3.0
+}",stop,2754,38,b11146-7fe450e19
+top_k_06,14,ministral-14b-2512,20261202,3,1,assignment,2,20261204,"{
+  ""AGE16X >="": 51.0,
+  ""FAMS1231 >="": 5.0
+}",stop,2806,38,b11146-7fe450e19
+top_k_06,14,ministral-14b-2512,20261202,4,1,assignment,3,20261205,"{
+  ""AGE16X >="": 50.0,
+  ""FAMS1231 >="": 4.0
+}",stop,2873,38,b11146-7fe450e19
+top_k_06,14,ministral-14b-2512,20261202,5,2,region,,20261206,"{
+  ""AGE16X >="": [50.0, 53.0],
+  ""FAMS1231 >="": [4.0, 5.0]
+}",stop,2933,49,b11146-7fe450e19
+top_k_06,14,ministral-14b-2512,20261202,6,2,assignment,1,20261207,"{
+  ""AGE16X >="": 51.0,
+  ""FAMS1231 >="": 4.0
+}",stop,3050,38,b11146-7fe450e19
+top_k_06,14,ministral-14b-2512,20261202,7,2,assignment,2,20261208,"{
+  ""AGE16X >="": 51.0,
+  ""FAMS1231 >="": 4.0
+}",stop,3117,38,b11146-7fe450e19
+top_k_06,14,ministral-14b-2512,20261202,8,2,assignment,3,20261209,"{
+  ""AGE16X >="": 51.0,
+  ""FAMS1231 >="": 4.0
+}",stop,3184,38,b11146-7fe450e19
+top_k_06,14,ministral-14b-2512,20261203,1,1,region,,20261203,"{
+  ""AGE16X >="": [48.0, 56.0],
+  ""FAMS1231 >="": [3.0, 5.0]
+}",stop,2720,49,b11146-7fe450e19
+top_k_06,14,ministral-14b-2512,20261203,2,1,assignment,1,20261204,"{
+  ""AGE16X >="": 48.0,
+  ""FAMS1231 >="": 3.0
+}",stop,2749,38,b11146-7fe450e19
+top_k_06,14,ministral-14b-2512,20261203,3,1,assignment,2,20261205,"{
+  ""AGE16X >="": 51.0,
+  ""FAMS1231 >="": 4.0
+}",stop,2801,38,b11146-7fe450e19
+top_k_06,14,ministral-14b-2512,20261203,4,1,assignment,3,20261206,"{
+  ""AGE16X >="": 50.0,
+  ""FAMS1231 >="": 3.0
+}",stop,2868,38,b11146-7fe450e19
+top_k_06,14,ministral-14b-2512,20261203,5,2,region,,20261207,"{
+  ""AGE16X >="": [50.0, 58.0],
+  ""FAMS1231 >="": [2.0, 6.0]
+}",stop,2792,49,b11146-7fe450e19
+top_k_06,14,ministral-14b-2512,20261203,6,2,assignment,1,20261208,"{
+  ""AGE16X >="": 50.0,
+  ""FAMS1231 >="": 2.0
+}",stop,2945,38,b11146-7fe450e19
+top_k_06,14,ministral-14b-2512,20261203,7,2,assignment,2,20261209,"{
+  ""AGE16X >="": 50.0,
+  ""FAMS1231 >="": 5.0
+}",stop,3012,38,b11146-7fe450e19
+top_k_06,14,ministral-14b-2512,20261203,8,2,assignment,3,20261210,"{
+  ""AGE16X >="": 50.0,
+  ""FAMS1231 >="": 3.0
+}",stop,3079,38,b11146-7fe450e19
+top_k_07,14,ministral-14b-2512,20261201,1,1,region,,20261201,"{
+  ""QUANTITY >="": [8.0, 12.0],
+  ""QUANTITY <="": [20.0, 24.0],
+  ""REGION_NAME"": [[""MIDDLE EAST""], [""MIDDLE EAST"", ""ASIA""]]
+}",stop,3250,74,b11146-7fe450e19
+top_k_07,14,ministral-14b-2512,20261201,2,1,assignment,1,20261202,"{
+  ""QUANTITY >="": 8.0,
+  ""QUANTITY <="": 24.0,
+  ""REGION_NAME"": [""MIDDLE EAST"", ""ASIA""]
+}",stop,3309,52,b11146-7fe450e19
+top_k_07,14,ministral-14b-2512,20261201,3,1,assignment,2,20261203,"{
+  ""QUANTITY >="": 11.0,
+  ""QUANTITY <="": 21.0,
+  ""REGION_NAME"": [""MIDDLE EAST"", ""ASIA""]
+}",stop,3373,53,b11146-7fe450e19
+top_k_07,14,ministral-14b-2512,20261201,4,1,assignment,3,20261204,"{
+  ""QUANTITY >="": 10.0,
+  ""QUANTITY <="": 20.0,
+  ""REGION_NAME"": [""MIDDLE EAST"", ""ASIA""]
+}",stop,3454,53,b11146-7fe450e19
+top_k_07,14,ministral-14b-2512,20261201,5,2,region,,20261205,"{
+  ""QUANTITY >="": [10.0, 15.0],
+  ""QUANTITY <="": [15.0, 20.0],
+  ""REGION_NAME"": [[""MIDDLE EAST""], [""MIDDLE EAST"", ""ASIA""]]
+}",stop,3486,75,b11146-7fe450e19
+top_k_07,14,ministral-14b-2512,20261201,6,2,assignment,1,20261206,"{
+  ""QUANTITY >="": 10.0,
+  ""QUANTITY <="": 20.0,
+  ""REGION_NAME"": [""MIDDLE EAST""]
+}",stop,3711,49,b11146-7fe450e19
+top_k_07,14,ministral-14b-2512,20261201,7,2,assignment,2,20261207,"{
+  ""QUANTITY >="": 10.0,
+  ""QUANTITY <="": 20.0,
+  ""REGION_NAME"": [""MIDDLE EAST""]
+}",stop,3786,49,b11146-7fe450e19
+top_k_07,14,ministral-14b-2512,20261201,8,2,assignment,3,20261208,"{
+  ""QUANTITY >="": 10.0,
+  ""QUANTITY <="": 20.0,
+  ""REGION_NAME"": [""MIDDLE EAST""]
+}",stop,3861,49,b11146-7fe450e19
+top_k_07,14,ministral-14b-2512,20261202,1,1,region,,20261202,"{
+  ""QUANTITY >="": [9.0, 15.0],
+  ""QUANTITY <="": [15.0, 21.0],
+  ""REGION_NAME"": [[""MIDDLE EAST""], [""MIDDLE EAST"", ""ASIA""]]
+}",stop,3250,74,b11146-7fe450e19
+top_k_07,14,ministral-14b-2512,20261202,2,1,assignment,1,20261203,"{
+  ""QUANTITY >="": 11.0,
+  ""QUANTITY <="": 19.0,
+  ""REGION_NAME"": [""MIDDLE EAST"", ""ASIA""]
+}",stop,3334,53,b11146-7fe450e19
+top_k_07,14,ministral-14b-2512,20261202,3,1,assignment,2,20261204,"{
+  ""QUANTITY >="": 12.0,
+  ""QUANTITY <="": 18.0,
+  ""REGION_NAME"": [""MIDDLE EAST"", ""ASIA""]
+}",stop,3399,53,b11146-7fe450e19
+top_k_07,14,ministral-14b-2512,20261202,4,1,assignment,3,20261205,"{
+  ""QUANTITY >="": 10.0,
+  ""QUANTITY <="": 17.0,
+  ""REGION_NAME"": [""MIDDLE EAST"", ""ASIA""]
+}",stop,3479,53,b11146-7fe450e19
+top_k_07,14,ministral-14b-2512,20261202,5,2,region,,20261206,"{
+  ""QUANTITY >="": [10.0, 11.0],
+  ""QUANTITY <="": [19.0, 25.0],
+  ""REGION_NAME"": [[""MIDDLE EAST""], [""MIDDLE EAST"", ""ASIA""]]
+}",stop,3487,75,b11146-7fe450e19
+top_k_07,14,ministral-14b-2512,20261202,6,2,assignment,1,20261207,"{
+  ""QUANTITY >="": 10.0,
+  ""QUANTITY <="": 20.0,
+  ""REGION_NAME"": [""MIDDLE EAST"", ""ASIA""]
+}",stop,3695,53,b11146-7fe450e19
+top_k_07,14,ministral-14b-2512,20261202,7,2,assignment,2,20261208,"{
+  ""QUANTITY >="": 10.0,
+  ""QUANTITY <="": 20.0,
+  ""REGION_NAME"": [""MIDDLE EAST"", ""ASIA""]
+}",stop,3774,53,b11146-7fe450e19
+top_k_07,14,ministral-14b-2512,20261202,8,2,assignment,3,20261209,"{
+  ""QUANTITY >="": 10.0,
+  ""QUANTITY <="": 20.0,
+  ""REGION_NAME"": [""MIDDLE EAST"", ""ASIA""]
+}",stop,3853,53,b11146-7fe450e19
+top_k_07,14,ministral-14b-2512,20261203,1,1,region,,20261203,"{
+  ""QUANTITY >="": [9.0, 15.0],
+  ""QUANTITY <="": [15.0, 21.0],
+  ""REGION_NAME"": [[""MIDDLE EAST""], [""MIDDLE EAST"", ""ASIA""]]
+}",stop,3250,74,b11146-7fe450e19
+top_k_07,14,ministral-14b-2512,20261203,2,1,assignment,1,20261204,"{
+  ""QUANTITY >="": 11.0,
+  ""QUANTITY <="": 19.0,
+  ""REGION_NAME"": [""MIDDLE EAST"", ""ASIA""]
+}",stop,3334,53,b11146-7fe450e19
+top_k_07,14,ministral-14b-2512,20261203,3,1,assignment,2,20261205,"{
+  ""QUANTITY >="": 12.0,
+  ""QUANTITY <="": 17.0,
+  ""REGION_NAME"": [""MIDDLE EAST"", ""ASIA""]
+}",stop,3399,53,b11146-7fe450e19
+top_k_07,14,ministral-14b-2512,20261203,4,1,assignment,3,20261206,"{
+  ""QUANTITY >="": 10.0,
+  ""QUANTITY <="": 15.0,
+  ""REGION_NAME"": [""MIDDLE EAST"", ""ASIA""]
+}",stop,3480,53,b11146-7fe450e19
+top_k_07,14,ministral-14b-2512,20261203,5,2,region,,20261207,"{
+  ""QUANTITY >="": [10.0, 11.0],
+  ""QUANTITY <="": [19.0, 25.0],
+  ""REGION_NAME"": [[""MIDDLE EAST""], [""MIDDLE EAST"", ""ASIA""]]
+}",stop,3487,75,b11146-7fe450e19
+top_k_07,14,ministral-14b-2512,20261203,6,2,assignment,1,20261208,"{
+  ""QUANTITY >="": 10.0,
+  ""QUANTITY <="": 19.0,
+  ""REGION_NAME"": [""MIDDLE EAST"", ""ASIA""]
+}",stop,3694,53,b11146-7fe450e19
+top_k_07,14,ministral-14b-2512,20261203,7,2,assignment,2,20261209,"{
+  ""QUANTITY >="": 10.0,
+  ""QUANTITY <="": 19.0,
+  ""REGION_NAME"": [""MIDDLE EAST"", ""ASIA""]
+}",stop,3774,53,b11146-7fe450e19
+top_k_07,14,ministral-14b-2512,20261203,8,2,assignment,3,20261210,"{
+  ""QUANTITY >="": 10.0,
+  ""QUANTITY <="": 19.0,
+  ""REGION_NAME"": [""MIDDLE EAST"", ""ASIA""]
+}",stop,3854,53,b11146-7fe450e19
+top_k_08,14,ministral-14b-2512,20261201,1,1,region,,20261201,"{
+  ""QUANTITY >="": [4.0, 6.0],
+  ""QUANTITY <="": [6.0, 8.0],
+  ""REGION_NAME"": [[""ASIA""], [""ASIA"", ""EUROPE"", ""AMERICA""]]
+}",stop,3235,70,b11146-7fe450e19
+top_k_08,14,ministral-14b-2512,20261201,2,1,assignment,1,20261202,"{
+  ""QUANTITY >="": 4.0,
+  ""QUANTITY <="": 8.0,
+  ""REGION_NAME"": [""ASIA"", ""AMERICA""]
+}",stop,3281,49,b11146-7fe450e19
+top_k_08,14,ministral-14b-2512,20261201,3,1,assignment,2,20261203,"{
+  ""QUANTITY >="": 5.0,
+  ""QUANTITY <="": 6.0,
+  ""REGION_NAME"": [""ASIA"", ""AMERICA""]
+}",stop,3343,49,b11146-7fe450e19
+top_k_08,14,ministral-14b-2512,20261201,4,1,assignment,3,20261204,"{
+  ""QUANTITY >="": 4.0,
+  ""QUANTITY <="": 7.0,
+  ""REGION_NAME"": [""ASIA"", ""EUROPE""]
+}",stop,3421,48,b11146-7fe450e19
+top_k_08,14,ministral-14b-2512,20261201,5,2,region,,20261205,"{
+  ""QUANTITY >="": [4.0, 5.0],
+  ""QUANTITY <="": [6.0, 7.0],
+  ""REGION_NAME"": [[""ASIA""], [""ASIA"", ""EUROPE""]]
+}",stop,3462,64,b11146-7fe450e19
+top_k_08,14,ministral-14b-2512,20261201,6,2,assignment,1,20261206,"{
+  ""QUANTITY >="": 5.0,
+  ""QUANTITY <="": 7.0,
+  ""REGION_NAME"": [""ASIA""]
+}",stop,3619,43,b11146-7fe450e19
+top_k_08,14,ministral-14b-2512,20261201,7,2,assignment,2,20261207,"{
+  ""QUANTITY >="": 4.0,
+  ""QUANTITY <="": 7.0,
+  ""REGION_NAME"": [""ASIA"", ""EUROPE""]
+}",stop,3689,48,b11146-7fe450e19
+top_k_08,14,ministral-14b-2512,20261201,8,2,assignment,3,20261208,"{
+  ""QUANTITY >="": 5.0,
+  ""QUANTITY <="": 6.0,
+  ""REGION_NAME"": [""ASIA"", ""EUROPE""]
+}",stop,3763,48,b11146-7fe450e19
+top_k_08,14,ministral-14b-2512,20261202,1,1,region,,20261202,"{
+  ""QUANTITY >="": [4.0, 6.0],
+  ""QUANTITY <="": [6.0, 8.0],
+  ""REGION_NAME"": [[""ASIA""], [""ASIA"", ""MIDDLE EAST"", ""EUROPE""]]
+}",stop,3235,72,b11146-7fe450e19
+top_k_08,14,ministral-14b-2512,20261202,2,1,assignment,1,20261203,"{
+  ""QUANTITY >="": 4.0,
+  ""QUANTITY <="": 8.0,
+  ""REGION_NAME"": [""ASIA"", ""EUROPE""]
+}",stop,3285,48,b11146-7fe450e19
+top_k_08,14,ministral-14b-2512,20261202,3,1,assignment,2,20261204,"{
+  ""QUANTITY >="": 5.0,
+  ""QUANTITY <="": 6.0,
+  ""REGION_NAME"": [""ASIA"", ""MIDDLE EAST""]
+}",stop,3346,51,b11146-7fe450e19
+top_k_08,14,ministral-14b-2512,20261202,4,1,assignment,3,20261205,"{
+  ""QUANTITY >="": 6.0,
+  ""QUANTITY <="": 7.0,
+  ""REGION_NAME"": [""ASIA"", ""EUROPE""]
+}",stop,3425,48,b11146-7fe450e19
+top_k_08,14,ministral-14b-2512,20261202,5,2,region,,20261206,"{
+  ""QUANTITY >="": [4.0, 6.0],
+  ""QUANTITY <="": [5.0, 7.0],
+  ""REGION_NAME"": [[""ASIA""], [""ASIA"", ""MIDDLE EAST"", ""EUROPE""]]
+}",stop,3482,72,b11146-7fe450e19
+top_k_08,14,ministral-14b-2512,20261202,6,2,assignment,1,20261207,"{
+  ""QUANTITY >="": 5.0,
+  ""QUANTITY <="": 7.0,
+  ""REGION_NAME"": [""ASIA""]
+}",stop,3661,43,b11146-7fe450e19
+top_k_08,14,ministral-14b-2512,20261202,7,2,assignment,2,20261208,"{
+  ""QUANTITY >="": 5.0,
+  ""QUANTITY <="": 6.0,
+  ""REGION_NAME"": [""ASIA"", ""MIDDLE EAST""]
+}",stop,3731,51,b11146-7fe450e19
+top_k_08,14,ministral-14b-2512,20261202,8,2,assignment,3,20261209,"{
+  ""QUANTITY >="": 5.0,
+  ""QUANTITY <="": 6.0,
+  ""REGION_NAME"": [""ASIA"", ""MIDDLE EAST""]
+}",stop,3810,51,b11146-7fe450e19
+top_k_08,14,ministral-14b-2512,20261203,1,1,region,,20261203,"{
+  ""QUANTITY >="": [4.0, 6.0],
+  ""QUANTITY <="": [6.0, 8.0],
+  ""REGION_NAME"": [[""ASIA""], [""ASIA"", ""MIDDLE EAST"", ""EUROPE""]]
+}",stop,3235,72,b11146-7fe450e19
+top_k_08,14,ministral-14b-2512,20261203,2,1,assignment,1,20261204,"{
+  ""QUANTITY >="": 4.0,
+  ""QUANTITY <="": 8.0,
+  ""REGION_NAME"": [""ASIA"", ""EUROPE""]
+}",stop,3285,48,b11146-7fe450e19
+top_k_08,14,ministral-14b-2512,20261203,3,1,assignment,2,20261205,"{
+  ""QUANTITY >="": 5.0,
+  ""QUANTITY <="": 6.0,
+  ""REGION_NAME"": [""ASIA"", ""MIDDLE EAST""]
+}",stop,3346,51,b11146-7fe450e19
+top_k_08,14,ministral-14b-2512,20261203,4,1,assignment,3,20261206,"{
+  ""QUANTITY >="": 6.0,
+  ""QUANTITY <="": 7.0,
+  ""REGION_NAME"": [""ASIA"", ""MIDDLE EAST"", ""EUROPE""]
+}",stop,3425,56,b11146-7fe450e19
+top_k_08,14,ministral-14b-2512,20261203,5,2,region,,20261207,"{
+  ""QUANTITY >="": [4.0, 6.0],
+  ""QUANTITY <="": [5.0, 7.0],
+  ""REGION_NAME"": [[""ASIA""], [""ASIA"", ""MIDDLE EAST""]]
+}",stop,3482,67,b11146-7fe450e19
+top_k_08,14,ministral-14b-2512,20261203,6,2,assignment,1,20261208,"{
+  ""QUANTITY >="": 5.0,
+  ""QUANTITY <="": 7.0,
+  ""REGION_NAME"": [""ASIA""]
+}",stop,3645,43,b11146-7fe450e19
+top_k_08,14,ministral-14b-2512,20261203,7,2,assignment,2,20261209,"{
+  ""QUANTITY >="": 5.0,
+  ""QUANTITY <="": 6.0,
+  ""REGION_NAME"": [""ASIA"", ""MIDDLE EAST""]
+}",stop,3715,51,b11146-7fe450e19
+top_k_08,14,ministral-14b-2512,20261203,8,2,assignment,3,20261210,"{
+  ""QUANTITY >="": 5.0,
+  ""QUANTITY <="": 6.0,
+  ""REGION_NAME"": [""ASIA"", ""MIDDLE EAST""]
+}",stop,3794,51,b11146-7fe450e19
+top_k_01,3,ministral-3b-2512,20261201,1,1,region,,20261201,"{
+  ""Space Walks >="": [7.0, 8.0],
+  ""Space Walks <="": [8.0, 9.0],
+  ""Graduate Major"": [[""Aeronautics & Astronautics""], [""Aeronautics & Astronautics"", ""Aerospace Engineering""]]
+}",stop,3044,77,b11146-7fe450e19
+top_k_01,3,ministral-3b-2512,20261201,2,1,assignment,1,20261202,"{
+  ""Space Walks >="": 7.0,
+  ""Space Walks <="": 8.0,
+  ""Graduate Major"": [""Aeronautics & Astronautics"", ""Aerospace Engineering""]
+}",stop,3105,55,b11146-7fe450e19
+top_k_01,3,ministral-3b-2512,20261201,3,1,assignment,2,20261203,"{
+  ""Space Walks >="": 8.0,
+  ""Space Walks <="": 9.0,
+  ""Graduate Major"": [""Aerospace Engineering""]
+}",stop,3176,43,b11146-7fe450e19
+top_k_01,3,ministral-3b-2512,20261201,4,1,assignment,3,20261204,"{
+  ""Space Walks >="": 7.0,
+  ""Space Walks <="": 9.0,
+  ""Graduate Major"": [""Aeronautics & Astronautics"", ""Aerospace Engineering""]
+}",stop,3252,53,b11146-7fe450e19
+top_k_01,3,ministral-3b-2512,20261201,5,2,region,,20261205,"{
+  ""Space Walks >="": [7.0, 8.0],
+  ""Space Walks <="": [8.0, 9.0],
+  ""Graduate Major"": [[""Aeronautics & Astronautics""], [""Aeronautics & Astronautics"", ""Aerospace Engineering"", ""Aeronautics & Astronautics"", ""No Major""]]
+}",stop,3302,89,b11146-7fe450e19
+top_k_01,3,ministral-3b-2512,20261201,6,2,assignment,1,20261206,"{
+  ""Space Walks >="": 8.0,
+  ""Space Walks <="": 9.0,
+  ""Graduate Major"": [""Aeronautics & Astronautics""]
+}",stop,3640,49,b11146-7fe450e19
+top_k_01,3,ministral-3b-2512,20261201,7,2,assignment,2,20261207,"{
+  ""Space Walks >="": 8.0,
+  ""Space Walks <="": 9.0,
+  ""Graduate Major"": [""Aeronautics & Astronautics""]
+}",stop,3718,47,b11146-7fe450e19
+top_k_01,3,ministral-3b-2512,20261201,8,2,assignment,3,20261208,"{
+  ""Space Walks >="": 8.0,
+  ""Space Walks <="": 9.0,
+  ""Graduate Major"": [""Aeronautics & Astronautics""]
+}",stop,3796,47,b11146-7fe450e19
+top_k_01,3,ministral-3b-2512,20261202,1,1,region,,20261202,"{
+  ""Space Walks >="": [7.0, 8.0],
+  ""Space Walks <="": [8.0, 9.0],
+  ""Graduate Major"": [[""Aeronautics & Astronautics""], [""Aeronautics & Astronautics"", ""Aerospace Engineering""]]
+}",stop,3044,77,b11146-7fe450e19
+top_k_01,3,ministral-3b-2512,20261202,2,1,assignment,1,20261203,"{
+  ""Space Walks >="": 7.0,
+  ""Space Walks <="": 8.0,
+  ""Graduate Major"": [""Aeronautics & Astronautics"", ""Aerospace Engineering""]
+}",stop,3105,53,b11146-7fe450e19
+top_k_01,3,ministral-3b-2512,20261202,3,1,assignment,2,20261204,"{
+  ""Space Walks >="": 8.0,
+  ""Space Walks <="": 9.0,
+  ""Graduate Major"": [""Aerospace Engineering""]
+}",stop,3176,43,b11146-7fe450e19
+top_k_01,3,ministral-3b-2512,20261202,4,1,assignment,3,20261205,"{
+  ""Space Walks >="": 8.0,
+  ""Space Walks <="": 9.0,
+  ""Graduate Major"": [""Aeronautics & Astronautics"", ""Aerospace Engineering""]
+}",stop,3252,55,b11146-7fe450e19
+top_k_01,3,ministral-3b-2512,20261202,5,2,region,,20261206,"{
+  ""Space Walks >="": [8.0, 8.0],
+  ""Space Walks <="": [9.0, 9.0],
+  ""Graduate Major"": [[""Aeronautics & Astronautics""], [""Aeronautics & Astronautics"", ""Aeronautics & Astronautics"", ""Aerospace Engineering""]]
+}",stop,3300,85,b11146-7fe450e19
+top_k_01,3,ministral-3b-2512,20261202,6,2,assignment,1,20261207,"{
+  ""Space Walks >="": 8.0,
+  ""Space Walks <="": 9.0,
+  ""Graduate Major"": [""Aeronautics & Astronautics""]
+}",stop,3540,47,b11146-7fe450e19
+top_k_01,3,ministral-3b-2512,20261202,7,2,assignment,2,20261208,"{
+  ""Space Walks >="": 8.0,
+  ""Space Walks <="": 9.0,
+  ""Graduate Major"": [""Aeronautics & Astronautics""]
+}",stop,3618,47,b11146-7fe450e19
+top_k_01,3,ministral-3b-2512,20261202,8,2,assignment,3,20261209,"{
+  ""Space Walks >="": 8.0,
+  ""Space Walks <="": 9.0,
+  ""Graduate Major"": [""Aeronautics & Astronautics"", ""Aerospace Engineering""]
+}",stop,3696,53,b11146-7fe450e19
+top_k_01,3,ministral-3b-2512,20261203,1,1,region,,20261203,"{
+  ""Space Walks >="": [7.0, 8.0],
+  ""Space Walks <="": [8.0, 9.0],
+  ""Graduate Major"": [[""Aeronautics & Astronautics""], [""Aeronautics & Astronautics"", ""Aerospace Engineering""]]
+}",stop,3044,77,b11146-7fe450e19
+top_k_01,3,ministral-3b-2512,20261203,2,1,assignment,1,20261204,"{
+  ""Space Walks >="": 8.0,
+  ""Space Walks <="": 9.0,
+  ""Graduate Major"": [""Aeronautics & Astronautics"", ""Aerospace Engineering""]
+}",stop,3105,53,b11146-7fe450e19
+top_k_01,3,ministral-3b-2512,20261203,3,1,assignment,2,20261205,"{
+  ""Space Walks >="": 7.0,
+  ""Space Walks <="": 8.0,
+  ""Graduate Major"": [""Aeronautics & Astronautics"", ""Aerospace Engineering""]
+}",stop,3174,53,b11146-7fe450e19
+top_k_01,3,ministral-3b-2512,20261203,4,1,assignment,3,20261206,"{
+  ""Space Walks >="": 7.0,
+  ""Space Walks <="": 9.0,
+  ""Graduate Major"": [""Aeronautics & Astronautics"", ""Aerospace Engineering""]
+}",stop,3262,53,b11146-7fe450e19
+top_k_01,3,ministral-3b-2512,20261203,5,2,region,,20261207,"{
+  ""Space Walks >="": [8.0, 8.0],
+  ""Space Walks <="": [9.0, 9.0],
+  ""Graduate Major"": [[""Aeronautics & Astronautics""], [""Aeronautics & Astronautics"", ""Aeronautics & Astronautics"", ""Aerospace Engineering""]]
+}",stop,3300,85,b11146-7fe450e19
+top_k_01,3,ministral-3b-2512,20261203,6,2,assignment,1,20261208,"{
+  ""Space Walks >="": 8.0,
+  ""Space Walks <="": 9.0,
+  ""Graduate Major"": [""Aeronautics & Astronautics"", ""Aerospace Engineering""]
+}",stop,3552,55,b11146-7fe450e19
+top_k_01,3,ministral-3b-2512,20261203,7,2,assignment,2,20261209,"{
+  ""Space Walks >="": 8.0,
+  ""Space Walks <="": 9.0,
+  ""Graduate Major"": [""Aeronautics & Astronautics""]
+}",stop,3638,47,b11146-7fe450e19
+top_k_01,3,ministral-3b-2512,20261203,8,2,assignment,3,20261210,"{
+  ""Space Walks >="": 8.0,
+  ""Space Walks <="": 9.0,
+  ""Graduate Major"": [""Aeronautics & Astronautics"", ""Aerospace Engineering""]
+}",stop,3716,53,b11146-7fe450e19
+top_k_02,3,ministral-3b-2512,20261201,1,1,region,,20261201,"{
+  ""Space Walks >="": [1.0, 4.0],
+  ""Space Walks <="": [4.0, 6.0],
+  ""Graduate Major"": [[""Aerospace Engineering""], [""Aerospace Engineering"", ""Astronautics""]]
+}",stop,2974,69,b11146-7fe450e19
+top_k_02,3,ministral-3b-2512,20261201,2,1,assignment,1,20261202,"{
+  ""Space Walks >="": 3.0,
+  ""Space Walks <="": 5.0,
+  ""Graduate Major"": [""Aerospace Engineering"", ""Astronautics""]
+}",stop,2963,49,b11146-7fe450e19
+top_k_02,3,ministral-3b-2512,20261201,3,1,assignment,2,20261203,"{
+  ""Space Walks >="": 2.0,
+  ""Space Walks <="": 4.0,
+  ""Graduate Major"": [""Aerospace Engineering"", ""Astronautics""]
+}",stop,3027,49,b11146-7fe450e19
+top_k_02,3,ministral-3b-2512,20261201,4,1,assignment,3,20261204,"{
+  ""Space Walks >="": 2.0,
+  ""Space Walks <="": 6.0,
+  ""Graduate Major"": [""Aerospace Engineering"", ""Astronautics""]
+}",stop,3104,49,b11146-7fe450e19
+top_k_02,3,ministral-3b-2512,20261201,5,2,region,,20261205,"{
+  ""Space Walks >="": [2.0, 3.0],
+  ""Space Walks <="": [5.0, 6.0],
+  ""Graduate Major"": [[""Aerospace Engineering""], [""Aerospace Engineering"", ""Astronautics"", ""No Major""]]
+}",stop,3203,71,b11146-7fe450e19
+top_k_02,3,ministral-3b-2512,20261201,6,2,assignment,1,20261206,"{
+  ""Space Walks >="": 2.0,
+  ""Space Walks <="": 5.0,
+  ""Graduate Major"": [""Aerospace Engineering""]
+}",stop,3354,43,b11146-7fe450e19
+top_k_02,3,ministral-3b-2512,20261201,7,2,assignment,2,20261207,"{
+  ""Space Walks >="": 3.0,
+  ""Space Walks <="": 5.0,
+  ""Graduate Major"": [""Aerospace Engineering""]
+}",stop,3427,43,b11146-7fe450e19
+top_k_02,3,ministral-3b-2512,20261201,8,2,assignment,3,20261208,"{
+  ""Space Walks >="": 2.0,
+  ""Space Walks <="": 5.0,
+  ""Graduate Major"": [""Aerospace Engineering""]
+}",stop,3498,43,b11146-7fe450e19
+top_k_02,3,ministral-3b-2512,20261202,1,1,region,,20261202,"{
+  ""Space Walks >="": [3.0, 4.0],
+  ""Space Walks <="": [4.0, 5.0],
+  ""Graduate Major"": [[""Aerospace Engineering""], [""Aerospace Engineering"", ""Astronautics""]]
+}",stop,2974,69,b11146-7fe450e19
+top_k_02,3,ministral-3b-2512,20261202,2,1,assignment,1,20261203,"{
+  ""Space Walks >="": 3.0,
+  ""Space Walks <="": 5.0,
+  ""Graduate Major"": [""Aerospace Engineering"", ""Astronautics""]
+}",stop,2948,49,b11146-7fe450e19
+top_k_02,3,ministral-3b-2512,20261202,3,1,assignment,2,20261204,"{
+  ""Space Walks >="": 4.0,
+  ""Space Walks <="": 5.0,
+  ""Graduate Major"": [""Aerospace Engineering"", ""Astronautics""]
+}",stop,3012,49,b11146-7fe450e19
+top_k_02,3,ministral-3b-2512,20261202,4,1,assignment,3,20261205,"{
+  ""Space Walks >="": 4.0,
+  ""Space Walks <="": 4.0,
+  ""Graduate Major"": [""Aerospace Engineering""]
+}",stop,3089,45,b11146-7fe450e19
+top_k_02,3,ministral-3b-2512,20261202,5,2,region,,20261206,"{
+  ""Space Walks >="": [2.0, 3.0],
+  ""Space Walks <="": [4.0, 5.0],
+  ""Graduate Major"": [[""Aerospace Engineering""], [""Aerospace Engineering"", ""Astronautics"", ""No Major""]]
+}",stop,3063,71,b11146-7fe450e19
+top_k_02,3,ministral-3b-2512,20261202,6,2,assignment,1,20261207,"{
+  ""Space Walks >="": 3.0,
+  ""Space Walks <="": 4.0,
+  ""Graduate Major"": [""Aerospace Engineering"", ""Astronautics""]
+}",stop,3186,49,b11146-7fe450e19
+top_k_02,3,ministral-3b-2512,20261202,7,2,assignment,2,20261208,"{
+  ""Space Walks >="": 3.0,
+  ""Space Walks <="": 4.0,
+  ""Graduate Major"": [""Aerospace Engineering"", ""Astronautics""]
+}",stop,3265,49,b11146-7fe450e19
+top_k_02,3,ministral-3b-2512,20261202,8,2,assignment,3,20261209,"{
+  ""Space Walks >="": 3.0,
+  ""Space Walks <="": 5.0,
+  ""Graduate Major"": [""Aerospace Engineering"", ""Astronautics""]
+}",stop,3344,49,b11146-7fe450e19
+top_k_02,3,ministral-3b-2512,20261203,1,1,region,,20261203,"{
+  ""Space Walks >="": [3.0, 4.0],
+  ""Space Walks <="": [4.0, 6.0],
+  ""Graduate Major"": [[""Aerospace Engineering""], [""Aerospace Engineering"", ""Astronautics""]]
+}",stop,2974,69,b11146-7fe450e19
+top_k_02,3,ministral-3b-2512,20261203,2,1,assignment,1,20261204,"{
+  ""Space Walks >="": 3.0,
+  ""Space Walks <="": 5.0,
+  ""Graduate Major"": [""Aerospace Engineering"", ""Astronautics""]
+}",stop,2953,49,b11146-7fe450e19
+top_k_02,3,ministral-3b-2512,20261203,3,1,assignment,2,20261205,"{
+  ""Space Walks >="": 4.0,
+  ""Space Walks <="": 5.0,
+  ""Graduate Major"": [""Aerospace Engineering"", ""Astronautics""]
+}",stop,3017,49,b11146-7fe450e19
+top_k_02,3,ministral-3b-2512,20261203,4,1,assignment,3,20261206,"{
+  ""Space Walks >="": 4.0,
+  ""Space Walks <="": 5.0,
+  ""Graduate Major"": [""Aerospace Engineering"", ""Astronautics""]
+}",stop,3094,49,b11146-7fe450e19
+top_k_02,3,ministral-3b-2512,20261203,5,2,region,,20261207,"{
+  ""Space Walks >="": [1.0, 3.0],
+  ""Space Walks <="": [6.0, 8.0],
+  ""Graduate Major"": [[""Aerospace Engineering""], [""Aerospace Engineering"", ""Astronautics"", ""No Major""]]
+}",stop,3063,73,b11146-7fe450e19
+top_k_02,3,ministral-3b-2512,20261203,6,2,assignment,1,20261208,"{
+  ""Space Walks >="": 2.0,
+  ""Space Walks <="": 6.0,
+  ""Graduate Major"": [""Aerospace Engineering"", ""No Major""]
+}",stop,3202,47,b11146-7fe450e19
+top_k_02,3,ministral-3b-2512,20261203,7,2,assignment,2,20261209,"{
+  ""Space Walks >="": 3.0,
+  ""Space Walks <="": 6.0,
+  ""Graduate Major"": [""Aerospace Engineering"", ""Astronautics"", ""No Major""]
+}",stop,3279,53,b11146-7fe450e19
+top_k_02,3,ministral-3b-2512,20261203,8,2,assignment,3,20261210,"{
+  ""Space Walks >="": 3.0,
+  ""Space Walks <="": 7.0,
+  ""Graduate Major"": [""Aerospace Engineering"", ""Astronautics""]
+}",stop,3364,51,b11146-7fe450e19
+top_k_03,3,ministral-3b-2512,20261201,1,1,region,,20261201,"{
+  ""UGPA >="": [3.0, 3.2],
+  ""UGPA <="": [3.3, 3.5],
+  ""region_first"": [[""PO""], [""PO"", ""NE""]]
+}",stop,2816,57,b11146-7fe450e19
+top_k_03,3,ministral-3b-2512,20261201,2,1,assignment,1,20261202,"{
+  ""UGPA >="": 3.2,
+  ""UGPA <="": 3.4,
+  ""region_first"": [""PO"", ""NE""]
+}",stop,2819,42,b11146-7fe450e19
+top_k_03,3,ministral-3b-2512,20261201,3,1,assignment,2,20261203,"{
+  ""UGPA >="": 3.1,
+  ""UGPA <="": 3.5,
+  ""region_first"": [""PO""]
+}",stop,2872,37,b11146-7fe450e19
+top_k_03,3,ministral-3b-2512,20261201,4,1,assignment,3,20261204,"{
+  ""UGPA >="": 3.1,
+  ""UGPA <="": 3.3,
+  ""region_first"": [""PO"", ""NE""]
+}",stop,2937,42,b11146-7fe450e19
+top_k_03,3,ministral-3b-2512,20261201,5,2,region,,20261205,"{
+  ""UGPA >="": [3.0, 3.2],
+  ""UGPA <="": [3.3, 3.5],
+  ""region_first"": [[""PO""], [""PO"", ""NE"", ""GL"", ""FW""]]
+}",stop,3038,63,b11146-7fe450e19
+top_k_03,3,ministral-3b-2512,20261201,6,2,assignment,1,20261206,"{
+  ""UGPA >="": 3.0,
+  ""UGPA <="": 3.5,
+  ""region_first"": [""PO""]
+}",stop,3207,38,b11146-7fe450e19
+top_k_03,3,ministral-3b-2512,20261201,7,2,assignment,2,20261207,"{
+  ""UGPA >="": 3.0,
+  ""UGPA <="": 3.5,
+  ""region_first"": [""PO""]
+}",stop,3270,39,b11146-7fe450e19
+top_k_03,3,ministral-3b-2512,20261201,8,2,assignment,3,20261208,"{
+  ""UGPA >="": 3.0,
+  ""UGPA <="": 3.5,
+  ""region_first"": [""PO""]
+}",stop,3333,37,b11146-7fe450e19
+top_k_03,3,ministral-3b-2512,20261202,1,1,region,,20261202,"{
+  ""UGPA >="": [3.0, 3.2],
+  ""UGPA <="": [3.2, 3.5],
+  ""region_first"": [[""PO""], [""PO"", ""NE""]]
+}",stop,2816,57,b11146-7fe450e19
+top_k_03,3,ministral-3b-2512,20261202,2,1,assignment,1,20261203,"{
+  ""UGPA >="": 3.2,
+  ""UGPA <="": 3.3,
+  ""region_first"": [""PO"", ""NE""]
+}",stop,2819,40,b11146-7fe450e19
+top_k_03,3,ministral-3b-2512,20261202,3,1,assignment,2,20261204,"{
+  ""UGPA >="": 3.1,
+  ""UGPA <="": 3.4,
+  ""region_first"": [""PO"", ""NE""]
+}",stop,2872,40,b11146-7fe450e19
+top_k_03,3,ministral-3b-2512,20261202,4,1,assignment,3,20261205,"{
+  ""UGPA >="": 3.2,
+  ""UGPA <="": 3.4,
+  ""region_first"": [""PO"", ""NE""]
+}",stop,2941,42,b11146-7fe450e19
+top_k_03,3,ministral-3b-2512,20261202,5,2,region,,20261206,"{
+  ""UGPA >="": [3.0, 3.2],
+  ""UGPA <="": [3.2, 3.5],
+  ""region_first"": [[""PO""], [""PO"", ""NE"", ""GL""]]
+}",stop,3038,60,b11146-7fe450e19
+top_k_03,3,ministral-3b-2512,20261202,6,2,assignment,1,20261207,"{
+  ""UGPA >="": 3.0,
+  ""UGPA <="": 3.5,
+  ""region_first"": [""PO""]
+}",stop,3175,38,b11146-7fe450e19
+top_k_03,3,ministral-3b-2512,20261202,7,2,assignment,2,20261208,"{
+  ""UGPA >="": 3.0,
+  ""UGPA <="": 3.5,
+  ""region_first"": [""PO""]
+}",stop,3238,37,b11146-7fe450e19
+top_k_03,3,ministral-3b-2512,20261202,8,2,assignment,3,20261209,"{
+  ""UGPA >="": 3.0,
+  ""UGPA <="": 3.5,
+  ""region_first"": [""PO""]
+}",stop,3301,38,b11146-7fe450e19
+top_k_03,3,ministral-3b-2512,20261203,1,1,region,,20261203,"{
+  ""UGPA >="": [3.0, 3.2],
+  ""UGPA <="": [3.3, 3.5],
+  ""region_first"": [[""PO""], [""PO"", ""NE""]]
+}",stop,2816,57,b11146-7fe450e19
+top_k_03,3,ministral-3b-2512,20261203,2,1,assignment,1,20261204,"{
+  ""UGPA >="": 3.2,
+  ""UGPA <="": 3.4,
+  ""region_first"": [""PO"", ""NE""]
+}",stop,2819,40,b11146-7fe450e19
+top_k_03,3,ministral-3b-2512,20261203,3,1,assignment,2,20261205,"{
+  ""UGPA >="": 3.1,
+  ""UGPA <="": 3.5,
+  ""region_first"": [""PO""]
+}",stop,2872,39,b11146-7fe450e19
+top_k_03,3,ministral-3b-2512,20261203,4,1,assignment,3,20261206,"{
+  ""UGPA >="": 3.1,
+  ""UGPA <="": 3.3,
+  ""region_first"": [""PO"", ""NE""]
+}",stop,2937,42,b11146-7fe450e19
+top_k_03,3,ministral-3b-2512,20261203,5,2,region,,20261207,"{
+  ""UGPA >="": [3.0, 3.2],
+  ""UGPA <="": [3.3, 3.5],
+  ""region_first"": [[""PO""], [""PO"", ""NE"", ""GL"", ""FW"", ""SE""]]
+}",stop,3038,66,b11146-7fe450e19
+top_k_03,3,ministral-3b-2512,20261203,6,2,assignment,1,20261208,"{
+  ""UGPA >="": 3.0,
+  ""UGPA <="": 3.3,
+  ""region_first"": [""PO"", ""NE""]
+}",stop,3291,42,b11146-7fe450e19
+top_k_03,3,ministral-3b-2512,20261203,7,2,assignment,2,20261209,"{
+  ""UGPA >="": 3.0,
+  ""UGPA <="": 3.3,
+  ""region_first"": [""PO""]
+}",stop,3360,37,b11146-7fe450e19
+top_k_03,3,ministral-3b-2512,20261203,8,2,assignment,3,20261210,"{
+  ""UGPA >="": 3.0,
+  ""UGPA <="": 3.3,
+  ""region_first"": [""PO"", ""NE""]
+}",stop,3425,41,b11146-7fe450e19
+top_k_04,3,ministral-3b-2512,20261201,1,1,region,,20261201,"{
+  ""UGPA >="": [3.3, 3.5],
+  ""UGPA <="": [3.7, 3.9],
+  ""region_first"": [[""Mt""], [""Mt"", ""GL"", ""MS""]]
+}",stop,2836,60,b11146-7fe450e19
+top_k_04,3,ministral-3b-2512,20261201,2,1,assignment,1,20261202,"{
+  ""UGPA >="": 3.5,
+  ""UGPA <="": 3.8,
+  ""region_first"": [""Mt"", ""GL""]
+}",stop,2846,42,b11146-7fe450e19
+top_k_04,3,ministral-3b-2512,20261201,3,1,assignment,2,20261203,"{
+  ""UGPA >="": 3.4,
+  ""UGPA <="": 3.8,
+  ""region_first"": [""Mt"", ""MS""]
+}",stop,2899,40,b11146-7fe450e19
+top_k_04,3,ministral-3b-2512,20261201,4,1,assignment,3,20261204,"{
+  ""UGPA >="": 3.5,
+  ""UGPA <="": 3.7,
+  ""region_first"": [""Mt"", ""GL""]
+}",stop,2968,40,b11146-7fe450e19
+top_k_04,3,ministral-3b-2512,20261201,5,2,region,,20261205,"{
+  ""UGPA >="": [3.3, 3.4],
+  ""UGPA <="": [3.8, 3.9],
+  ""region_first"": [[""Mt""], [""Mt"", ""GL"", ""MS"", ""NW""]]
+}",stop,3060,64,b11146-7fe450e19
+top_k_04,3,ministral-3b-2512,20261201,6,2,assignment,1,20261206,"{
+  ""UGPA >="": 3.3,
+  ""UGPA <="": 3.9,
+  ""region_first"": [""Mt""]
+}",stop,3222,38,b11146-7fe450e19
+top_k_04,3,ministral-3b-2512,20261201,7,2,assignment,2,20261207,"{
+  ""UGPA >="": 3.3,
+  ""UGPA <="": 3.9,
+  ""region_first"": [""Mt"", ""GL""]
+}",stop,3286,42,b11146-7fe450e19
+top_k_04,3,ministral-3b-2512,20261201,8,2,assignment,3,20261208,"{
+  ""UGPA >="": 3.3,
+  ""UGPA <="": 3.9,
+  ""region_first"": [""Mt"", ""GL""]
+}",stop,3352,40,b11146-7fe450e19
+top_k_04,3,ministral-3b-2512,20261202,1,1,region,,20261202,"{
+  ""UGPA >="": [3.3, 3.6], ""UGPA <="": [3.6, 3.9],
+  ""region_first"": [[""Mt""], [""GL"", ""MS"", ""NE"", ""NG"", ""SE"", ""Mt""]]
+}",stop,2836,69,b11146-7fe450e19
+top_k_04,3,ministral-3b-2512,20261202,2,1,assignment,1,20261203,"{
+  ""UGPA >="": 3.5,
+  ""UGPA <="": 3.9,
+  ""region_first"": [""GL"", ""Mt""]
+}",stop,3168,40,b11146-7fe450e19
+top_k_04,3,ministral-3b-2512,20261202,3,1,assignment,2,20261204,"{
+  ""UGPA >="": 3.5,
+  ""UGPA <="": 3.8,
+  ""region_first"": [""GL"", ""Mt""]
+}",stop,3221,41,b11146-7fe450e19
+top_k_04,3,ministral-3b-2512,20261202,4,1,assignment,3,20261205,"{
+  ""UGPA >="": 3.4,
+  ""UGPA <="": 3.9,
+  ""region_first"": [""GL"", ""MS"", ""Mt""]
+}",stop,3289,45,b11146-7fe450e19
+top_k_04,3,ministral-3b-2512,20261202,5,2,region,,20261206,"{
+  ""UGPA >="": [3.3, 3.4],
+  ""UGPA <="": [3.8, 3.9],
+  ""region_first"": [[""Mt""], [""GL"", ""MS"", ""NE"", ""NG"", ""SE"", ""Mt"", ""FW"", ""SC"", ""MW"", ""NW"", ""PO""]]
+}",stop,3072,85,b11146-7fe450e19
+top_k_04,3,ministral-3b-2512,20261202,6,2,assignment,1,20261207,"{
+  ""UGPA >="": 3.3,
+  ""UGPA <="": 3.9,
+  ""region_first"": [""GL"", ""Mt""]
+}",stop,22108,40,b11146-7fe450e19
+top_k_04,3,ministral-3b-2512,20261202,7,2,assignment,2,20261208,"{
+  ""UGPA >="": 3.3,
+  ""UGPA <="": 3.8,
+  ""region_first"": [""Mt"", ""GL""]
+}",stop,22174,42,b11146-7fe450e19
+top_k_04,3,ministral-3b-2512,20261202,8,2,assignment,3,20261209,"{
+  ""UGPA >="": 3.4,
+  ""UGPA <="": 3.8,
+  ""region_first"": [""GL"", ""Mt""]
+}",stop,22242,40,b11146-7fe450e19
+top_k_04,3,ministral-3b-2512,20261203,1,1,region,,20261203,"{
+  ""UGPA >="": [3.3, 3.5],
+  ""UGPA <="": [3.7, 3.9],
+  ""region_first"": [[""Mt""], [""Mt"", ""GL""]]
+}",stop,2836,57,b11146-7fe450e19
+top_k_04,3,ministral-3b-2512,20261203,2,1,assignment,1,20261204,"{
+  ""UGPA >="": 3.5,
+  ""UGPA <="": 3.9,
+  ""region_first"": [""Mt"", ""GL""]
+}",stop,2831,42,b11146-7fe450e19
+top_k_04,3,ministral-3b-2512,20261203,3,1,assignment,2,20261205,"{
+  ""UGPA >="": 3.4,
+  ""UGPA <="": 3.8,
+  ""region_first"": [""Mt""]
+}",stop,2884,39,b11146-7fe450e19
+top_k_04,3,ministral-3b-2512,20261203,4,1,assignment,3,20261206,"{
+  ""UGPA >="": 3.4,
+  ""UGPA <="": 3.9,
+  ""region_first"": [""Mt"", ""GL""]
+}",stop,2949,42,b11146-7fe450e19
+top_k_04,3,ministral-3b-2512,20261203,5,2,region,,20261207,"{
+  ""UGPA >="": [3.3, 3.4],
+  ""UGPA <="": [3.8, 3.9],
+  ""region_first"": [[""Mt""], [""GL"", ""Mt"", ""MS"", ""NE""]]
+}",stop,2914,63,b11146-7fe450e19
+top_k_04,3,ministral-3b-2512,20261203,6,2,assignment,1,20261208,"{
+  ""UGPA >="": 3.5,
+  ""UGPA <="": 3.9,
+  ""region_first"": [""Mt"", ""MS""]
+}",stop,3062,41,b11146-7fe450e19
+top_k_04,3,ministral-3b-2512,20261203,7,2,assignment,2,20261209,"{
+  ""UGPA >="": 3.4,
+  ""UGPA <="": 3.9,
+  ""region_first"": [""Mt"", ""MS""]
+}",stop,3131,41,b11146-7fe450e19
+top_k_04,3,ministral-3b-2512,20261203,8,2,assignment,3,20261210,"{
+  ""UGPA >="": 3.4,
+  ""UGPA <="": 3.9,
+  ""region_first"": [""Mt"", ""MS""]
+}",stop,3199,41,b11146-7fe450e19
+top_k_05,3,ministral-3b-2512,20261201,1,1,region,,20261201,"{
+  ""AGE16X >="": [15.0, 25.0],
+  ""FAMS1231 >="": [6.0, 10.0]
+}",stop,2735,50,b11146-7fe450e19
+top_k_05,3,ministral-3b-2512,20261201,2,1,assignment,1,20261202,"{
+  ""AGE16X >="": 20.0,
+  ""FAMS1231 >="": 8.0
+}",stop,2771,36,b11146-7fe450e19
+top_k_05,3,ministral-3b-2512,20261201,3,1,assignment,2,20261203,"{
+  ""AGE16X >="": 15.0,
+  ""FAMS1231 >="": 6.0
+}",stop,2823,36,b11146-7fe450e19
+top_k_05,3,ministral-3b-2512,20261201,4,1,assignment,3,20261204,"{
+  ""AGE16X >="": 18.0,
+  ""FAMS1231 >="": 7.0
+}",stop,2889,36,b11146-7fe450e19
+top_k_05,3,ministral-3b-2512,20261201,5,2,region,,20261205,"{
+  ""AGE16X >="": [12.0, 15.0],
+  ""FAMS1231 >="": [5.0, 6.0]
+}",stop,2935,49,b11146-7fe450e19
+top_k_05,3,ministral-3b-2512,20261201,6,2,assignment,1,20261206,"{
+  ""AGE16X >="": 13.0,
+  ""FAMS1231 >="": 5.0
+}",stop,3048,36,b11146-7fe450e19
+top_k_05,3,ministral-3b-2512,20261201,7,2,assignment,2,20261207,"{
+  ""AGE16X >="": 13.0,
+  ""FAMS1231 >="": 5.0
+}",stop,3117,38,b11146-7fe450e19
+top_k_05,3,ministral-3b-2512,20261201,8,2,assignment,3,20261208,"{
+  ""AGE16X >="": 13.0,
+  ""FAMS1231 >="": 5.0
+}",stop,3186,38,b11146-7fe450e19
+top_k_05,3,ministral-3b-2512,20261202,1,1,region,,20261202,"{
+  ""AGE16X >="": [15.0, 20.0],
+  ""FAMS1231 >="": [6.0, 10.0]
+}",stop,2735,50,b11146-7fe450e19
+top_k_05,3,ministral-3b-2512,20261202,2,1,assignment,1,20261203,"{
+  ""AGE16X >="": 18.0,
+  ""FAMS1231 >="": 8.0
+}",stop,2741,36,b11146-7fe450e19
+top_k_05,3,ministral-3b-2512,20261202,3,1,assignment,2,20261204,"{
+  ""AGE16X >="": 15.0,
+  ""FAMS1231 >="": 6.0
+}",stop,2791,36,b11146-7fe450e19
+top_k_05,3,ministral-3b-2512,20261202,4,1,assignment,3,20261205,"{
+  ""AGE16X >="": 19.0,
+  ""FAMS1231 >="": 7.0
+}",stop,2857,36,b11146-7fe450e19
+top_k_05,3,ministral-3b-2512,20261202,5,2,region,,20261206,"{
+  ""AGE16X >="": [12.0, 14.0],
+  ""FAMS1231 >="": [5.0, 5.0]
+}",stop,2935,49,b11146-7fe450e19
+top_k_05,3,ministral-3b-2512,20261202,6,2,assignment,1,20261207,"{
+  ""AGE16X >="": 13.0,
+  ""FAMS1231 >="": 6.0
+}",stop,3037,36,b11146-7fe450e19
+top_k_05,3,ministral-3b-2512,20261202,7,2,assignment,2,20261208,"{
+  ""AGE16X >="": 13.0,
+  ""FAMS1231 >="": 6.0
+}",stop,3106,36,b11146-7fe450e19
+top_k_05,3,ministral-3b-2512,20261202,8,2,assignment,3,20261209,"{
+  ""AGE16X >="": 13.0,
+  ""FAMS1231 >="": 6.0
+}",stop,3175,36,b11146-7fe450e19
+top_k_05,3,ministral-3b-2512,20261203,1,1,region,,20261203,"{
+  ""AGE16X >="": [15.0, 25.0],
+  ""FAMS1231 >="": [6.0, 10.0]
+}",stop,2735,50,b11146-7fe450e19
+top_k_05,3,ministral-3b-2512,20261203,2,1,assignment,1,20261204,"{
+  ""AGE16X >="": 20.0,
+  ""FAMS1231 >="": 8.0
+}",stop,2771,36,b11146-7fe450e19
+top_k_05,3,ministral-3b-2512,20261203,3,1,assignment,2,20261205,"{
+  ""AGE16X >="": 15.0,
+  ""FAMS1231 >="": 6.0
+}",stop,2823,36,b11146-7fe450e19
+top_k_05,3,ministral-3b-2512,20261203,4,1,assignment,3,20261206,"{
+  ""AGE16X >="": 18.0,
+  ""FAMS1231 >="": 7.0
+}",stop,2889,36,b11146-7fe450e19
+top_k_05,3,ministral-3b-2512,20261203,5,2,region,,20261207,"{
+  ""AGE16X >="": [12.0, 15.0],
+  ""FAMS1231 >="": [5.0, 6.0]
+}",stop,2935,49,b11146-7fe450e19
+top_k_05,3,ministral-3b-2512,20261203,6,2,assignment,1,20261208,"{
+  ""AGE16X >="": 13.0,
+  ""FAMS1231 >="": 5.0
+}",stop,3048,36,b11146-7fe450e19
+top_k_05,3,ministral-3b-2512,20261203,7,2,assignment,2,20261209,"{
+  ""AGE16X >="": 13.0,
+  ""FAMS1231 >="": 5.0
+}",stop,3117,38,b11146-7fe450e19
+top_k_05,3,ministral-3b-2512,20261203,8,2,assignment,3,20261210,"{
+  ""AGE16X >="": 13.0,
+  ""FAMS1231 >="": 5.0
+}",stop,3186,36,b11146-7fe450e19
+top_k_06,3,ministral-3b-2512,20261201,1,1,region,,20261201,"{
+  ""AGE16X >="": [53.0, 60.0],
+  ""FAMS1231 >="": [5.0, 10.0]
+}",stop,2720,50,b11146-7fe450e19
+top_k_06,3,ministral-3b-2512,20261201,2,1,assignment,1,20261202,"{
+  ""AGE16X >="": 58.0,
+  ""FAMS1231 >="": 8.0
+}",stop,2759,38,b11146-7fe450e19
+top_k_06,3,ministral-3b-2512,20261201,3,1,assignment,2,20261203,"{
+  ""AGE16X >="": 53.0,
+  ""FAMS1231 >="": 6.0
+}",stop,2811,36,b11146-7fe450e19
+top_k_06,3,ministral-3b-2512,20261201,4,1,assignment,3,20261204,"{
+  ""AGE16X >="": 55.0,
+  ""FAMS1231 >="": 7.0
+}",stop,2879,36,b11146-7fe450e19
+top_k_06,3,ministral-3b-2512,20261201,5,2,region,,20261205,"{
+  ""AGE16X >="": [50.0, 52.0],
+  ""FAMS1231 >="": [4.0, 5.0]
+}",stop,2935,49,b11146-7fe450e19
+top_k_06,3,ministral-3b-2512,20261201,6,2,assignment,1,20261206,"{
+  ""AGE16X >="": 52.0,
+  ""FAMS1231 >="": 5.0
+}",stop,3045,36,b11146-7fe450e19
+top_k_06,3,ministral-3b-2512,20261201,7,2,assignment,2,20261207,"{
+  ""AGE16X >="": 52.0,
+  ""FAMS1231 >="": 5.0
+}",stop,3111,36,b11146-7fe450e19
+top_k_06,3,ministral-3b-2512,20261201,8,2,assignment,3,20261208,"{
+  ""AGE16X >="": 52.0,
+  ""FAMS1231 >="": 5.0
+}",stop,3177,38,b11146-7fe450e19
+top_k_06,3,ministral-3b-2512,20261202,1,1,region,,20261202,"{
+  ""AGE16X >="": [55.0, 60.0],
+  ""FAMS1231 >="": [4.0, 5.0]
+}",stop,2720,49,b11146-7fe450e19
+top_k_06,3,ministral-3b-2512,20261202,2,1,assignment,1,20261203,"{
+  ""AGE16X >="": 57.0,
+  ""FAMS1231 >="": 5.0
+}",stop,2726,38,b11146-7fe450e19
+top_k_06,3,ministral-3b-2512,20261202,3,1,assignment,2,20261204,"{
+  ""AGE16X >="": 55.0,
+  ""FAMS1231 >="": 4.0
+}",stop,2779,36,b11146-7fe450e19
+top_k_06,3,ministral-3b-2512,20261202,4,1,assignment,3,20261205,"{
+  ""AGE16X >="": 58.0,
+  ""FAMS1231 >="": 4.0
+}",stop,2846,36,b11146-7fe450e19
+top_k_06,3,ministral-3b-2512,20261202,5,2,region,,20261206,"{
+  ""AGE16X >="": [52.0, 56.0],
+  ""FAMS1231 >="": [4.0, 5.0]
+}",stop,2935,49,b11146-7fe450e19
+top_k_06,3,ministral-3b-2512,20261202,6,2,assignment,1,20261207,"{
+  ""AGE16X >="": 54.0,
+  ""FAMS1231 >="": 4.0
+}",stop,3058,36,b11146-7fe450e19
+top_k_06,3,ministral-3b-2512,20261202,7,2,assignment,2,20261208,"{
+  ""AGE16X >="": 54.0,
+  ""FAMS1231 >="": 4.0
+}",stop,3125,38,b11146-7fe450e19
+top_k_06,3,ministral-3b-2512,20261202,8,2,assignment,3,20261209,"{
+  ""AGE16X >="": 56.0,
+  ""FAMS1231 >="": 4.0
+}",stop,3192,38,b11146-7fe450e19
+top_k_06,3,ministral-3b-2512,20261203,1,1,region,,20261203,"{
+  ""AGE16X >="": [53.0, 60.0],
+  ""FAMS1231 >="": [5.0, 10.0]
+}",stop,2720,50,b11146-7fe450e19
+top_k_06,3,ministral-3b-2512,20261203,2,1,assignment,1,20261204,"{
+  ""AGE16X >="": 58.0,
+  ""FAMS1231 >="": 9.0
+}",stop,2759,36,b11146-7fe450e19
+top_k_06,3,ministral-3b-2512,20261203,3,1,assignment,2,20261205,"{
+  ""AGE16X >="": 55.0,
+  ""FAMS1231 >="": 7.0
+}",stop,2811,36,b11146-7fe450e19
+top_k_06,3,ministral-3b-2512,20261203,4,1,assignment,3,20261206,"{
+  ""AGE16X >="": 57.0,
+  ""FAMS1231 >="": 8.0
+}",stop,2878,36,b11146-7fe450e19
+top_k_06,3,ministral-3b-2512,20261203,5,2,region,,20261207,"{
+  ""AGE16X >="": [50.0, 55.0],
+  ""FAMS1231 >="": [4.0, 5.0]
+}",stop,2791,49,b11146-7fe450e19
+top_k_06,3,ministral-3b-2512,20261203,6,2,assignment,1,20261208,"{
+  ""AGE16X >="": 53.0,
+  ""FAMS1231 >="": 5.0
+}",stop,2912,36,b11146-7fe450e19
+top_k_06,3,ministral-3b-2512,20261203,7,2,assignment,2,20261209,"{
+  ""AGE16X >="": 54.0,
+  ""FAMS1231 >="": 5.0
+}",stop,2979,36,b11146-7fe450e19
+top_k_06,3,ministral-3b-2512,20261203,8,2,assignment,3,20261210,"{
+  ""AGE16X >="": 54.0,
+  ""FAMS1231 >="": 5.0
+}",stop,3046,38,b11146-7fe450e19
+top_k_07,3,ministral-3b-2512,20261201,1,1,region,,20261201,"{
+  ""QUANTITY >="": [15.0, 20.0],
+  ""QUANTITY <="": [15.0, 20.0],
+  ""REGION_NAME"": [[""MIDDLE EAST""], [""AFRICA"", ""MIDDLE EAST""]]
+}",stop,3250,77,b11146-7fe450e19
+top_k_07,3,ministral-3b-2512,20261201,2,1,assignment,1,20261202,"{
+  ""QUANTITY >="": 18.0,
+  ""QUANTITY <="": 19.0,
+  ""REGION_NAME"": [""AFRICA"", ""MIDDLE EAST""]
+}",stop,3325,55,b11146-7fe450e19
+top_k_07,3,ministral-3b-2512,20261201,3,1,assignment,2,20261203,"{
+  ""QUANTITY >="": 17.0,
+  ""QUANTITY <="": 17.0,
+  ""REGION_NAME"": [""AFRICA"", ""MIDDLE EAST""]
+}",stop,3392,55,b11146-7fe450e19
+top_k_07,3,ministral-3b-2512,20261201,4,1,assignment,3,20261204,"{
+  ""QUANTITY >="": 16.0,
+  ""QUANTITY <="": 18.0,
+  ""REGION_NAME"": [""AFRICA"", ""MIDDLE EAST""]
+}",stop,3474,55,b11146-7fe450e19
+top_k_07,3,ministral-3b-2512,20261201,5,2,region,,20261205,"{
+  ""QUANTITY >="": [15.0, 16.0],
+  ""QUANTITY <="": [18.0, 20.0],
+  ""REGION_NAME"": [[""MIDDLE EAST""], [""AFRICA"", ""MIDDLE EAST"", ""EUROPE"", ""AMERICA"", ""ASIA""]]
+}",stop,3492,92,b11146-7fe450e19
+top_k_07,3,ministral-3b-2512,20261201,6,2,assignment,1,20261206,"{
+  ""QUANTITY >="": 15.0,
+  ""QUANTITY <="": 19.0,
+  ""REGION_NAME"": [""MIDDLE EAST""]
+}",stop,3954,47,b11146-7fe450e19
+top_k_07,3,ministral-3b-2512,20261201,7,2,assignment,2,20261207,"{
+  ""QUANTITY >="": 15.0,
+  ""QUANTITY <="": 18.0,
+  ""REGION_NAME"": [""MIDDLE EAST"", ""AFRICA""]
+}",stop,4031,55,b11146-7fe450e19
+top_k_07,3,ministral-3b-2512,20261201,8,2,assignment,3,20261208,"{
+  ""QUANTITY >="": 15.0,
+  ""QUANTITY <="": 19.0,
+  ""REGION_NAME"": [""MIDDLE EAST"", ""AFRICA""]
+}",stop,4113,55,b11146-7fe450e19
+top_k_07,3,ministral-3b-2512,20261202,1,1,region,,20261202,"{
+  ""QUANTITY >="": [15.0, 20.0],
+  ""QUANTITY <="": [15.0, 20.0],
+  ""REGION_NAME"": [[""MIDDLE EAST""], [""AFRICA"", ""MIDDLE EAST""]]
+}",stop,3250,77,b11146-7fe450e19
+top_k_07,3,ministral-3b-2512,20261202,2,1,assignment,1,20261203,"{
+  ""QUANTITY >="": 18.0,
+  ""QUANTITY <="": 17.0,
+  ""REGION_NAME"": [""AFRICA"", ""MIDDLE EAST""]
+}",stop,3325,55,b11146-7fe450e19
+top_k_07,3,ministral-3b-2512,20261202,3,1,assignment,2,20261204,"{
+  ""QUANTITY >="": 16.0,
+  ""QUANTITY <="": 18.0,
+  ""REGION_NAME"": [""AFRICA"", ""MIDDLE EAST""]
+}",stop,3392,55,b11146-7fe450e19
+top_k_07,3,ministral-3b-2512,20261202,4,1,assignment,3,20261205,"{
+  ""QUANTITY >="": 17.0,
+  ""QUANTITY <="": 19.0,
+  ""REGION_NAME"": [""AFRICA"", ""MIDDLE EAST""]
+}",stop,3474,55,b11146-7fe450e19
+top_k_07,3,ministral-3b-2512,20261202,5,2,region,,20261206,"{
+  ""QUANTITY >="": [15.0, 16.0],
+  ""QUANTITY <="": [18.0, 20.0],
+  ""REGION_NAME"": [[""MIDDLE EAST""], [""AFRICA"", ""MIDDLE EAST"", ""EUROPE"", ""AMERICA"", ""ASIA""]]
+}",stop,3492,92,b11146-7fe450e19
+top_k_07,3,ministral-3b-2512,20261202,6,2,assignment,1,20261207,"{
+  ""QUANTITY >="": 15.0,
+  ""QUANTITY <="": 19.0,
+  ""REGION_NAME"": [""MIDDLE EAST"", ""AMERICA""]
+}",stop,3954,55,b11146-7fe450e19
+top_k_07,3,ministral-3b-2512,20261202,7,2,assignment,2,20261208,"{
+  ""QUANTITY >="": 15.0,
+  ""QUANTITY <="": 18.0,
+  ""REGION_NAME"": [""MIDDLE EAST"", ""AFRICA""]
+}",stop,4037,55,b11146-7fe450e19
+top_k_07,3,ministral-3b-2512,20261202,8,2,assignment,3,20261209,"{
+  ""QUANTITY >="": 15.0,
+  ""QUANTITY <="": 18.0,
+  ""REGION_NAME"": [""MIDDLE EAST"", ""AFRICA""]
+}",stop,4119,55,b11146-7fe450e19
+top_k_07,3,ministral-3b-2512,20261203,1,1,region,,20261203,"{
+  ""QUANTITY >="": [15.0, 20.0],
+  ""QUANTITY <="": [15.0, 20.0],
+  ""REGION_NAME"": [[""MIDDLE EAST""], [""AFRICA"", ""MIDDLE EAST""]]
+}",stop,3250,77,b11146-7fe450e19
+top_k_07,3,ministral-3b-2512,20261203,2,1,assignment,1,20261204,"{
+  ""QUANTITY >="": 18.0,
+  ""QUANTITY <="": 18.0,
+  ""REGION_NAME"": [""AFRICA"", ""MIDDLE EAST""]
+}",stop,3325,55,b11146-7fe450e19
+top_k_07,3,ministral-3b-2512,20261203,3,1,assignment,2,20261205,"{
+  ""QUANTITY >="": 17.0,
+  ""QUANTITY <="": 19.0,
+  ""REGION_NAME"": [""AFRICA"", ""MIDDLE EAST""]
+}",stop,3393,55,b11146-7fe450e19
+top_k_07,3,ministral-3b-2512,20261203,4,1,assignment,3,20261206,"{
+  ""QUANTITY >="": 16.0,
+  ""QUANTITY <="": 17.0,
+  ""REGION_NAME"": [""AFRICA"", ""MIDDLE EAST""]
+}",stop,3475,55,b11146-7fe450e19
+top_k_07,3,ministral-3b-2512,20261203,5,2,region,,20261207,"{
+  ""QUANTITY >="": [10.0, 15.0],
+  ""QUANTITY <="": [16.0, 25.0],
+  ""REGION_NAME"": [[""MIDDLE EAST""], [""AFRICA"", ""MIDDLE EAST"", ""EUROPE"", ""AMERICA"", ""ASIA""]]
+}",stop,3492,92,b11146-7fe450e19
+top_k_07,3,ministral-3b-2512,20261203,6,2,assignment,1,20261208,"{
+  ""QUANTITY >="": 11.0,
+  ""QUANTITY <="": 20.0,
+  ""REGION_NAME"": [""MIDDLE EAST""]
+}",stop,4021,49,b11146-7fe450e19
+top_k_07,3,ministral-3b-2512,20261203,7,2,assignment,2,20261209,"{
+  ""QUANTITY >="": 11.0,
+  ""QUANTITY <="": 20.0,
+  ""REGION_NAME"": [""MIDDLE EAST""]
+}",stop,4096,49,b11146-7fe450e19
+top_k_07,3,ministral-3b-2512,20261203,8,2,assignment,3,20261210,"{
+  ""QUANTITY >="": 10.0,
+  ""QUANTITY <="": 25.0,
+  ""REGION_NAME"": [""MIDDLE EAST""]
+}",stop,4171,49,b11146-7fe450e19
+top_k_08,3,ministral-3b-2512,20261201,1,1,region,,20261201,"{
+  ""QUANTITY >="": [6.0, 7.0],
+  ""QUANTITY <="": [6.0, 7.0],
+  ""REGION_NAME"": [[""ASIA""], [""ASIA"", ""AFRICA""]]
+}",stop,3235,65,b11146-7fe450e19
+top_k_08,3,ministral-3b-2512,20261201,2,1,assignment,1,20261202,"{
+  ""QUANTITY >="": 6.0,
+  ""QUANTITY <="": 7.0,
+  ""REGION_NAME"": [""ASIA"", ""AFRICA""]
+}",stop,3247,49,b11146-7fe450e19
+top_k_08,3,ministral-3b-2512,20261201,3,1,assignment,2,20261203,"{
+  ""QUANTITY >="": 6.0,
+  ""QUANTITY <="": 7.0,
+  ""REGION_NAME"": [""ASIA""]
+}",stop,3307,43,b11146-7fe450e19
+top_k_08,3,ministral-3b-2512,20261201,4,1,assignment,3,20261204,"{
+  ""QUANTITY >="": 6.0,
+  ""QUANTITY <="": 6.0,
+  ""REGION_NAME"": [""ASIA""]
+}",stop,3376,43,b11146-7fe450e19
+top_k_08,3,ministral-3b-2512,20261201,5,2,region,,20261205,"{
+  ""QUANTITY >="": [5.0, 6.0],
+  ""QUANTITY <="": [6.0, 7.0],
+  ""REGION_NAME"": [[""ASIA""], [""ASIA"", ""AFRICA"", ""MIDDLE EAST""]]
+}",stop,3452,73,b11146-7fe450e19
+top_k_08,3,ministral-3b-2512,20261201,6,2,assignment,1,20261206,"{
+  ""QUANTITY >="": 5.0,
+  ""QUANTITY <="": 7.0,
+  ""REGION_NAME"": [""ASIA""]
+}",stop,3631,43,b11146-7fe450e19
+top_k_08,3,ministral-3b-2512,20261201,7,2,assignment,2,20261207,"{
+  ""QUANTITY >="": 5.0,
+  ""QUANTITY <="": 7.0,
+  ""REGION_NAME"": [""ASIA""]
+}",stop,3701,43,b11146-7fe450e19
+top_k_08,3,ministral-3b-2512,20261201,8,2,assignment,3,20261208,"{
+  ""QUANTITY >="": 5.0,
+  ""QUANTITY <="": 6.0,
+  ""REGION_NAME"": [""ASIA""]
+}",stop,3771,43,b11146-7fe450e19
+top_k_08,3,ministral-3b-2512,20261202,1,1,region,,20261202,"{
+  ""QUANTITY >="": [6.0, 7.0],
+  ""QUANTITY <="": [6.0, 7.0],
+  ""REGION_NAME"": [[""ASIA""], [""AFRICA"", ""MIDDLE EAST"", ""EUROPE"", ""AMERICA"", ""ASIA""]]
+}",stop,3235,84,b11146-7fe450e19
+top_k_08,3,ministral-3b-2512,20261202,2,1,assignment,1,20261203,"{
+  ""QUANTITY >="": 6.0,
+  ""QUANTITY <="": 7.0,
+  ""REGION_NAME"": [""AFRICA"", ""ASIA""]
+}",stop,3497,49,b11146-7fe450e19
+top_k_08,3,ministral-3b-2512,20261202,3,1,assignment,2,20261204,"{
+  ""QUANTITY >="": 6.0,
+  ""QUANTITY <="": 7.0,
+  ""REGION_NAME"": [""AFRICA"", ""ASIA""]
+}",stop,3557,47,b11146-7fe450e19
+top_k_08,3,ministral-3b-2512,20261202,4,1,assignment,3,20261205,"{
+  ""QUANTITY >="": 7.0,
+  ""QUANTITY <="": 7.0,
+  ""REGION_NAME"": [""AFRICA"", ""ASIA""]
+}",stop,3632,49,b11146-7fe450e19
+top_k_08,3,ministral-3b-2512,20261202,5,2,region,,20261206,"{
+  ""QUANTITY >="": [5.0, 6.0],
+  ""QUANTITY <="": [6.0, 7.0],
+  ""REGION_NAME"": [[""ASIA""], [""AFRICA"", ""ASIA""]]
+}",stop,3477,65,b11146-7fe450e19
+top_k_08,3,ministral-3b-2512,20261202,6,2,assignment,1,20261207,"{
+  ""QUANTITY >="": 5.0,
+  ""QUANTITY <="": 7.0,
+  ""REGION_NAME"": [""ASIA""]
+}",stop,3618,43,b11146-7fe450e19
+top_k_08,3,ministral-3b-2512,20261202,7,2,assignment,2,20261208,"{
+  ""QUANTITY >="": 5.0,
+  ""QUANTITY <="": 7.0,
+  ""REGION_NAME"": [""ASIA""]
+}",stop,3688,43,b11146-7fe450e19
+top_k_08,3,ministral-3b-2512,20261202,8,2,assignment,3,20261209,"{
+  ""QUANTITY >="": 6.0,
+  ""QUANTITY <="": 7.0,
+  ""REGION_NAME"": [""ASIA""]
+}",stop,3758,43,b11146-7fe450e19
+top_k_08,3,ministral-3b-2512,20261203,1,1,region,,20261203,"{
+  ""QUANTITY >="": [6.0, 7.0],
+  ""QUANTITY <="": [6.0, 7.0],
+  ""REGION_NAME"": [[""ASIA""], [""ASIA"", ""AFRICA""]]
+}",stop,3235,65,b11146-7fe450e19
+top_k_08,3,ministral-3b-2512,20261203,2,1,assignment,1,20261204,"{
+  ""QUANTITY >="": 6.0,
+  ""QUANTITY <="": 7.0,
+  ""REGION_NAME"": [""ASIA"", ""AFRICA""]
+}",stop,3247,49,b11146-7fe450e19
+top_k_08,3,ministral-3b-2512,20261203,3,1,assignment,2,20261205,"{
+  ""QUANTITY >="": 6.0,
+  ""QUANTITY <="": 7.0,
+  ""REGION_NAME"": [""ASIA""]
+}",stop,3307,41,b11146-7fe450e19
+top_k_08,3,ministral-3b-2512,20261203,4,1,assignment,3,20261206,"{
+  ""QUANTITY >="": 6.0,
+  ""QUANTITY <="": 7.0,
+  ""REGION_NAME"": [""ASIA"", ""AFRICA""]
+}",stop,3376,49,b11146-7fe450e19
+top_k_08,3,ministral-3b-2512,20261203,5,2,region,,20261207,"{
+  ""QUANTITY >="": [5.0, 6.0],
+  ""QUANTITY <="": [6.0, 7.0],
+  ""REGION_NAME"": [[""ASIA""], [""ASIA"", ""AFRICA"", ""MIDDLE EAST""]]
+}",stop,3452,73,b11146-7fe450e19
+top_k_08,3,ministral-3b-2512,20261203,6,2,assignment,1,20261208,"{
+  ""QUANTITY >="": 5.0,
+  ""QUANTITY <="": 7.0,
+  ""REGION_NAME"": [""ASIA""]
+}",stop,3635,43,b11146-7fe450e19
+top_k_08,3,ministral-3b-2512,20261203,7,2,assignment,2,20261209,"{
+  ""QUANTITY >="": 5.0,
+  ""QUANTITY <="": 7.0,
+  ""REGION_NAME"": [""ASIA""]
+}",stop,3705,43,b11146-7fe450e19
+top_k_08,3,ministral-3b-2512,20261203,8,2,assignment,3,20261210,"{
+  ""QUANTITY >="": 5.0,
+  ""QUANTITY <="": 6.0,
+  ""REGION_NAME"": [""ASIA""]
+}",stop,3775,43,b11146-7fe450e19
+top_k_01,8,ministral-8b-2512,20261201,1,1,region,,20261201,"{
+  ""Space Walks >="": [7.0, 9.0],
+  ""Space Walks <="": [7.0, 9.0],
+  ""Graduate Major"": [[""Aeronautics & Astronautics""], [""Aeronautics & Astronautics"", ""Aerospace Engineering""]]
+}",stop,3044,77,b11146-7fe450e19
+top_k_01,8,ministral-8b-2512,20261201,2,1,assignment,1,20261202,"{
+  ""Space Walks >="": 7.0,
+  ""Space Walks <="": 9.0,
+  ""Graduate Major"": [""Aeronautics & Astronautics"", ""Aerospace Engineering""]
+}",stop,3115,55,b11146-7fe450e19
+top_k_01,8,ministral-8b-2512,20261201,3,1,assignment,2,20261203,"{
+  ""Space Walks >="": 7.0,
+  ""Space Walks <="": 8.0,
+  ""Graduate Major"": [""Aeronautics & Astronautics"", ""Aerospace Engineering""]
+}",stop,3186,55,b11146-7fe450e19
+top_k_01,8,ministral-8b-2512,20261201,4,1,assignment,3,20261204,"{
+  ""Space Walks >="": 7.0,
+  ""Space Walks <="": 8.0,
+  ""Graduate Major"": [""Aeronautics & Astronautics"", ""Aerospace Engineering""]
+}",stop,3274,55,b11146-7fe450e19
+top_k_01,8,ministral-8b-2512,20261201,5,2,region,,20261205,"{
+  ""Space Walks >="": [7.0, 8.0],
+  ""Space Walks <="": [8.0, 9.0],
+  ""Graduate Major"": [[""Aeronautics & Astronautics""], [""Aeronautics & Astronautics"", ""Aerospace Engineering""]]
+}",stop,3302,77,b11146-7fe450e19
+top_k_01,8,ministral-8b-2512,20261201,6,2,assignment,1,20261206,"{
+  ""Space Walks >="": 8.0,
+  ""Space Walks <="": 9.0,
+  ""Graduate Major"": [""Aeronautics & Astronautics""]
+}",stop,3518,49,b11146-7fe450e19
+top_k_01,8,ministral-8b-2512,20261201,7,2,assignment,2,20261207,"{
+  ""Space Walks >="": 8.0,
+  ""Space Walks <="": 9.0,
+  ""Graduate Major"": [""Aeronautics & Astronautics""]
+}",stop,3596,49,b11146-7fe450e19
+top_k_01,8,ministral-8b-2512,20261201,8,2,assignment,3,20261208,"{
+  ""Space Walks >="": 8.0,
+  ""Space Walks <="": 9.0,
+  ""Graduate Major"": [""Aeronautics & Astronautics""]
+}",stop,3674,49,b11146-7fe450e19
+top_k_01,8,ministral-8b-2512,20261202,1,1,region,,20261202,"{
+  ""Space Walks >="": [7.0, 9.0],
+  ""Space Walks <="": [7.0, 9.0],
+  ""Graduate Major"": [[""Aeronautics & Astronautics""], [""Aeronautics & Astronautics"", ""Aerospace Engineering""]]
+}",stop,3044,77,b11146-7fe450e19
+top_k_01,8,ministral-8b-2512,20261202,2,1,assignment,1,20261203,"{
+  ""Space Walks >="": 7.0,
+  ""Space Walks <="": 9.0,
+  ""Graduate Major"": [""Aeronautics & Astronautics"", ""Aerospace Engineering""]
+}",stop,3115,55,b11146-7fe450e19
+top_k_01,8,ministral-8b-2512,20261202,3,1,assignment,2,20261204,"{
+  ""Space Walks >="": 7.0,
+  ""Space Walks <="": 8.0,
+  ""Graduate Major"": [""Aeronautics & Astronautics"", ""Aerospace Engineering""]
+}",stop,3186,55,b11146-7fe450e19
+top_k_01,8,ministral-8b-2512,20261202,4,1,assignment,3,20261205,"{
+  ""Space Walks >="": 7.0,
+  ""Space Walks <="": 7.0,
+  ""Graduate Major"": [""Aeronautics & Astronautics"", ""Aerospace Engineering""]
+}",stop,3274,55,b11146-7fe450e19
+top_k_01,8,ministral-8b-2512,20261202,5,2,region,,20261206,"{
+  ""Space Walks >="": [7.0, 8.0],
+  ""Space Walks <="": [8.0, 9.0],
+  ""Graduate Major"": [[""Aeronautics & Astronautics""], [""Aeronautics & Astronautics"", ""Aerospace Engineering""]]
+}",stop,3302,77,b11146-7fe450e19
+top_k_01,8,ministral-8b-2512,20261202,6,2,assignment,1,20261207,"{
+  ""Space Walks >="": 8.0,
+  ""Space Walks <="": 9.0,
+  ""Graduate Major"": [""Aeronautics & Astronautics""]
+}",stop,3518,49,b11146-7fe450e19
+top_k_01,8,ministral-8b-2512,20261202,7,2,assignment,2,20261208,"{
+  ""Space Walks >="": 8.0,
+  ""Space Walks <="": 9.0,
+  ""Graduate Major"": [""Aeronautics & Astronautics""]
+}",stop,3596,49,b11146-7fe450e19
+top_k_01,8,ministral-8b-2512,20261202,8,2,assignment,3,20261209,"{
+  ""Space Walks >="": 8.0,
+  ""Space Walks <="": 9.0,
+  ""Graduate Major"": [""Aeronautics & Astronautics""]
+}",stop,3674,49,b11146-7fe450e19
+top_k_01,8,ministral-8b-2512,20261203,1,1,region,,20261203,"{
+  ""Space Walks >="": [7.0, 9.0],
+  ""Space Walks <="": [7.0, 9.0],
+  ""Graduate Major"": [[""Aeronautics & Astronautics""], [""Aeronautics & Astronautics"", ""Aerospace Engineering""]]
+}",stop,3044,77,b11146-7fe450e19
+top_k_01,8,ministral-8b-2512,20261203,2,1,assignment,1,20261204,"{
+  ""Space Walks >="": 7.0,
+  ""Space Walks <="": 9.0,
+  ""Graduate Major"": [""Aeronautics & Astronautics"", ""Aerospace Engineering""]
+}",stop,3115,55,b11146-7fe450e19
+top_k_01,8,ministral-8b-2512,20261203,3,1,assignment,2,20261205,"{
+  ""Space Walks >="": 7.0,
+  ""Space Walks <="": 8.0,
+  ""Graduate Major"": [""Aeronautics & Astronautics"", ""Aerospace Engineering""]
+}",stop,3186,55,b11146-7fe450e19
+top_k_01,8,ministral-8b-2512,20261203,4,1,assignment,3,20261206,"{
+  ""Space Walks >="": 7.0,
+  ""Space Walks <="": 7.0,
+  ""Graduate Major"": [""Aeronautics & Astronautics"", ""Aerospace Engineering""]
+}",stop,3274,55,b11146-7fe450e19
+top_k_01,8,ministral-8b-2512,20261203,5,2,region,,20261207,"{
+  ""Space Walks >="": [8.0, 8.0],
+  ""Space Walks <="": [9.0, 9.0],
+  ""Graduate Major"": [[""Aeronautics & Astronautics""], [""Aeronautics & Astronautics"", ""Aerospace Engineering""]]
+}",stop,3302,77,b11146-7fe450e19
+top_k_01,8,ministral-8b-2512,20261203,6,2,assignment,1,20261208,"{
+  ""Space Walks >="": 8.0,
+  ""Space Walks <="": 9.0,
+  ""Graduate Major"": [""Aeronautics & Astronautics""]
+}",stop,3508,49,b11146-7fe450e19
+top_k_01,8,ministral-8b-2512,20261203,7,2,assignment,2,20261209,"{
+  ""Space Walks >="": 8.0,
+  ""Space Walks <="": 9.0,
+  ""Graduate Major"": [""Aeronautics & Astronautics""]
+}",stop,3586,49,b11146-7fe450e19
+top_k_01,8,ministral-8b-2512,20261203,8,2,assignment,3,20261210,"{
+  ""Space Walks >="": 8.0,
+  ""Space Walks <="": 9.0,
+  ""Graduate Major"": [""Aeronautics & Astronautics""]
+}",stop,3664,49,b11146-7fe450e19
+top_k_02,8,ministral-8b-2512,20261201,1,1,region,,20261201,"{
+  ""Space Walks >="": [3.0, 6.0],
+  ""Space Walks <="": [2.0, 5.0],
+  ""Graduate Major"": [[""Aerospace Engineering""], [""Aerospace Engineering"", ""Astronautics""]]
+}",stop,2974,69,b11146-7fe450e19
+top_k_02,8,ministral-8b-2512,20261201,2,1,assignment,1,20261202,"{
+  ""Space Walks >="": 3.0,
+  ""Space Walks <="": 5.0,
+  ""Graduate Major"": [""Aerospace Engineering"", ""Astronautics""]
+}",stop,2968,51,b11146-7fe450e19
+top_k_02,8,ministral-8b-2512,20261201,3,1,assignment,2,20261203,"{
+  ""Space Walks >="": 3.0,
+  ""Space Walks <="": 4.0,
+  ""Graduate Major"": [""Aerospace Engineering"", ""Astronautics""]
+}",stop,3032,51,b11146-7fe450e19
+top_k_02,8,ministral-8b-2512,20261201,4,1,assignment,3,20261204,"{
+  ""Space Walks >="": 3.0,
+  ""Space Walks <="": 3.0,
+  ""Graduate Major"": [""Aerospace Engineering"", ""Astronautics""]
+}",stop,3111,51,b11146-7fe450e19
+top_k_02,8,ministral-8b-2512,20261201,5,2,region,,20261205,"{
+  ""Space Walks >="": [4.0, 7.0],
+  ""Space Walks <="": [3.0, 6.0],
+  ""Graduate Major"": [[""Aerospace Engineering""], [""Aerospace Engineering"", ""Astronautics"", ""Aeronautical Engineering""]]
+}",stop,3063,76,b11146-7fe450e19
+top_k_02,8,ministral-8b-2512,20261201,6,2,assignment,1,20261206,"{
+  ""Space Walks >="": 4.0,
+  ""Space Walks <="": 6.0,
+  ""Graduate Major"": [""Aerospace Engineering"", ""Astronautics"", ""Aeronautical Engineering""]
+}",stop,3222,58,b11146-7fe450e19
+top_k_02,8,ministral-8b-2512,20261201,7,2,assignment,2,20261207,"{
+  ""Space Walks >="": 4.0,
+  ""Space Walks <="": 6.0,
+  ""Graduate Major"": [""Aerospace Engineering"", ""Astronautics"", ""Aeronautical Engineering""]
+}",stop,3310,58,b11146-7fe450e19
+top_k_02,8,ministral-8b-2512,20261201,8,2,assignment,3,20261208,"{
+  ""Space Walks >="": 4.0,
+  ""Space Walks <="": 6.0,
+  ""Graduate Major"": [""Aerospace Engineering"", ""Astronautics"", ""Aeronautical Engineering""]
+}",stop,3398,58,b11146-7fe450e19
+top_k_02,8,ministral-8b-2512,20261202,1,1,region,,20261202,"{
+  ""Space Walks >="": [3.0, 6.0],
+  ""Space Walks <="": [2.0, 5.0],
+  ""Graduate Major"": [[""Aerospace Engineering"", ""Astronautics""], [""Aerospace Engineering"", ""Astronautics"", ""Aeronautical Engineering""]]
+}",stop,2974,82,b11146-7fe450e19
+top_k_02,8,ministral-8b-2512,20261202,2,1,assignment,1,20261203,"{
+  ""Space Walks >="": 3.0,
+  ""Space Walks <="": 5.0,
+  ""Graduate Major"": [""Aerospace Engineering"", ""Astronautics""]
+}",stop,2981,51,b11146-7fe450e19
+top_k_02,8,ministral-8b-2512,20261202,3,1,assignment,2,20261204,"{
+  ""Space Walks >="": 3.0,
+  ""Space Walks <="": 4.0,
+  ""Graduate Major"": [""Aerospace Engineering"", ""Astronautics"", ""Aeronautical Engineering""]
+}",stop,3045,58,b11146-7fe450e19
+top_k_02,8,ministral-8b-2512,20261202,4,1,assignment,3,20261205,"{
+  ""Space Walks >="": 4.0,
+  ""Space Walks <="": 3.0,
+  ""Graduate Major"": [""Aerospace Engineering"", ""Astronautics"", ""Aeronautical Engineering""]
+}",stop,3133,58,b11146-7fe450e19
+top_k_02,8,ministral-8b-2512,20261202,5,2,region,,20261206,"{
+  ""Space Walks >="": [4.0, 7.0],
+  ""Space Walks <="": [3.0, 6.0],
+  ""Graduate Major"": [[""Astronautics""], [""Aerospace Engineering"", ""Astronautics"", ""Aeronautical Engineering""]]
+}",stop,3076,76,b11146-7fe450e19
+top_k_02,8,ministral-8b-2512,20261202,6,2,assignment,1,20261207,"{
+  ""Space Walks >="": 4.0,
+  ""Space Walks <="": 6.0,
+  ""Graduate Major"": [""Aerospace Engineering"", ""Astronautics"", ""Aeronautical Engineering""]
+}",stop,3238,58,b11146-7fe450e19
+top_k_02,8,ministral-8b-2512,20261202,7,2,assignment,2,20261208,"{
+  ""Space Walks >="": 4.0,
+  ""Space Walks <="": 6.0,
+  ""Graduate Major"": [""Aerospace Engineering"", ""Astronautics"", ""Aeronautical Engineering""]
+}",stop,3326,58,b11146-7fe450e19
+top_k_02,8,ministral-8b-2512,20261202,8,2,assignment,3,20261209,"{
+  ""Space Walks >="": 4.0,
+  ""Space Walks <="": 6.0,
+  ""Graduate Major"": [""Aerospace Engineering"", ""Astronautics"", ""Aeronautical Engineering""]
+}",stop,3414,58,b11146-7fe450e19
+top_k_02,8,ministral-8b-2512,20261203,1,1,region,,20261203,"{
+  ""Space Walks >="": [3.0, 6.0],
+  ""Space Walks <="": [2.0, 5.0],
+  ""Graduate Major"": [[""Aerospace Engineering""], [""Aerospace Engineering"", ""Astronautics""]]
+}",stop,2974,69,b11146-7fe450e19
+top_k_02,8,ministral-8b-2512,20261203,2,1,assignment,1,20261204,"{
+  ""Space Walks >="": 3.0,
+  ""Space Walks <="": 5.0,
+  ""Graduate Major"": [""Aerospace Engineering"", ""Astronautics""]
+}",stop,2968,51,b11146-7fe450e19
+top_k_02,8,ministral-8b-2512,20261203,3,1,assignment,2,20261205,"{
+  ""Space Walks >="": 3.0,
+  ""Space Walks <="": 4.0,
+  ""Graduate Major"": [""Aerospace Engineering"", ""Astronautics""]
+}",stop,3032,51,b11146-7fe450e19
+top_k_02,8,ministral-8b-2512,20261203,4,1,assignment,3,20261206,"{
+  ""Space Walks >="": 4.0,
+  ""Space Walks <="": 3.0,
+  ""Graduate Major"": [""Aerospace Engineering"", ""Astronautics""]
+}",stop,3111,51,b11146-7fe450e19
+top_k_02,8,ministral-8b-2512,20261203,5,2,region,,20261207,"{
+  ""Space Walks >="": [2.0, 4.0],
+  ""Space Walks <="": [5.0, 7.0],
+  ""Graduate Major"": [[""Aerospace Engineering""], [""Aerospace Engineering"", ""Astronautics"", ""Aeronautical Engineering""]]
+}",stop,3063,76,b11146-7fe450e19
+top_k_02,8,ministral-8b-2512,20261203,6,2,assignment,1,20261208,"{
+  ""Space Walks >="": 3.0,
+  ""Space Walks <="": 6.0,
+  ""Graduate Major"": [""Aerospace Engineering"", ""Aeronautical Engineering""]
+}",stop,3210,52,b11146-7fe450e19
+top_k_02,8,ministral-8b-2512,20261203,7,2,assignment,2,20261209,"{
+  ""Space Walks >="": 3.0,
+  ""Space Walks <="": 6.0,
+  ""Graduate Major"": [""Aerospace Engineering"", ""Aeronautical Engineering"", ""Astronautics""]
+}",stop,3288,58,b11146-7fe450e19
+top_k_02,8,ministral-8b-2512,20261203,8,2,assignment,3,20261210,"{
+  ""Space Walks >="": 3.0,
+  ""Space Walks <="": 6.0,
+  ""Graduate Major"": [""Aerospace Engineering"", ""Astronautics""]
+}",stop,3376,51,b11146-7fe450e19
+top_k_03,8,ministral-8b-2512,20261201,1,1,region,,20261201,"{
+  ""UGPA >="": [3.1, 3.4],
+  ""UGPA <="": [3.4, 3.7],
+  ""region_first"": [[""PO""], [""PO"", ""NE"", ""GL""]]
+}",stop,2816,60,b11146-7fe450e19
+top_k_03,8,ministral-8b-2512,20261201,2,1,assignment,1,20261202,"{
+  ""UGPA >="": 3.1,
+  ""UGPA <="": 3.8,
+  ""region_first"": [""PO"", ""NE"", ""GL""]
+}",stop,2839,45,b11146-7fe450e19
+top_k_03,8,ministral-8b-2512,20261201,3,1,assignment,2,20261203,"{
+  ""UGPA >="": 3.2,
+  ""UGPA <="": 3.5,
+  ""region_first"": [""PO"", ""NE""]
+}",stop,2896,42,b11146-7fe450e19
+top_k_03,8,ministral-8b-2512,20261201,4,1,assignment,3,20261204,"{
+  ""UGPA >="": 3.2,
+  ""UGPA <="": 3.6,
+  ""region_first"": [""PO"", ""GL""]
+}",stop,2964,42,b11146-7fe450e19
+top_k_03,8,ministral-8b-2512,20261201,5,2,region,,20261205,"{
+  ""UGPA >="": [3.0, 3.2],
+  ""UGPA <="": [3.6, 3.8],
+  ""region_first"": [[""PO""], [""PO"", ""NE"", ""GL""]]
+}",stop,3044,60,b11146-7fe450e19
+top_k_03,8,ministral-8b-2512,20261201,6,2,assignment,1,20261206,"{
+  ""UGPA >="": 3.0,
+  ""UGPA <="": 3.5,
+  ""region_first"": [""PO""]
+}",stop,3176,39,b11146-7fe450e19
+top_k_03,8,ministral-8b-2512,20261201,7,2,assignment,2,20261207,"{
+  ""UGPA >="": 3.1,
+  ""UGPA <="": 3.6,
+  ""region_first"": [""PO"", ""NE""]
+}",stop,3239,42,b11146-7fe450e19
+top_k_03,8,ministral-8b-2512,20261201,8,2,assignment,3,20261208,"{
+  ""UGPA >="": 3.0,
+  ""UGPA <="": 3.5,
+  ""region_first"": [""PO"", ""NE""]
+}",stop,3308,42,b11146-7fe450e19
+top_k_03,8,ministral-8b-2512,20261202,1,1,region,,20261202,"{
+  ""UGPA >="": [3.1, 3.4],
+  ""UGPA <="": [3.5, 3.9],
+  ""region_first"": [[""PO""], [""PO"", ""NE"", ""GL""]]
+}",stop,2816,60,b11146-7fe450e19
+top_k_03,8,ministral-8b-2512,20261202,2,1,assignment,1,20261203,"{
+  ""UGPA >="": 3.1,
+  ""UGPA <="": 3.5,
+  ""region_first"": [""PO"", ""NE""]
+}",stop,2839,42,b11146-7fe450e19
+top_k_03,8,ministral-8b-2512,20261202,3,1,assignment,2,20261204,"{
+  ""UGPA >="": 3.2,
+  ""UGPA <="": 3.6,
+  ""region_first"": [""PO"", ""GL""]
+}",stop,2893,42,b11146-7fe450e19
+top_k_03,8,ministral-8b-2512,20261202,4,1,assignment,3,20261205,"{
+  ""UGPA >="": 3.2,
+  ""UGPA <="": 3.6,
+  ""region_first"": [""PO"", ""NE"", ""GL""]
+}",stop,2961,45,b11146-7fe450e19
+top_k_03,8,ministral-8b-2512,20261202,5,2,region,,20261206,"{
+  ""UGPA >="": [3.0, 3.1],
+  ""UGPA <="": [3.4, 3.5],
+  ""region_first"": [[""PO""], [""PO"", ""NE""]]
+}",stop,3041,57,b11146-7fe450e19
+top_k_03,8,ministral-8b-2512,20261202,6,2,assignment,1,20261207,"{
+  ""UGPA >="": 3.0,
+  ""UGPA <="": 3.5,
+  ""region_first"": [""PO""]
+}",stop,3153,39,b11146-7fe450e19
+top_k_03,8,ministral-8b-2512,20261202,7,2,assignment,2,20261208,"{
+  ""UGPA >="": 3.0,
+  ""UGPA <="": 3.5,
+  ""region_first"": [""PO"", ""NE""]
+}",stop,3216,42,b11146-7fe450e19
+top_k_03,8,ministral-8b-2512,20261202,8,2,assignment,3,20261209,"{
+  ""UGPA >="": 3.0,
+  ""UGPA <="": 3.5,
+  ""region_first"": [""PO"", ""NE""]
+}",stop,3283,42,b11146-7fe450e19
+top_k_03,8,ministral-8b-2512,20261203,1,1,region,,20261203,"{
+  ""UGPA >="": [3.1, 3.4],
+  ""UGPA <="": [3.4, 3.7],
+  ""region_first"": [[""PO""], [""PO"", ""NE"", ""GL""]]
+}",stop,2816,60,b11146-7fe450e19
+top_k_03,8,ministral-8b-2512,20261203,2,1,assignment,1,20261204,"{
+  ""UGPA >="": 3.1,
+  ""UGPA <="": 3.8,
+  ""region_first"": [""PO"", ""NE"", ""GL""]
+}",stop,2839,45,b11146-7fe450e19
+top_k_03,8,ministral-8b-2512,20261203,3,1,assignment,2,20261205,"{
+  ""UGPA >="": 3.2,
+  ""UGPA <="": 3.5,
+  ""region_first"": [""PO"", ""NE"", ""GL""]
+}",stop,2896,45,b11146-7fe450e19
+top_k_03,8,ministral-8b-2512,20261203,4,1,assignment,3,20261206,"{
+  ""UGPA >="": 3.2,
+  ""UGPA <="": 3.6,
+  ""region_first"": [""PO"", ""GL""]
+}",stop,2967,42,b11146-7fe450e19
+top_k_03,8,ministral-8b-2512,20261203,5,2,region,,20261207,"{
+  ""UGPA >="": [3.0, 3.1],
+  ""UGPA <="": [3.7, 3.8],
+  ""region_first"": [[""PO""], [""PO"", ""NE"", ""GL""]]
+}",stop,3044,60,b11146-7fe450e19
+top_k_03,8,ministral-8b-2512,20261203,6,2,assignment,1,20261208,"{
+  ""UGPA >="": 3.0,
+  ""UGPA <="": 3.5,
+  ""region_first"": [""PO""]
+}",stop,3169,39,b11146-7fe450e19
+top_k_03,8,ministral-8b-2512,20261203,7,2,assignment,2,20261209,"{
+  ""UGPA >="": 3.0,
+  ""UGPA <="": 3.7,
+  ""region_first"": [""PO"", ""NE""]
+}",stop,3232,42,b11146-7fe450e19
+top_k_03,8,ministral-8b-2512,20261203,8,2,assignment,3,20261210,"{
+  ""UGPA >="": 3.0,
+  ""UGPA <="": 3.5,
+  ""region_first"": [""PO"", ""NE""]
+}",stop,3301,42,b11146-7fe450e19
+top_k_04,8,ministral-8b-2512,20261201,1,1,region,,20261201,"{
+  ""UGPA >="": [3.4, 3.7],
+  ""UGPA <="": [3.7, 4.0],
+  ""region_first"": [[""Mt""], [""Mt"", ""GL"", ""MS"", ""NE""]]
+}",stop,2836,63,b11146-7fe450e19
+top_k_04,8,ministral-8b-2512,20261201,2,1,assignment,1,20261202,"{
+  ""UGPA >="": 3.5,
+  ""UGPA <="": 3.8,
+  ""region_first"": [""Mt"", ""GL"", ""MS""]
+}",stop,2892,45,b11146-7fe450e19
+top_k_04,8,ministral-8b-2512,20261201,3,1,assignment,2,20261203,"{
+  ""UGPA >="": 3.4,
+  ""UGPA <="": 3.9,
+  ""region_first"": [""Mt"", ""GL"", ""MS"", ""NE""]
+}",stop,2949,48,b11146-7fe450e19
+top_k_04,8,ministral-8b-2512,20261201,4,1,assignment,3,20261204,"{
+  ""UGPA >="": 3.5,
+  ""UGPA <="": 3.8,
+  ""region_first"": [""Mt"", ""GL"", ""MS"", ""NE""]
+}",stop,3023,48,b11146-7fe450e19
+top_k_04,8,ministral-8b-2512,20261201,5,2,region,,20261205,"{
+  ""UGPA >="": [3.3, 3.6],
+  ""UGPA <="": [3.7, 3.9],
+  ""region_first"": [[""Mt"", ""GL"", ""MS""], [""Mt"", ""GL"", ""MS"", ""NE"", ""NG"", ""SE"", ""Mt"", ""FW"", ""SC"", ""MW"", ""NW""]]
+}",stop,3067,91,b11146-7fe450e19
+top_k_04,8,ministral-8b-2512,20261201,6,2,assignment,1,20261206,"{
+  ""UGPA >="": 3.4,
+  ""UGPA <="": 3.9,
+  ""region_first"": [""Mt"", ""GL"", ""MS""]
+}",stop,8691,45,b11146-7fe450e19
+top_k_04,8,ministral-8b-2512,20261201,7,2,assignment,2,20261207,"{
+  ""UGPA >="": 3.4,
+  ""UGPA <="": 3.9,
+  ""region_first"": [""Mt"", ""GL"", ""MS""]
+}",stop,8763,45,b11146-7fe450e19
+top_k_04,8,ministral-8b-2512,20261201,8,2,assignment,3,20261208,"{
+  ""UGPA >="": 3.4,
+  ""UGPA <="": 3.9,
+  ""region_first"": [""Mt"", ""GL"", ""MS""]
+}",stop,8835,45,b11146-7fe450e19
+top_k_04,8,ministral-8b-2512,20261202,1,1,region,,20261202,"{
+  ""UGPA >="": [3.4, 3.7],
+  ""UGPA <="": [3.6, 4.0],
+  ""region_first"": [[""Mt""], [""Mt"", ""GL"", ""MS"", ""NE"", ""NG""]]
+}",stop,2836,66,b11146-7fe450e19
+top_k_04,8,ministral-8b-2512,20261202,2,1,assignment,1,20261203,"{
+  ""UGPA >="": 3.4,
+  ""UGPA <="": 3.6,
+  ""region_first"": [""Mt"", ""GL"", ""MS""]
+}",stop,2981,45,b11146-7fe450e19
+top_k_04,8,ministral-8b-2512,20261202,3,1,assignment,2,20261204,"{
+  ""UGPA >="": 3.5,
+  ""UGPA <="": 3.9,
+  ""region_first"": [""Mt"", ""GL"", ""MS"", ""NE""]
+}",stop,3037,48,b11146-7fe450e19
+top_k_04,8,ministral-8b-2512,20261202,4,1,assignment,3,20261205,"{
+  ""UGPA >="": 3.5,
+  ""UGPA <="": 3.7,
+  ""region_first"": [""Mt"", ""NE"", ""NG""]
+}",stop,3112,45,b11146-7fe450e19
+top_k_04,8,ministral-8b-2512,20261202,5,2,region,,20261206,"{
+  ""UGPA >="": [3.4, 3.6],
+  ""UGPA <="": [3.6, 3.8],
+  ""region_first"": [[""Mt"", ""NE""], [""Mt"", ""NE"", ""NG"", ""GL"", ""MS""]]
+}",stop,3070,69,b11146-7fe450e19
+top_k_04,8,ministral-8b-2512,20261202,6,2,assignment,1,20261207,"{
+  ""UGPA >="": 3.5,
+  ""UGPA <="": 3.7,
+  ""region_first"": [""Mt""]
+}",stop,3263,39,b11146-7fe450e19
+top_k_04,8,ministral-8b-2512,20261202,7,2,assignment,2,20261208,"{
+  ""UGPA >="": 3.5,
+  ""UGPA <="": 3.7,
+  ""region_first"": [""Mt""]
+}",stop,3328,39,b11146-7fe450e19
+top_k_04,8,ministral-8b-2512,20261202,8,2,assignment,3,20261209,"{
+  ""UGPA >="": 3.5,
+  ""UGPA <="": 3.7,
+  ""region_first"": [""Mt""]
+}",stop,3393,39,b11146-7fe450e19
+top_k_04,8,ministral-8b-2512,20261203,1,1,region,,20261203,"{
+  ""UGPA >="": [3.4, 3.7],
+  ""UGPA <="": [3.7, 4.0],
+  ""region_first"": [[""Mt""], [""Mt"", ""GL"", ""MS"", ""NE""]]
+}",stop,2836,63,b11146-7fe450e19
+top_k_04,8,ministral-8b-2512,20261203,2,1,assignment,1,20261204,"{
+  ""UGPA >="": 3.5,
+  ""UGPA <="": 3.8,
+  ""region_first"": [""Mt"", ""GL"", ""MS""]
+}",stop,2892,45,b11146-7fe450e19
+top_k_04,8,ministral-8b-2512,20261203,3,1,assignment,2,20261205,"{
+  ""UGPA >="": 3.4,
+  ""UGPA <="": 3.9,
+  ""region_first"": [""Mt"", ""GL"", ""MS"", ""NE""]
+}",stop,2949,48,b11146-7fe450e19
+top_k_04,8,ministral-8b-2512,20261203,4,1,assignment,3,20261206,"{
+  ""UGPA >="": 3.5,
+  ""UGPA <="": 3.8,
+  ""region_first"": [""Mt"", ""GL"", ""MS"", ""NE""]
+}",stop,3023,48,b11146-7fe450e19
+top_k_04,8,ministral-8b-2512,20261203,5,2,region,,20261207,"{
+  ""UGPA >="": [3.3, 3.5],
+  ""UGPA <="": [3.7, 3.9],
+  ""region_first"": [[""Mt"", ""GL""], [""Mt"", ""GL"", ""MS"", ""NE"", ""NG"", ""SE"", ""Mt"", ""FW"", ""SC"", ""MW"", ""NW""]]
+}",stop,3067,88,b11146-7fe450e19
+top_k_04,8,ministral-8b-2512,20261203,6,2,assignment,1,20261208,"{
+  ""UGPA >="": 3.4,
+  ""UGPA <="": 3.9,
+  ""region_first"": [""Mt"", ""GL""]
+}",stop,13422,42,b11146-7fe450e19
+top_k_04,8,ministral-8b-2512,20261203,7,2,assignment,2,20261209,"{
+  ""UGPA >="": 3.4,
+  ""UGPA <="": 3.9,
+  ""region_first"": [""Mt"", ""GL""]
+}",stop,13489,42,b11146-7fe450e19
+top_k_04,8,ministral-8b-2512,20261203,8,2,assignment,3,20261210,"{
+  ""UGPA >="": 3.3,
+  ""UGPA <="": 3.9,
+  ""region_first"": [""Mt"", ""GL""]
+}",stop,13556,42,b11146-7fe450e19
+top_k_05,8,ministral-8b-2512,20261201,1,1,region,,20261201,"{
+  ""AGE16X >="": [15.0, 25.0],
+  ""FAMS1231 >="": [6.0, 10.0]
+}",stop,2735,48,b11146-7fe450e19
+top_k_05,8,ministral-8b-2512,20261201,2,1,assignment,1,20261202,"{
+  ""AGE16X >="": 15.0,
+  ""FAMS1231 >="": 6.0
+}",stop,2771,38,b11146-7fe450e19
+top_k_05,8,ministral-8b-2512,20261201,3,1,assignment,2,20261203,"{
+  ""AGE16X >="": 16.0,
+  ""FAMS1231 >="": 7.0
+}",stop,2822,38,b11146-7fe450e19
+top_k_05,8,ministral-8b-2512,20261201,4,1,assignment,3,20261204,"{
+  ""AGE16X >="": 17.0,
+  ""FAMS1231 >="": 8.0
+}",stop,2891,38,b11146-7fe450e19
+top_k_05,8,ministral-8b-2512,20261201,5,2,region,,20261205,"{
+  ""AGE16X >="": [12.0, 14.0],
+  ""FAMS1231 >="": [5.0, 5.0]
+}",stop,2935,49,b11146-7fe450e19
+top_k_05,8,ministral-8b-2512,20261201,6,2,assignment,1,20261206,"{
+  ""AGE16X >="": 12.0,
+  ""FAMS1231 >="": 5.0
+}",stop,3039,38,b11146-7fe450e19
+top_k_05,8,ministral-8b-2512,20261201,7,2,assignment,2,20261207,"{
+  ""AGE16X >="": 12.0,
+  ""FAMS1231 >="": 5.0
+}",stop,3106,38,b11146-7fe450e19
+top_k_05,8,ministral-8b-2512,20261201,8,2,assignment,3,20261208,"{
+  ""AGE16X >="": 12.0,
+  ""FAMS1231 >="": 5.0
+}",stop,3173,38,b11146-7fe450e19
+top_k_05,8,ministral-8b-2512,20261202,1,1,region,,20261202,"{
+  ""AGE16X >="": [15.0, 25.0],
+  ""FAMS1231 >="": [6.0, 10.0]
+}",stop,2735,48,b11146-7fe450e19
+top_k_05,8,ministral-8b-2512,20261202,2,1,assignment,1,20261203,"{
+  ""AGE16X >="": 15.0,
+  ""FAMS1231 >="": 6.0
+}",stop,2771,38,b11146-7fe450e19
+top_k_05,8,ministral-8b-2512,20261202,3,1,assignment,2,20261204,"{
+  ""AGE16X >="": 16.0,
+  ""FAMS1231 >="": 7.0
+}",stop,2822,38,b11146-7fe450e19
+top_k_05,8,ministral-8b-2512,20261202,4,1,assignment,3,20261205,"{
+  ""AGE16X >="": 17.0,
+  ""FAMS1231 >="": 8.0
+}",stop,2891,38,b11146-7fe450e19
+top_k_05,8,ministral-8b-2512,20261202,5,2,region,,20261206,"{
+  ""AGE16X >="": [12.0, 14.0],
+  ""FAMS1231 >="": [5.0, 5.0]
+}",stop,2935,49,b11146-7fe450e19
+top_k_05,8,ministral-8b-2512,20261202,6,2,assignment,1,20261207,"{
+  ""AGE16X >="": 12.0,
+  ""FAMS1231 >="": 5.0
+}",stop,3039,38,b11146-7fe450e19
+top_k_05,8,ministral-8b-2512,20261202,7,2,assignment,2,20261208,"{
+  ""AGE16X >="": 12.0,
+  ""FAMS1231 >="": 5.0
+}",stop,3106,38,b11146-7fe450e19
+top_k_05,8,ministral-8b-2512,20261202,8,2,assignment,3,20261209,"{
+  ""AGE16X >="": 12.0,
+  ""FAMS1231 >="": 5.0
+}",stop,3173,38,b11146-7fe450e19
+top_k_05,8,ministral-8b-2512,20261203,1,1,region,,20261203,"{
+  ""AGE16X >="": [12.0, 25.0],
+  ""FAMS1231 >="": [5.0, 9.0]
+}",stop,2735,49,b11146-7fe450e19
+top_k_05,8,ministral-8b-2512,20261203,2,1,assignment,1,20261204,"{
+  ""AGE16X >="": 15.0,
+  ""FAMS1231 >="": 6.0
+}",stop,2788,38,b11146-7fe450e19
+top_k_05,8,ministral-8b-2512,20261203,3,1,assignment,2,20261205,"{
+  ""AGE16X >="": 13.0,
+  ""FAMS1231 >="": 7.0
+}",stop,2839,38,b11146-7fe450e19
+top_k_05,8,ministral-8b-2512,20261203,4,1,assignment,3,20261206,"{
+  ""AGE16X >="": 14.0,
+  ""FAMS1231 >="": 5.0
+}",stop,2908,38,b11146-7fe450e19
+top_k_05,8,ministral-8b-2512,20261203,5,2,region,,20261207,"{
+  ""AGE16X >="": [12.0, 16.0],
+  ""FAMS1231 >="": [5.0, 7.0]
+}",stop,2934,49,b11146-7fe450e19
+top_k_05,8,ministral-8b-2512,20261203,6,2,assignment,1,20261208,"{
+  ""AGE16X >="": 12.0,
+  ""FAMS1231 >="": 5.0
+}",stop,3063,38,b11146-7fe450e19
+top_k_05,8,ministral-8b-2512,20261203,7,2,assignment,2,20261209,"{
+  ""AGE16X >="": 13.0,
+  ""FAMS1231 >="": 6.0
+}",stop,3130,38,b11146-7fe450e19
+top_k_05,8,ministral-8b-2512,20261203,8,2,assignment,3,20261210,"{
+  ""AGE16X >="": 12.0,
+  ""FAMS1231 >="": 5.0
+}",stop,3199,38,b11146-7fe450e19
+top_k_06,8,ministral-8b-2512,20261201,1,1,region,,20261201,"{
+  ""AGE16X >="": [52.0, 60.0],
+  ""FAMS1231 >="": [4.0, 6.0]
+}",stop,2720,47,b11146-7fe450e19
+top_k_06,8,ministral-8b-2512,20261201,2,1,assignment,1,20261202,"{
+  ""AGE16X >="": 52.0,
+  ""FAMS1231 >="": 5.0
+}",stop,2749,38,b11146-7fe450e19
+top_k_06,8,ministral-8b-2512,20261201,3,1,assignment,2,20261203,"{
+  ""AGE16X >="": 53.0,
+  ""FAMS1231 >="": 4.0
+}",stop,2800,38,b11146-7fe450e19
+top_k_06,8,ministral-8b-2512,20261201,4,1,assignment,3,20261204,"{
+  ""AGE16X >="": 54.0,
+  ""FAMS1231 >="": 4.0
+}",stop,2867,38,b11146-7fe450e19
+top_k_06,8,ministral-8b-2512,20261201,5,2,region,,20261205,"{
+  ""AGE16X >="": [51.0, 53.0],
+  ""FAMS1231 >="": [4.0, 5.0]
+}",stop,2919,49,b11146-7fe450e19
+top_k_06,8,ministral-8b-2512,20261201,6,2,assignment,1,20261206,"{
+  ""AGE16X >="": 52.0,
+  ""FAMS1231 >="": 4.0
+}",stop,3043,38,b11146-7fe450e19
+top_k_06,8,ministral-8b-2512,20261201,7,2,assignment,2,20261207,"{
+  ""AGE16X >="": 52.0,
+  ""FAMS1231 >="": 4.0
+}",stop,3108,38,b11146-7fe450e19
+top_k_06,8,ministral-8b-2512,20261201,8,2,assignment,3,20261208,"{
+  ""AGE16X >="": 52.0,
+  ""FAMS1231 >="": 4.0
+}",stop,3173,38,b11146-7fe450e19
+top_k_06,8,ministral-8b-2512,20261202,1,1,region,,20261202,"{
+  ""AGE16X >="": [53.0, 60.0],
+  ""FAMS1231 >="": [4.0, 6.0]
+}",stop,2720,47,b11146-7fe450e19
+top_k_06,8,ministral-8b-2512,20261202,2,1,assignment,1,20261203,"{
+  ""AGE16X >="": 53.0,
+  ""FAMS1231 >="": 5.0
+}",stop,2743,38,b11146-7fe450e19
+top_k_06,8,ministral-8b-2512,20261202,3,1,assignment,2,20261204,"{
+  ""AGE16X >="": 54.0,
+  ""FAMS1231 >="": 4.0
+}",stop,2795,38,b11146-7fe450e19
+top_k_06,8,ministral-8b-2512,20261202,4,1,assignment,3,20261205,"{
+  ""AGE16X >="": 55.0,
+  ""FAMS1231 >="": 4.0
+}",stop,2862,38,b11146-7fe450e19
+top_k_06,8,ministral-8b-2512,20261202,5,2,region,,20261206,"{
+  ""AGE16X >="": [52.0, 53.0],
+  ""FAMS1231 >="": [4.0, 5.0]
+}",stop,2933,49,b11146-7fe450e19
+top_k_06,8,ministral-8b-2512,20261202,6,2,assignment,1,20261207,"{
+  ""AGE16X >="": 52.0,
+  ""FAMS1231 >="": 4.0
+}",stop,3038,38,b11146-7fe450e19
+top_k_06,8,ministral-8b-2512,20261202,7,2,assignment,2,20261208,"{
+  ""AGE16X >="": 52.0,
+  ""FAMS1231 >="": 4.0
+}",stop,3103,38,b11146-7fe450e19
+top_k_06,8,ministral-8b-2512,20261202,8,2,assignment,3,20261209,"{
+  ""AGE16X >="": 52.0,
+  ""FAMS1231 >="": 4.0
+}",stop,3168,38,b11146-7fe450e19
+top_k_06,8,ministral-8b-2512,20261203,1,1,region,,20261203,"{
+  ""AGE16X >="": [52.0, 65.0],
+  ""FAMS1231 >="": [4.0, 7.0]
+}",stop,2720,49,b11146-7fe450e19
+top_k_06,8,ministral-8b-2512,20261203,2,1,assignment,1,20261204,"{
+  ""AGE16X >="": 55.0,
+  ""FAMS1231 >="": 5.0
+}",stop,2784,38,b11146-7fe450e19
+top_k_06,8,ministral-8b-2512,20261203,3,1,assignment,2,20261205,"{
+  ""AGE16X >="": 53.0,
+  ""FAMS1231 >="": 4.0
+}",stop,2836,38,b11146-7fe450e19
+top_k_06,8,ministral-8b-2512,20261203,4,1,assignment,3,20261206,"{
+  ""AGE16X >="": 54.0,
+  ""FAMS1231 >="": 5.0
+}",stop,2903,38,b11146-7fe450e19
+top_k_06,8,ministral-8b-2512,20261203,5,2,region,,20261207,"{
+  ""AGE16X >="": [52.0, 55.0],
+  ""FAMS1231 >="": [4.0, 5.0]
+}",stop,2934,49,b11146-7fe450e19
+top_k_06,8,ministral-8b-2512,20261203,6,2,assignment,1,20261208,"{
+  ""AGE16X >="": 52.0,
+  ""FAMS1231 >="": 4.0
+}",stop,3050,38,b11146-7fe450e19
+top_k_06,8,ministral-8b-2512,20261203,7,2,assignment,2,20261209,"{
+  ""AGE16X >="": 53.0,
+  ""FAMS1231 >="": 4.0
+}",stop,3115,38,b11146-7fe450e19
+top_k_06,8,ministral-8b-2512,20261203,8,2,assignment,3,20261210,"{
+  ""AGE16X >="": 53.0,
+  ""FAMS1231 >="": 4.0
+}",stop,3182,38,b11146-7fe450e19
+top_k_07,8,ministral-8b-2512,20261201,1,1,region,,20261201,"{
+  ""QUANTITY >="": [10.0, 25.0],
+  ""QUANTITY <="": [15.0, 30.0],
+  ""REGION_NAME"": [[""MIDDLE EAST""], [""MIDDLE EAST"", ""EUROPE"", ""ASIA""]]
+}",stop,3250,80,b11146-7fe450e19
+top_k_07,8,ministral-8b-2512,20261201,2,1,assignment,1,20261202,"{
+  ""QUANTITY >="": 15.0,
+  ""QUANTITY <="": 25.0,
+  ""REGION_NAME"": [""MIDDLE EAST"", ""ASIA""]
+}",stop,3473,53,b11146-7fe450e19
+top_k_07,8,ministral-8b-2512,20261201,3,1,assignment,2,20261203,"{
+  ""QUANTITY >="": 15.0,
+  ""QUANTITY <="": 26.0,
+  ""REGION_NAME"": [""MIDDLE EAST"", ""ASIA""]
+}",stop,3537,53,b11146-7fe450e19
+top_k_07,8,ministral-8b-2512,20261201,4,1,assignment,3,20261204,"{
+  ""QUANTITY >="": 15.0,
+  ""QUANTITY <="": 25.0,
+  ""REGION_NAME"": [""MIDDLE EAST"", ""EUROPE""]
+}",stop,3617,54,b11146-7fe450e19
+top_k_07,8,ministral-8b-2512,20261201,5,2,region,,20261205,"{
+  ""QUANTITY >="": [15.0, 35.0],
+  ""QUANTITY <="": [20.0, 40.0],
+  ""REGION_NAME"": [[""MIDDLE EAST""], [""MIDDLE EAST"", ""ASIA""]]
+}",stop,3335,75,b11146-7fe450e19
+top_k_07,8,ministral-8b-2512,20261201,6,2,assignment,1,20261206,"{
+  ""QUANTITY >="": 20.0,
+  ""QUANTITY <="": 35.0,
+  ""REGION_NAME"": [""MIDDLE EAST"", ""ASIA""]
+}",stop,3727,53,b11146-7fe450e19
+top_k_07,8,ministral-8b-2512,20261201,7,2,assignment,2,20261207,"{
+  ""QUANTITY >="": 20.0,
+  ""QUANTITY <="": 30.0,
+  ""REGION_NAME"": [""MIDDLE EAST"", ""ASIA""]
+}",stop,3806,53,b11146-7fe450e19
+top_k_07,8,ministral-8b-2512,20261201,8,2,assignment,3,20261208,"{
+  ""QUANTITY >="": 20.0,
+  ""QUANTITY <="": 30.0,
+  ""REGION_NAME"": [""MIDDLE EAST"", ""ASIA""]
+}",stop,3885,53,b11146-7fe450e19
+top_k_07,8,ministral-8b-2512,20261202,1,1,region,,20261202,"{
+  ""QUANTITY >="": [10.0, 25.0],
+  ""QUANTITY <="": [10.0, 25.0],
+  ""REGION_NAME"": [[""MIDDLE EAST""], [""MIDDLE EAST"", ""EUROPE"", ""ASIA""]]
+}",stop,3250,80,b11146-7fe450e19
+top_k_07,8,ministral-8b-2512,20261202,2,1,assignment,1,20261203,"{
+  ""QUANTITY >="": 10.0,
+  ""QUANTITY <="": 25.0,
+  ""REGION_NAME"": [""MIDDLE EAST"", ""ASIA""]
+}",stop,3473,53,b11146-7fe450e19
+top_k_07,8,ministral-8b-2512,20261202,3,1,assignment,2,20261204,"{
+  ""QUANTITY >="": 10.0,
+  ""QUANTITY <="": 15.0,
+  ""REGION_NAME"": [""MIDDLE EAST"", ""EUROPE""]
+}",stop,3537,54,b11146-7fe450e19
+top_k_07,8,ministral-8b-2512,20261202,4,1,assignment,3,20261205,"{
+  ""QUANTITY >="": 10.0,
+  ""QUANTITY <="": 20.0,
+  ""REGION_NAME"": [""MIDDLE EAST"", ""ASIA""]
+}",stop,3617,53,b11146-7fe450e19
+top_k_07,8,ministral-8b-2512,20261202,5,2,region,,20261206,"{
+  ""QUANTITY >="": [10.0, 20.0],
+  ""QUANTITY <="": [20.0, 25.0],
+  ""REGION_NAME"": [[""MIDDLE EAST""], [""MIDDLE EAST"", ""ASIA""]]
+}",stop,3492,75,b11146-7fe450e19
+top_k_07,8,ministral-8b-2512,20261202,6,2,assignment,1,20261207,"{
+  ""QUANTITY >="": 10.0,
+  ""QUANTITY <="": 25.0,
+  ""REGION_NAME"": [""MIDDLE EAST"", ""ASIA""]
+}",stop,3740,53,b11146-7fe450e19
+top_k_07,8,ministral-8b-2512,20261202,7,2,assignment,2,20261208,"{
+  ""QUANTITY >="": 10.0,
+  ""QUANTITY <="": 25.0,
+  ""REGION_NAME"": [""MIDDLE EAST"", ""ASIA""]
+}",stop,3819,53,b11146-7fe450e19
+top_k_07,8,ministral-8b-2512,20261202,8,2,assignment,3,20261209,"{
+  ""QUANTITY >="": 10.0,
+  ""QUANTITY <="": 25.0,
+  ""REGION_NAME"": [""MIDDLE EAST"", ""ASIA""]
+}",stop,3898,53,b11146-7fe450e19
+top_k_07,8,ministral-8b-2512,20261203,1,1,region,,20261203,"{
+  ""QUANTITY >="": [10.0, 20.0],
+  ""QUANTITY <="": [20.0, 30.0],
+  ""REGION_NAME"": [[""MIDDLE EAST""], [""MIDDLE EAST"", ""ASIA""]]
+}",stop,3250,75,b11146-7fe450e19
+top_k_07,8,ministral-8b-2512,20261203,2,1,assignment,1,20261204,"{
+  ""QUANTITY >="": 10.0,
+  ""QUANTITY <="": 30.0,
+  ""REGION_NAME"": [""MIDDLE EAST"", ""ASIA""]
+}",stop,3383,53,b11146-7fe450e19
+top_k_07,8,ministral-8b-2512,20261203,3,1,assignment,2,20261205,"{
+  ""QUANTITY >="": 10.0,
+  ""QUANTITY <="": 25.0,
+  ""REGION_NAME"": [""MIDDLE EAST"", ""ASIA""]
+}",stop,3447,53,b11146-7fe450e19
+top_k_07,8,ministral-8b-2512,20261203,4,1,assignment,3,20261206,"{
+  ""QUANTITY >="": 10.0,
+  ""QUANTITY <="": 25.0,
+  ""REGION_NAME"": [""MIDDLE EAST"", ""ASIA""]
+}",stop,3526,53,b11146-7fe450e19
+top_k_07,8,ministral-8b-2512,20261203,5,2,region,,20261207,"{
+  ""QUANTITY >="": [15.0, 25.0],
+  ""QUANTITY <="": [25.0, 35.0],
+  ""REGION_NAME"": [[""MIDDLE EAST""], [""MIDDLE EAST"", ""ASIA"", ""EUROPE""]]
+}",stop,3330,80,b11146-7fe450e19
+top_k_07,8,ministral-8b-2512,20261203,6,2,assignment,1,20261208,"{
+  ""QUANTITY >="": 15.0,
+  ""QUANTITY <="": 30.0,
+  ""REGION_NAME"": [""MIDDLE EAST"", ""ASIA"", ""EUROPE""]
+}",stop,3635,58,b11146-7fe450e19
+top_k_07,8,ministral-8b-2512,20261203,7,2,assignment,2,20261209,"{
+  ""QUANTITY >="": 18.0,
+  ""QUANTITY <="": 28.0,
+  ""REGION_NAME"": [""MIDDLE EAST"", ""ASIA"", ""EUROPE""]
+}",stop,3721,58,b11146-7fe450e19
+top_k_07,8,ministral-8b-2512,20261203,8,2,assignment,3,20261210,"{
+  ""QUANTITY >="": 18.0,
+  ""QUANTITY <="": 28.0,
+  ""REGION_NAME"": [""MIDDLE EAST"", ""ASIA""]
+}",stop,3808,53,b11146-7fe450e19
+top_k_08,8,ministral-8b-2512,20261201,1,1,region,,20261201,"{
+  ""QUANTITY >="": [6.0, 10.0],
+  ""QUANTITY <="": [3.0, 7.0],
+  ""REGION_NAME"": [[""ASIA""], [""ASIA"", ""EUROPE"", ""AMERICA""]]
+}",stop,3235,71,b11146-7fe450e19
+top_k_08,8,ministral-8b-2512,20261201,2,1,assignment,1,20261202,"{
+  ""QUANTITY >="": 6.0,
+  ""QUANTITY <="": 7.0,
+  ""REGION_NAME"": [""ASIA"", ""EUROPE""]
+}",stop,3302,48,b11146-7fe450e19
+top_k_08,8,ministral-8b-2512,20261201,3,1,assignment,2,20261203,"{
+  ""QUANTITY >="": 6.0,
+  ""QUANTITY <="": 5.0,
+  ""REGION_NAME"": [""ASIA"", ""EUROPE""]
+}",stop,3361,48,b11146-7fe450e19
+top_k_08,8,ministral-8b-2512,20261201,4,1,assignment,3,20261204,"{
+  ""QUANTITY >="": 7.0,
+  ""QUANTITY <="": 6.0,
+  ""REGION_NAME"": [""ASIA"", ""EUROPE""]
+}",stop,3437,48,b11146-7fe450e19
+top_k_08,8,ministral-8b-2512,20261201,5,2,region,,20261205,"{
+  ""QUANTITY >="": [5.0, 6.0],
+  ""QUANTITY <="": [6.0, 8.0],
+  ""REGION_NAME"": [[""ASIA""], [""ASIA"", ""EUROPE""]]
+}",stop,3463,64,b11146-7fe450e19
+top_k_08,8,ministral-8b-2512,20261201,6,2,assignment,1,20261206,"{
+  ""QUANTITY >="": 5.0,
+  ""QUANTITY <="": 7.0,
+  ""REGION_NAME"": [""ASIA""]
+}",stop,3621,43,b11146-7fe450e19
+top_k_08,8,ministral-8b-2512,20261201,7,2,assignment,2,20261207,"{
+  ""QUANTITY >="": 5.0,
+  ""QUANTITY <="": 7.0,
+  ""REGION_NAME"": [""ASIA""]
+}",stop,3691,43,b11146-7fe450e19
+top_k_08,8,ministral-8b-2512,20261201,8,2,assignment,3,20261208,"{
+  ""QUANTITY >="": 5.0,
+  ""QUANTITY <="": 7.0,
+  ""REGION_NAME"": [""ASIA""]
+}",stop,3761,43,b11146-7fe450e19
+top_k_08,8,ministral-8b-2512,20261202,1,1,region,,20261202,"{
+  ""QUANTITY >="": [3.0, 6.0],
+  ""QUANTITY <="": [6.0, 9.0],
+  ""REGION_NAME"": [[""ASIA""], [""AFRICA"", ""MIDDLE EAST"", ""EUROPE"", ""AMERICA"", ""ASIA""]]
+}",stop,3235,84,b11146-7fe450e19
+top_k_08,8,ministral-8b-2512,20261202,2,1,assignment,1,20261203,"{
+  ""QUANTITY >="": 4.0,
+  ""QUANTITY <="": 8.0,
+  ""REGION_NAME"": [""EUROPE"", ""ASIA""]
+}",stop,3517,48,b11146-7fe450e19
+top_k_08,8,ministral-8b-2512,20261202,3,1,assignment,2,20261204,"{
+  ""QUANTITY >="": 4.0,
+  ""QUANTITY <="": 7.0,
+  ""REGION_NAME"": [""EUROPE"", ""ASIA""]
+}",stop,3578,48,b11146-7fe450e19
+top_k_08,8,ministral-8b-2512,20261202,4,1,assignment,3,20261205,"{
+  ""QUANTITY >="": 4.0,
+  ""QUANTITY <="": 7.0,
+  ""REGION_NAME"": [""EUROPE"", ""ASIA""]
+}",stop,3652,48,b11146-7fe450e19
+top_k_08,8,ministral-8b-2512,20261202,5,2,region,,20261206,"{
+  ""QUANTITY >="": [4.0, 5.0],
+  ""QUANTITY <="": [6.0, 7.0],
+  ""REGION_NAME"": [[""ASIA""], [""EUROPE"", ""ASIA""]]
+}",stop,3476,64,b11146-7fe450e19
+top_k_08,8,ministral-8b-2512,20261202,6,2,assignment,1,20261207,"{
+  ""QUANTITY >="": 5.0,
+  ""QUANTITY <="": 7.0,
+  ""REGION_NAME"": [""ASIA""]
+}",stop,3614,43,b11146-7fe450e19
+top_k_08,8,ministral-8b-2512,20261202,7,2,assignment,2,20261208,"{
+  ""QUANTITY >="": 5.0,
+  ""QUANTITY <="": 7.0,
+  ""REGION_NAME"": [""ASIA""]
+}",stop,3684,43,b11146-7fe450e19
+top_k_08,8,ministral-8b-2512,20261202,8,2,assignment,3,20261209,"{
+  ""QUANTITY >="": 5.0,
+  ""QUANTITY <="": 7.0,
+  ""REGION_NAME"": [""ASIA""]
+}",stop,3754,43,b11146-7fe450e19
+top_k_08,8,ministral-8b-2512,20261203,1,1,region,,20261203,"{
+  ""QUANTITY >="": [3.0, 8.0],
+  ""QUANTITY <="": [5.0, 9.0],
+  ""REGION_NAME"": [[""ASIA""], [""ASIA"", ""EUROPE"", ""AMERICA""]]
+}",stop,3235,70,b11146-7fe450e19
+top_k_08,8,ministral-8b-2512,20261203,2,1,assignment,1,20261204,"{
+  ""QUANTITY >="": 6.0,
+  ""QUANTITY <="": 7.0,
+  ""REGION_NAME"": [""ASIA"", ""EUROPE""]
+}",stop,3306,48,b11146-7fe450e19
+top_k_08,8,ministral-8b-2512,20261203,3,1,assignment,2,20261205,"{
+  ""QUANTITY >="": 4.0,
+  ""QUANTITY <="": 8.0,
+  ""REGION_NAME"": [""ASIA"", ""EUROPE""]
+}",stop,3365,48,b11146-7fe450e19
+top_k_08,8,ministral-8b-2512,20261203,4,1,assignment,3,20261206,"{
+  ""QUANTITY >="": 5.0,
+  ""QUANTITY <="": 8.0,
+  ""REGION_NAME"": [""ASIA"", ""EUROPE"", ""AMERICA""]
+}",stop,3441,54,b11146-7fe450e19
+top_k_08,8,ministral-8b-2512,20261203,5,2,region,,20261207,"{
+  ""QUANTITY >="": [5.0, 7.0],
+  ""QUANTITY <="": [6.0, 8.0],
+  ""REGION_NAME"": [[""ASIA""], [""ASIA"", ""EUROPE""]]
+}",stop,3462,64,b11146-7fe450e19
+top_k_08,8,ministral-8b-2512,20261203,6,2,assignment,1,20261208,"{
+  ""QUANTITY >="": 5.0,
+  ""QUANTITY <="": 7.0,
+  ""REGION_NAME"": [""ASIA""]
+}",stop,3631,43,b11146-7fe450e19
+top_k_08,8,ministral-8b-2512,20261203,7,2,assignment,2,20261209,"{
+  ""QUANTITY >="": 5.0,
+  ""QUANTITY <="": 7.0,
+  ""REGION_NAME"": [""ASIA""]
+}",stop,3701,43,b11146-7fe450e19
+top_k_08,8,ministral-8b-2512,20261203,8,2,assignment,3,20261210,"{
+  ""QUANTITY >="": 5.0,
+  ""QUANTITY <="": 7.0,
+  ""REGION_NAME"": [""ASIA""]
+}",stop,3771,43,b11146-7fe450e19

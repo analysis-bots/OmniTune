@@ -1,0 +1,25 @@
+task,model,trajectory,available,budget,unique_sql,invalid,feasible_count,solved,best_distance
+top_k_01,Mistral Small 3.1 24B,1,10,10,8,0,5,True,0.625
+top_k_01,Llama 3.3 70B,3,15,10,9,0,2,True,0.5
+top_k_01,Gemini 2.0 Flash-Lite,1,15,10,8,0,7,True,0.5
+top_k_02,Mistral Small 3.1 24B,1,10,10,8,4,2,True,1.0
+top_k_02,Llama 3.3 70B,1,10,10,10,0,1,True,0.5
+top_k_02,Gemini 2.0 Flash-Lite,1,20,10,8,0,0,False,
+top_k_03,Mistral Small 3.1 24B,1,8,8,6,3,3,True,0.5619047619047619
+top_k_03,Llama 3.3 70B,1,12,8,8,0,0,False,
+top_k_03,Gemini 2.0 Flash-Lite,1,15,8,7,0,4,True,0.6666666666666667
+top_k_04,Mistral Small 3.1 24B,1,13,6,6,0,1,True,0.5815850815850814
+top_k_04,Llama 3.3 70B,1,6,6,6,0,4,True,0.05128205128205122
+top_k_04,Gemini 2.0 Flash-Lite,1,20,6,6,0,2,True,0.7482517482517483
+top_k_05,Mistral Small 3.1 24B,1,15,10,7,0,1,True,0.48333333333333334
+top_k_05,Llama 3.3 70B,1,10,10,7,0,5,True,0.3666666666666667
+top_k_05,Gemini 2.0 Flash-Lite,1,20,10,8,0,7,True,0.8666666666666667
+top_k_06,Mistral Small 3.1 24B,1,10,10,6,0,6,True,0.25
+top_k_06,Llama 3.3 70B,1,10,10,10,4,3,True,0.2692307692307692
+top_k_06,Gemini 2.0 Flash-Lite,1,20,10,7,0,1,True,0.2692307692307692
+top_k_07,Mistral Small 3.1 24B,1,10,10,5,0,8,True,0.12
+top_k_07,Llama 3.3 70B,1,10,10,7,0,4,True,0.30000000000000004
+top_k_07,Gemini 2.0 Flash-Lite,1,15,10,9,0,6,True,0.7066666666666668
+top_k_08,Mistral Small 3.1 24B,1,15,10,7,0,6,True,0.5
+top_k_08,Llama 3.3 70B,1,10,10,6,0,6,True,0.14285714285714285
+top_k_08,Gemini 2.0 Flash-Lite,1,15,10,8,0,8,True,0.2

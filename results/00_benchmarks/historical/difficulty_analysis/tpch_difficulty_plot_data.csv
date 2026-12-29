@@ -1,0 +1,5 @@
+task,tables,rows,schema_cols,query_features,where_predicates,group_by,having_predicates,constraints,refineable_predicates,search_space,n_runs,success_rate,mean_optimality,median_candidates,mean_successful_candidates
+TPCH1,orders + customer,165000,19,join + group + having,0,2,3,3,3,3528,7,0.5714285714285714,0.8703704163765432,3.0,1.7142857142857142
+TPCH2,lineitem + supplier,601572,27,join + group + having,0,2,2,2,2,110,8,0.625,0.8166666997958334,4.0,1.25
+TPCH3,lineitem + supplier,601572,27,join + selection + group + having,2,2,2,2,4,616077,8,0.5,0.802604187299349,3.5,1.25
+TPCH4,customer + orders,165000,19,join + selection + group + having,2,2,2,2,4,3993,8,0.375,0.9518518330953704,4.0,0.875

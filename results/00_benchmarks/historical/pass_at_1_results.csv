@@ -1,0 +1,11 @@
+Model,Div Top-K,Range Queries,Diversity,Complex,setting
+GPT-4.1-mini,0.5,0,0.13,0.5,Base
+GPT-5-Thinking,0.63,0.13,0.13,0.88,Thinking
+GPT-4.1-mini + Omnitune,0.98,0.98,0.9,0.98,Omnitune
+Mistral-3.2-Small,0.13,0,0.38,0.75,Base
+Magistral-Small-Thinking,0.5,0,0.13,0.25,Thinking
+Mistral-3.2-Small + Omnitune,1,1,1,1,Omnitune
+Gemini-2.0-Flash,0.48,0.58,0.23,0.45,Base
+Gemini-2.5-Flash-Thinking,0.75,0.13,0,0.63,Thinking
+Gemini-2.0-Flash + Omnitune,0.95,1,0.75,0.88,Omnitune
+Random,0.5,0.75,0.5,0.5,Random
