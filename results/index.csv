@@ -206,3 +206,6 @@ file,level,rows,columns,description,sha256
 06_baseline_sd/bar_statistics.csv,summary,183,10,"Mean, SD, observation count and whisker endpoints for one plotted bar",366767d8df00fb2a4b2c70e85211fee8247db83436525d1f8480815de93ad899
 06_baseline_sd/observations.csv,raw,1056,7,Archived trial success and optimality for each baseline query run,dc55d8b9c9e1a35d1631853b1d114db5ae1f9d1e5323b42c53f1d221741afbbe
 06_baseline_sd/sd_inputs.csv,derived,1485,6,Single observation used to compute a particular mean and sample SD,69d197339cf6ced13dc37122e2da8eba703e5aca82da22a233ff4aab82a4079d
+05_competitors/overall/optimality_queries.csv,query,32,4,Overall comparison: optimality queries,207e30ee4dc3186975d48017d291404af092386453bda022ccd8474224cecb40
+05_competitors/overall/success_queries.csv,query,32,4,Overall comparison: success queries,eaae39da06c455aa2ee45643a25fcd16f4dbf392d9def5f22eb494e91d36b736
+05_competitors/overall/summary.csv,summary,8,5,Overall comparison: summary,730b7f53f8436a08d186ad9767be38b70df630b3c003520f217d3c45895a7ef4

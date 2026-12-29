@@ -1,6 +1,6 @@
 # OmniTune competitor comparisons
 
-[All results](../README.md) · [CSV index](../index.csv) · [Li data](li/) · [Shetiya data](shetiya/) · [MCTS data](mcts/) · [PDF plots](plots/)
+[Overall comparison across 32 queries](overall/) · [All results](../README.md) · [CSV index](../index.csv) · [Li data](li/) · [Shetiya data](shetiya/) · [MCTS data](mcts/) · [PDF plots](plots/)
 
 [Li skyline](plots/06a_li_skyline.pdf) · [Shetiya Jaccard](plots/06b_shetiya_jaccard.pdf) · [Search through 100 evaluations](plots/06c_mcts_100.pdf) · [Matched budgets](plots/06d_mcts_matched.pdf)
 
