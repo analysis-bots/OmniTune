@@ -1,5 +1,9 @@
 # Query refinement baselines
 
+For [Figure R5](../results/05_competitors/overall/), run `python -m baselines.overall /tmp/omnitune-r5`. This runs partitioned MCTS and UCB1 on observed domains.
+
+## Earlier grid experiments
+
 Run from the repository root with OmniTune dependencies and local config.py in place. The benchmark loader imports the model configuration, but neither search calls a model. Task IDs come from results/00_benchmarks/tasks.csv.
 
 ```python
