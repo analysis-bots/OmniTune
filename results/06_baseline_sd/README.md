@@ -1,6 +1,6 @@
 # Baseline comparisons with standard deviation whiskers
 
-These PDFs preserve the earlier extraction. The [current CSV](../00_benchmarks/figure_values/current_baselines.csv) uses recovered paper values for Mistral OmniTune Range and Diversity. The differences are documented below.
+The [current CSV](../00_benchmarks/figure_values/current_baselines.csv) and plots use the original Mistral archive.
 
 | Workload | Success across queries | Optimality across queries | Success across repeats | Optimality across repeats |
 |---|---|---|---|---|
@@ -17,22 +17,11 @@ Every vertical whisker extends one sample standard deviation above and below its
 
 ## Reading the Mistral results
 
-Current Mistral OmniTune Range and Diversity CSV entries use the
-[recovered paper exports](../00_benchmarks/mistral_paper_recovered/), giving
-87.43% and 95.27% optimality and eight historically successful returns per class.
-Range uses unclipped normalized scores and precise reference distances.
-Diversity includes the October 14 Students1 rerun alongside seven October 13
-new-prompts records. Their repetition counts remain unverified.
-The query-level SD in the CSV measures variation across the eight exported scores.
-Rows marked `historical_export_aggregate` carry the class average and leave
-repeat count and repeat SD blank.
+The original Mistral OmniTune evaluation has **30/32 successes (93.75%, rounded to 93.8%)**. Top-k, Range and Complex each have 8/8. Diversity has **6/8 (75%)**. ACSIncome1 and COMPAS1 failed. Each query contributes one archived return. Mean optimality is 77.24% for Range, 72.52% for Diversity and 81.65% overall. No repeat-level SD or best-of-five estimate is available for Mistral.
 
-The unchanged observations.csv preserves the earlier recovered series, which
-gave 77.24% Range and 72.52% Diversity, with six Diversity successes.
-It no longer supplies the four updated Mistral Range/Diversity OmniTune cells.
-Use the new per_query.csv and the source_basis column in bar_statistics.csv
-for those cells. sd_inputs.csv includes their eight query scores but contains
-no invented repeat-level observations.
+The recovered paper exports are historical evidence. The later Diversity export combines seven October 13 new-prompt results with an October 14 Students1 rerun under a revised constraint. Its 8/8 and 95.27% optimality belong to that separate selection. The recovered Range export uses a different normalization. Neither replaces the original observations.
+
+[Original counts](mistral_original.csv) · [Historical exports](../00_benchmarks/mistral_paper_recovered/)
 
 Historical reviewer summaries that assume deterministic repetitions and zero SD
 are audit records, not evidence of measured repeat variability. The historical

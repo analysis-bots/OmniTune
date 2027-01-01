@@ -18,13 +18,13 @@ In the campaign archives, use the source file, arm, task ID and run to distingui
 
 The historical `derived_alignment` folder contains legacy post-processing with rescaling to paper values. These tables are for audit only. Use the original run tables for measured results. Budget analyses, comparisons and plot values reuse earlier observations.
 
-## Recovered Mistral paper values
+## Mistral evaluation
 
-[Original exports and per-query returns](mistral_paper_recovered/) reproduce
-87.43% Range and 95.27% Diversity. Their campaign selection, unclipped
-normalization, historical scoring caveats and unverified repetition counts are
-documented there. Current baseline tables use these for the affected OmniTune cells.
-Historical extraction tables retain their original observations.
+The original Mistral OmniTune evaluation has **30/32 successes (93.75%, rounded to 93.8%)**. Top-k, Range and Complex each have 8/8. Diversity has **6/8 (75%)**. ACSIncome1 and COMPAS1 failed. Each query contributes one archived return. Mean optimality is 77.24% for Range, 72.52% for Diversity and 81.65% overall. No repeat-level SD or best-of-five estimate is available for Mistral.
+
+The recovered paper exports are historical evidence. The later Diversity export combines seven October 13 new-prompt results with an October 14 Students1 rerun under a revised constraint. Its 8/8 and 95.27% optimality belong to that separate selection. The recovered Range export uses a different normalization. Neither replaces the original observations.
+
+[Original counts](../06_baseline_sd/mistral_original.csv) · [Historical exports](mistral_paper_recovered/)
 
 ## Files
 

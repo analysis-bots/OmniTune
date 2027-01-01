@@ -2,7 +2,13 @@
 
 The [current baseline values](00_benchmarks/figure_values/current_baselines.csv) cover four workloads, three models and three methods. Each of the 72 entries summarizes eight queries. Its sample SD measures variation across queries.
 
-The [recovered Mistral OmniTune exports](00_benchmarks/mistral_paper_recovered/) give 87.43% Range optimality and 95.27% Diversity optimality, with 8/8 historical successes in each class. The [archived PDFs](06_baseline_sd/) show the earlier extraction, including 77.24% Range, 72.52% Diversity and 6/8 Diversity successes. Use the CSV for the paper values. GPT-5.6 Luna and Gemini 3 Flash have five runs per query. The recovered Mistral exports do not establish repeat counts or repeat SD.
+The original Mistral OmniTune evaluation has **30/32 successes (93.75%, rounded to 93.8%)**. Top-k, Range and Complex each have 8/8. Diversity has **6/8 (75%)**. ACSIncome1 and COMPAS1 failed. Each query contributes one archived return. Mean optimality is 77.24% for Range, 72.52% for Diversity and 81.65% overall. No repeat-level SD or best-of-five estimate is available for Mistral.
+
+The recovered paper exports are historical evidence. The later Diversity export combines seven October 13 new-prompt results with an October 14 Students1 rerun under a revised constraint. Its 8/8 and 95.27% optimality belong to that separate selection. The recovered Range export uses a different normalization. Neither replaces the original observations.
+
+[Original counts](06_baseline_sd/mistral_original.csv) · [Query records](06_baseline_sd/observations.csv) · [Historical exports](00_benchmarks/mistral_paper_recovered/)
+
+
 
 Start with the trial files below. Each experiment folder also lists its detailed records, earlier versions and summaries. The [CSV index](index.csv) gives the path, unit of observation, row count, column count and SHA-256 checksum for every data file.
 

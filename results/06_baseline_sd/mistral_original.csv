@@ -1,0 +1,6 @@
+workload,successes,queries,success_rate,mean_optimality
+top_k,8,8,1.0,0.9105504141964591
+range,8,8,1.0,0.7724175937997918
+diversity,6,8,0.75,0.7251744013192121
+complex,8,8,1.0,0.8578047704988561
+overall,30,32,0.9375,0.8164867949535798

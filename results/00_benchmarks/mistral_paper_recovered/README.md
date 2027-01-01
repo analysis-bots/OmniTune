@@ -29,7 +29,4 @@ per_query.csv transcribes the eight returned queries per class and the saved
 scores. It deliberately leaves repeat empty. Mean values are calculated from
 the saved per-query scores, with no invented trials or fitted multipliers.
 
-Current Range and Diversity Mistral OmniTune CSV summaries use these exports. The archived PDFs show the earlier extraction.
-Other series and the original observations.csv retain their source records.
-Historical extraction tables, common-rescore search results and calibrated
-audit tables remain separate and unchanged.
+These files preserve the historical exports. For the original 32-case evaluation, use the [original counts](../../06_baseline_sd/mistral_original.csv) and [observations](../../06_baseline_sd/observations.csv).
